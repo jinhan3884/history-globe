@@ -6,3 +6,35 @@ dist/
 .DS_Store
 coverage/
 *.log
+
+# Tool bookkeeping, not project content.
+.wrangler/
+__omp_worker_js_eval_process*
+
+# Offline pipeline material: raw collector caches, QA dumps and derived packs.
+# All of it is reproducible from the collectors/build scripts and none of it is
+# read by the built app (what the app fetches is exactly what `dist/data` ships).
+# Largest offenders: data/sources 310 MB, data/research caches+corpora 940 MB,
+# data/validation 115 MB, data/change-cause/cache 207 MB, scripts/research-n5
+# outputs 290 MB, data/normalized 400 MB.
+data/normalized/
+data/sources/
+data/kg/
+data/validation/
+data/checkpoint/
+data/change-cause/*
+!data/change-cause/ui-bundle.json
+!data/change-cause/narratives/
+data/research/*
+!data/research/entity-time/
+!data/research/pilot-korea-1500/
+data/research/entity-time/*/*
+!data/research/entity-time/*/index.json
+data/knowledge/*
+!data/knowledge/entities-knowledge.json
+scripts/research-n4/**/*.txt
+scripts/research-n5/**/*.txt
+scripts/research-n5/**/*.json
+scripts/research-n5/__pycache__/
+reports/wo-n6/historical-temporal-facts.json
+reports/wo-n6/temporal-memberships.json
