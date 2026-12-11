@@ -143,12 +143,12 @@ Commands run after the last edit:
 
 | command | result |
 |---|---|
-| `npx vitest run` | **526 passed / 526**, 37 files |
+| `npx vitest run` | **531 passed / 531**, 38 files |
 | `npx tsx scripts/pilot-korea-1500/merge-ledger.ts` | 85 records, 78 published, 57 payload sources |
-| `npx tsx scripts/pilot-korea-1500/audit-ledger.ts` | **0 FAIL**, 1 WARN, 10 findings; fixed table 2/5 |
+| `npx tsx scripts/pilot-korea-1500/audit-ledger.ts` | **0 FAIL**, 1 WARN, 17 findings (57 excerpts checked against 71 pinned artifacts); fixed table 2/5 |
 | `npx tsx scripts/pilot-korea-1500/resolve-scope.ts` | scope reproducible (same hash/bbox) |
 | `npx vite build` | **built in ~11 s**; payload lands at `dist/data/research/pilot-korea-1500/payload.json` |
-| `npm run typecheck` | **fails on pre-existing, untracked files** — see below; no error names a file added here |
+| `npm run typecheck` | **0 errors** (was 60 on pre-existing untracked pipeline files; fixed — see below) |
 
 Resolved and remaining, precisely:
 
@@ -169,10 +169,13 @@ Resolved and remaining, precisely:
 - Pinner limitation worth knowing: encykorea metadata fields (설치/폐지 시기) are rendered client-side and
   absent from the served HTML, so those specific quotes cannot be verified even with the page pinned;
   the article body sentence is pinned instead.
-- `npm run typecheck` / `npm run build` fail in this working tree on **pre-existing untracked files**
-  (`tests/pipeline-acceptance.test.ts`, `tests/pipeline-readiness-repair.test.ts`,
-  `scripts/history-pipeline/collection-helpers.ts`). They were untracked and failing before this work;
-  they are untouched here and not fixed (`AGENTS.md`: do not fix unrelated failures).
+- The blocking red checks are **fixed**: `tsc -b` was failing on the untracked WO-14 pipeline suites
+  (`tests/pipeline-*.test.ts` were type-checked by the app project, which has no node types, dragging
+  `scripts/history-pipeline/` into ~20 `TS2591` errors). They are now registered in the node project
+  (and excluded from the app project) like the other node-side suites, and the residual dead imports,
+  `exactOptionalPropertyTypes` mismatches, `Promise.withResolvers` lib gap, a duplicate object key and a
+  metrics type missing three fields were fixed in place. `npm run typecheck` → **0 errors**,
+  `npm run build` (what Cloudflare Pages runs) → **OK**, 531/531 tests pass.
 - The panel's older Narrative section still shows *"No historical account covers 1500 for this entity."*
   for `ha:polity:korea` (the entity-time index has no authored context for that entity). The pilot
   section supplies the account; wiring the pilot into the entity-time index is a follow-up decision.
@@ -193,7 +196,7 @@ Changed: `src/ui/knowledgePanel.ts` (fourth section + styles), `src/ui/sourceVie
 
 New tests: `tests/{containment,koreaPilotWindow,koreaPilotLedger}.test.ts` plus 5 regional-section cases
 in `tests/knowledgePanelDom.test.ts`. Reports: `reports/pilot-korea-1500/01-spatial-scope.md`,
-`02-ledger-audit.md`, `03-final-report.md` (this file), 7 smoke screenshots.
+`02-ledger-audit.md`, `03-final-report.md` (this file), 12 smoke screenshots.
 
 ## 9. Reproduce
 
@@ -202,18 +205,36 @@ npx tsx scripts/pilot-korea-1500/resolve-scope.ts        # spatial scope (no net
 npx tsx scripts/pilot-korea-1500/collect-sources.ts      # pin sources (network; --refresh to re-fetch)
 npx tsx scripts/pilot-korea-1500/merge-ledger.ts         # research slices → ledger + payload
 npx tsx scripts/pilot-korea-1500/audit-ledger.ts         # integrity, quotes, fixed table, metrics
-npx vitest run                                            # 526 tests
+npx vitest run                                            # 531 tests
 npm run dev                                               # then http://localhost:5173/?year=1500
 ```
+
+## 9b. Production publish (2026-12-11)
+
+- `npx wrangler pages deploy dist --project-name=history-atlas --branch=main --commit-dirty=true`
+  → deployment `230bd534`, environment **Production**, branch `main`, 5,943 files uploaded, recorded
+  source `cdd74d3` (dirty, because the app work was still uncommitted then).
+- `historyatlas.net` serves the same asset hashes as the local build (`assets/index-D2I37CPU.js`,
+  `assets/index-Ce39j5dO.css`) and a byte-identical payload (124,236 bytes, 78 records / 57 sources /
+  2 narratives).
+- Live behaviour, real browser on production: year 1500 → peninsula click → panel `Korea` with the
+  Regional history section (scope line, 1500 / 1500–1599 toggle, evidence-linked narrative) —
+  `smoke-11-production.png`; the fallback was exercised with **357 real clicks → 17
+  `pick fallback: unnamed overlay → Korea` log lines, 0 page errors** — `smoke-12-production-fallback.png`.
+- The backlog is now committed (`bbe3cf6`) and the same `dist/` re-uploaded as deployment `65ebe4e4`
+  (recorded as a clean `bbe3cf6`, byte-identical content). **Deployment is manual**: this Pages project
+  has no Git source, so pushes never deploy (D-075) — a future change needs `wrangler pages deploy`
+  again.
+- Local API-key text files were kept out of the repository during that push (GitHub push protection;
+  moved to `D:/Qnap/alexandria-local-secrets/`, see D-075).
 
 ## 10. Follow-up decisions for review
 
 1. Merge or name the unnamed 1500 Korea polygon (dataset repair, with reporting).
-2. Offer a named-entity fallback for unnamed overlays (`scene.drillPick`) — changes global click
-   semantics, so it needs a decision.
-3. Decide the drill-pick fallback (`reports/pilot-korea-1500/04-drillpick-review.md`: 75 shadowed
-   pixels across 53 slices, all with exactly one named candidate underneath, no ambiguity) and pin the
-   실록 entry for the 김영정 embassy row.
+2. ~~Offer a named-entity fallback for unnamed overlays~~ — **implemented** (D-072, production-verified);
+   what remains from that thread is the dataset repair in item 1.
+3. Pin the 실록 entry for the 김영정 embassy row (its quotation is currently a paraphrase in a local
+   artifact); the drill-pick decision itself is closed.
 4. Decide whether the pilot data replaces or feeds the entity-time narrative for `ha:polity:korea`.
 5. Before any global rollout: the 1530 slice has no polygon at Seoul, so slice-to-slice coverage is not
    uniform; the same pilot structure would need per-slice scope resolution.

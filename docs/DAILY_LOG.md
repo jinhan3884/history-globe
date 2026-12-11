@@ -1230,3 +1230,9 @@ the tracked set is exactly code + docs + reports + what `dist/data` ships = 145 
 down from a 2.1 GB working-tree backlog. `npm run typecheck` → 0 errors, `npx vitest run` → 531 passed,
 `npm run build` → OK.
 
+**Final state (2026-12-11):** backlog committed and pushed — `66751d3` (ignore rules), `bbe3cf6`
+(6,470 paths: app, pipelines, tests, runtime data, pilot evidence), `b17d128` (docs) — working tree
+clean. `historyatlas.net` serves the same verified bundle from deployment `65ebe4e4`, which records the
+clean `bbe3cf6`; because this Pages project has no Git source, deployment stays a manual
+`wrangler pages deploy` step (D-075).
+
