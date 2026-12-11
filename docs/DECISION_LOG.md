@@ -797,6 +797,9 @@ to `main` overwrites this deployment** with a `cdd74d3` build until the working 
 choice is deliberate and reversible (dashboard rollback); committing the backlog is the owner's call
 because ~55k worktree paths from earlier sessions would ride along.
 
+> Correction (D-075): the assumption that this project is Git-integration linked was wrong — it has no
+> Git source at all, so nothing overwrites a manual deployment and pushes never deploy.
+
 ## D-074 — Repository data policy: runtime data in Git, offline caches out (2026-12-11)
 
 The working tree carried a 2.1 GB backlog across ~55k paths. Committing it wholesale was impossible
@@ -823,4 +826,21 @@ project, which has no node types, and dragged the whole `scripts/history-pipelin
 `Promise.withResolvers` lib gap, a duplicate object key and a metrics type missing three fields were
 fixed in place. `npm run build` (tsc -b && vite build) is what Cloudflare Pages runs, so this was the
 precondition for pushing the backlog to `main`.
+
+## D-075 — Pushes do not deploy; local key files are excluded (2026-12-11)
+
+Two facts settled while pushing the backlog (commit `bbe3cf6`) to `origin/main`:
+
+1. **Deployment is manual.** The Pages project `history-atlas` has `source: null` and every deployment
+   is `ad_hoc` (a `wrangler pages deploy` upload). The "Source" column in `wrangler pages deployment
+   list` is the *local* commit the uploader recorded, which is why it read `cdd74d3` while the code
+   came from the working tree. D-073's warning (and the matching note in `docs/DEPLOYMENT.md`) is
+   corrected accordingly: a push changes nothing on `historyatlas.net`; `dist/` must be uploaded. The
+   re-upload after the commit (`65ebe4e4`) recorded a clean `bbe3cf6` for byte-identical content.
+2. **Secrets stay out of Git.** The first push was blocked by GitHub push protection: two untracked
+   root files (`openrouter API key*.txt`) contained an OpenRouter key and were swept up by the backlog
+   import. They were moved out of the repository to `D:/Qnap/alexandria-local-secrets/`, `.gitignore`
+   now refuses `*API key*`, `*api key*`, `*.pem`, `*.key` and `credentials*.json`, and the top commit
+   was amended (`beb20c2` → `bbe3cf6`) so no pushed commit ever contained the key. A scan of the
+   committed tree for `sk-or-v1-…`, `AIza…`, `ghp_…` and JWT headers found no other secret.
 

@@ -79,8 +79,10 @@ defaults — no override needed.
 
 - Pages project: **`history-atlas`** → `history-atlas-7x8.pages.dev`, custom domains
   `historyatlas.net` and `www.historyatlas.net`.
-- The project is wired to **Git integration, production branch `main`**: pushing to
-  `origin/main` (jinhan3884/history-globe) triggers a Pages build of that commit.
+- The project has **no Git integration** (`source: null` via the Pages API) and every deployment
+  ever made is `deployment_trigger.type = "ad_hoc"`, i.e. an upload from `wrangler pages deploy`.
+  **Pushing to `origin/main` does not deploy anything** — the deployment step is always the command
+  below, run from the working tree whose build is being published.
 - The Korea-1500 pilot + unnamed-overlay fallback (D-072) were published with a **direct
   upload of the working-tree build**, because the app work was uncommitted:
 
@@ -96,11 +98,14 @@ npx wrangler pages deploy dist --project-name=history-atlas --branch=main --comm
     (≈1,111 changed lines across `src/app.ts`, `src/ui/knowledgePanel.ts`, `src/styles/main.css`,
     `src/ui/yearSelector.ts`, `vite.config.ts`, plus data under `data/` copied into `dist/`).
 
-> [!WARNING]
-> Because Git integration is still pointed at `main`, the **next push to `main` rebuilds the site
-> from that commit and replaces this direct-upload deployment** — the pilot, the knowledge panel
-> and the fallback would disappear until the working tree is committed. Commit the current work
-> (or switch the project to direct-upload-only) before pushing.
+- After the backlog commit (`bbe3cf6`) the same `dist/` was re-uploaded as deployment `65ebe4e4`,
+  which the CLI records as a clean build of `bbe3cf6`; file content was unchanged ("0 files
+  uploaded"), so the published bundle hash did not change.
+
+Note for future work: because deployment is manual, **a fixes-only push changes nothing on
+`historyatlas.net` until `wrangler pages deploy` runs**. If a Git-integrated pipeline is wanted
+later, attach the repository in the dashboard (Pages → history-atlas → Settings → Builds &
+deployments) — then the committed runtime data (see D-074) is already sufficient for the build.
 
 Rollback: `npx wrangler pages deployment list --project-name=history-atlas`, then roll back to an
 earlier Production deployment in the Cloudflare dashboard (Pages → history-atlas → Deployments).
