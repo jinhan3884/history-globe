@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:banggarla",
+  "entity_name": "Banggarla",
+  "contexts": [
+    {
+      "context_id": "ctx:banggarla:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Banggarla: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Barngarla, formerly known as Parnkalla, an Aboriginal language of Eyre Peninsula, South Australia, underwent a recorded transition of type classified as two recorded changes. Despite these recorded changes, the spatial measurements show that the area remained constant at 67267 square kilometres at both the beginning and the end of the interval, with nothing added and nothing lost, yielding a net change of zero square kilometres [K2]. The historical status line identifies the polity by its language association with the Eyre Peninsula region [K2].\n\nBecause no passage or statement evidence is available for this interval, the nature of the two recorded changes cannot be characterised in historical terms: the specific events, actors, or processes behind them remain unresolved after research. Likewise, whether the changes involved internal reorganisation, redefinition of boundaries, or reclassification cannot be determined from the available evidence. What can be stated with confidence is that the territorial extent of the Barngarla association was stable across the period from 1600 to 1650, holding at 67267 square kilometres with no net gain or loss of land [K2]. The transition is thus recorded as one in which categorical changes occurred while the measured territory itself remained unchanged [K2]. The direct cause of this combination of recorded change and territorial stasis remains unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:banggarla:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Banggarla: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Banggarla remained spatially stable, with an area of 67267 km² unchanged across the interval; no land was added or lost, and the net change measured zero km² [K2]. This stability indicates that no territorial expansion or contraction is documented for the period.\n\nThe historical status of the group is recorded as Barngarla, formerly known as Parnkalla, an Aboriginal language of Eyre Peninsula, South Australia [HISTORICAL STATUS LINE]. This identifies the polity by its language association and locates it on the Eyre Peninsula.\n\nBeyond these points, the evidence is limited. No passage or statement evidence is available for this interval, so the specific events, actors, social developments, or processes that may have occurred between 1650 and 1700 remain undocumented. In particular, the direct cause of the observed territorial stability — whether it reflects continuity of occupation, absence of recorded conflict or negotiation, or simply a lack of surviving documentation — remains unresolved after research. No dates other than the interval bounds themselves are attested in the evidence, and no claims about internal organization, external relations, or population can be made without further sources.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:banggarla:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Banggarla: historical territory and polity, 1700–1715",
+      "narrative_text": "Banggarla's territorial extent remained stable between 1700 and 1715. Spatial measurements for this interval show no change: the territory measured 67267 square kilometres in 1700 and the same 67267 square kilometres in 1715, with no area added, no area lost, and a net change of zero kilometres squared [K2]. On this basis, the polity is classified as having undergone a historical transition without any detectable territorial expansion or contraction during the period [K2].\n\nThe evidence available for this interval is limited to these spatial measurements and does not include passage or statement sources. As a result, the internal character of Banggarla society during 1700 to 1715, the activities of its historical actors, and the reasons why the territory remained unchanged all fall outside the surviving record as consulted for this account. Whether the stability of the territorial extent reflects continuity of occupation, the absence of documented boundary shifts, or simply the lack of recorded events is a question the evidence does not answer [K2].\n\nIn sum, the only firm finding for this interval is the measured territorial stability: 67267 square kilometres at both endpoints, with zero net change [K2]. The direct cause of this stability remains unresolved after research, as no documentary evidence bearing on it is available for the period 1700 to 1715 [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:banggarla:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Banggarla: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Banggarla remained unchanged in extent. The measured area stood at 67267 square kilometres at the beginning of the interval and at 67267 square kilometres at its end, with no land added and none lost, yielding a net change of zero square kilometres [K2]. This stability in the spatial record indicates that, across the period under examination, the boundaries of the territory did not shift in measurable terms.\n\nThe historical status identifies the Barngarla, formerly known as the Parnkalla, as an Aboriginal people whose language is associated with the Eyre Peninsula in South Australia. The interval concludes in 1783, yet the evidence available for this study does not describe any specific events, actors, or processes occurring within 1715 to 1783, nor does it establish a direct cause for any change, precisely because no change is recorded.\n\nWhat remains unresolved after research is the character of life and activity within this territory during the interval: the sources provide no passage or statement evidence concerning political developments, movements of people, or interactions with neighbouring groups. Any account of internal dynamics for this period therefore cannot be written on the present evidence. What can be stated with confidence is limited to the continuity of the territorial extent across the interval and the identification of the Barngarla (Parnkalla) as an Aboriginal language group of the Eyre Peninsula, South Australia.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:banggarla:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Banggarla: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the Banggarla territory shows no measurable change in extent, holding steady at 67267 km² throughout the interval [K2]. Two changes of type 2 are recorded for this period, yet neither added area nor lost area, yielding a net change of zero km² [K2]. The polity is identified as Barngarla, formerly known as Parnkalla, an Aboriginal language of Eyre Peninsula, South Australia [K2]. The spatial record therefore suggests continuity of the same bounded area despite the recorded change events [K2]. The nature of these two type 2 changes and the direct cause behind their recording remain unresolved after research, as no passage or statement evidence is available to explain them.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

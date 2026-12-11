@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:granada",
+  "entity_name": "Granada",
+  "contexts": [
+    {
+      "context_id": "ctx:granada:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Granada, 1279–1300",
+      "narrative_text": "The interval fell within the rule of the Nasrid emirs of Granada — the last and longest-reigning Muslim dynasty in the Iberian peninsula, established by Ibn al-Ahmar (Muhammad I) as Almohad rule collapsed in al-Andalus [P9]. The Nasrids sometimes provided refuge or military aid to Castilian kings and noblemen, even against other Muslim states, while the Castilians in turn provided refuge and aid to some Nasrid emirs against Nasrid rivals [P10]. Smaller examples of Nasrid palace architecture survive in the Cuarto Real de Santo Domingo, built in the late 13th century [P12].\r\n\r\nBeyond these, the documented record adds no dated developments for the interval, so the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1279–1300: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (5 Granada, Nicaragua:outOfScopeParagraphs, 1 Granada, Nicaragua:inScopeParagraphs, 103 History of Granada:outOfScopeParagraphs, 26 History of Granada:inScopeParagraphs, 21 passages); WIKIDATA: USED (4 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:granada:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Granada, 1300–1400",
+      "narrative_text": "The fourteenth century was an era of monuments and scholarship for Granada. A new set of walls was constructed further north during the 13th–14th centuries, with Bab Ilbirah (present-day Puerta de Elvira) as its western entrance [P9]. Other monuments of the era include the al-Funduq al-Jadida — the \"New Inn\" or caravanserai, now known as the Corral del Carbón — built in the early 14th century, and the Maristan hospital, built in 1365–1367 [P10]. The Generalife, a Nasrid-era country estate or summer palace just east of the Alhambra, was first built in this period [P23]. Despite its frontier position, Granada was also an important Islamic intellectual and cultural centre, especially in the time of Muhammad V, with figures such as Ibn Khaldun and Ibn al-Khatib serving at its court [P12]. The Nasrids continued their shifting relations with Castile, sometimes providing refuge or military aid to Castilian kings and noblemen even against other Muslim states [P8].\r\n\r\nBeyond these, the documented record adds no dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1300–1400: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (5 Granada, Nicaragua:outOfScopeParagraphs, 1 Granada, Nicaragua:inScopeParagraphs, 101 History of Granada:outOfScopeParagraphs, 28 History of Granada:inScopeParagraphs, 23 passages); WIKIDATA: USED (4 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

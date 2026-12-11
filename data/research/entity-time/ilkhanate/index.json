@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ilkhanate",
+  "entity_name": "Ilkhanate",
+  "contexts": [
+    {
+      "context_id": "ctx:ilkhanate:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ilkhanate, 1279–1300",
+      "narrative_text": "The interval fell in the Ilkhanate's troubled middle period. Abaqa's death in 1282 triggered a succession struggle between his son Arghun, supported by the Qara'unas, and his brother Tekuder, supported by the Chinggisid aristocracy; Tekuder was elected khan by the Chinggisids, the first Muslim ruler of the Ilkhanate, but replacing Mongol political traditions with Islamic ones cost him the army's support [P12][P29]. In 1277 the Mamluks had invaded Anatolia and defeated the Mongols at the Battle of Elbistan; stung by the defeat, Abaqa executed the local regent Mu'in al-Din Parwana, and in 1281 his general Mongke Temur was likewise defeated at Homs [P29]. Gaykhatu ruined the realm's finances buying support; his vizir Sadr-ud-Din Zanjani tried to bolster the finances by adopting paper money from the Yuan dynasty, largely unsuccessfully, and Gaykhatu — also alienating the Mongol old guard — was overthrown in 1295 and replaced with his cousin Baydu, who reigned less than a year before being overthrown by Gaykhatu's officer Ghazan [P15][P34]. Earlier, upon Abaqa's accession he had faced an invasion by Berke of the Golden Horde — ending with Berke's death in Tiflis — and in 1270 defeated Ghiyas-ud-din Baraq of the Chagatai Khanate, whose brother Tekuder sacked Bukhara in retaliation [P10][P28].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S42], with Persian recorded among its languages [S32]. Three recorded changes left the measured extent of 4,573,241 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1279–1300: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (33 Ilkhanate:outOfScopeParagraphs, 59 Ilkhanate:inScopeParagraphs, 50 passages); WIKIDATA: USED (1 outOfScopeStatements, 43 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

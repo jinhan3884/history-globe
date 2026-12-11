@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:elam",
+  "entity_name": "Elam",
+  "contexts": [
+    {
+      "context_id": "ctx:elam:-5000--4000",
+      "from": -5000,
+      "to": -4000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -5000–-4000",
+      "narrative_text": "The documented record for the interval from 5000 to 4000 BC contains no dated narrative events; the evidence consists of registry data rather than an account of the period. Elam is recorded as a historical country [S5] in Asia [S20], located in Iran [S25], with its recorded position at latitude 29.9, longitude 52.4 [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -5000–-4000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:elam:-4000--3000",
+      "from": -4000,
+      "to": -3000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -4000–-3000",
+      "narrative_text": "The documented record for the interval from 4000 to 3000 BC contains no dated narrative events; the evidence consists of registry data rather than an account of the period. Elam is recorded as a historical country [S5] in Asia [S20], located in Iran [S25], with its recorded position at latitude 29.9, longitude 52.4 [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -4000–-3000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:elam:-3000--2000",
+      "from": -3000,
+      "to": -2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -3000–-2000",
+      "narrative_text": "The documented record for the interval from 3000 to 2000 BC contains no dated narrative events; the evidence consists of registry data rather than an account of the period. Elam is recorded as a historical country [S5] in Asia [S21], located in Iran [S26], with its recorded position at latitude 29.9, longitude 52.4 [S2]. The polity's recorded inception is dated to 2700 BC [S19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -3000–-2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 2 events, 2 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 29 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:elam:-2000--1500",
+      "from": -2000,
+      "to": -1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -2000–-1500",
+      "narrative_text": "The documented record for the interval from 2000 to 1500 BC contains no dated narrative events; the evidence consists of registry data rather than an account of the period. Elam is recorded as a historical country [S5] in Asia [S20], located in Iran [S25], with its recorded position at latitude 29.9, longitude 52.4 [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -2000–-1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:elam:-1500--1000",
+      "from": -1500,
+      "to": -1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -1500–-1000",
+      "narrative_text": "The documented record for Elam in the interval from 1500 BC to 1000 BC contains no events dated within it; the evidence consists solely of registry statements: Elam's classification as a historical country and its category reference [S5][S1]. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -1500–-1000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:elam:-1000--700",
+      "from": -1000,
+      "to": -700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Elam, -1000–-700",
+      "narrative_text": "The documented record for Elam in the interval from 1000 BC to 700 BC contains no events dated within it; the evidence consists solely of registry statements: Elam's classification as a historical country and its category reference [S5][S1]. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -1000–-700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Elam:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

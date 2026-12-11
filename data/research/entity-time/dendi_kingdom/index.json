@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:dendi_kingdom",
+  "entity_name": "Dendi Kingdom",
+  "contexts": [
+    {
+      "context_id": "ctx:dendi_kingdom:1880-1880",
+      "from": 1880,
+      "to": 1880,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Dendi Kingdom, 1880–1880",
+      "narrative_text": "In 1880 the Dendi Kingdom stood as the successor state of the Songhai Empire, under which Dendi had been the easternmost province, governed by the prestigious Dendi-fari, the \"governor of the eastern front\" [P1]. Its ruling line descends from the aftermath of the Moroccan invasion: some members of the Askia dynasty and their followers fled to Dendi after being defeated by the invading Saadi dynasty of Morocco at the Battle of Tondibi and at another battle seven months later, and there they resisted the Moroccan invaders, maintained the tradition of the Songhai with the same Askia rulers, and established their new capital at Lulami [P1]. The first ruler, Askia Ishaq II, was deposed by his brother Muhammad Gao, who was in turn murdered on the order of the Moroccan pasha; the Moroccans then appointed Sulayman as puppet king ruling the Niger between Djenné and Gao, while south of Tillaberi the Songhai resistance against Morocco continued under Askia Nuh, a son of Askia Dawud, who established his capital at Lulami, and the pasha Mahmud ibn Zarqun attempted to conquer the remaining smaller Songhai kingdoms, now centred in south-western Niger [P1][P2]. That ruler was eventually removed by the Songhai people [P3]. By 1880 the askia of Dendi was Askia Bigo Farma, whose reign ran from 1868 to 1882, to be followed by Askia Dauda (1882–1887) and Askia Malla (1887–1901); the recorded sequence of askias of Dendi, spanning the 18th century to the early 20th century, reaches back to Askia Hanga (1700–1761) [P4][P5]. The kingdom had lasted for the next two and a half centuries after its founding, witnessing increasingly unstable reigns, coups and counter-coups [P3][P5]. When France entered the region, the empire was defensively unprepared; in 1901, the year also recorded as the end of the kingdom, the French deposed the last askia of Dendi, ending Songhai's control of either Mali or Niger until independence — an outcome that still lay ahead of the state described at this date [P3][P5][S9]. No net territorial change is recorded for the kingdom at this date [K2].",
+      "data_note": "Data basis for 1880–1880: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (7 Dendi (province):outOfScopeParagraphs, 5 Dendi (province):inScopeParagraphs, 5 passages); WIKIDATA: USED (1 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

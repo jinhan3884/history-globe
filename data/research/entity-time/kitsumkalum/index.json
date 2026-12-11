@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kitsumkalum",
+  "entity_name": "Kitsumkalum",
+  "contexts": [
+    {
+      "context_id": "ctx:kitsumkalum:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kitsumkalum: historical territory and polity, 1492–1492",
+      "narrative_text": "At the dated observation of 1492, Kitsumkalum is attested as one of the 14 tribes of the Tsimshian nation in British Columbia, Canada. The spatial record for this interval shows two recorded changes, yet the measured area remains 0 km² throughout, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. No territorial extent is therefore demonstrable from these measurements at the observation date [K2]. Beyond the tribal affiliation noted above, the available evidence does not establish the political organization, leadership, or internal structure of the polity at this time, and the direct cause of the recorded spatial changes remains unresolved after research, as does any explanation for the absence of measurable territory [K2]. This account describes only the state attested at the given date; no founding, dissolution, or other event can be inferred from the evidence at hand.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

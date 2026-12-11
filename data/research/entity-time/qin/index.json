@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:qin",
+  "entity_name": "Qin",
+  "contexts": [
+    {
+      "context_id": "ctx:qin:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Qin: historical territory and polity, -323–-300",
+      "narrative_text": "Between -323 and -300, the territory associated with Qin underwent a classified transition, yet the spatial record shows no measurable change in its extent: the area remained 710630 km², with nothing added and nothing lost, yielding a net change of 0 km² across three recorded changes of type 3 [K2]. This indicates that whatever internal or political developments constituted the transition, they did not alter the territory's boundaries or total surface area during this interval [K2]. The persistence of the same figure at both endpoints suggests territorial stability even as the polity is marked as undergoing a historical transition [K2]. The specific events, actors, and causes behind the transition cannot be described, since no passage or statement evidence is available for this period; the direct cause of the transition therefore remains unresolved after research, with only the spatial measurement attesting that Qin's territorial extent held constant from -323 to -300 [K2].",
+      "data_note": "Data basis for -323–-300: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

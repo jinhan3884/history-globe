@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:yulparitja",
+  "entity_name": "Yulparitja",
+  "contexts": [
+    {
+      "context_id": "ctx:yulparitja:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650 the Yulparitja held a territory whose extent did not change. Its area stood at 60612 km² at the opening of the interval and at 60612 km² at its close, so that no land was added, none was lost, and the net change amounted to zero [K2]. Two changes were nonetheless recorded within these decades [K2], yet neither produced any measurable gain or loss of territory [K2]. The Yulparitja accordingly ended the period holding precisely the extent with which they had begun it [K2].\n\nThis stability of size does not by itself account for the interval's character as a transition. What the two recorded changes consisted of, who carried them out, and what prompted them cannot be determined from the evidence available, and no further testimony bears on these questions. The direct cause of the transition associated with the Yulparitja in these years therefore remains unresolved after research. What can be affirmed with confidence is only that the territory of the Yulparitja, at 60612 km², held firm from 1600 to 1650 [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yulparitja:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the Yulparitja territory underwent a period classified as a historical transition, yet the spatial record indicates complete stability: the territory measured 60612 km² at both endpoints, with no area added or lost and a net change of zero [K2]. Whatever social, political, or environmental processes marked this interval as a transition, they did not manifest in any measurable alteration of the territory's extent [K2].\n\nBecause no passage or statement evidence is available for this entity and interval, the specific events, actors, or dynamics of the period cannot be described, and the direct cause of the transition classification remains unresolved after research [K2]. It can only be affirmed that the Yulparitja polity's territorial footprint remained constant in area across the interval, and that this constancy coincided with whatever changes define the transition [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yulparitja:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Yulparitja underwent no measurable change in extent. The spatial record for this interval is classified as a historical transition, yet the measurements show a stable configuration: the area stood at 60612 km² at the beginning of the period and remained 60612 km² at its end, with no territory added and none lost, yielding a net change of 0 km² [K2].\n\nThis stability indicates that, across the interval in question, the territorial footprint of the Yulparitja persisted without expansion or contraction as captured by the spatial measurements [K2]. The classification of the period as a transition nonetheless suggests that some qualitative change was recognized for this interval, even though the quantitative boundaries themselves registered no variation [K2].\n\nBecause no passage or statement evidence is available for this entity and interval, the substance of that qualitative transition cannot be described, and the actors, events, or processes that may have accompanied it remain unidentified. The direct cause of the transition, as well as any internal developments within the Yulparitja polity during 1700 to 1715, remains unresolved after research. What can be affirmed with confidence is only the territorial continuity: an unchanging extent of 60612 km² throughout the interval, with neither gains nor losses at the margins [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yulparitja:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Yulparitja remained unchanged in extent. Spatial measurement shows an area of 60612 km² at both the beginning and the end of this interval, with no land added and none lost, yielding a net change of 0 km² [K2]. This stability defines the period as one of territorial continuity for the polity. Because no passage or statement evidence is available for this interval, the historical processes, actors, and events behind this unchanged territorial footprint remain unresolved after research; it cannot be determined from the available evidence why the area remained constant, whether the Yulparitja experienced internal developments during these decades, or how their polity interacted with neighbours across the span from 1715 to 1783 [K2]. What can be stated with confidence is only the measurable fact of stability: the Yulparitja held the same 60612 km² extent throughout, classified as a historical transition in which no territorial gain or loss occurred [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yulparitja:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1783–1800",
+      "narrative_text": "The Yulparitja territory recorded no measurable change between 1783 and 1800, with its spatial extent remaining stable at 60612 km² across the entire interval; no land was added, none was lost, and the net change was 0 km² [K2]. On the basis of this evidence, the territory's boundaries as measured were consistent throughout the period, and the polity is classified as undergoing a historical transition during these years despite the absence of territorial adjustment [K2]. What that transition consisted of, and what actors, events, or processes drove it, cannot be determined from the evidence available. The direct cause of the transition remains unresolved after research, as does the question of whether any territorial dynamics occurred at scales finer than the measurements capture [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yulparitja:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yulparitja: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the Yulparitja territory is recorded as having undergone two spatial changes, classified as a historical transition [K2]. Despite these recorded changes, the measured area remained constant throughout the interval, at 60612 square kilometres, with no territory added, none lost, and a net change of zero square kilometres [K2]. The evidence thus establishes that the polity's territorial extent was preserved intact across the transition, even as two distinct changes were registered in the record [K2].\n\nThe nature of these two recorded changes cannot be determined from the available evidence; since the area totals show no gains or losses, the changes may have involved internal redefinition, but this is not stated in the evidence, and the direct cause of the recorded changes remains unresolved after research [K2]. Similarly, no evidence is available concerning the circumstances, actors, or events associated with the transition period of 1800 to 1815, so any account of why the transition was classified as such must remain unresolved after research [K2]. What can be stated with confidence is only the continuity of the territory's extent: at the beginning and end of the interval, the Yulparitja territory measured 60612 square kilometres, unchanged in total area across the two recorded changes [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

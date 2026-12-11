@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kushan_empire",
+  "entity_name": "Kushan Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:kushan_empire:-100-100",
+      "from": -100,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kushan Empire, -100–100",
+      "narrative_text": "The Kushan Empire's early centuries saw traces of their presence in Bactria and Sogdiana in the 2nd–1st century BC, where they had displaced the Sakas southward [P7]. The first king to call himself \"Kushan\" on his coinage was Heraios (AD 1–30) [P7][P29]. The earliest documented ruler was Kujula Kadphises, who united the Yuezhi tribes [P10]. His son Vima Takto expanded the empire into northern India [P14]. Vima Kadphises was the father of Kanishka I [P14]. The rule of Kanishka the Great, the fourth Kushan king, lasted for about 23 years from c. AD 127; upon his accession he ruled a huge territory south to Ujjain and Kundina and east beyond Pataliputra, as recorded in the Rabatak inscription [P15][P16]. The Kushans under Kanishka made forays into the Tarim Basin; in retaliation, the Kushans marched on Ban Chao in AD 90 with a force of 70,000 but were defeated [P21][P22]. The empire's territorial peak under Kanishka the Great is documented in the Rabatak inscription [P34]. The Kushan state covered the Pārata state of western Pakistan, Afghanistan, and beyond [P37]; by the time of the Allahabad inscription the Kushans still ruled areas of the Tarim Basin [P38][P41]. In the East, Kushan coinage was imitated as late as the 3rd century AD in Bengal [P19][P36].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S2], with Greek recorded among its languages [S15]. Three recorded changes left the measured extent falling from 3,286,116 km² to 1,030,743 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for -100–100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 3 patterns); WIKIPEDIA: USED (87 Kushan Empire:outOfScopeParagraphs, 58 Kushan Empire:inScopeParagraphs, 42 passages); WIKIDATA: USED (2 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

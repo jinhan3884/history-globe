@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nganyaywana",
+  "entity_name": "Nganyaywana",
+  "contexts": [
+    {
+      "context_id": "ctx:nganyaywana:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nganyaywana: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Nganyaywana is recorded as undergoing a historical transition [K2]. Across this interval, the spatial extent of the polity remained unchanged: the area measured 13987 square kilometres at both the beginning and the end of the period, with no territory added, no territory lost, and a net change of zero square kilometres [K2]. Two recorded changes are noted for this interval, yet these did not alter the overall area of the territory [K2].\n\nThe historical status line identifies Anaiwan (Anēwan) as an Australian Aboriginal language of New South Wales, connecting the polity to that language and that region. However, the available evidence does not explain what the two recorded changes consisted of, why they were recorded despite the unchanged area, or what events among the Nganyaywana accompanied this transition. The direct cause of the transition classification therefore remains unresolved after research, and no further narrative of actors or events during 1600 to 1650 can be reconstructed from the evidence at hand [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nganyaywana:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nganyaywana: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Nganyaywana exhibited no measurable change in extent, remaining at 13987 square kilometres throughout the interval, with no area added and none lost, yielding a net change of zero kilometres [K2]. This spatial stability is classified as a historical transition, indicating that the polity persisted across the period while its territorial boundaries remained unchanged [K2].\n\nThe evidence base for this interval is limited. The only accompanying statement identifies Anaiwan (Anēwan) as an Australian Aboriginal language of New South Wales, but no dated passage evidence or historical statements describe events, actors, or political developments during 1650 to 1700. Consequently, the processes underlying the classification of this period as a historical transition remain unresolved after research. The direct cause of the transition designation cannot be determined from the available evidence, nor can any relationship be established between the linguistic identification of Anaiwan and the stability of the territorial extent recorded for the period [K2].\n\nFurther research would be required to explain why the interval was marked as a transition despite the absence of spatial change, and to establish any historical events affecting the polity during these decades. On present evidence, only the territorial continuity of approximately 13987 square kilometres can be stated with confidence [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nganyaywana:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nganyaywana: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with Nganyaywana showed no measurable change. Its extent remained 13987 square kilometres throughout, with no land added and none lost, yielding a net change of zero [K2]. This stability indicates that, across the interval, the spatial footprint of the polity neither expanded nor contracted [K2]. No written evidence is available to explain the circumstances of the people during these years, and no historical actors can be identified from the surviving record. Likewise, the historical status line records only that Anaiwan (Anēwan) is an Australian Aboriginal language of New South Wales, which situates the linguistic identity of the group but does not itself document events within 1700 to 1715. Why the territory remained stable over this period — whether through continuity of occupation, absence of recorded conflict, or simply the lack of documentation — remains unresolved after research. The classification of the interval as a historical transition rests on the measured constancy of the territory, and any deeper account of the polity's internal affairs during these years must await further evidence.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nganyaywana:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nganyaywana: historical territory and polity, 1715–1783",
+      "narrative_text": "Nganyaywana is identified in the evidence with the historical status of Anaiwan (Anēwan), an Australian Aboriginal language of New South Wales. Across the interval from 1715 to 1783, the territory attributed to this polity remained stable, with the area recorded as 13987 km² at both endpoints and no land added or lost, yielding a net change of 0 km² [K2].\n\nBeyond this continuity of extent, the evidence offers no further detail. No passages or statements describe the people, their language community, or any events occurring within the interval, and no specific dates other than the 1715 and 1783 boundaries are available. The reasons for classifying this period as a historical transition, despite the unchanged spatial extent, are not explained by the evidence; the direct cause of that classification remains unresolved after research.\n\nWhat can be stated with confidence is limited to two points: the association of the polity with the Anaiwan (Anēwan) language of New South Wales, and the persistence of a territory measuring 13987 km² throughout the period, unchanged in area and boundaries as measured [K2]. Any account of social, political, or linguistic developments among the Nganyaywana during these years would require evidence not presently available.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nganyaywana:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nganyaywana: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Nganyaywana is recorded as undergoing two changes, yet these alterations produced no measurable difference in its extent: the area remained 13987 square kilometres throughout, with nothing added and nothing lost, yielding a net change of zero kilometres [K2]. The polity is thus characterized during this interval by continuity of territorial extent despite the recorded changes [K2].\n\nThe historical status line identifies Anaiwan (Anēwan) as an Australian Aboriginal language of New South Wales, situating the group linguistically within that colony's scope. However, because no passage or statement evidence is available for this interval, the nature of the two recorded changes cannot be explained further, and the direct cause of these changes remains unresolved after research [K2]. Similarly, whether the linguistic identification of Anaiwan (Anēwan) bore any relationship to the recorded territorial changes during 1783 to 1800 cannot be established from the available evidence, and this question also remains unresolved after research [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

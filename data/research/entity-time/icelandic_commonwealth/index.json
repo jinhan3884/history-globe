@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:icelandic_commonwealth",
+  "entity_name": "Icelandic Commonwealth",
+  "contexts": [
+    {
+      "context_id": "ctx:icelandic_commonwealth:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Icelandic Commonwealth, 1000–1100",
+      "narrative_text": "Within the interval, the Commonwealth's military character is described: the followers of the goðar owed them military service, organised into platoons or companies by social status and equipment, forming expeditionary armies or leiðangrs; Icelandic military tradition closely followed developments in Norway, with the bulk of forces in units of light and medium infantry rather than cavalry or projectile formations [P1]. Before the end of the Commonwealth, at least 21 fortresses and castles had been built in Iceland [P2]. Whereas the number of goðar had been at least 39 early in the Icelandic Commonwealth, a few powerful families were later to consolidate control over most of the goðorð [P3].\r\n\r\nBeyond these, the documented record adds no dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research. Three recorded changes left the measured extent of 237,350 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1000–1100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 Icelandic Commonwealth:outOfScopeParagraphs, 7 Icelandic Commonwealth:inScopeParagraphs, 7 passages); WIKIDATA: USED (2 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:union_of_south_africa",
+  "entity_name": "Union of South Africa",
+  "contexts": [
+    {
+      "context_id": "ctx:union_of_south_africa:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Union of South Africa, 1920–1930",
+      "narrative_text": "In the 1920s, the Union of South Africa continued as a British Dominion and constitutional monarchy in southern Africa [S8][S2][K2]. The territory's area remained stable at approximately 2,277,469 km² with no spatial change recorded [K2]. In 1921, Walvis Bay, which had been part of the Cape Colony at the time of unification and thus originally an exclave of the Union, was integrated with the Class C Mandate over South West Africa for the rest of the Union's duration and for part of the republican era [P49][P34]. The Union had occupied German South West Africa during the First World War and, after the establishment of the League of Nations, obtained a Class C Mandate to administer it \"under the laws of the mandatory (South Africa) as integral portions of its territory\"; subsequently the Union generally regarded South West Africa as a fifth province, though this was never an official status [P32][P47]. In 1922, the colony of Southern Rhodesia had an opportunity to join the Union through a referendum but ultimately rejected it [P29][P42]. By 1920, British South Africa Company rule in Southern Rhodesia was no longer practical, with many favouring some form of responsible government; some favoured responsible government within Southern Rhodesia while others, especially in Matabeleland, favoured membership of the Union [P30][P42]. Politician Sir Charles Coghlan claimed that such membership with the Union would make Southern Rhodesia the \"Ulster of South Africa\" [P30][P42]. Prior to the referendum, representatives of Southern Rhodesia visited Cape Town where Prime Minister Jan Smuts offered terms considered reasonable and acceptable to the United Kingdom government [P30]. In 1927, Afrikaans replaced Dutch as an official language of the Union, joining English [S4][S5][S6][S29][S30][S31]. In 1928, a new national flag was adopted, replacing the Red Ensign that had been used since 1912 [S18][S19][S20]. From 1930, the Union was assigned the IOC country code \"SAF\" [S39].",
+      "data_note": "Data basis for 1920–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (20 Union of South Africa:outOfScopeParagraphs, 60 Union of South Africa:inScopeParagraphs, 50 passages); WIKIDATA: USED (0 outOfScopeStatements, 39 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:union_of_south_africa:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Union of South Africa, 1930–1938",
+      "narrative_text": "In the 1930s, the Union of South Africa remained a British Dominion and constitutional monarchy in southern Africa, with Afrikaans and English as official languages [S5][S6][S8][S2][K2]. The territory's area underwent two recorded changes during this period, adjusting from 2,277,469 km² to 2,271,553 km², though the net change was zero [K2]. In December 1931, the British Parliament passed the Statute of Westminster, which repealed the Colonial Laws Validity Act 1865 and implemented the Balfour Declaration of 1926 [P33][P49]. This had a profound impact on the constitutional structure and status of the Union; the most notable effect was that the South African Parliament was released from many restrictions concerning the handling of the so-called \"native question\" [P33][P49]. However, the repeal was not sufficient to enable the South African Parliament to ignore the entrenched clauses of its constitution, the South Africa Act 1909, which later led to the coloured-vote constitutional crisis of the 1950s, wherein the right of coloureds to vote in the main South African Parliament was removed and replaced with a separate, segregated, and largely powerless assembly [P34]. A new coat of arms for the Union was introduced in 1932, remaining in use until 2000 [S14]. The Union was assigned the IOC country code \"SAF\" from 1930 to 1958 [S39]. The national flag adopted in 1928 continued to fly over the Union [S18].",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (23 Union of South Africa:outOfScopeParagraphs, 57 Union of South Africa:inScopeParagraphs, 49 passages); WIKIDATA: USED (0 outOfScopeStatements, 39 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:turkey",
+  "entity_name": "Turkey",
+  "contexts": [
+    {
+      "context_id": "ctx:turkey:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turkey, 1938–1945",
+      "narrative_text": "Turkey's area changed from approximately 644,152 km² to 1,019,963 km² during this period, with no net loss or addition recorded in the index [K2]. Following the death of Mustafa Kemal Atatürk on 10 November 1938, İsmet İnönü became the country's second president [P18][S280][S281][S282]. In 1939, the Republic of Hatay voted in a referendum to join Turkey [P19]. Turkey remained neutral for nearly all of World War II, but entered the war on the side of the Allies on 23 February 1945 [P19]. Later that year, Turkey became a charter member of the United Nations [P19][S303]. Turkey had previously joined the League of Nations in 1932 [S326]. Ankara remained the capital of the republic, which had been founded in 1923 as the successor state to the Ottoman Empire [S203][S206][S211].",
+      "data_note": "Data basis for 1938–1945: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (132 Turkey:outOfScopeParagraphs, 69 Turkey:inScopeParagraphs, 68 History of Turkey:outOfScopeParagraphs, 30 History of Turkey:inScopeParagraphs, 85 passages); WIKIDATA: USED (332 outOfScopeStatements, 558 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turkey:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turkey, 1945–1960",
+      "narrative_text": "Turkey remained neutral for most of World War II but entered the war on the side of the Allies on 23 February 1945 [P20]. Later that year, Turkey became a charter member of the United Nations [P20][S329]. It also joined UNESCO in 1946 and the World Meteorological Organization in 1949 [S351][S353]. In 1950 Turkey became a member of the Council of Europe [P20][S325]. The country's borders remained stable during this period, with an area of 1,019,963 km² [K2]. After fighting as part of the UN forces in the Korean War, Turkey joined NATO in 1952, becoming a bulwark against Soviet expansion into the Mediterranean [P21][S329]. The republic had been founded in 1923 as a unitary parliamentary republic under a secular constitution, and after the transition to a multi-party system, Celal Bayar served as president from 1950 to 1960 [S301][S59][P19][P18]. The Turkish parliament in Ankara remained the seat of government [P18]. From the late 18th century onward the Ottoman Empire had declined, losing territories through the 19th and early 20th centuries, culminating in the Balkan Wars of 1912–1913 and World War I, after which the Republic of Turkey was established as the successor state [P11][P12][P13][P14][P15][P16][P17][P18][P107]. The population of Turkey in 1960 was approximately 27.55 million [S1].\n\nThe evidence for this portion does not contain developments specific to the 1945–1960 interval. The passages cover the Ottoman Empire's late period including World War I and the dissolution, which predates the interval, while the statements describe static or generic attributes of Turkey not temporally bounded to the 1945–1960 period.",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (115 Turkey:outOfScopeParagraphs, 86 Turkey:inScopeParagraphs, 53 History of Turkey:outOfScopeParagraphs, 45 History of Turkey:inScopeParagraphs, 116 passages); WIKIDATA: USED (266 outOfScopeStatements, 624 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turkey:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turkey, 1960–1994",
+      "narrative_text": "Turkey's transition to a democratic multiparty system was complicated by military coups or memorandums in 1960, 1971, and 1980 [P21]. Cemal Gürsel served as president from 1960 to 1966, succeeded by Cevdet Sunay from 1966 to 1973, Fahri Korutürk from 1973 to 1980, and Kenan Evren from 1980 to 1989 [S373][S375][S377]. Between 1960 and the end of the 20th century, the prominent leaders in Turkish politics who achieved multiple election victories were Süleyman Demirel, Bülent Ecevit and Turgut Özal [P21]. Turgut Özal served as president from 1989 to 1993, and Süleyman Demirel from 1993 to 2000 [S379][S381]. Tansu Çiller became the first female prime minister of Turkey in 1993 [P22]. Turkey applied for full membership of the EEC in 1987 [P22]. The PKK started a campaign of terrorist attacks on civilian and military targets in the 1980s [P21]. The population grew from approximately 27.55 million in 1960 to 57.61 million in 1994 [S1][S35]. The country's borders remained stable throughout this period, with an area of 1,019,963 km² [K2].\n\nFollowing the suppression of the Kurdish uprising in spring 1991, after the Gulf War ceasefire, hundreds of thousands of Kurds fled toward the Turkish border [P125]. Turkey largely refused entry, leaving many stranded in the mountains; the UNHCR estimated around 280,000 had crossed into Turkey by April 6, 1991 [P125]. Most returned to Iraq within months after the establishment of a UN-protected safe haven in northern Iraq [P125].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (38 Turkey:outOfScopeParagraphs, 163 Turkey:inScopeParagraphs, 27 History of Turkey:outOfScopeParagraphs, 71 History of Turkey:inScopeParagraphs, 213 passages); WIKIDATA: USED (3 outOfScopeStatements, 883 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turkey:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turkey, 1994–2000",
+      "narrative_text": "Turkey's democratic multiparty system continued to be complicated by military interventions, including a memorandum in 1997 [P12]. Tansu Çiller, who had become Turkey's first female prime minister in 1993, continued in office during this period [P12][P13]. Turkey joined the European Union Customs Union in 1995, which had an important impact on the Turkish manufacturing sector [P13]. The population grew from approximately 57.61 million in 1994 to 63.17 million by 2000 [S1][S35]. The PKK continued its campaign of terrorist attacks on civilian and military targets throughout the 1990s [P12][P13]. The country's borders remained stable, with an area of 1,019,963 km² [K2].\n\nThe evidence for this portion does not contain developments specific to the 1994–2000 interval. The passages cover literature, arts, and pre-modern history of Turkey that predates the interval or are not temporally bounded to this period, while the statements describe static or generic attributes of Turkey.",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (54 Turkey:outOfScopeParagraphs, 147 Turkey:inScopeParagraphs, 27 History of Turkey:outOfScopeParagraphs, 71 History of Turkey:inScopeParagraphs, 204 passages); WIKIDATA: USED (28 outOfScopeStatements, 858 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turkey:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turkey, 2000–2010",
+      "narrative_text": "Turkey started accession negotiations with the European Union in 2005 [P13]. The PKK continued its campaign of terrorist attacks on civilian and military targets during this period [P12]. Recep Tayyip Erdoğan served as prime minister from 2003 onward [P14]. The population grew from approximately 63.17 million in 2000 to 72.31 million by 2010 [S1][S51]. The country's borders remained stable, with an area of 1,019,963 km² [K2].\n\nThe evidence for this portion does not contain developments specific to the 2000–2010 interval. The passages cover literature, arts, and pre-modern history of Turkey that predates the interval, while the statements describe static or generic attributes of the country not temporally bounded to this period.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (54 Turkey:outOfScopeParagraphs, 147 Turkey:inScopeParagraphs, 27 History of Turkey:outOfScopeParagraphs, 71 History of Turkey:inScopeParagraphs, 204 passages); WIKIDATA: USED (30 outOfScopeStatements, 856 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

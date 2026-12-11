@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:graton_rancheria",
+  "entity_name": "Graton Rancheria",
+  "contexts": [
+    {
+      "context_id": "ctx:graton_rancheria:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Graton Rancheria: historical territory and polity, 1492–1492",
+      "narrative_text": "At the dated observation of 1492, the territory associated with the Graton Rancheria is described as a 15.45-acre (62500 m²) property situated in the coastal hills of northern California, approximately two miles (3 km) northwest of Sebastopol [K2]. The spatial record for this interval shows no measurable change: no area was added or lost, and the net change amounts to zero square kilometres [K2]. Because no passage or statement evidence is available for this entity, the historical circumstances, actors, or events connected with this place at that date cannot be established from the material at hand, and any direct cause of the recorded condition remains unresolved after research.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

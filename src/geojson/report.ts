@@ -145,7 +145,9 @@ export type RepairAction =
   | 'rewound-outer-ring'
   | 'rewound-hole-ring'
   | 'dropped-degenerate-polygon'
-  | 'dropped-feature-no-polygons';
+  | 'dropped-feature-no-polygons'
+  | 'reverted-defective-trim'
+  | 'union-repaired-defect';
 
 export interface RepairEntry {
   code: RepairAction;

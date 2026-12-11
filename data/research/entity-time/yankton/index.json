@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:yankton",
+  "entity_name": "Yankton",
+  "contexts": [
+    {
+      "context_id": "ctx:yankton:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yankton, 1492–1530",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yankton, South Dakota, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yankton during 1492–1530. The Wikidata statements describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) of Yankton County (Q493450) [S1][S2][S5][S8], within the United States (Q30) [S3], its coordinates at 42.87°N, 97.40°W [S6], its official name in English [S26], its area of approximately 21.89 km² [S14], its elevation of 369 metres [S15], its postal code of 57078 [S12], its area code of 605 [S17], its official website [S13], its locator map [S16], its images of the Meridian Bridge [S9][S10], the Missouri River (Q5419) which flows past it [S11], its monument designation (Q125812979) [S24], the office held (Q110706149) [S25], and its Commons category [S4], topic's main category [S7], category for maps [S23], and category for people born there [S27], along with its description in reference works including Meyers Konversations-Lexikon (1885–1890), Q19077875, Q19047539, The New Student's Reference Work, and Q1029706 [S18][S19][S20][S21][S22] — all of which are modern classifications and metadata unconnected to the 1492–1530 period. The Wikipedia passages describe the gender makeup of the city according to one census record [P1] and the city's National Register of Historic Places listings, including the transfer of the Dakota territorial capital from Yankton to Bismarck [P2][P3] — events that occurred well after the interval under study. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1492–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Yankton, South Dakota:outOfScopeParagraphs, 3 Yankton, South Dakota:inScopeParagraphs, 3 passages); WIKIDATA: USED (14 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yankton:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yankton, 1530–1600",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yankton, South Dakota, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yankton during 1530–1600. The Wikidata statements describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) of Yankton County (Q493450) [S1][S2][S5][S8], within the United States (Q30) [S3], its coordinates at 42.87°N, 97.40°W [S6], its official name in English [S26], its area of approximately 21.89 km² [S14], its elevation of 369 metres [S15], its postal code of 57078 [S12], its area code of 605 [S17], its official website [S13], its locator map [S16], its images of the Meridian Bridge [S9][S10], the Missouri River (Q5419) which flows past it [S11], its monument designation (Q125812979) [S24], the office held (Q110706149) [S25], and its Commons category [S4], topic's main category [S7], category for maps [S23], and category for people born there [S27], along with its description in reference works including Meyers Konversations-Lexikon (1885–1890), Q19077875, Q19047539, The New Student's Reference Work, and Q1029706 [S18][S19][S20][S21][S22] — all of which are modern classifications and metadata unconnected to the 1530–1600 period. The Wikipedia passages describe the gender makeup of the city according to one census record [P1] and the city's National Register of Historic Places listings, including the transfer of the Dakota territorial capital from Yankton to Bismarck [P2][P3] — events that occurred well after the interval under study. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Yankton, South Dakota:outOfScopeParagraphs, 3 Yankton, South Dakota:inScopeParagraphs, 3 passages); WIKIDATA: USED (14 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yankton:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yankton, 1600–1650",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yankton, South Dakota, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yankton during 1600–1650. The Wikidata statements describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) of Yankton County (Q493450) [S1][S2][S5][S8], within the United States (Q30) [S3], its coordinates at 42.87°N, 97.40°W [S6], its official name in English [S26], its area of approximately 21.89 km² [S14], its elevation of 369 metres [S15], its postal code of 57078 [S12], its area code of 605 [S17], its official website [S13], its locator map [S16], its images of the Meridian Bridge [S9][S10], the Missouri River (Q5419) which flows past it [S11], its monument designation (Q125812979) [S24], the office held (Q110706149) [S25], and its Commons category [S4], topic's main category [S7], category for maps [S23], and category for people born there [S27], along with its description in reference works including Meyers Konversations-Lexikon (1885–1890), Q19077875, Q19047539, The New Student's Reference Work, and Q1029706 [S18][S19][S20][S21][S22] — all of which are modern classifications and metadata unconnected to the 1600–1650 period. The Wikipedia passages describe the gender makeup of the city according to one census record [P1] and the city's National Register of Historic Places listings, including the transfer of the Dakota territorial capital from Yankton to Bismarck [P2][P3] — events that occurred well after the interval under study. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Yankton, South Dakota:outOfScopeParagraphs, 3 Yankton, South Dakota:inScopeParagraphs, 3 passages); WIKIDATA: USED (14 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yankton:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yankton, 1650–1700",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yankton, South Dakota, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yankton during 1650–1700. The Wikidata statements describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) of Yankton County (Q493450) [S1][S2][S5][S8], within the United States (Q30) [S3], its coordinates at 42.87°N, 97.40°W [S6], its official name in English [S26], its area of approximately 21.89 km² [S14], its elevation of 369 metres [S15], its postal code of 57078 [S12], its area code of 605 [S17], its official website [S13], its locator map [S16], its images of the Meridian Bridge [S9][S10], the Missouri River (Q5419) which flows past it [S11], its monument designation (Q125812979) [S24], the office held (Q110706149) [S25], and its Commons category [S4], topic's main category [S7], category for maps [S23], and category for people born there [S27], along with its description in reference works including Meyers Konversations-Lexikon (1885–1890), Q19077875, Q19047539, The New Student's Reference Work, and Q1029706 [S18][S19][S20][S21][S22] — all of which are modern classifications and metadata unconnected to the 1650–1700 period. The Wikipedia passages describe the gender makeup of the city according to one census record [P1] and the city's National Register of Historic Places listings, including the transfer of the Dakota territorial capital from Yankton to Bismarck [P2][P3] — events that occurred well after the interval under study. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Yankton, South Dakota:outOfScopeParagraphs, 3 Yankton, South Dakota:inScopeParagraphs, 3 passages); WIKIDATA: USED (14 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yankton:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yankton, 1700–1715",
+      "narrative_text": "No territorial change is indexed for this interval [K2]. The evidence provided does not document any specific events, political developments, or historical conditions concerning the area of present-day Yankton, South Dakota, between 1700 and 1715. What transpired in this region during the early eighteenth century—including the activities of Indigenous peoples who inhabited the area—remains unresolved after research. The modern city of Yankton is situated in the United States on the Missouri River and serves as the county seat of Yankton County [S1][S11][S3].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Yankton, South Dakota:outOfScopeParagraphs, 3 Yankton, South Dakota:inScopeParagraphs, 3 passages); WIKIDATA: USED (14 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

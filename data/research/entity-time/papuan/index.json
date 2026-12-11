@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:papuan",
+  "entity_name": "Papuan",
+  "contexts": [
+    {
+      "context_id": "ctx:papuan:-200--200",
+      "from": -200,
+      "to": -200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Papuan: historical territory and polity, -200–-200",
+      "narrative_text": "In the year -200, the territory associated with the Papuan classification is attested without any measurable change in spatial extent. The recorded measurements indicate an area of 0 km² both before and after this observation, with no land added or lost and a net change of 0 km² [K2]. The historical status identifies the Papuan languages as the non-Austronesian languages spoken on the western Pacific island of New Guinea, as well as on neighbouring islands in Eastern Indonesia, Solomon Islands, and East Timor. This record represents a dated observation point, and the absence of recorded spatial change indicates continuity in the measured extent at this date. The reasons for the zero measured area remain unresolved after research, as no further evidence explains the relationship between the linguistic description and the spatial measurement.",
+      "data_note": "Data basis for -200–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

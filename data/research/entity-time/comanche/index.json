@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:comanche",
+  "entity_name": "Comanche",
+  "contexts": [
+    {
+      "context_id": "ctx:comanche:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Comanche, 1500–1530",
+      "narrative_text": "For Comanche, the interval from 1500 to 1530 is documented only through the entity's present-day character: a city located in Comanche County in the U.S. state of Texas, within the United States [S2][S3][S5]. The evidence records no historical events, developments, or conditions for these years, and no territorial change over the interval [K2]. What befell the place and its inhabitants between 1500 and 1530 therefore remains unresolved after research, since the surviving record offers no basis for a narrative of the period.",
+      "data_note": "Data basis for 1500–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (10 Comanche, Texas:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:comanche:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Comanche, 1530–1600",
+      "narrative_text": "For Comanche, the interval from 1530 to 1600 is documented only through the entity's present-day standing: a city [S1] in the United States [S3] that serves as the seat of Comanche County [S2][S14]. The evidence records no events, developments, or conditions for these years, and no territorial change over the interval [K2]. What befell the place and its inhabitants between 1530 and 1600 therefore remains unresolved after research, since the surviving record offers no basis for a narrative of the period.",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (10 Comanche, Texas:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:comanche:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Comanche, 1600–1650",
+      "narrative_text": "The years from 1600 to 1650 leave no documented narrative for Comanche: no events, developments, or conditions affecting the place are attested in the evidence for this interval. The evidence establishes only the entity's standing identity, a city [S1] in the United States [S3] serving as the seat of Comanche County [S2][S14], and records no territorial change across the interval [K2]. The history of Comanche during these years, and the direct causes of whatever changes its people experienced, remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (10 Comanche, Texas:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:comanche:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Comanche, 1650–1700",
+      "narrative_text": "No documented events, developments, or conditions involving Comanche during the interval from 1650 to 1700 appear in the evidence available for these years. The only account the record supports is of the entity's standing character: a city [S1] in the United States [S3] that is the seat of Comanche County [S2][S14], with no territorial change registered across the interval [K2]. How the place and its inhabitants fared between 1650 and 1700, and what drove their circumstances, remain unresolved after research; the record provides no basis for further narrative.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (10 Comanche, Texas:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:comanche:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Comanche, 1700–1715",
+      "narrative_text": "For the short interval from 1700 to 1715 the evidence records no documented events, developments, or conditions concerning Comanche. What it does establish is the entity's standing identity: a city [S1] in the United States [S3], serving as the seat of Comanche County [S2][S14], and no territorial change across the interval [K2]. The circumstances of the place and its people during these years, together with any direct causes behind them, remain unresolved after research; the record contains no narrative material for this period.",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (10 Comanche, Texas:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

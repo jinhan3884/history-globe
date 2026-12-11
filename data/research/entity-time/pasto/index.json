@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pasto",
+  "entity_name": "Pasto",
+  "contexts": [
+    {
+      "context_id": "ctx:pasto:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Pasto, 1492–1492",
+      "narrative_text": "At the recorded boundary date of 1492, the documented record contains no dated narrative events; the evidence describes Pasto's later history and registry data. During the Independence Wars against Spain, Pasto was a royalist city; partly due to this political stance, and because of its geographical location, after independence Pasto remained isolated for a long time from the rest of Colombia [P1]. The place's recorded position lay at the coordinates given for the place [S7].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (2 Pasto, Colombia:outOfScopeParagraphs, 1 Pasto, Colombia:inScopeParagraphs, 1 passages); WIKIDATA: USED (2 outOfScopeStatements, 26 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

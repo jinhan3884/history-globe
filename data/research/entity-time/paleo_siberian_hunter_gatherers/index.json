@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:paleo_siberian_hunter_gatherers",
+  "entity_name": "Paleo-Siberian hunter-gatherers",
+  "contexts": [
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-2000--1500",
+      "from": -2000,
+      "to": -1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -2000–-1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-1500--1000",
+      "from": -1500,
+      "to": -1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -1500–-1000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-1000--700",
+      "from": -1000,
+      "to": -700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -1000–-700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-700--500",
+      "from": -700,
+      "to": -500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -700–-500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-500--400",
+      "from": -500,
+      "to": -400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -500–-400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-400--323",
+      "from": -400,
+      "to": -323,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -400–-323: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -323–-300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -300–-200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -200–-100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-100--1",
+      "from": -100,
+      "to": -1,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -100–-1: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -1–100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 400–500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 500–600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 600–700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:700-800",
+      "from": 700,
+      "to": 800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 700–800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:800-900",
+      "from": 800,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 800–900: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:900-1000",
+      "from": 900,
+      "to": 1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 900–1000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1000–1100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:paleo_siberian_hunter_gatherers:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1100–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

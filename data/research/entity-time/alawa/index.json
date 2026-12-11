@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:alawa",
+  "entity_name": "Alawa",
+  "contexts": [
+    {
+      "context_id": "ctx:alawa:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the place known as Alawa is documented chiefly through its enduring identifiers rather than through dated events. It bears the official name Alawa in English [S9], and the same form Alawa is carried as its native label [S11]. It lies within Australia [S2], and it is described as a northern suburb of the city of Darwin, in the Northern Territory of Australia.\n\nNo territorial change is indexed for the interval: its extent stands recorded as unchanged, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the interval itself is sparsely documented. How the place acquired its name, when its bounds were first marked out, and what events, if any, unfolded there between 1600 and 1650 are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:alawa:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the place known as Alawa is documented chiefly through its enduring identifiers rather than through dated events. It bears the official name Alawa in English [S9], and the same form Alawa is carried as its native label [S11]. It lies within Australia [S2], and it is described as a northern suburb of the city of Darwin, in the Northern Territory of Australia.\n\nNo territorial change is indexed for the interval: its extent stands recorded as unchanged, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the interval itself is sparsely documented. How the place acquired its name, when its bounds were first marked out, and what events, if any, unfolded there between 1650 and 1700 are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:alawa:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the place known as Alawa is documented chiefly through its enduring identifiers rather than through dated events. It bears the official name Alawa in English [S9], and the same form Alawa is carried as its native label [S11]. It lies within Australia [S2], and it is described as a northern suburb of the city of Darwin, in the Northern Territory of Australia.\n\nNo territorial change is indexed for the interval: its extent stands recorded as unchanged, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the interval itself is sparsely documented. How the place acquired its name, when its bounds were first marked out, and what events, if any, unfolded there between 1700 and 1715 are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:alawa:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the place known as Alawa is documented chiefly through its enduring identifiers rather than through dated events. It bears the official name Alawa in English [S9], and the same form Alawa is carried as its native label [S11]. It lies within Australia [S2], and it is described as a northern suburb of the city of Darwin, in the Northern Territory of Australia.\n\nNo territorial change is indexed for the interval: its extent stands recorded as unchanged, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the interval itself is sparsely documented. How the place acquired its name, when its bounds were first marked out, and what events, if any, unfolded there between 1715 and 1783 are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:alawa:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1783–1800",
+      "narrative_text": "Alawa is described in the surviving evidence as a northern suburb of the city of Darwin, in the Northern Territory of Australia [S2][S5]. The place carries the official name Alawa [S9], and the same name, Alawa, is recorded as its native label [S11]. It is placed within administrative divisions at two levels, the first a wider territorial unit and the second identified only by registry reference [S3][S4]. Its boundaries are shared with seven neighbouring localities, each of which is likewise identified only by registry reference rather than by name [S12][S13][S14][S15][S16][S17][S18].\n\nFor the years from 1783 to 1800 the evidence documents no dated event of any kind. No act of foundation, no construction, no change of name, and no alteration of status is recorded, and no change of territory is recorded for the interval, with nothing added to and nothing lost from the locality's extent [K2]. Because the evidence supplies no events for these years, the direct causes of any development within them remain unresolved after research. What the evidence establishes is the standing description of the locality and its formal connections to Australia and to its seven surrounding localities [S2][S12][S13][S14][S15][S16][S17][S18], all of them undated, so the history of Alawa across 1783 to 1800 remains open.",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:alawa:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Alawa, 1800–1815",
+      "narrative_text": "Alawa stands in Australia [S2] and is described as a northern suburb of the city of Darwin, in the Northern Territory, formally classified as a suburb [S5]. The official name recorded for it is Alawa [S9], and its native label is likewise given as Alawa [S11]. Administrative divisions are recorded at two levels, one a broader territorial unit and the other known only by registry reference [S3][S4]. Seven neighbouring localities border it, every one of them identified in the evidence only by registry reference rather than by name [S12][S13][S14][S15][S16][S17][S18].\n\nAcross the years 1800 to 1815 the evidence preserves no dated event: nothing is recorded of foundation, building, naming, or any change of status, and no change of territory is recorded for the interval, with nothing added to and nothing lost from the locality's extent [K2]. Since the evidence yields no events for these years, the direct causes of whatever took place within them remain unresolved after research. The documented substance is the standing description of the locality together with its formal ties to Australia and to the seven localities around it [S2][S12][S13][S14][S15][S16][S17][S18], all undated, and on this basis the course of Alawa's history between 1800 and 1815 remains open.",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Alawa, Northern Territory:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (6 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

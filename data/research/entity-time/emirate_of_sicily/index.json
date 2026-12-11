@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:emirate_of_sicily",
+  "entity_name": "Emirate of Sicily",
+  "contexts": [
+    {
+      "context_id": "ctx:emirate_of_sicily:900-1000",
+      "from": 900,
+      "to": 1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Emirate of Sicily, 900–1000",
+      "narrative_text": "The interval opened with the completion of the conquest: Sicily's conquest was not fully completed until 902, when Taormina was conquered, though patches of local Byzantine and Christian resistance continued until 967, after the end of the Aghlabid period [P3]. In succession Sicily was ruled by the Sunni Aghlabid dynasty in Ifriqiya until 909, when they were overthrown and replaced by the Shiite Fatimids, whose first years of rule were difficult as the Sicilian Muslims — already acquiring a distinct identity — resisted the new outsiders [P3][P33]. The first Fatimid governor was expelled in 912, and the second, Ibn Qurhub, rebelled until 916; Fatimid authority was established more securely with the defeat of the rebels and the surrender of Palermo in 917 [P4][P33]. Salim ibn Abi Rashid, related by marriage to the Kalbids — a high-ranking family loyal to the Fatimids — served as Fatimid governor from 917 to 936 [P4][P34]. Another major revolt for independence shook the island in 937, suppressed only in 941 [P5][P34]. In 948 the Fatimid caliph al-Mansur appointed the Kalbid commander al-Hasan ibn Ali al-Kalbi as governor; he became the first emir of the Kalbid dynasty, which effectively ruled the island for the next century on behalf of the Fatimids [P5][P34][P35]. Al-Hasan returned to Ifriqiya on al-Mansur's death, leaving his son Ahmad as governor; under Ahmad, Taormina was conquered again in 962 and Rometta soon after [P6][P35]. When the Fatimids conquered Egypt and moved there in 972–973, leaving the Zirids as their viceroys in Ifriqiya, the Fatimid caliphs implicitly recognised the Kalbids as hereditary rulers, governing the island as amirs on their behalf [P6][P36]. Throughout, Sunni Muslims formed the majority of the Muslim community, with most of Palermo Sunni — a source of hostility to the Shia Kalbids; the Sunni population was replenished by waves of refugees fleeing the sectarian rebellions across North Africa of 943–947 against Fatimid religious policies, while the Byzantines took advantage of temporary discord to occupy the eastern end of the island for several years [P7][P36]. Raids into Southern Italy continued under the Kalbids, and in 982 a joint Christian army under Emperor Otto II and the brothers Landulf and Pandulf was defeated at Stilo near Crotone — though Emir Abu'l-Qasim was killed in battle, and with Emir Yusuf al-Kalbi (986–998) a period of steady decline began [P7][P37].\r\n\r\nThe seven recorded statements for the polity describe its classification, location, and capital in registry form, without dated events of their own [S1][S2][S3][S4][S5][S6][S7]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 900–1000: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (46 Muslim Sicily:outOfScopeParagraphs, 48 Muslim Sicily:inScopeParagraphs, 41 passages); WIKIDATA: USED (2 outOfScopeStatements, 7 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:martinique",
+  "entity_name": "Martinique",
+  "contexts": [
+    {
+      "context_id": "ctx:martinique:1715-1815",
+      "from": 1715,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1715–1815",
+      "narrative_text": "The interval covers the sugar-and-slavery era under French rule and British occupation. In 1720, a French naval officer, Gabriel de Clieu, procured a coffee plant seedling from the Royal Botanical Gardens in Paris and transported it to Martinique, transplanting it on the slopes of Mount Pelée and harvesting his first crop in 1726 or shortly thereafter; despite the introduction of successful coffee plantations to Martinique in the 1720s, the colony's economy rested on sugar [P22][P4]. By 1736, the number of slaves in Martinique had risen to 60,000; in 1750, Saint Pierre had about 15,000 inhabitants, and Fort Royal only about 4,000 [P22]. Martinique was attacked or occupied several times by the British, in 1693, 1759, 1762 and 1779; excepting a period from 1802 to 1809 following the signing of the Treaty of Amiens, Britain controlled the island for most of the time from 1794 to 1815, when it was traded back to France at the conclusion of the Napoleonic Wars [P4]. In 1762 a yellow fever epidemic struck, and in 1763 the French established separate governments for Martinique and Guadeloupe; on 13 August (in either 1766 or 1767) a hurricane struck [P24]. The French Revolution of 1789 also affected the region when Martiniquan planters and their slaves emigrated to Trinidad and started to grow sugar and cocoa; on 4 April 1792, the French Legislative Assembly extended citizenship to all men of color [P27]. Martinique served as a home port for French pirates under governor Charles de Courbon, comte de Blénac, including Captain Crapeau, Étienne de Montauban, and Mathurin Desmarestz [P3]. Slave rebellions in 1789 and 1815, plus the later campaigns of abolitionists such as Cyrille Bissette and Victor Schœlcher, persuaded the French government to end slavery in the French West Indies in 1848 [P5][P3]. The island's recorded position lay at the coordinates given for the territory [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (61 Martinique:outOfScopeParagraphs, 26 Martinique:inScopeParagraphs, 21 History of Martinique:outOfScopeParagraphs, 21 History of Martinique:inScopeParagraphs, 42 passages); WIKIDATA: USED (21 outOfScopeStatements, 114 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1815-1914",
+      "from": 1815,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1815–1914",
+      "narrative_text": "The interval covers the abolition era and modernization. Slave rebellions in 1815 and 1822, plus the campaigns of abolitionists such as Cyrille Bissette and Victor Schœlcher, persuaded the French government to end slavery in the French West Indies in 1848; Martinique was the first French overseas territory in which the abolition decree came into force, on 23 May 1848; as a result, some plantation owners imported workers from India and China [P3]. An 1851 map of Martinique appears in the record; a slave insurrection in 1822 resulted in two dead and seven injured, with 19 slaves condemned to death, 10 to the galleys, six to whipping, and eight to helping with the executions [P39]. Following the establishment of the Second Republic, Fort Royal became Fort-de-France; in 1851 a law was passed authorizing the creation of two colonial banks with the authority to issue banknotes, leading to the founding of the Bank of Martinique in Saint Pierre and the Bank of Guadeloupe [P42]. The importation of Indian workers repeated on a smaller scale the importation of Indians to British colonies such as British Guiana and Trinidad and Tobago following the abolition of slavery in the British Empire in 1833; towards the end of the century, 1,000 Chinese also came [P44]. The city government in 1857-58 cleared and filled the flood channel encircling Fort de France, which had become an open sewer and a health hazard; the filled-in channel, La Levee, marked the northern boundary of the city [P44][P45]. Martinique got its second enduring financial institution in 1863 when the Crédit Foncier Colonial opened in Saint Pierre, making long-term loans for the construction or modernization of sugar factories; it replaced the Crédit Colonial, established in 1860 but hardly gotten going [P45]. In 1868, construction work on the Radoub Basin port facilities at Fort de France was finally completed, enabling the city better to compete in trade and commerce with Saint Pierre [P46]. In 1870, during the Franco-Prussian War, rising racial tensions led to the short-lived insurrection in southern Martinique [P46]. In the 1880s, the Paris architect Pierre-Henri Picq built the Schœlcher Library, an iron and glass structure exhibited in the Tuileries Gardens during the 1889 Paris Exposition Universelle, on the occasion of the 100th anniversary of the French Revolution; after the Exposition the building was shipped to Fort de France and reassembled there, the work being completed by 1893 [P50]. The island's recorded position lay at the coordinates given for the territory [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (58 Martinique:outOfScopeParagraphs, 29 Martinique:inScopeParagraphs, 8 History of Martinique:outOfScopeParagraphs, 39 History of Martinique:inScopeParagraphs, 63 passages); WIKIDATA: USED (20 outOfScopeStatements, 115 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the island's broader narrative arc — including the 8 May 1902 Mount Pelée disaster and the capital's shift to Fort-de-France — and registry data for the later department [P1][P2]. The territory's recorded position lay at the coordinates given for the island [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (68 Martinique:outOfScopeParagraphs, 19 Martinique:inScopeParagraphs, 24 History of Martinique:outOfScopeParagraphs, 20 History of Martinique:inScopeParagraphs, 37 passages); WIKIDATA: USED (20 outOfScopeStatements, 115 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1920–1930",
+      "narrative_text": "The interval covers the interwar years. In 1923, Saint Pierre was reestablished as a municipality; two years later, in Fort de France, the municipal council approved the Mayor's proposal to redevelop the slum district of Terres Sainvilles as a \"workers city\", selling the new housing to residents for 40 semi-annual interest-free payments [P30]. With the collapse of the world market for sugar in 1921-22, cultivators sought a new crop; in 1928 they introduced bananas [P30][P31]. Mont Pelée became active in 1929, forcing the temporary evacuation of Saint Pierre; the Volcanological Observatory there did not get its first seismometer until some three years later [P31]. The territory's recorded position lay at the coordinates given for the island [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (64 Martinique:outOfScopeParagraphs, 23 Martinique:inScopeParagraphs, 23 History of Martinique:outOfScopeParagraphs, 21 History of Martinique:inScopeParagraphs, 41 passages); WIKIDATA: USED (20 outOfScopeStatements, 115 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the island's broader narrative arc — including the 8 May 1902 Mount Pelée disaster and the capital's shift to Fort-de-France — and registry data for the later department [P1][P2]. The territory's recorded position lay at the coordinates given for the island [S13].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (67 Martinique:outOfScopeParagraphs, 20 Martinique:inScopeParagraphs, 24 History of Martinique:outOfScopeParagraphs, 20 History of Martinique:inScopeParagraphs, 37 passages); WIKIDATA: USED (19 outOfScopeStatements, 116 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1938-1994",
+      "from": 1938,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1938–1994",
+      "narrative_text": "The interval covers the Second World War, departmentalization, and the independence movement. In 1940, an American fishing boat captain operating out of Vichy-controlled Fort de France converted from neutrality to the Free French side [P74]. Free French forces took over on the island on Bastille Day, 14 July 1943 [P3]. In 1945, Aimé Césaire was elected Mayor of Fort de France and Deputy from Martinique to the French National Assembly as a member of the Communist Party, remaining mayor for 56 years [P74]. In 1946, the French National Assembly voted unanimously to transform the colony into an Overseas Department of France; as a member of the Assembly, Césaire was one of the principal drafters of the 1946 law on departmentalizing former colonies, a role for which politicians favoring independence often criticized him [P3][P75]. In 1947 the High Court of Justice in Versailles tried Admiral Robert for collaboration, sentencing him to 10 years at hard labor and national degradation for life, with the hard-labor sentence commuted after six months [P75]. The banks of the era would merge in 1967 to form the present-day Banque des Antilles Française [P63]. Meanwhile, the post-war period saw a growing campaign for full independence; a notable proponent was Césaire, who founded the Progressive Party of Martinique in the 1950s; tensions boiled over in December 1959 when riots broke out [P3]. The independence movement lost steam as Martinique's economy faltered in the 1970s, resulting in large-scale emigration; hurricanes in 1979-80 severely affected agricultural output, further straining the economy; greater autonomy was granted by France to the island in the 1970s-80s [P5]. The territory's recorded position lay at the coordinates given for the island [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (26 Martinique:outOfScopeParagraphs, 61 Martinique:inScopeParagraphs, 22 History of Martinique:outOfScopeParagraphs, 22 History of Martinique:inScopeParagraphs, 77 passages); WIKIDATA: USED (0 outOfScopeStatements, 135 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the island's broader historical arc and registry data for the later department. The 1995-dated hurricane reference in the record [P54] and the historical background of Royalist restoration and emancipation's prohibition belong to earlier eras [P55]. The territory's recorded position lay at the coordinates given for the island [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (30 Martinique:outOfScopeParagraphs, 57 Martinique:inScopeParagraphs, 28 History of Martinique:outOfScopeParagraphs, 11 History of Martinique:inScopeParagraphs, 63 passages); WIKIDATA: USED (1 outOfScopeStatements, 134 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:martinique:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Martinique, 2000–2010",
+      "narrative_text": "The interval covers the 2000s. In 2009, Martinique was convulsed by the French Caribbean general strikes; contemporary coverage described race and class fueling social conflict on the French Caribbean islands, and President Sarkozy offered an autonomy vote for Martinique [P48][P26]. The 2000-dated historical digest reference appears in the record [P54]. The territory's recorded position lay at the coordinates given for the island [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (32 Martinique:outOfScopeParagraphs, 55 Martinique:inScopeParagraphs, 29 History of Martinique:outOfScopeParagraphs, 10 History of Martinique:inScopeParagraphs, 61 passages); WIKIDATA: USED (1 outOfScopeStatements, 134 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

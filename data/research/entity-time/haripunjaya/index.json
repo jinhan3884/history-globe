@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:haripunjaya",
+  "entity_name": "Haripunjaya",
+  "contexts": [
+    {
+      "context_id": "ctx:haripunjaya:1000-1000",
+      "from": 1000,
+      "to": 1000,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Haripunjaya, 1000–1000",
+      "narrative_text": "At the recorded observation for 1000, Haripunjaya is recorded as a historical country, with its recorded capital given in registry form [S3][S2]. The four recorded passages are bibliographic references without narrative content, so no dated events are available in the evidence.\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1000–1000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (8 Haripuñjaya:outOfScopeParagraphs, 4 Haripuñjaya:inScopeParagraphs, 4 passages); WIKIDATA: USED (2 outOfScopeStatements, 4 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

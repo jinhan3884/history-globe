@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:england_and_ireland",
+  "entity_name": "England and Ireland",
+  "contexts": [
+    {
+      "context_id": "ctx:england_and_ireland:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England and Ireland: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the territory associated with England and Ireland underwent a recorded historical transition, yet the spatial measurements show no change in extent: the area stood at 808 km² both before and after, with nothing added or lost and a net change of zero [K2]. Two changes were recorded for this entity during the interval, but these did not translate into any measurable alteration of territorial size [K2].\n\nThe classification of this interval as a historical transition therefore rests on considerations other than territorial expansion or contraction. Whatever political, dynastic, or administrative developments may have occurred, the evidence available does not connect them to any gain or loss of land [K2].\n\nBecause no passage or statement evidence accompanies the spatial record, the specific character of the transition — including which events constituted it, which actors drove it, and what its immediate causes were — remains unresolved after research. The direct cause of the recorded changes likewise cannot be determined from the evidence at hand [K2]. What can be stated with confidence is that, over the seventy-year interval from 1530 to 1600, the territorial extent attributed to England and Ireland remained constant at 808 km², despite two recorded changes [K2]. Further investigation with additional sources would be required to explain the nature of those changes and to account for the political dimension of the transition.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:england_and_ireland:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England and Ireland: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the entity classified as England and Ireland underwent a spatial transition recorded as an expansion, with its measured area rising from 808 km² to 378442 km² [K2]. The measurements indicate that no territory was added and none was lost over the interval, with a net change of 0 km², so the recorded expansion is expressed entirely in the difference between the two area figures rather than in documented gains or losses of land [K2]. The interval is classified as a historical transition [K2].\n\nBecause no passage or statement evidence is available for this entity, the historical events, actors, and processes behind this change cannot be described. In particular, the direct cause of the expansion in measured area remains unresolved after research: the evidence establishes the scale and direction of the change but not the political, military, or administrative circumstances that produced it [K2]. It is likewise unresolved whether the small initial figure of 808 km² reflects a measurement of a different scope or a partial enumeration, since nothing in the evidence addresses how the territory was defined at either endpoint [K2]. What can be stated is only the quantified transition itself: an expansion from eight hundred eight to 378442 km² between 1600 and 1650, with no recorded additions or losses [K2].",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:england_and_ireland:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England and Ireland: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the entity known as England and Ireland underwent a historical transition in which its recorded spatial extent diminished slightly. The measurements indicate two recorded changes over this interval, with the total area shifting from 378442 square kilometres to 376211 square kilometres [K2]. Notably, this reduction of some two thousand two hundred thirty-one square kilometres occurred without any territory being added or lost in terms of boundary exchange, the net change in added and lost land being recorded as zero [K2].\n\nThe absence of recorded additions or losses suggests that the alteration in measured area did not result from territorial acquisition or cession at the margins of the polity. However, the available evidence does not explain by what mechanism the internal figure changed while the balance of gains and losses remained nil, and no documentary passages or statements are available to contextualise the political circumstances of the period.\n\nWhat can be stated with confidence is limited to the figures themselves: two changes were recorded, the area declined modestly, and no net territorial exchange took place [K2]. The direct cause of this transition, the specific events that produced it, and the precise dates of the two recorded changes all remain unresolved after research. Any account of the political, dynastic, or administrative developments affecting England and Ireland during these fifty years would require additional evidence not presently at hand.",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

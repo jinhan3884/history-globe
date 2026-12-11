@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mauretania",
+  "entity_name": "Mauretania",
+  "contexts": [
+    {
+      "context_id": "ctx:mauretania:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mauretania, -200–-100",
+      "narrative_text": "The documented record for Mauretania in the interval from 200 BC to 100 BC consists solely of registry statements without readable historical content [S4][S17]: the classification as a historical country in Africa. No dated narrative events, founding or dissolution events, or conditions of the period survive in the evidence.\r\n\r\nThree recorded changes left the measured extent rising from 279,088 km² to 334,601 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for -200–-100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (13 Mauretania:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 19 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

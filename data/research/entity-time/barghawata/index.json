@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:barghawata",
+  "entity_name": "Barghawata",
+  "contexts": [
+    {
+      "context_id": "ctx:barghawata:700-700",
+      "from": 700,
+      "to": 700,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Barghawata, 700–700",
+      "narrative_text": "Around the year 700 the Barghawatas were a Berber tribal confederation and religious movement that ruled a region of the Atlantic coast in present-day Morocco, a rule the record places between the 8th and 11th centuries [P1][P2][S2][S3][S4][S6]. The group is documented under two classification entries [S3][S4], its religion is recorded as Islam [S2], and it is recorded as forming part of a larger grouping [S6]. The interval's spatial record shows two recorded changes, with the measured area standing at 0 km² before and after them, nothing added and nothing lost [K2].\n\nFew details are known about the Barghawata: most of the historical sources are largely posterior to their rule and often present a contradictory and confused historical context [P1]. The account that survives rests on one tradition regarded as the most detailed concerning the group, which comes from Córdoba in Spain and whose author is the Large Prior of Barghawata and the Barghawata ambassador to Córdoba, Abu Salih Zammur, writing around the middle of the 10th century [P1]. That tradition was reported by Al Bakri, Ibn Hazm and Ibn Khaldun, although their interpretations comprise some divergent points of view [P2].\n\nFor the interval date itself no dated observation of the confederation's internal state survives; the earliest dated events the record contains fall later, when the Barghawatas, along with the Ghomara and the Miknasa, launched the Berber Revolt of 739 or 740 [P2]. The rebels were fired up by Sufri Kharijite preachers, a Muslim sect that embraced a doctrine representing total egalitarianism in opposition to the aristocracy of the Quraysh, an aristocracy that had grown more pronounced under the Umayyad Caliphate [P2]. What became of the confederation between the interval date and that revolt, and the direct cause linking the recorded spatial changes to any event of the period, remain unresolved after research [P1][P2].",
+      "data_note": "Data basis for 700–700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (5 Barghawata:outOfScopeParagraphs, 3 Barghawata:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

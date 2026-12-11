@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:tastil",
+  "entity_name": "Tastil",
+  "contexts": [
+    {
+      "context_id": "ctx:tastil:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Tastil: historical territory and polity, 1492–1492",
+      "narrative_text": "At the observation dated 1492, the polity known as Tastil is recorded without any measurable territorial extent, its area standing at zero square kilometres [K2]. Two recorded changes are associated with this observation, yet neither added nor lost territory: the added area and lost area both equal zero, producing a net change of zero square kilometres [K2]. This suggests that whatever alterations were recorded at this date did not manifest as shifts in the measured extent of the polity, since the area remains unchanged at zero throughout [K2].\n\nThe historical status of Tastil identifies it as an archaeological site near Santa Rosa de Tastil in Salta Province, Argentina [K2]. No passage or statement evidence is available for this record, so the circumstances behind the two recorded changes cannot be attributed to any documented actor, event, or process; the direct cause remains unresolved after research. Similarly, no evidence establishes political, demographic, or environmental conditions at Tastil in 1492, and no founding or dissolution event can be asserted on the basis of what is recorded here. What can be stated is strictly positional and quantitative: in 1492 Tastil is marked at a location identifiable as the archaeological site near Santa Rosa de Tastil, Salta Province, Argentina, with an area of zero square kilometres and a record of two changes that together yielded no net territorial gain or loss [K2]. Any further characterization of Tastil's historical state at that date would exceed the available evidence.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

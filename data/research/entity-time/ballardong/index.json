@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ballardong",
+  "entity_name": "Ballardong",
+  "contexts": [
+    {
+      "context_id": "ctx:ballardong:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1600–1650",
+      "narrative_text": "The Ballardong are an indigenous Noongar people of the south western area of Western Australia. Over the interval from 1600 to 1650, the spatial record shows two recorded changes affecting their territory, yet the measured extent remained constant at 29510 km², with nothing added, nothing lost, and no net change in area [K2]. The territory thus appears continuous throughout this period despite the recorded changes, and the classification of this interval as a historical transition rests on those recorded changes rather than any measurable gain or loss of land [K2]. The nature of these changes, the actors involved, and the reasons why the boundary was recorded twice while the area remained identical are not explained by the available evidence, and the direct cause of the recorded changes remains unresolved after research. Similarly, the demographic, political, or social circumstances of the Ballardong during these decades cannot be described from the evidence at hand. What can be stated is that an indigenous Noongar people maintained a territory of 29510 km² across the first half of the seventeenth century, with the recorded changes producing no alteration in overall extent [K2]. Any account of why the record marks this period as a transition despite territorial continuity must await further evidence.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ballardong:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1650–1700",
+      "narrative_text": "Ballardong are an indigenous Noongar people of the south western area of Western Australia. During the interval from 1650 to 1700, their territory remained stable, measuring 29510 km² at both the beginning and end of the period, with no area added, no area lost, and a net change of 0 km². [K2]\n\nBecause no passage or statement evidence is available for this interval, the reasons for this territorial stability remain unresolved after research. No specific events, actors, or causes affecting Ballardong during 1650 to 1700 can be established from the evidence at hand, and any explanation of why the territory held constant at 29510 km² awaits further documentation. [K2]",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ballardong:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Ballardong remained unchanged, measuring 29510 square kilometres throughout the interval, with no area added or lost and a net change of zero kilometres [K2]. This stability is classified as a historical transition of the STABLE type [K2]. The Ballardong are an indigenous Noongar people of the south western area of Western Australia, and their historical status remained that of a people occupying this part of the continent during the period in question. Beyond the evidence of territorial stability and their identification as a Noongar people of south western Western Australia, no further evidence concerning events, causes, or internal developments during 1700 to 1715 is available; any direct causes underlying the observed stability remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ballardong:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1715–1783",
+      "narrative_text": "Ballardong are an indigenous Noongar people of the south western area of Western Australia. Between 1715 and 1783, the territory associated with Ballardong remained stable, covering 29510 km² at both the start and end of the interval, with no area added, lost, or changed in net terms [K2]. This stability indicates no measurable territorial transition occurred during these years [K2]. Beyond the people's identity as Noongar of south western Western Australia and the unchanged spatial extent, no passage or statement evidence is available for this period, and the direct causes of the stability—as well as any social, political, or demographic developments among Ballardong during 1715 to 1783—remain unresolved after research.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ballardong:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Ballardong remained unchanged in extent, measuring 29510 square kilometres at the beginning and the end of this period, with no area added or lost [K2]. The Ballardong are an indigenous Noongar people of the south western area of Western Australia. Given the absence of passage or statement evidence for this interval, no specific events, actors, or causes connected to this territorial stability can be established. The direct cause of the continuity in territorial extent remains unresolved after research; the evidence documents the stability itself but not the circumstances that sustained it [K2]. What can be affirmed is only the fixed spatial measurement across the interval and the identification of the Ballardong as a Noongar people of south western Western Australia.",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ballardong:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ballardong: historical territory and polity, 1800–1815",
+      "narrative_text": "Ballardong are an indigenous Noongar people of the south western area of Western Australia. Between 1800 and 1815, the territory associated with Ballardong recorded two changes, yet the area remained constant at 29510 km², with nothing added and nothing lost, yielding a net change of zero [K2]. This indicates that while the boundaries of the territory may have shifted in configuration during this period, its overall extent did not increase or diminish [K2].\n\nThe available evidence establishes the constancy of the territory's size but does not document any specific actions, events, or actors associated with these two recorded changes. Consequently, the direct cause of these changes remains unresolved after research. No evidence is available concerning internal social or political developments among the Ballardong, interactions with other groups, or environmental factors during this interval, and no such developments can be asserted here. Likewise, the classification of this period as a historical transition is not accompanied by evidence explaining its underlying character.\n\nIn sum, the Ballardong persisted as the indigenous Noongar people of the south western area of Western Australia throughout 1800 to 1815, and their territorial extent remained unchanged at 29510 km² despite two recorded changes, with the reasons for those changes unresolved after research [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

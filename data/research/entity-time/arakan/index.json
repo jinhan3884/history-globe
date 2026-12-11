@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:arakan",
+  "entity_name": "Arakan",
+  "contexts": [
+    {
+      "context_id": "ctx:arakan:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -200–-100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:-100--1",
+      "from": -100,
+      "to": -1,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -100–-1: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -1–100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:100-600",
+      "from": 100,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 100–600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:600-900",
+      "from": 600,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 600–900: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:900-1492",
+      "from": 900,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 900–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1492–1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:1500-1650",
+      "from": 1500,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1500–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:1650-1783",
+      "from": 1650,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1650–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:arakan:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

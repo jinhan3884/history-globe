@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:natchez",
+  "entity_name": "Natchez",
+  "contexts": [
+    {
+      "context_id": "ctx:natchez:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natchez, 1492–1500",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Natchez people's ethnographic narrative and registry data for the later people. The state's recorded position lay at the coordinates given for the people [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Natchez, Mississippi:outOfScopeParagraphs, 6 Natchez, Mississippi:inScopeParagraphs, 92 History of Natchez:outOfScopeParagraphs, 26 History of Natchez:inScopeParagraphs, 31 passages); WIKIDATA: USED (11 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:natchez:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natchez, 1500–1530",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Natchez people's ethnographic narrative and registry data for the later people. The state's recorded position lay at the coordinates given for the people [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1500–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Natchez, Mississippi:outOfScopeParagraphs, 6 Natchez, Mississippi:inScopeParagraphs, 92 History of Natchez:outOfScopeParagraphs, 26 History of Natchez:inScopeParagraphs, 31 passages); WIKIDATA: USED (11 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:natchez:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natchez, 1530–1600",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Natchez people's ethnographic narrative and registry data for the later people. The state's recorded position lay at the coordinates given for the people [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Natchez, Mississippi:outOfScopeParagraphs, 6 Natchez, Mississippi:inScopeParagraphs, 92 History of Natchez:outOfScopeParagraphs, 26 History of Natchez:inScopeParagraphs, 31 passages); WIKIDATA: USED (11 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:natchez:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natchez, 1600–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Natchez people's ethnographic narrative and registry data for the later people. The state's recorded position lay at the coordinates given for the people [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Natchez, Mississippi:outOfScopeParagraphs, 6 Natchez, Mississippi:inScopeParagraphs, 93 History of Natchez:outOfScopeParagraphs, 25 History of Natchez:inScopeParagraphs, 30 passages); WIKIDATA: USED (11 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:natchez:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natchez, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Natchez people's ethnographic narrative and registry data for the later people. The state's recorded position lay at the coordinates given for the people [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (25 Natchez, Mississippi:outOfScopeParagraphs, 8 Natchez, Mississippi:inScopeParagraphs, 84 History of Natchez:outOfScopeParagraphs, 34 History of Natchez:inScopeParagraphs, 41 passages); WIKIDATA: USED (10 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

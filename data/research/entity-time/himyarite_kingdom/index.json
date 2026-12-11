@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:himyarite_kingdom",
+  "entity_name": "Himyarite Kingdom",
+  "contexts": [
+    {
+      "context_id": "ctx:himyarite_kingdom:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Himyarite Kingdom, -1–100",
+      "narrative_text": "The Himyarite Kingdom was a confederation of tribes; several inscriptions and monumental buildings from the period survive and show evidence of a wealthy, sophisticated, relatively literate society with a rich variety of local gods and religions [P1]. Its trade with East Africa — exporting ivory to the Roman Empire — saw ships from Ḥimyar regularly travelling along the East African coast, while the state exerted significant cultural, religious, and political influence over the trading cities of East Africa, which remained independent [P2]. The \"Homerite Kingdom\" is described in the southern tip of the Arabian peninsula in the 1st-century Periplus of the Erythraean Sea: during this period the Kingdom of Ḥimyar conquered the kingdoms of Saba' and Qataban and took Raydan/Zafar for its capital instead of Ma'rib, being therefore called Dhu Raydan [P3]. In religion, evidence from before the fourth century shows the solar goddess Shams especially favoured in Himyar, as the national goddess and possibly an ancestral deity [P19].\r\n\r\nThe state is recorded as a historical country [S6] — a monarchy in Asia [S11][S7] — with its recorded capital given in registry form [S3]. Two recorded changes left the measured extent of 494,985 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for -1–100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (75 Himyar:outOfScopeParagraphs, 32 Himyar:inScopeParagraphs, 25 passages); WIKIDATA: USED (2 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:himyarite_kingdom:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Himyarite Kingdom, 100–200",
+      "narrative_text": "The kingdom entered the interval as a wealthy, sophisticated, relatively literate confederation of tribes, with a rich variety of local gods and religions attested by surviving inscriptions and monuments [P1]. Ships from Ḥimyar regularly travelled the East African coast, exporting ivory to the Roman Empire and exerting significant cultural, religious, and political influence over the trading cities of East Africa, which remained independent [P2]. In the early 2nd century AD, Saba' and Qataban split from the Kingdom of Ḥimyar [P3]. In religion, the evidence from before the fourth century shows the solar goddess Shams especially favoured in Himyar, as the national goddess and possibly an ancestral deity [P26].\r\n\r\nThe state is recorded as a historical country [S6] — a monarchy in Asia [S11][S7] — with its recorded capital given in registry form [S3]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (76 Himyar:outOfScopeParagraphs, 48 Himyar:inScopeParagraphs, 39 passages); WIKIDATA: USED (2 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:himyarite_kingdom:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Himyarite Kingdom, 200–300",
+      "narrative_text": "Trade was already well established by the 3rd century AD, with Yemen supplying the Roman Empire with frankincense and myrrh, within a wealthy, sophisticated, relatively literate confederation of tribes attested by inscriptions and monumental buildings [P1]. Ḥimyar's ships regularly travelled the East African coast, exporting ivory to the Roman Empire and exerting cultural, religious, and political influence over the independent trading cities of East Africa [P2]. By 300, the Himyarite Kingdom had vanquished the other political units — including the Saba, Qataban, and Hadrawat kingdoms — and had become the ruling power in southern Arabia, uniting the region for the first time [P19][P31]. In religion, evidence from before the fourth century shows the solar goddess Shams especially favoured in Himyar, as the national goddess and possibly an ancestral deity [P43].\r\n\r\nThe state is recorded as a historical country [S6] — a monarchy in Asia [S11][S7] — with its recorded capital given in registry form [S3]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (79 Himyar:outOfScopeParagraphs, 76 Himyar:inScopeParagraphs, 63 passages); WIKIDATA: USED (2 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:himyarite_kingdom:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Himyarite Kingdom, 300–400",
+      "narrative_text": "The interval opened with the unification achieved by 300 — the Himyarite Kingdom having vanquished the Saba, Qataban, and Hadrawat kingdoms and become the ruling power in southern Arabia [P19]. Himyarite expansion into Central Arabia is attested from the mid-fourth century: inscriptions record repeated expeditions into the Arabian interior between c. 340 and 360, including campaigns reaching Al-Kharj in Najd, within territory associated with the Maʿadd confederation [P4]. Himyarite armies drew on the sedentary communities of South Arabia and tribal auxiliaries, particularly from Kindah, Madhhij, and Murad; in the campaigns that brought Central Arabia under Himyarite control, the Yazʾanid princes of Hadhramaut and Kindite forces played a prominent role [P5]. In religion, the mid-fourth century saw inscriptions suddenly transition from polytheistic invocations to those mentioning the high god Rahmanan, \"the Lord of Heaven and Earth\" [P7]. The conversion from polytheism and the institutionalisation of Judaism as the official religion is credited to Malkīkarib Yuha'min (r. c. 375–400), several decades after the Kingdom of Aksum converted to Christianity in 328 [P7][P20]. The evidence suggests a sharp break with polytheism, coinciding with the sudden appearance of Jewish and Aramaic words and personal names, though the nature of the Judaism practised by the rulers is not clear [P8]. By tradition, king Abu Karib (r. c. 390–420) was the first Jewish convert, following a military expedition into northern Arabia [P21].\r\n\r\nThe state is recorded as a historical country [S6] — a monarchy in Asia [S11][S7] — with its recorded capital given in registry form [S3]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (90 Himyar:outOfScopeParagraphs, 65 Himyar:inScopeParagraphs, 54 passages); WIKIDATA: USED (2 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:himyarite_kingdom:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Himyarite Kingdom, 400–500",
+      "narrative_text": "The interval opened under the Jewish monarchy of king Abu Karib (r. c. 390–420), whose traditional conversion to Judaism — said to have followed a military expedition into northern Arabia — was effected, according to the legend, after two Jewish scholars named Ka'b and As'ad restored him to health during the siege of Yathrib and convinced him to lift the siege and make peace; he and his army converted, and on his return he brought the scholars to the capital and persuaded the population to convert as well [P21][P22]. From the fourth century onwards, after the kingdom's conversion to Judaism — or a Jewish-inflected monotheism — references to pagan gods disappeared from royal inscriptions and public texts, replaced by references to a single deity [P45]. The name \"Israel\" appears in four inscriptions, replacing the earlier term for the community, and one fifth-century inscription mentions the \"God of Israel\" [P46]. The MAFRAY-Ḥaṣī 1 inscription describes the construction of a graveyard specifically for the Jewish community, and a Hebrew inscription known as DJE 23 from Bayt Hadir lists the mishmarot (\"guards\"), enumerating the twenty-four priestly families and their places of residence in Galilee [P47]. Mentions of synagogues — indicating the formal organisation of Jews in Southern Arabia — appear in a fourth-century Sabaic inscription and a late-sixth-century Greek inscription from the port of Qāniʾ [P48]; Iwona Gajda reads DJE 23 as evidence for the presence of rabbinic Judaism, its loanwords indicating an author strongly familiar with Jewish law [P44].\r\n\r\nTwo recorded changes left the measured extent falling from 494,985 km² to 416,497 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. The state is recorded as a historical country [S7] — a monarchy in Asia [S12][S8].",
+      "data_note": "Data basis for 400–500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (94 Himyar:outOfScopeParagraphs, 61 Himyar:inScopeParagraphs, 48 passages); WIKIDATA: USED (1 outOfScopeStatements, 19 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

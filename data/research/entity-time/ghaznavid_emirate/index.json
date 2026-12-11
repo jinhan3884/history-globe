@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ghaznavid_emirate",
+  "entity_name": "Ghaznavid Emirate",
+  "contexts": [
+    {
+      "context_id": "ctx:ghaznavid_emirate:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ghaznavid Emirate: historical territory and polity, 1000–1100",
+      "narrative_text": "The Ghaznavid Emirate was a culturally Persianate, Sunni Muslim state of Turkic mamluk origin, tracing its foundation to 962 [S1]. Between 1000 and 1100, its recorded territory measured 1414049 km² at both endpoints, with no area added or lost [K2], yet the polity underwent profound internal change.\n\nUnder Mahmud of Ghazni, the dynasty pressed conquests eastward: he defeated the Hindu Shahi at the Battle of Peshawar in 1001, invaded the Principality of Bhatiya in 1004–5 and the Emirate of Multan in 1006, and again vanquished the Hindu Shahis at the Battle of Chach in 1008–9, establishing governors in the conquered areas [P1][P2]. In India, the Ghaznavids were called Turushkas (\"Turks\") or Hammiras, from the Arabic Amir, \"Commander\" [P2]. In 1018 Mahmud laid waste to Mathura, described by the 16th–17th century chronicler Muhammad Qasim Hindu Shah as the richest city in India, where idols were burnt over twenty days and gold and silver smelted as booty; that same year he captured Kanauj, capital of the Pratiharas, and obtained tribute from the Chandelas [P3][P4]. In 1026 he raided the Somnath temple, carrying off 20 million dinars [P5]. The wealth flowing to Ghazni was enormous, and contemporaries such as Abolfazl Beyhaghi and Ferdowsi described the capital's magnificence and Mahmud's patronage of literature [P5].\n\nMahmud died in April 1030, having chosen his son Mohammed as successor [P6]. His brother Mas'ud fought him, became king, and blinded and imprisoned Mohammed [P11]. After the disastrous defeat at Dandanaqan in 1040, Mas'ud lost all Ghaznavid lands in Persia and Central Asia to the Seljuks, plunging the realm into a \"time of troubles\" [P11]. His forces plundered his treasury, restored Mohammed to the throne, and Mas'ud, after a ten-year reign, was assassinated in 1040 [P12]. Mas'ud's son Madood, governor of Balkh, came to Ghazni in 1040 to claim the kingdom and defeated the sons of Mohammed [P13]. In 1058, Mas'ud's son Ibrahim became king; a noted calligrapher, he re-established a truncated empire by making peace with the Seljuks and restoring cultural and political linkages [P14]. Whether the territorial measurements reflect the pre- or post-Dandanaqan extent remains unresolved after research.",
+      "data_note": "Data basis for 1000–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (21 n3Passages, 21 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ghaznavid_emirate:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ghaznavid Emirate: historical territory and polity, 1100–1200",
+      "narrative_text": "Between 1100 and 1200, the territory attributed to the Ghaznavid Emirate underwent a recorded transition classified as a historical transition, yet the spatial measurements show remarkable stability. Two changes were recorded for the polity during this interval, but the area remained constant at 1414049 km² at both the beginning and the end of the period, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, whatever the two recorded changes represented, they did not manifest as measurable gains or losses of territory within this framework [K2].\n\nAs for the polity's character, the Ghaznavid Empire is described as a culturally Persianate, Sunni Muslim state of Turkic mamluk origin, a description that frames the polity under discussion during this interval.\n\nThe nature of the two recorded changes cannot be determined from the available evidence, and the direct cause of the transition remains unresolved after research. Because no passage or statement evidence is available for this interval, it cannot be established from the record at hand what political, military, or dynastic developments accompanied the transition, how the recorded changes relate to events within the emirate, or why the recorded area remained unchanged across the interval despite the classification as a transition [K2]. These questions therefore remain open pending further evidence.",
+      "data_note": "Data basis for 1100–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kuthant",
+  "entity_name": "Kuthant",
+  "contexts": [
+    {
+      "context_id": "ctx:kuthant:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kuthant: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with Gkuthaarn (also rendered Kuthant, Kutanda, and other variant spellings) underwent a recorded historical transition classified as such for this interval [K2]. Two changes to the territory were recorded during this period, yet the spatial measurements show that the area remained 1250 km² throughout, with no land added and none lost, yielding a net change of 0 km² [K2]. The transition therefore occurred without any measurable alteration to the extent of the territory [K2].\n\nThe name of the polity corresponds to an extinct Paman language spoken on the Cape York Peninsula, Queensland, Australia [K2]. The evidence does not identify the actors, events, or processes responsible for the two recorded changes, nor does it explain why the territorial extent nonetheless remained stable at 1250 km² [K2]. The direct cause of the recorded transition remains unresolved after research, as does the nature of the specific changes recorded within the interval 1600 to 1650 [K2]. What can be stated with confidence is that the territory's boundaries, as measured by area, were unchanged despite the classification of this period as a historical transition [K2]. Further evidence would be required to clarify the character of the transition and its causes [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kuthant:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kuthant: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with Kuthant showed complete stability in extent. It measured one thousand two hundred fifty square kilometres at the start of the interval and one thousand two hundred fifty square kilometres at its close, with no land added, no land lost, and a net change of zero square kilometres [K2]. The name Kuthant is a rendering of Gkuthaarn, which also appears as Kutanda and in other variant spellings; this is the name of an extinct Paman language of the Cape York Peninsula, Queensland, Australia. The available description records the language as extinct but assigns no date to that outcome, and nothing in the surviving material documents any event within this territory during the second half of the seventeenth century. Consequently, the direct cause of the language's extinction, the character of any transition occurring between 1650 and 1700, and the identity of the people occupying this stable one thousand two hundred fifty-square-kilometre territory during those decades all remain unresolved after research. The only firmly established finding for the interval is territorial: across the entire span from 1650 to 1700, the boundaries neither expanded nor contracted, and the extent held constant at one thousand two hundred fifty square kilometres throughout [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kuthant:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kuthant: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory of Kuthant showed complete spatial continuity. The measured extent stood at 1250 km² in 1700 and at 1250 km² in 1715, with no area added, none lost, and a net change of zero km² [K2]. No boundary adjustment of any kind is recorded for the interval; the territory entered the period at one size and left it at the same size [K2].\n\nBeyond this measured stability, no further documentation for the interval is available. No passages or statements describe the inhabitants, their political organization, their conflicts or alliances, or any dated event within these borders during the fifteen years in question. It therefore cannot be established who occupied the territory, how it was governed, or what activities took place there between 1700 and 1715. The direct cause of the territorial stability likewise remains unresolved after research, since the evidence consists solely of the spatial measurement itself [K2]. Any account of the polity's internal history for these years would require additional documentary evidence, and until such material is found, the political and social history of Kuthant during 1700 to 1715 remains unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kuthant:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kuthant: historical territory and polity, 1715–1783",
+      "narrative_text": "Kuthant corresponds to the area associated with Gkuthaarn, an extinct Paman language of the Cape York Peninsula, Queensland, Australia, a name also rendered Kuthant, Kutanda and other variant spellings. Over the interval from 1715 to 1783, the territory measured a stable extent: its area remained 1250 km², with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. No expansion or contraction occurred during this period [K2].\n\nBeyond this measured stability, the evidence available for the polity is limited. The extinction of the Gkuthaarn language is attested, but no passages or statements describe the circumstances, timing, or direct causes of that extinction, nor do they document specific events affecting Kuthant between 1715 and 1783. The direct cause of the language's extinction, and any events that may have affected the polity during this interval, therefore remain unresolved after research.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kuthant:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kuthant: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Gkuthaarn, also rendered Kuthant, Kutanda and other variant spellings, underwent recorded changes while maintaining a constant spatial extent of 1250 km² [K2]. The measurements indicate two recorded changes during this interval, yet the area added, area lost, and net change all equal zero, indicating that the total territory remained unchanged across the period [K2]. The classification of this interval as a historical transition therefore rests on factors other than territorial expansion or contraction as measured spatially [K2].\n\nThe historical status of the Gkuthaarn identifies them with an extinct Paman language of the Cape York Peninsula, Queensland, Australia, though the evidence establishes this status without specifying when extinction occurred or its causes [K2]. The interval's boundaries of 1783 and 1800 frame the transition period, but the available evidence does not connect the recorded changes to any specific events, actors, or processes within those years [K2].\n\nWhat remains unresolved after research is substantial: the nature of the two recorded changes, why they produced no net change in area, and the events or causes underlying the transition classification during 1783 to 1800 cannot be determined from the available evidence [K2]. The direct causes of the recorded changes and of the eventual extinction of the Paman language identified with the Gkuthaarn likewise remain unresolved after research [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:simhala",
+  "entity_name": "Simhala",
+  "contexts": [
+    {
+      "context_id": "ctx:simhala:-500--400",
+      "from": -500,
+      "to": -400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -500–-400",
+      "narrative_text": "During the interval from -500 to -400, the polity of Simhala underwent a classified historical transition, yet the available spatial measurements show remarkable territorial stability. Two changes were recorded for the territory across this period, but the measured area remained constant at 62650 km², with no land added and no land lost, yielding a net change of 0 km² [K2]. This indicates that whatever transitions occurred, they did not manifest as a gain or reduction of territory as measured.\n\nThe nature of the two recorded changes is not described in the available evidence, and no passage or statement evidence exists to explain the political, dynastic, or social character of this transition. It remains unresolved after research what events or processes constituted the transition, and the direct cause of the recorded changes cannot be established from the evidence provided [K2]. What can be stated factually is that the territorial extent of Simhala was unchanged across the interval, with both the beginning and ending measurements at 62650 km² [K2]. Any further explanation of this historical transition would require evidence beyond what is currently available.",
+      "data_note": "Data basis for -500–-400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-400--323",
+      "from": -400,
+      "to": -323,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -400–-323",
+      "narrative_text": "The entity known as Simhala falls within the interval from -400 to -323 and is classified as a historical transition. Within this period, the territory underwent no measurable change in extent: its spatial measurements remained stable, holding an area of 62650 km² with no territory added or lost, yielding a net change of 0 km² [K2]. This stability indicates that, across the whole of the documented interval, the boundaries of Simhala neither expanded nor contracted in terms of the recorded area [K2].\n\nWhile the classification marks this as a transition, the evidence available does not specify what political, dynastic, or social changes may have occurred within Simhala during these years, nor does it identify any actors or events associated with the period from -400 to -323. The persistence of the same measured area of 62650 km² from beginning to end of the interval confirms territorial continuity rather than growth or fragmentation [K2], but the underlying reasons for this constancy cannot be determined from the material at hand.\n\nThe direct cause of the transition classification, and the nature of any internal transformation it reflects, remains unresolved after research. No evidence establishes events, rulers, conflicts, or settlements connected to Simhala in this interval. What can be stated is only that the polity's territorial extent was unchanged between -400 and -323, with an area fixed at 62650 km² throughout [K2], and that any accompanying historical developments within this stable territory must await further evidence.",
+      "data_note": "Data basis for -400–-323: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -323–-300",
+      "narrative_text": "The territory associated with Simhala during the interval from -323 to -300 is recorded as a historical transition, yet the spatial measurements show no change across this period. The extent measured 62650 km² at the start and 62650 km² at the end, with 0 km² added, 0 km² lost, and a net change of 0 km², indicating a stable territorial footprint throughout [K2].\n\nGiven the absence of passage and statement evidence, no political events, rulers, dynastic changes, or administrative developments can be attributed to this interval, and the reasons why the period is classified as a historical transition remain unresolved after research. The only firmly established finding is the territorial stability itself: whatever processes or actors were at work in Simhala between -323 and -300, they did not correspond to any gain or loss of measured territory [K2].\n\nWhat remains unresolved is consequently substantial. The direct cause of the transition classification is unknown, as is the identity of any historical actors involved, the nature of any internal political reorganization, and any relations with neighboring polities. No dates beyond the interval bounds themselves can be confirmed. Further evidence would be required to explain why this period of unchanged extent is nonetheless regarded as a transition [K2].",
+      "data_note": "Data basis for -323–-300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -300–-200",
+      "narrative_text": "Between 300 and 200 BCE, the territory associated with Simhala underwent a period of territorial stability. Spatial measurement of the polity's extent shows no change across this interval: the area remained constant at 62650 square kilometres, with no territory added and none lost, yielding a net change of zero square kilometres [K2]. This stability in extent indicates that whatever political and social processes were unfolding within Simhala during these centuries, they did not register as gains or losses of territory at the scale captured by the spatial record [K2].\n\nBecause no passage or statement evidence accompanies this interval, the internal character of the transition classified here as a historical transition cannot be described from the sources available. It remains unresolved after research what events, rulers, institutional changes, or external pressures, if any, accompanied this period, and whether the classified transition reflected developments within the polity rather than shifts in its boundaries [K2]. The direct cause of the transition likewise remains unresolved after research, since the evidence establishes only the continuity of territorial extent and nothing about the mechanisms behind the classification [K2]. What can be stated with confidence is confined to the spatial dimension: from 300 to 200 BCE, Simhala's measured territory neither expanded nor contracted, holding at 62650 square kilometres throughout the interval [K2].",
+      "data_note": "Data basis for -300–-200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -200–-100",
+      "narrative_text": "Between 200 and 100 BCE, the territory associated with Simhala registered no measurable change in its spatial extent. The area remained 62650 square kilometres at both ends of the interval, with no territory added and none lost, yielding a net change of zero square kilometres and a spatial classification of stable [K2]. The polity itself is recorded as undergoing a historical transition during this period, yet the available evidence concerns only the measured constancy of its territorial extent, not the internal or external dynamics that accompanied it.\n\nThe stability of the boundaries stands out as the principal documented feature of this century and a half. Whatever political, social, or economic processes unfolded within Simhala across these two hundred years, they did not manifest in any gain or loss of territory, as far as the spatial record shows [K2]. The reasons for this stability—whether consolidation of authority, absence of external pressure, or deliberate policy—cannot be determined from the evidence at hand.\n\nBecause no passage or statement evidence is available for this interval, the direct causes of the historical transition remain unresolved after research. It cannot be established who governed Simhala during this period, what events occurred within its borders, or why its classification changed while its extent did not. The documented conclusion is limited to this: throughout 200 to 100 BCE, Simhala's territory held steady at 62650 square kilometres [K2], even as the polity is marked as having passed through a historical transition whose substance remains to be explained by further inquiry.",
+      "data_note": "Data basis for -200–-100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-100--1",
+      "from": -100,
+      "to": -1,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -100–-1",
+      "narrative_text": "During the interval from -100 to -1, the polity of Simhala is recorded as undergoing a historical transition. The spatial measurements indicate that the territory encompassed 62650 km² at the start of this period and 62650 km² at its close, with no area added and none lost, yielding a net change of 0 km² [K2]. The change is classified as mixed, meaning that while the overall extent remained identical, internal reconfigurations of the territory's shape cannot be excluded from consideration [K2].\n\nBeyond these measurements, no passage or statement evidence is available for this interval. Consequently, the identity of the historical actors involved, the nature of the transition itself, and the political or social processes that may have accompanied it remain undocumented here. The direct cause of the transition, as well as any events that may have occurred within Simhala during these two centuries, remains unresolved after research. The only firm conclusion that can be drawn is that whatever changes defined this historical transition, they did not alter the total measured extent of the polity's territory, which stood unchanged at 62650 km² across the entire interval [K2]. Further research with additional evidence would be required to explain the character and causes of this transition.",
+      "data_note": "Data basis for -100–-1: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, -1–100",
+      "narrative_text": "Between 1 BCE and 100 CE, the territory associated with Simhala registered no change in spatial extent: its measured area stood at 62650 square kilometres at both endpoints, with nothing added and nothing lost, yielding a net change of zero [K2]. On this basis alone, the polity may be described as having remained territorially stable across the interval [K2].\n\nThis stability, however, is the only substantive observation that the available evidence supports. Because no passage or statement evidence is available for this period, questions concerning who governed Simhala during these years, what internal or external events shaped it, or why its boundaries remained unchanged cannot be answered. The absence of recorded losses or gains might suggest the absence of significant territorial conflict or expansion, but the evidence does not permit such an inference to be drawn; the direct cause of the observed stability remains unresolved after research.\n\nNor can the classification of this interval as a historical transition be explained by the documentary record as it stands. What can be affirmed is limited to the measurable: an extent of 62650 square kilometres in 1 BCE, an identical extent in 100 CE, and a net spatial change of zero kilometres [K2]. Any narrative of political, social, or economic developments within Simhala during the first century CE, or of interactions with neighbouring polities, must await the recovery or identification of additional textual testimony. Until such evidence becomes available, the territorial continuity of Simhala across this interval stands as a documented but unexplained fact.",
+      "data_note": "Data basis for -1–100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 100–200",
+      "narrative_text": "Simhala falls within the interval 100 to 200 under a classification of historical transition. The spatial record indicates that the territory it occupied remained unchanged across this interval: its measured area was 62650 km² at the start and 62650 km² at the end, with nothing added, nothing lost, and a net change of zero [K2]. The transition is therefore characterized as spatially stable [K2].\n\nBeyond this stability in extent, the evidence permits no further reconstruction. No passages or statements describe the actors, events, institutions, or internal developments of Simhala during these years, and no source explains why the period is marked as a transition despite the absence of territorial change. The direct cause of this classification remains unresolved after research. What can be stated is only that whatever shift prompted the designation, it did not manifest as an alteration of the polity's territory, which held constant at 62650 km² throughout [K2]. Any account of Simhala's political, social, or cultural history between 100 and 200 must therefore await additional evidence.",
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 200–300",
+      "narrative_text": "Between 200 and 300, the territory associated with Simhala exhibited complete spatial stability. Its extent measured 62650 square kilometers at the start of the interval and 62650 square kilometers at its end, with no area added and no area lost, yielding a net change of zero square kilometers [K2]. The transition is classified as a historical transition, yet on purely territorial grounds nothing altered during these two centuries [K2].\n\nBecause no passage or statement evidence is available for this interval, the political, social, or economic developments that may have occurred within Simhala during 200 to 300 cannot be described, and the reasons why the classification marks this period as a transition remain unresolved after research [K2]. It can only be affirmed that whatever changes define this transition, they did not manifest in the measured territorial extent, which remained unchanged throughout [K2]. The direct causes of the transition designation, as well as any internal events affecting the polity, remain unresolved after research.",
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 300–400",
+      "narrative_text": "Between 300 and 400, Simhala is recorded as having undergone a historical transition while its territory remained unchanged. The spatial evidence shows an area of 62650 km² at the start of the interval and 62650 km² at its end, with no land added, no land lost, and a net change of 0 km², indicating a stable territorial extent throughout the period [K2].\n\nNo passage or statement evidence is available for this interval. As a result, the nature of the transition that the classification records cannot be described in detail, and the direct cause of the transition remains unresolved after research. It can only be stated that the polity is classified as undergoing a historical transition between 300 and 400 while its spatial extent, measured at 62650 km², showed complete stability with zero net territorial change across the interval [K2]. What political, social, or other developments accompanied this transition, and whether any internal reorganization occurred despite the unchanged borders, cannot be determined from the evidence currently available and remains unresolved after research.",
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 400–500",
+      "narrative_text": "Between 400 and 500, the territory associated with Simhala underwent a transition classified as a historical transition, yet the spatial record shows a striking continuity in extent. The measured area remained 62650 square kilometres at both ends of the interval, with no land added and none lost, yielding a net change of zero square kilometres [K2]. The change is characterised as mixed, indicating that while the overall extent held steady, some internal reconfiguration of the bounded area may have occurred within the period [K2].\n\nBecause no passage or statement evidence is available for this interval, the historical content of this transition cannot be described in narrative terms. It remains unknown which actors, events, or political processes shaped Simhala during these years, and the classification as a historical transition cannot be substantiated with dated occurrences from the surviving record. The direct cause of the transition likewise remains unresolved after research, as no evidence identifies what prompted it [K2].\n\nWhat can be stated with confidence is limited to the spatial measurements: the polity's territorial extent was unchanged across the interval, even as its classification was marked as transitional [K2]. Future research would need documentary or textual evidence to explain the nature of the transition and to determine whether the stability of area reflects genuine continuity in territorial control or merely the limits of what can be measured for this period.",
+      "data_note": "Data basis for 400–500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 500–600",
+      "narrative_text": "Simhala is recorded between 500 and 600 as a polity classified as a historical transition. During this interval, its spatial extent remained entirely stable, with an area of 62650 km² at the start and the same 62650 km² at the end, no territory added and none lost, yielding a net change of zero [K2].\n\nNo passage or statement evidence accompanies this record, so the events, actors, political circumstances, or processes behind the designation of this period as a transition cannot be described. The direct cause of the transition classification remains unresolved after research. Likewise, whether the unchanged boundaries reflect stability in rule, settlement, or documentation practice cannot be determined from the available evidence. The sole established fact is the continuity of the polity's territorial footprint across the interval 500 to 600 [K2].",
+      "data_note": "Data basis for 500–600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:simhala:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Simhala: historical territory and polity, 600–700",
+      "narrative_text": "Between 600 and 700, the territory associated with Simhala underwent a recorded transition in classification, designated a historical transition for this interval. The spatial evidence for this period shows that the territory measured 62650 km² and continued to measure 62650 km², with no area added and no area lost over the course of the century [K2]. The net change was therefore 0 km², and two changes were recorded in the spatial record even though the total area remained identical from beginning to end [K2].\n\nWhat can be stated with confidence is thus limited to the quantitative picture: Simhala's territorial extent was stable across the interval, holding at 62650 km² at both the start and the end of the period, with a balanced record of additions and losses amounting to nothing net [K2]. The classification of the entity as undergoing a historical transition during 600 to 700 indicates a shift in status recorded for this period, but the evidence available does not explain why that transition occurred or what specific developments it involved [K2].\n\nThe reasons for the transition, the identity of the two recorded changes, and any political, social, or economic causes behind them remain unresolved after research, since the available evidence establishes the stability of the territory's area but not the circumstances or motivations of its reclassification [K2].",
+      "data_note": "Data basis for 600–700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

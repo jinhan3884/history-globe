@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:isle_de_jean_charles_biloxi_chitimacha_choctaw",
+  "entity_name": "Isle de Jean Charles Biloxi-Chitimacha-Choctaw",
+  "contexts": [
+    {
+      "context_id": "ctx:isle_de_jean_charles_biloxi_chitimacha_choctaw:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

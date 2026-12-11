@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:togoland",
+  "entity_name": "Togoland",
+  "contexts": [
+    {
+      "context_id": "ctx:togoland:1914-1914",
+      "from": 1914,
+      "to": 1914,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Togoland, 1914–1914",
+      "narrative_text": "On 6 August 1914, French and British troops called on the German colony to surrender, and they invaded unopposed the following day [P4]. No military personnel were stationed in the protectorate; the police force consisted of a commander and deputy commander, 10 German sergeants, 1 native sergeant and 660 Togolese policemen deployed throughout the territory [P4]. The Entente forces occupied Lomé and then advanced on a powerful new radio station near Kamina, east of Atakpamé [P4]. The colony surrendered on 26 August 1914 under governor Hans Georg von Doering, after the German technicians who had built the radio installation destroyed the station during the night of 24/25 August [P5]. The year 1914 marked the dissolution of Togoland as a German protectorate after the colony's surrender to Entente forces [S10].",
+      "data_note": "Data basis for 1914–1914: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (3 Togoland:outOfScopeParagraphs, 8 Togoland:inScopeParagraphs, 8 passages); WIKIDATA: USED (0 outOfScopeStatements, 25 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

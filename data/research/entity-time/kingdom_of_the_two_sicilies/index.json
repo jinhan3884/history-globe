@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kingdom_of_the_two_sicilies",
+  "entity_name": "Kingdom of the Two Sicilies",
+  "contexts": [
+    {
+      "context_id": "ctx:kingdom_of_the_two_sicilies:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of the Two Sicilies, 1783–1800",
+      "narrative_text": "The documented record for this interval contains no dated narrative events; the evidence consists of registry data and narrative for the later Kingdom of the Two Sicilies (1816 onwards) and its Bourbon antecedents rather than an account of the period. The state's recorded position lay at the coordinates given for the kingdom [S9], with Italian recorded as its official language [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 121,275 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (39 Kingdom of the Two Sicilies:outOfScopeParagraphs, 26 Kingdom of the Two Sicilies:inScopeParagraphs, 19 passages); WIKIDATA: USED (4 outOfScopeStatements, 40 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kingdom_of_the_two_sicilies:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of the Two Sicilies, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no dated narrative events; the evidence consists of registry data and narrative for the later Kingdom of the Two Sicilies (1816–1848) rather than an account of the period. The state's recorded position lay at the coordinates given for the kingdom [S9], with Italian recorded as its official language [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 121,275 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (27 Kingdom of the Two Sicilies:outOfScopeParagraphs, 38 Kingdom of the Two Sicilies:inScopeParagraphs, 29 passages); WIKIDATA: USED (4 outOfScopeStatements, 40 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:missouri",
+  "entity_name": "Missouri",
+  "contexts": [
+    {
+      "context_id": "ctx:missouri:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Missouri, 1530–1600",
+      "narrative_text": "The interval covers the Mississippian mound-builder era as context. Louis was at one time known as Mound City by the European Americans because of the numerous surviving prehistoric mounds since lost to urban development; the Mississippian culture left mounds throughout the middle Mississippi and Ohio river valleys, extending into the southeast a [P1].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S18].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (95 Missouri:outOfScopeParagraphs, 33 Missouri:inScopeParagraphs, 535 History of Missouri:outOfScopeParagraphs, 167 History of Missouri:inScopeParagraphs, 170 passages); WIKIDATA: USED (28 outOfScopeStatements, 211 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:missouri:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Missouri, 1600–1650",
+      "narrative_text": "The interval covers the Mississippian mound-builder era as context. Louis was at one time known as Mound City by the European Americans because of the numerous surviving prehistoric mounds since lost to urban development; the Mississippian culture left mounds throughout the middle Mississippi and Ohio river valleys, extending into the southeast a [P1].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S18].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (95 Missouri:outOfScopeParagraphs, 33 Missouri:inScopeParagraphs, 534 History of Missouri:outOfScopeParagraphs, 168 History of Missouri:inScopeParagraphs, 171 passages); WIKIDATA: USED (28 outOfScopeStatements, 211 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:missouri:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Missouri, 1650–1700",
+      "narrative_text": "The interval covers the pre-colonial mound era and the beginning of French exploration. Louis was at one time known as Mound City by the European Americans because of the numerous surviving prehistoric mounds since lost to urban development; the Mississippian culture left mounds throughout the middle Mississippi and Ohio river valleys, extending [P1]. In the early 1700s, French traders and missionaries explored the whole of the Mississippi Valley, and named the region \"Louisiana\"; around the same time, a different group of French Canadians established five villages on the east bank of the Mississippi River [P2]. European exploration, conquest, and colonization (1673-1803) is covered with articles on the Colonial history of Missouri, New France, Louisiana (New France), the French and Indian War, the Treaty of Paris (1763), New Spain, Louisiana (New Spain), the Treaty of Aranjuez (1801), and Louisi [P28].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S18].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (93 Missouri:outOfScopeParagraphs, 35 Missouri:inScopeParagraphs, 532 History of Missouri:outOfScopeParagraphs, 170 History of Missouri:inScopeParagraphs, 174 passages); WIKIDATA: USED (28 outOfScopeStatements, 211 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:missouri:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Missouri, 1700–1715",
+      "narrative_text": "The interval covers the early French colonial push. Louis was at one time known as Mound City by the European Americans because of the numerous surviving prehistoric mounds since lost to urban development; the Mississippian culture left mounds throughout the middle Mississippi and Ohio river valleys, extending [P1]. In the early 1700s, French traders and missionaries explored the whole of the Mississippi Valley, and named the region \"Louisiana\"; around the same time, a different group of French Canadians established five villages on the east bank of the Mississippi River [P2]. European exploration, conquest, and colonization (1673-1803) is covered with articles on the Colonial history of Missouri, New France, Louisiana (New France), the French and Indian War, the Treaty of Paris (1763), New Spain, Louisiana (New Spain), the Treaty of Aranjuez (1801), and Louisi [P29]. The Mississippi-Missouri river system waterways were the main means of communication and transportation in the region; during the 1710s the French government again began to pursue a course of increased development of the region, which Native Americans, imperia [P30].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S18].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (91 Missouri:outOfScopeParagraphs, 37 Missouri:inScopeParagraphs, 530 History of Missouri:outOfScopeParagraphs, 172 History of Missouri:inScopeParagraphs, 177 passages); WIKIDATA: USED (28 outOfScopeStatements, 211 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

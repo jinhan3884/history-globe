@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:futa_toro",
+  "entity_name": "Futa Toro",
+  "contexts": [
+    {
+      "context_id": "ctx:futa_toro:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Futa Toro: historical territory and polity, 1880–1900",
+      "narrative_text": "Futa Toro, often simply the Futa, is a semidesert region around the middle run of the Senegal River. [S:STATUS] Despite resistance, the Futa Toro was firmly in the hands of French Colonial forces moving from modern Senegal by 1900 [P1]. Upon independence, the southern bank of the Senegal River where Futa Toro was and is located has remained in Senegal [P1]. Spatial measurements for the interval 1880 to 1900 record three changes, with the area remaining constant at 49005 km², with nothing added or lost [K2]. The nature of the resistance encountered by the French, the specific actors involved, and the direct cause of the recorded territorial changes remain unresolved after research, as the evidence does not establish these connections.",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

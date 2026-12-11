@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kanas",
+  "entity_name": "Kanas",
+  "contexts": [
+    {
+      "context_id": "ctx:kanas:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kanas: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the historical record under examination concerns Kanas, described as kana, syllabaries used to write Japanese phonological units known as morae [S1]. The available evidence attributes an inception to around the year 800, with the date qualified as uncertain [S1]. By 1492, therefore, the syllabaries had been in existence for roughly seven centuries, although the evidence provides no details about their use or development during that interval [S1].\n\nThe spatial measurements recorded for 1492 show an area of zero square kilometres, with no land added, lost, or otherwise changed, yielding a net change of zero square kilometres and two recorded changes of a non-territorial character [K2]. No territorial extent can thus be attributed to Kanas on the basis of this evidence [K2].\n\nThe relationship between the syllabaries described in the status line and the measured spatial record remains unclear: the evidence does not establish why a polity or entity identified with the kana should register a measured area of zero [S1] [K2]. Nor does the evidence explain what the two recorded changes in 1492 consisted of, or what direct cause, if any, lay behind them [K2]. These questions remain unresolved after research. What can be stated with confidence is that by 1492 the kana, originating around 800 according to the uncertain dating, formed an established element of Japanese writing practice [S1].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

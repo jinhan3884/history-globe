@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chichas",
+  "entity_name": "Chichas",
+  "contexts": [
+    {
+      "context_id": "ctx:chichas:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Chichas: historical territory and polity, 1492–1492",
+      "narrative_text": "The Chichas appear in the historical record for 1492 with only a single dated observation available. No passages or statements documenting the group's activities, political organization, or territorial circumstances at that date have been identified, so the historical state of the Chichas in 1492 cannot be described beyond what the spatial record shows. The spatial measurement records two recorded changes, with an area of 0 km² at both the start and end of the interval, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. Because the recorded area is 0 km² throughout, no territorial extent can be established for the entity at this date [K2]. No evidence is available to explain why the recorded changes took place, and the direct cause remains unresolved after research. Likewise, nothing in the available material establishes whether the two recorded changes correspond to identifiable historical events [K2]. The year 1492 marks the only dated point in this record, and it cannot be determined from the evidence whether it represents a first or last observation; no founding or dissolution event may be inferred. Any further account of the Chichas—their actors, actions, or the broader political context in which they existed—would require evidence beyond what is currently available, and no such claims can be made here.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

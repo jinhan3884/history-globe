@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:rumsen",
+  "entity_name": "Rumsen",
+  "contexts": [
+    {
+      "context_id": "ctx:rumsen:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Rumsen, 1492–1492",
+      "narrative_text": "The Rumsen language was historically spoken by the Rumsen people of Northern California, where the language is indigenous [S5]. It was spoken in the area that would later become the United States [S4]. The language uses the Latin script as its writing system [S3].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (2 Rumsen language:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

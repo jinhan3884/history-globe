@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:massachusetts_bay",
+  "entity_name": "Massachusetts Bay",
+  "contexts": [
+    {
+      "context_id": "ctx:massachusetts_bay:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Massachusetts Bay: historical territory and polity, 1650–1700",
+      "narrative_text": "During the interval 1650 to 1700, the territory around Massachusetts Bay underwent significant political transformation, though its spatial extent remained unchanged, with no area added or lost across the recorded changes [K2].\n\nEnglish settlement of the Massachusetts Bay shores began in 1620 with Plymouth Colony, and large-scale expansion followed the founding of the Massachusetts Bay Colony in 1628 and the arrival of Puritan settlers in 1630 [P1]. By the 1680s, five New England colonies had stabilized in the region, including Connecticut, Rhode Island and Providence Plantations, and New Hampshire bordering Massachusetts Bay and Plymouth [P2]. The colonists' expansion was disrupted by conflict: the Pequot tribe was virtually destroyed in the Pequot War during the 1630s, and King Philip's War in the 1670s decimated the Narragansetts while being costly to the colonists, halting expansion for several years [P3].\n\nMassachusetts and Plymouth were initially politically independent from England, but this changed after Charles II's restoration in 1660, when he sought closer oversight and economic control [P4]. The Navigation Acts of the 1660s were disliked in Massachusetts, whose merchants chafed at the rules, and Charles II viewed Massachusetts' coin issuance as treasonous [P5]. Massachusetts largely refused to enforce the acts, and tensions culminated when Charles revoked the first Massachusetts Charter in 1684 [P6]. In 1686, James II formed the Dominion of New England, uniting territories from Delaware Bay to Penobscot Bay [P6]. After James's deposition in the 1688 Glorious Revolution, Massachusetts leaders arrested Andros in April 1689, collapsing the Dominion and prompting colonies to reassert old governments [P7]. On October 7, 1691, the Lords of Trade combined Plymouth and Massachusetts Bay into the Province of Massachusetts Bay, issuing a charter and appointing William Phips as governor [P8], an establishment dated to 1691 [S1] that replaced the earlier entity [S3]. The Province endured until 1783 [S2] and later became one of the thirteen original United States [S4].",
+      "data_note": "Data basis for 1650–1700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (8 n3Passages, 8 passages); WIKIDATA: USED (4 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

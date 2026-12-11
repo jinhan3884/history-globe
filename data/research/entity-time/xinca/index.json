@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:xinca",
+  "entity_name": "Xinca",
+  "contexts": [
+    {
+      "context_id": "ctx:xinca:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Xinca: historical territory and polity, 1492–1492",
+      "narrative_text": "The Xinca appear in the historical record for the year 1492 as a polity whose territorial extent, as measured, amounted to zero square kilometres, with no area added or lost and a net change of zero square kilometres recorded for that date [K2]. Two changes of the second recorded type are noted in the measurement for this interval [K2]. The statements associated with the Xinca indicate a sequential position relative to two other identified polities: one statement links the Xinca to Q100276830 through the property specifying what a polity was followed by, and another links them to Q100276833 through the property specifying what a polity followed [S1][S2]. Neither of these statements carries references [S1][S2]. At the observation date of 1492, the historical state is therefore one of nominal territorial extent together with these recorded successional relationships; the direct cause of the measured zero area remains unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (2 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:34.276Z",
+  "updatedAt": "2026-12-11T03:22:37.789Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:ko:병자호란",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:37.788Z",
+      "completedAt": "2026-12-11T03:22:37.788Z",
+      "sourceRevision": "42464396",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Ako%3A%EB%B3%91%EC%9E%90%ED%98%B8%EB%9E%80\\____.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

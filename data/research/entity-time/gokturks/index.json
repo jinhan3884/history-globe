@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:gokturks",
+  "entity_name": "Göktürks",
+  "contexts": [
+    {
+      "context_id": "ctx:gokturks:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Göktürks, 600–700",
+      "narrative_text": "The interval covers the Göktürk Khaganate's wars with Sui and Tang China. When the Sui began to decline, Shibi Khagan began to assault its territory and even surrounded Emperor Yang of Sui at the Siege of Yanmen (615 AD) with 100,000 cavalry troops; after the collapse of the Sui dynasty, the Göktürks intervened in the ensuing Chinese civil wars, providing support to the northeastern rebel Liu Heita against the rising Tang in 622 and 623; Liu enjoyed a long string of success but was finally routed by Li Shimin and other Tang generals and executed [P10][P20]. Although the Göktürk Khaganate had once provided support to the Tang dynasty in the early period of the civil war during the collapse of the Sui dynasty, the conflicts between the Göktürks and the Tang broke out whilst the Tang were gradually reunifying China proper [P11]. On 19 May 639, Ashina Jiesheshuai and his tribesmen directly assaulted Emperor Taizong at Jiucheng Palace; however, they did not succeed and fled north, but were caught by pursuers near the Wei River and were killed; on 13 August 639, following Jiesheshuai's unsuccessful raid, T [P13].\r\n\r\nThree recorded changes left the measured extent rising from 4,932,016 km² to 5,415,641 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 600–700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (23 Göktürks:outOfScopeParagraphs, 29 Göktürks:inScopeParagraphs, 22 passages); WIKIDATA: USED (2 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

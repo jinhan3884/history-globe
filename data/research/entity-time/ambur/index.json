@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ambur",
+  "entity_name": "Ambur",
+  "contexts": [
+    {
+      "context_id": "ctx:ambur:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ambur: historical territory and polity, 1783–1800",
+      "narrative_text": "The territory associated with Ambur between 1783 and 1800 is recorded as having undergone three changes of type, yet its spatial extent remained constant throughout: the measured area stands at 30140 km² both at the beginning and the end of the interval, with nothing added, nothing lost, and a net change of 0 km² [K2]. In other words, although the classification of this interval marks a historical transition, the boundaries of the polity itself were not altered in terms of surface area during these years [K2].\n\nAmbur is described as a major town within the Vellore division in the South Indian state of Tamil Nadu [K2]. No passage or statement evidence is available for this interval, so the events, actors, and circumstances behind the three recorded changes of type cannot be identified, nor can the reason for the classification of 1783 to 1800 as a transition be determined. The direct cause of these changes remains unresolved after research. What can be affirmed is the coincidence of a transition in status with an unchanged territorial footprint: whatever shifts occurred during these seventeen years, they did not translate into gains or losses of land [K2]. Any further explanation of the political, administrative, or social dynamics at Ambur during this period must await additional evidence, since the available record establishes only the constancy of the area and the occurrence of the typed changes themselves [K2].",
+      "data_note": "Data basis for 1783–1800: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

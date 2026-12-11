@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:margany",
+  "entity_name": "Margany",
+  "contexts": [
+    {
+      "context_id": "ctx:margany:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Margany: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Margany underwent a recorded transition of spatial character. The measurements for this interval show two recorded changes affecting the polity's extent during this period [K2]. Despite these recorded changes, the overall area remained stable at 28650 square kilometres, with no territory added and none lost, yielding a net change of zero square kilometres [K2].\n\nThe stability of the area figure across the interval indicates that whatever the two recorded changes represent, they did not result in measurable territorial expansion or contraction as captured in the spatial record [K2]. The net balance of zero suggests that any gains and losses may have offset one another, though the evidence does not specify the nature, direction, or location of the individual changes involved [K2].\n\nThe direct cause of these recorded changes remains unresolved after research. No passage or statement evidence is available for the Margany polity during this interval, and the spatial measurements alone do not identify the actors, events, or processes behind the two changes [K2]. Consequently, the classification of this interval as a historical transition rests on the fact of recorded change itself, while its underlying dynamics—whether demographic, political, environmental, or administrative—cannot be established from the surviving evidence [K2]. Further research into contemporary sources for the period 1600 to 1650 would be required to explain what the recorded changes represent in historical terms [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:margany:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Margany: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with Margany remained spatially stable, measuring 28650 square kilometres at the beginning of the interval and 28650 square kilometres at its end, with no land added and none lost, yielding a net change of zero square kilometres [K2]. This constancy in extent is the only dimension of the interval that can be described with confidence on the basis of the available evidence.\n\nWhat this stability meant in political, social, or demographic terms cannot presently be established, since no passage or statement evidence concerning Margany during 1650–1700 has come to light in the course of this research. The continuity of territorial extent may reflect continuity of occupation, of boundaries as recognised by neighbours, or simply of the geographic range attributed to the polity, but no evidence is available to distinguish among these possibilities [K2].\n\nLikewise, the classification of the interval as a historical transition is not explainable from the material at hand. No event, actor, movement, or process has been attested for Margany within these dates, and the direct cause of the transition designation therefore remains unresolved after research. No cause may be inferred from the stable spatial measurements alone, as they record no change whatsoever across the period [K2]. Future research drawing on documentary or oral sources may clarify why this half-century is treated as transitional despite the complete absence of measurable territorial change.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:margany:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Margany: historical territory and polity, 1700–1715",
+      "narrative_text": "The territory associated with the Margany during the interval from 1700 to 1715 is recorded as undergoing a historical transition in classification terms, yet its spatial extent remained entirely unchanged across that period [K2]. The measured area stood at 28650 km² at the start of the interval and at 28650 km² at its end, with no land added, no land lost, and a net change of zero km² [K2]. On this evidence, the transition is characterised as spatially stable: the boundaries of the territory, as far as they can be measured, held constant between 1700 and 1715 [K2].\n\nBeyond this stability of extent, the surviving evidence is thin. No documentary passages or statements concerning the Margany during these years are available, and so the internal character of the transition — why it is classed as a transition at all, what political, social, or demographic developments may have accompanied it, and who the relevant historical actors were — cannot be described. No direct cause for the classification has been established, and after research the direct cause remains unresolved. It can only be affirmed that, between 1700 and 1715, whatever changes the interval represents, they did not registers in the territory's area, which remained fixed at 28650 km² throughout [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:margany:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Margany: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with Margany exhibited complete spatial stability, with its extent measured at 28650 km² at both the beginning and the end of the interval [K2]. Over these sixty-eight years, no land was added and none was lost, yielding a net change of zero square kilometres [K2].\n\nBecause no passage or statement evidence is available for this polity, no account can be given of the actors, events, or internal and external processes that may have shaped Margany during this period. The classification of this interval as a historical transition is not explained by any change in territorial extent, since the spatial record shows no addition, loss, or net alteration across the entire span [K2]. The direct cause of the transition classification therefore remains unresolved after research, as the available evidence documents only the continuity of the territory's measured area [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:margany:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Margany: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with Margany underwent a recorded transition classified as a historical transition, yet the spatial measurements indicate that the extent of the land remained unchanged throughout this period [K2]. The record shows two recorded changes affecting the territory, but the total area measured 28650 square kilometers both before and after, with no land added, none lost, and a net change of zero square kilometers [K2].\n\nThis pattern suggests that whatever processes the two recorded changes represent, they did not alter the physical extent of Margany's territory [K2]. The classification as a historical transition indicates a shift of some kind during the interval, but the available spatial evidence alone cannot identify its nature [K2].\n\nBecause no passage or statement evidence is available for this entity and interval, the direct cause of the transition remains unresolved after research. Likewise, whether the two recorded changes involved shifts in political status, internal reorganization, or boundary definition—despite the stable measured area—cannot be determined from the evidence at hand [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

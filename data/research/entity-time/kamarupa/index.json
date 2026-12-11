@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kamarupa",
+  "entity_name": "Kamarupa",
+  "contexts": [
+    {
+      "context_id": "ctx:kamarupa:600-1200",
+      "from": 600,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kamarupa, 600–1200",
+      "narrative_text": "The interval spans the dynastic sequence of Kamarupa. The Varman dynasty (c. 350 – c. 650) had seen Kamarupa reach its political zenith under Bhaskaravarman — whose lineage from Narakasura became a fixed tradition later dynasties copied — and just as the Thanesar king Harshavardhana ascended (in 606), Bhaskarvarman was strong enough to offer his alliance; the Harshavardhana–Bhaskarvarman alliance squeezed Shashanka from either side, and Bhaskarvarman issued the Nidhanpur copper-plate inscription from his victory camp in Karnasuvarna [P22][P25][P11][P7]. After Bhaskaravarman died without an heir, the kingdom passed to Salasthambha (r. 655–670), possibly a former local governor of an aboriginal Mlechchha group, founding the Mlechchha dynasty (c. 655 – c. 900 CE), which also claimed descent from the Naraka dynasty [P26]. The Mlechchha capital was established at Haruppeshvara (modern Dah Parbatiya near Tezpur); the kingdom developed feudal characteristics, with authority distributed between the king and subordinate mahasamanta and samanta rulers exercising considerable autonomy; its last known ruler was Tyāgasimha (r. 890–900) [P12]. After Tyāgasimha died without an heir, Brahma Pala (r. 900–920) of the Bhauma family was elected king by the ruling chieftains — founding the Pala dynasty (c. 900 – c. 1100) — whose capital, originally Hadapeshvara, was shifted to Durjaya by Ratna Pala (r. 920–960) near modern Guwahati; the most prominent ruler, Dharma Pala (r. 1035–1060), established his capital at Kamarupanagara (North Guwahati), and the line's last ruler was Jaya Pala (r. 1075–1100), in whose time western territories were conquered by Ramapala of the Pala Empire of Bengal [P27][P13][P28][P31]. With the withering away of the Kamarupa kingdom, parts of Kamrup, Darrang, and Sonitpur on the north bank of the Brahmaputra came under one Bhaskara; a single inscription of 1185 lists four rulers of the so-called Lunar dynasty — Bhaskara, Rayarideva, Udayakarna, and Vallabhadeva — reigning 1120–1200 [P15]. The eastern limit of Kamarupa was deemed to be the abode of Dikkaravasini [P18].\r\n\r\nThree recorded changes left the measured extent falling from 171,461 km² to 156,042 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 600–1200: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 1 events, 1 relationships, 1 patterns); WIKIPEDIA: USED (33 Kamarupa:outOfScopeParagraphs, 48 Kamarupa:inScopeParagraphs, 33 passages); WIKIDATA: USED (1 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

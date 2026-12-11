@@ -1,0 +1,600 @@
+{
+ "producedAt": "2026-12-11T03:19:40Z",
+ "pages": [
+  {
+   "title": "Joseon",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Joseon",
+   "revision_id": 1390385012,
+   "revision_timestamp": "2026-12-09T04:55:15Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "History",
+     "sha256": "85a0731a4868827a36e196859bf97d460937f9e441aaad01fb9a5fe25f0eea40",
+     "chars": 48900
+    },
+    {
+     "locator": "Government",
+     "sha256": "41388ce86df713ffbd640aa71f933f5921a88e185cf25e4b612af6713b0243a7",
+     "chars": 17118
+    },
+    {
+     "locator": "Foreign relations",
+     "sha256": "0cab0f077653c61d73270cb1914a9a9b4cd8a214dc17ba206054ddc886e14565",
+     "chars": 28599
+    },
+    {
+     "locator": "Society",
+     "sha256": "e4579b849b52dea1b016f8524aefec866a947f413a826b60689e161bd60af876",
+     "chars": 16007
+    },
+    {
+     "locator": "Culture",
+     "sha256": "f1f6f45dc15dad97aa9b85c2eedfa63a585254f3f35ad0c5cec6b796a70469a1",
+     "chars": 11018
+    },
+    {
+     "locator": "Military and warfare",
+     "sha256": "b6bb80e83f0a6a621c9d58955803c5dbc047af4159be5c012ff342a89b94d913",
+     "chars": 8357
+    },
+    {
+     "locator": "Science and technology",
+     "sha256": "4def7eb7c6c4df862c7b252134d47ae7e61a669ceefbfddefe8109037d3e6d1f",
+     "chars": 4107
+    },
+    {
+     "locator": "House of Yi",
+     "sha256": "2ff120a03c4c9c0cd1667f0b12ca60c42251f3363f7b8caaa09ed8a8b8ca6a62",
+     "chars": 3646
+    },
+    {
+     "locator": "See also",
+     "sha256": "3736c2f4ec610b5158411bcdfad9028a1bfd0560b1f8c0a462505351d4d48c9c",
+     "chars": 273
+    },
+    {
+     "locator": "Notes",
+     "sha256": "b5682203bc2db39a57500b7e612cfc20039c2333767761950501d66f71468727",
+     "chars": 61
+    },
+    {
+     "locator": "References",
+     "sha256": "6fe670d73c78b387e0e7b0e25c696abd8c5b7e755a4fd956b59abda5ad47c545",
+     "chars": 45
+    },
+    {
+     "locator": "Sources",
+     "sha256": "16a18bd64f8a228e9a1b7658d31fbcb79e2c54d53b5d66894187e5c277edd6fc",
+     "chars": 2637
+    },
+    {
+     "locator": "Further reading",
+     "sha256": "68c656140264fe197a1992014c89ebb3ba1796f6d5dd4b23fb55b1f757061d74",
+     "chars": 3198
+    },
+    {
+     "locator": "External links",
+     "sha256": "ba9e9e299edcdda51895758b630cc9fc4f9f78e1262a14be16f60d46545c3b9d",
+     "chars": 2747
+    }
+   ]
+  },
+  {
+   "title": "History of Joseon",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/History_of_Joseon",
+   "revision_id": 1386877530,
+   "revision_timestamp": "2026-11-21T04:24:11Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "Rise to prominence",
+     "sha256": "760fff8cac7a4efc54cace1eb10340cdb99117593f967ebee4e93e7685841f07",
+     "chars": 4313
+    },
+    {
+     "locator": "Elimination of the vestiges of Goryeo",
+     "sha256": "4d12a490fd07d8269b869c198260a749a7880dbf55d004ed4d46eefd51e3d47c",
+     "chars": 4679
+    },
+    {
+     "locator": "Early strife",
+     "sha256": "c34de90533ede8ae2209ac708f9d774ee0689ee43e4cfd4809145d350016958a",
+     "chars": 3777
+    },
+    {
+     "locator": "Consolidation of power",
+     "sha256": "99ccaba55672ea33d486ad327cac1b11170062563f75bb4865fca5e52d199e36",
+     "chars": 6082
+    },
+    {
+     "locator": "Six martyred ministers",
+     "sha256": "e9e390c570bf7f19f94e4d757110ec23cab693b8f3cd0908cea513fe88067d78",
+     "chars": 1916
+    },
+    {
+     "locator": "Literati purges",
+     "sha256": "34d1fe9dee9a0009dd6f4e1b7546a5a50d071bd900bb47974f55cee0a2c6f659",
+     "chars": 3867
+    },
+    {
+     "locator": "Factional struggle",
+     "sha256": "3a05d9f0e957097a1d334a4890cb124e78d2a6887d479f38de09a4287ee61078",
+     "chars": 1495
+    },
+    {
+     "locator": "Japanese invasions",
+     "sha256": "2d2e5bc7f49ba6b2ce084fc499721b82a8afff4818e9ba01c7e1a24fc4b75dad",
+     "chars": 4634
+    },
+    {
+     "locator": "Manchu invasions",
+     "sha256": "7aa640909b384a14648aee65d1f8aa84b6f414c59f12f990c4a2b611292305db",
+     "chars": 1082
+    },
+    {
+     "locator": "Political factions",
+     "sha256": "5c79048bb751549c4e0323571463daafc0f12217a6a09deb2f05acdb32efa0fe",
+     "chars": 2688
+    },
+    {
+     "locator": "Late Joseon period",
+     "sha256": "19f0935c3f2c7c90bfb1a7d21c78b4767831040bf238280d0f9bd4623a70665c",
+     "chars": 6178
+    },
+    {
+     "locator": "Decline",
+     "sha256": "6aa2b6a3598433aa7679f5cb6dac5c794f1f34469115b2bf1e6b10a6663ac5dd",
+     "chars": 7149
+    },
+    {
+     "locator": "See also",
+     "sha256": "e78cb70da238b5db0c78dae927280fb8978f7ebc4e7c99f5b12c421332918ca4",
+     "chars": 35
+    },
+    {
+     "locator": "References",
+     "sha256": "fe611e2c2c1905fd1dba5290d2c1c31028ad51c234876d77ec0000c7c033862d",
+     "chars": 249
+    }
+   ]
+  },
+  {
+   "title": "조선",
+   "lang": "ko",
+   "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0",
+   "revision_id": 42944505,
+   "revision_timestamp": "2026-12-06T22:50:26Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "건국과 국호",
+     "sha256": "ce7e63645e96918dcbc3565cc84e018cffbd412fee8778997fee66f2a2b93129",
+     "chars": 2617
+    },
+    {
+     "locator": "국체 및 이념",
+     "sha256": "c1d85b35086b2000a605e29d4188e9a317d65e5ffc9365360e38dd8d8f98fd49",
+     "chars": 1511
+    },
+    {
+     "locator": "역사",
+     "sha256": "32b0428d793b6379e7dcde66df19ee0476567ed17c4ae428458017425a00056f",
+     "chars": 9715
+    },
+    {
+     "locator": "정치",
+     "sha256": "f89b4bb819d19f07bd69967e95427106f63cd8d01e77e33fe1244de4148a6672",
+     "chars": 14872
+    },
+    {
+     "locator": "군사",
+     "sha256": "3da04e9b801827d1b1864f40c5963897cbd30245968b2ecf16ddf341cf6dc8a8",
+     "chars": 3759
+    },
+    {
+     "locator": "경제",
+     "sha256": "abfcaf196d2ead56db624463a3646972e32cef6f34b0fea8b5db20a6dd53b9dc",
+     "chars": 3129
+    },
+    {
+     "locator": "교통",
+     "sha256": "572ecbd1a0bedcb717191df3e352a40fbd0226986839ffd87f34d656abd74b0d",
+     "chars": 2869
+    },
+    {
+     "locator": "사회",
+     "sha256": "a82b1239906c279b81b38a8d0541e080522e5aef70d196058f445d2c00036e2d",
+     "chars": 4159
+    },
+    {
+     "locator": "문화",
+     "sha256": "1c76945980eb0cc871e94e96aa248b35adc2fbca6ca2aab1b01e54f87914a989",
+     "chars": 1868
+    },
+    {
+     "locator": "연표",
+     "sha256": "73a22ea7e95113d7d6e056b95d4cf79b4a0983fba36e6be237485c77d9260c7a",
+     "chars": 3442
+    },
+    {
+     "locator": "같이 보기",
+     "sha256": "0e065de0b7447428fd46016de0d764166690f7adafac9119e22082e43fab189a",
+     "chars": 119
+    },
+    {
+     "locator": "각주",
+     "sha256": "6a335058da47d083337335da36db60c6065560d70381566846b4e1e868d8eff4",
+     "chars": 72
+    },
+    {
+     "locator": "참고 문헌",
+     "sha256": "d07b7b608bf55487a26e81efa07ec2bd5e9633b7a80103060be93536098fe219",
+     "chars": 3567
+    },
+    {
+     "locator": "외부 링크",
+     "sha256": "5b12ecf5c87827183d8e542432852b1c6c006dac4cdc9b4987cc09f341cbe73d",
+     "chars": 539
+    }
+   ]
+  },
+  {
+   "title": "조선의 역사",
+   "lang": "ko",
+   "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EC%9D%98_%EC%97%AD%EC%82%AC",
+   "revision_id": 42160828,
+   "revision_timestamp": "2026-07-23T12:51:52Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "조선 전기",
+     "sha256": "cab6b29ce5b202564aff7bae36e17f57a5cc025d31daa07ddf5283c6f99785db",
+     "chars": 3766
+    },
+    {
+     "locator": "중기",
+     "sha256": "b56204ed23f2d4c8424746d0ad59243deddba249903f0178502f6530d7af2e8d",
+     "chars": 6084
+    },
+    {
+     "locator": "조선 후기",
+     "sha256": "288f1f381c837fbc4d1fe8899e149357ddf77c28f8e2802242ae1bec0d0dc403",
+     "chars": 8854
+    },
+    {
+     "locator": "대한제국",
+     "sha256": "84a5dcf0bd1487d847771afc6c3e5ad12cf71d61fef1c1ba645bc51150a42f8d",
+     "chars": 1690
+    },
+    {
+     "locator": "같이 보기",
+     "sha256": "d1920217449501a451719db4961b6fc66db403e9d7dbe2c191c15567c8330aae",
+     "chars": 38
+    },
+    {
+     "locator": "각주",
+     "sha256": "fe12b6d96c10bc4c9f77213d2d745479033cdb94c72a9a1ef0b15b1781dfe1db",
+     "chars": 58
+    }
+   ]
+  },
+  {
+   "title": "Yeonsangun of Joseon",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+   "revision_id": 1389944449,
+   "revision_timestamp": "2026-12-06T17:13:35Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "Biography",
+     "sha256": "86b5847e24930e9191f76949fd33373cbb90b44586f9fc436512ef0f10984a81",
+     "chars": 10397
+    },
+    {
+     "locator": "Family",
+     "sha256": "b1ef03561a33da0ccc0c45f25cdb773477944eb7053366b4978bcf91edc216cf",
+     "chars": 8157
+    },
+    {
+     "locator": "Ancestry",
+     "sha256": "f9eb7f2281b9b3ba5fd452132bd283164e9b82987291b7f6c0b19e13ec850a06",
+     "chars": 2535
+    },
+    {
+     "locator": "In popular culture",
+     "sha256": "b7c64bc1998b2a35ddff2fc5443ba6c9e5589709b390704ea03e4d3806baa79c",
+     "chars": 1826
+    },
+    {
+     "locator": "See also",
+     "sha256": "66acd7b5f3c559b4bda1dd9738e0a13631ae0f7318584807052eb66bce924ba8",
+     "chars": 159
+    },
+    {
+     "locator": "Notes",
+     "sha256": "e065b8b85897a176e6542816bda9405fc48deef890b9c5ee1f9618e74630d427",
+     "chars": 23
+    },
+    {
+     "locator": "References",
+     "sha256": "f20c87dff23e930bdec8449b8af03a87974bcfdd2395f00adfdc242e17f6048f",
+     "chars": 575
+    }
+   ]
+  },
+  {
+   "title": "Imjin War",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Imjin_War",
+   "revision_id": 1389808776,
+   "revision_timestamp": "2026-12-05T20:51:39Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "Names",
+     "sha256": "8af2fb9f015515c69b4dae614ee83f85b81ffe858507e4964a3751d61660e6cd",
+     "chars": 1217
+    },
+    {
+     "locator": "Background",
+     "sha256": "11fafc21c143f93bace0492703ac2cae24c97ba8813acf4e948737b37c81371c",
+     "chars": 8481
+    },
+    {
+     "locator": "Military",
+     "sha256": "b822f3db2b2faa3e73fd106cb1f92829fd0a21afaf8e8f0c959cae44431c51f1",
+     "chars": 23566
+    },
+    {
+     "locator": "Imjin War: Japanese first invasion (1592–1593)",
+     "sha256": "6b84c953b5097bc7f9c8cd733c07eed08868fd73506a74d3c1dccd00787e194e",
+     "chars": 69738
+    },
+    {
+     "locator": "Korean military reorganization",
+     "sha256": "4640e24b4e12cfa79c78c7763bc66b5c72dfa4ba709b2af073c36f41136c20c9",
+     "chars": 6514
+    },
+    {
+     "locator": "Chŏngyu War: second invasion (1597–1598)",
+     "sha256": "c21c2aa89784c0050a844a9c4f90de6cc4ed2c2fae0cf3f245d4394986672e3f",
+     "chars": 23772
+    },
+    {
+     "locator": "Post-war negotiations",
+     "sha256": "0ef17d6cb73d27509c552a72c6fd5370a8ffaaa7773b313f7fc960eb1bc24d90",
+     "chars": 1980
+    },
+    {
+     "locator": "Aftermath and conclusion",
+     "sha256": "55d92ddfcaa50f06b4e9aaeb96e8ea058417446ceab1591e67e957cec7e2db72",
+     "chars": 14481
+    },
+    {
+     "locator": "See also",
+     "sha256": "188cd66daf44c10ee866da768986f7995b6361a254649793049cc3d825830841",
+     "chars": 305
+    },
+    {
+     "locator": "Footnotes",
+     "sha256": "b93de51ab8e79cf8afd7d51650d1da65e4495335d189dcdb55f438cfa61956e9",
+     "chars": 34
+    },
+    {
+     "locator": "References",
+     "sha256": "8bc5e20d48fd781ad62bf058d7a9ae96e0ec184bd21dd9ea0cb889b9f8f17686",
+     "chars": 41
+    },
+    {
+     "locator": "Bibliography",
+     "sha256": "077d5ed552fe00b17e8e8dc988f244699d98a5705a8669b895df402b185d0d6c",
+     "chars": 35478
+    },
+    {
+     "locator": "External links",
+     "sha256": "f44a838da0e9717e9f9d624c5973f521d3eef5077790153b8c476f966bc7dec2",
+     "chars": 1148
+    }
+   ]
+  },
+  {
+   "title": "Korean literati purges",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Korean_literati_purges",
+   "revision_id": 1376813248,
+   "revision_timestamp": "2026-09-26T10:39:19Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "First literati purge of 1498",
+     "sha256": "f0f642270ea32c69b2a6cac9a5465e7c2fc771ab49c27a5616eb4d0c382c8dc2",
+     "chars": 2017
+    },
+    {
+     "locator": "Second literati purge of 1504",
+     "sha256": "f30c11f4e32f537a9ae24348e832386bb23ae07950a3e0e1320d625d46d65bec",
+     "chars": 1273
+    },
+    {
+     "locator": "Third literati purge of 1519",
+     "sha256": "2c57c4994fc8372a0e940e2cb5aec352beb7b940735cc1281142d98325b41d5b",
+     "chars": 9839
+    },
+    {
+     "locator": "Fourth literati purge of 1545",
+     "sha256": "a2fed7c3ad1c4e1fe19bff55c0d4218c5b3157e656e8117728f9cfb4a4d562df",
+     "chars": 2399
+    },
+    {
+     "locator": "Aftermath",
+     "sha256": "0407c3a9bd3663efe9e188af773158fbd486d9f9c1edd8e7297baf08fcf5d83a",
+     "chars": 753
+    },
+    {
+     "locator": "Modern reinterpretation",
+     "sha256": "7c783425d4ebb9e33880c6edbb1aec2b60083185551828f890262484004b0bee",
+     "chars": 879
+    },
+    {
+     "locator": "Other purges",
+     "sha256": "c9b6f791c9b3191add7cd3f1e2e7123bf23426690936384c0f2453e18bc2ccc8",
+     "chars": 2687
+    },
+    {
+     "locator": "Depictions in Korean mass media",
+     "sha256": "05d830403c8569eff5145f8e3198a83c847b0318d5331ba454e6024c7e46f953",
+     "chars": 735
+    },
+    {
+     "locator": "References",
+     "sha256": "0d6ce2af26f4a08d95977cf7a8a86e07714b7e8a7920cb7635a6f78622ff80dd",
+     "chars": 29
+    },
+    {
+     "locator": "Sources",
+     "sha256": "4a6695788b06a565a69ff11d096f3f3311d5bfe02a2744604c31da20832fc1e6",
+     "chars": 1060
+    }
+   ]
+  },
+  {
+   "title": "Jungjong of Joseon",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Jungjong_of_Joseon",
+   "revision_id": 1389303127,
+   "revision_timestamp": "2026-12-02T23:45:47Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "Biography",
+     "sha256": "af7e21ad4ddb01b51c872b0634d4ecccb42dc05586c28c93e3bb55a56503b229",
+     "chars": 7439
+    },
+    {
+     "locator": "Family",
+     "sha256": "afe87fe0d343f1bc08cf969653f3b22d84573626ba254113f5051226d870e239",
+     "chars": 6134
+    },
+    {
+     "locator": "Ancestry",
+     "sha256": "00697e699ead4d4422f068da2f674ad4d8623df5d04883b28d386d349cdf1b02",
+     "chars": 2573
+    },
+    {
+     "locator": "In popular culture",
+     "sha256": "7143869f9111705bbd83320d90d54842ba76bf74bbe566a4d50f8f6df88d2b27",
+     "chars": 1092
+    },
+    {
+     "locator": "See also",
+     "sha256": "cd1fbf0c89ec10c49f36126a9b7627feb699b00d5f588badd602d1914c5900c7",
+     "chars": 104
+    },
+    {
+     "locator": "Notes",
+     "sha256": "ae8e34be964b652df28b0447d95ff2fe9a582cc921319576c1698ce14b689a9b",
+     "chars": 25
+    },
+    {
+     "locator": "References",
+     "sha256": "201acf9dd1ab97013011fa74190aa43087a725b82a6d18571c9bbfda5e28a7ce",
+     "chars": 34
+    },
+    {
+     "locator": "External links",
+     "sha256": "4d18eba1af09a7fd9765661aed803ff39f63b0554cb24d08cd28911359df79af",
+     "chars": 780
+    }
+   ]
+  },
+  {
+   "title": "Seonjo of Joseon",
+   "lang": "en",
+   "url": "https://en.wikipedia.org/wiki/Seonjo_of_Joseon",
+   "revision_id": 1389944227,
+   "revision_timestamp": "2026-12-06T17:11:44Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "Biography",
+     "sha256": "6b956ffca04076104366d3834a3d49a0e134191ed82be661fa1c130060d87df4",
+     "chars": 16369
+    },
+    {
+     "locator": "Family",
+     "sha256": "dfaf8c3e84fbaf5766092ab3bd844c0bc9da0930594c506b02ac49fd999f6720",
+     "chars": 6828
+    },
+    {
+     "locator": "Ancestry",
+     "sha256": "38e459b46d5277cfa9995e00beddeff9766c8f05433422105f48ba7731ccfc23",
+     "chars": 1904
+    },
+    {
+     "locator": "In popular culture",
+     "sha256": "4f7f10373560d61eff67b379037602a397f550ee4acde84bb5df3f8488b18d70",
+     "chars": 1352
+    },
+    {
+     "locator": "See also",
+     "sha256": "ee141daae040fd367bf42cd0b8123ec17320a04d7ae5f4af5f52c1746a5d0319",
+     "chars": 99
+    },
+    {
+     "locator": "Notes",
+     "sha256": "c45dbbb71f0beb6bdecdb7ba1bdc72ebcf92ff9f9d3345e9197ca9895c25ac18",
+     "chars": 23
+    },
+    {
+     "locator": "References",
+     "sha256": "0e4343bd36b88817df971595c2407ce7f88890201c3d62d665580908114d5cef",
+     "chars": 526
+    }
+   ]
+  },
+  {
+   "title": "중종반정",
+   "lang": "ko",
+   "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95",
+   "revision_id": 39038427,
+   "revision_timestamp": "2025-04-04T07:31:21Z",
+   "fetched_at": "2026-12-11T03:19:40Z",
+   "section_hashes": [
+    {
+     "locator": "배경",
+     "sha256": "14e663fad91bdbf2912af6b067629ca2b414de50b6cf0fb2ec73b5e0dedf7e59",
+     "chars": 295
+    },
+    {
+     "locator": "경과",
+     "sha256": "81de582dedca568da5a842c05dbdf7eabeab786afd475ef22f2955056c0f34e4",
+     "chars": 661
+    },
+    {
+     "locator": "결과",
+     "sha256": "3e9dcb976b49cef0929ebe286c360714c6f93f1c84863b08641e3bbf3f3eb7b3",
+     "chars": 421
+    },
+    {
+     "locator": "참고 문헌",
+     "sha256": "e1f97071067ea01d88c169339eb7f60bef4d54b572416216be157bf77053c5bb",
+     "chars": 45
+    },
+    {
+     "locator": "각주",
+     "sha256": "7bc1c1df5ad3c00672ada6310d7d893d22fcdf4a4072dab50899002391811cbe",
+     "chars": 16
+    },
+    {
+     "locator": "같이 보기",
+     "sha256": "caa222b466d06b3c7cf3240935fb710dbe801b75b79e830db6284f07b73c2f88",
+     "chars": 179
+    }
+   ]
+  }
+ ]
+}

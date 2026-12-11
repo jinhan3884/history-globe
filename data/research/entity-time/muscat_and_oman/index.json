@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:muscat_and_oman",
+  "entity_name": "Muscat and Oman",
+  "contexts": [
+    {
+      "context_id": "ctx:muscat_and_oman:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Muscat and Oman, 1920–1930",
+      "narrative_text": "The interval covers the Sohar Sultanate episode. The Sohar Sultanate lasted from 1920 until about 1932: in 1920, Sheik Ali Banu Bu Ali, a relative of Sultan Taimur bin Faisal, rebelled in the northern town of Sohar and proclaimed himself Sultan but was deposed by the British in 1932 [P7]. The state is recorded in registry form as a sultanate and historical country in Asia, with an absolute-monarchy government form, a recorded dissolution entered in the registry for 1970 [S7][S6][S10][S1][S4].\r\n\r\nTwo recorded changes left the measured extent of 331,173 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (9 Muscat and Oman:outOfScopeParagraphs, 7 Muscat and Oman:inScopeParagraphs, 7 passages); WIKIDATA: USED (1 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:muscat_and_oman:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Muscat and Oman, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader structure of Oman in the era: the British empire backed the Albusaidi Sultans of Muscat, who came to power in the second half of the 18th century; though the inland territories were under nominal control of the Sultans of Muscat, they were in practice run by tribal leaders and the Imams of Oman [P1][P2]. The Imamate cause had been renewed in the interior of Oman due to the development of British imperialism in coastal Oman: in 1913, a rebellion was led by Imam Salim Alkharusi against Muscat to reestablish an Imamate in the interior region of Oman; the Imamate, similar to the Sultanate, was ruled by the Ibadi sect, the dispute between both parties being for the most part political [P4]. The Sultanate was able to defend itself with British help; this historical split continued throughout much of the twentieth century [P5]. The state is recorded in registry form as a sultanate and historical country in Asia, with an absolute-monarchy government form and a recorded dissolution entered in the registry for 1970 [S7][S6][S10][S1][S4].\r\n\r\nTwo recorded changes left the measured extent falling from 331,173 km² to 329,641 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (9 Muscat and Oman:outOfScopeParagraphs, 7 Muscat and Oman:inScopeParagraphs, 7 passages); WIKIDATA: USED (1 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

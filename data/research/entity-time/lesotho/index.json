@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:lesotho",
+  "entity_name": "Lesotho",
+  "contexts": [
+    {
+      "context_id": "ctx:lesotho:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of the colonial-era narrative of Basutoland (the Gun War of 1880-1881 and the annexation to the Cape Colony in 1871) and registry data for the later kingdom rather than an account of 1914-1920 [P9][P10]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]. The country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 35,130 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (47 Lesotho:outOfScopeParagraphs, 10 Lesotho:inScopeParagraphs, 8 History of Lesotho:outOfScopeParagraphs, 5 History of Lesotho:inScopeParagraphs, 11 passages); WIKIDATA: USED (219 outOfScopeStatements, 162 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of the colonial-era narrative of Basutoland — the 1868 British protectorate, the annexation to the Cape Colony in 1871, the Gun War of 1880-1881, and a 1905 railway line connecting Maseru to the South African network — and registry data for the later kingdom [P9][P10]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]. The country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 35,130 km² is recorded as unchanged for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (45 Lesotho:outOfScopeParagraphs, 12 Lesotho:inScopeParagraphs, 11 History of Lesotho:outOfScopeParagraphs, 5 History of Lesotho:inScopeParagraphs, 13 passages); WIKIDATA: USED (199 outOfScopeStatements, 182 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of the colonial-era narrative of Basutoland — the 1868 British protectorate, the Gun War of 1880-1881 against the extension of the Cape Peace Preservation Act of 1878, and a 1905 railway line connecting Maseru to the South African network — and registry data for the later kingdom [P13][P2]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]. The country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 35,130 km² is recorded as unchanged for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (45 Lesotho:outOfScopeParagraphs, 12 Lesotho:inScopeParagraphs, 9 History of Lesotho:outOfScopeParagraphs, 7 History of Lesotho:inScopeParagraphs, 16 passages); WIKIDATA: USED (187 outOfScopeStatements, 194 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1938–1945",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of the colonial-era narrative of Basutoland — the 1868 British protectorate, the Gun War of 1880-1881 against the extension of the Cape Peace Preservation Act of 1878, and a 1905 railway line connecting Maseru to the South African network — and registry data for the later kingdom [P15][P2]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]. The country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 35,130 km² is recorded as unchanged for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (43 Lesotho:outOfScopeParagraphs, 14 Lesotho:inScopeParagraphs, 9 History of Lesotho:outOfScopeParagraphs, 7 History of Lesotho:inScopeParagraphs, 18 passages); WIKIDATA: USED (178 outOfScopeStatements, 203 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1945–1960",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period itself; the evidence consists of the colonial-era narrative — the 1868 British protectorate over Basutoland, the 1869 treaty at Aliwal North defining Basutoland's boundaries and reducing Moshoeshoe's kingdom by ceding the western territories — and registry data for the later kingdom [P1]. The only dated item touching the interval is the 1959 stamp issue for the Basutoland National Council recorded in the evidence [P1]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]. The country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 35,130 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (32 Lesotho:outOfScopeParagraphs, 31 Lesotho:inScopeParagraphs, 7 History of Lesotho:outOfScopeParagraphs, 9 History of Lesotho:inScopeParagraphs, 34 passages); WIKIDATA: USED (141 outOfScopeStatements, 237 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1960–1994",
+      "narrative_text": "The interval covers Lesotho from late colonial rule through independence and the military era. Basutoland gained its independence from the United Kingdom and became the Kingdom of Lesotho on 4 October 1966, governed by a constitutional monarchy with a bicameral Parliament consisting of a Senate and an elected National Assembly; the Basotho National Party (BNP) ruled from 1966 until January 1970, with a de facto government led by Leabua Jonathan ensuing [P2][P25][P53]. In January 1970, the ruling BNP lost the first post-independence general elections, with 23 seats to the Basotho Congress Party's (BCP) 36; under Prime Minister Chief Leabua Jonathan, the BNP refused to cede power to the BCP, although the BCP was widely believed to have won [P25][P53]. Deprived of arms and supplies by the David Sibeko faction of PAC in 1978, the 178-strong LLA was rescued from its Tanzanian base by the financial assistance of a Maoist PAC officer and launched a guerrilla war; a force was defeated in northern Lesotho, and later guerrillas launched more sporadic attacks [P4]. The campaign was compromised when BCP leader Ntsu Mokhehle went to Pretoria; in the 1980s, some Basotho who sympathised with the exiled BCP were threatened with death and attacked by Jonathan's government [P27]. On 4 September 1981, the family of Benjamin Masilo was attacked, his three-year-old grandson dying; four days later, Edgar Mahlomola Motuba, editor of the newspaper Leselinyana la Lesotho, was abducted from his home with two friends and murdered [P5][P27][P28]. Internal and external opposition combined to produce violence and internal disorder that led to a military takeover in 1986; under a January 1986 Military Council decree, state executive and legislative powers were transferred to the King acting on the advice of the Military Council, a self-appointed group of leaders of the Royal Lesotho Defence Force chaired by Justin Metsing Lekhanya [P55]. After Jonathan was sacked in the 1986 coup, the Transitional Military Council granted executive powers to King Moshoeshoe II, until then a ceremonial monarch [P5][P28]. In 1987 the king was forced into exile after producing a 6-page memorandum demanding more executive powers than the military government had agreed to; his son was installed as King Letsie III in his place [P6][P28]. The junta chairman, Major General Justin Metsing Lekhanya, was ousted in 1991 and replaced by Major General Elias Phisoana Ramaema, who handed over power to a democratically elected BCP government in 1993; Moshoeshoe II returned from exile in 1992 as an ordinary citizen [P29][P6].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S21], with English recorded among its official languages [S10]. The measured extent of 35,130 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 1 patterns); WIKIPEDIA: USED (8 Lesotho:outOfScopeParagraphs, 55 Lesotho:inScopeParagraphs, 4 History of Lesotho:outOfScopeParagraphs, 12 History of Lesotho:inScopeParagraphs, 56 passages); WIKIDATA: USED (0 outOfScopeStatements, 369 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 1994–2000",
+      "narrative_text": "The interval opens in the aftermath of the 1993 restoration of democratic government. After the return to democratic government, King Letsie III tried unsuccessfully to persuade the BCP government to reinstate his father Moshoeshoe II as head of state; in August 1994, Letsie III staged a military-backed coup that deposed the BCP government after it refused to reinstate his father according to Lesotho's constitution; member states of the Southern African Development Community (SADC) engaged in negotiations to reinstate the BCP government, one of Letsie III's conditions being that his father be re-installed as head of state [P7][P29]. The background of military rule — Lekhanya's 1991 ouster, Ramaema's 1993 handover to the elected BCP government, and Moshoeshoe II's 1992 return from exile — frames the interval's start [P29][P6]. The remaining record for the interval consists of bibliographic references dated within the period and registry data for the kingdom [P17][P19]. The territory is recorded in registry form as a sovereign, landlocked country in Africa, bordering South Africa, with English recorded among its official languages and a constitutional-monarchy government form [S2][S4][S6][S8][S9][S10][S62]; the country's recorded position lay at the coordinates given for the state [S21].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 35,130 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (8 Lesotho:outOfScopeParagraphs, 55 Lesotho:inScopeParagraphs, 4 History of Lesotho:outOfScopeParagraphs, 12 History of Lesotho:inScopeParagraphs, 56 passages); WIKIDATA: USED (0 outOfScopeStatements, 369 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lesotho:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lesotho, 2000–2010",
+      "narrative_text": "The interval covers the Kingdom of Lesotho's first post-2000 decade. Parliamentary elections for the National Assembly were held in 2002 [P19]. While education is not compulsory, the Government of Lesotho was incrementally implementing a program for free primary education; a 2009 report put adult literacy as high as 82%, and according to the International Telecommunication Union 3.4% of the population used the internet, with a service from Econet Telecom Lesotho expanding the country's access [P38]. The 2009 Human Development Report recorded the country's standing in that series [P42]. Historical interpretation of the wider southern African region, including Etherington's 2001 refutation of the Mfecane account in The Great Treks: The Transformation of Southern Africa, 1815-1854, remained a matter of dispute in the record [P48].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S24], with English recorded among its official languages [S11]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 35,130 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Lesotho:outOfScopeParagraphs, 53 Lesotho:inScopeParagraphs, 4 History of Lesotho:outOfScopeParagraphs, 12 History of Lesotho:inScopeParagraphs, 55 passages); WIKIDATA: USED (0 outOfScopeStatements, 369 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

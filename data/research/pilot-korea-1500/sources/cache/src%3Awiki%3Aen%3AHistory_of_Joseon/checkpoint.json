@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:17.027Z",
+  "updatedAt": "2026-12-11T03:22:19.926Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:en:History_of_Joseon",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:19.926Z",
+      "completedAt": "2026-12-11T03:22:19.926Z",
+      "sourceRevision": "1386877530",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Aen%3AHistory_of_Joseon\\History_of_Joseon.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

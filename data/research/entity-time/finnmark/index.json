@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:finnmark",
+  "entity_name": "Finnmark",
+  "contexts": [
+    {
+      "context_id": "ctx:finnmark:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Finnmark, 1600–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Finnmark's broader history and registry data. The 1660 Dutch map of Finnmark showing the border between Norway, Sweden, and Russia belongs to the following period [P6's duplicated narrative]. The territory's recorded position lay at the coordinates given for the region [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (23 Finnmark:outOfScopeParagraphs, 10 Finnmark:inScopeParagraphs, 23 History of Finnmark:outOfScopeParagraphs, 10 History of Finnmark:inScopeParagraphs, 20 passages); WIKIDATA: USED (20 outOfScopeStatements, 65 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:finnmark:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Finnmark, 1650–1700",
+      "narrative_text": "The interval is documented in the evidence chiefly through cartographic record: a 1660 Dutch map of Finnmark shows the border between Norway, Sweden, and Russia [P6][P2]. Gjesvær in Nordkapp is mentioned in the Sagas (Heimskringla) as a northern harbor in the Viking Age, especially used by Vikings on the way to Bjarmaland [P6]. The territory's recorded position lay at the coordinates given for the region [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (23 Finnmark:outOfScopeParagraphs, 10 Finnmark:inScopeParagraphs, 23 History of Finnmark:outOfScopeParagraphs, 10 History of Finnmark:inScopeParagraphs, 20 passages); WIKIDATA: USED (20 outOfScopeStatements, 65 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:finnmark:1700-1800",
+      "from": 1700,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Finnmark, 1700–1800",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Finnmark's broader history and registry data. The 1660 Dutch map of Finnmark and the saga-era background of Gjesvær in Nordkapp belong to the surrounding narrative [P6's duplicated record]. The territory's recorded position lay at the coordinates given for the region [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (22 Finnmark:outOfScopeParagraphs, 11 Finnmark:inScopeParagraphs, 22 History of Finnmark:outOfScopeParagraphs, 11 History of Finnmark:inScopeParagraphs, 22 passages); WIKIDATA: USED (20 outOfScopeStatements, 65 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

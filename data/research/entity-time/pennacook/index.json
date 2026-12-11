@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pennacook",
+  "entity_name": "Pennacook",
+  "contexts": [
+    {
+      "context_id": "ctx:pennacook:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pennacook: historical territory and polity, 1492–1530",
+      "narrative_text": "The Pennacook, also known by the names Penacook and Pennacock, were an Algonquian Indigenous people who lived in what is now Massachusetts, New Hampshire, and southern Maine. During the interval from 1492 to 1530, the territory associated with the Pennacook is recorded as having undergone a transition classified as a historical transition, with two recorded spatial changes. Over this period, the measured extent of the territory changed from 18792 km² to 46228 km², indicating a substantial increase in recorded area [K2]. Despite this change in measured size, the record shows no territory added and no territory lost, with a net change of 0 km² [K2].\n\nThe combination of these figures presents an apparent tension: the total area expanded considerably, yet the recorded additions and losses balance to zero. The mechanisms behind this pattern—whether it reflects changes in how the territory was measured, redefinition of its boundaries, or other factors—cannot be determined from the evidence available. The direct cause of the increase in recorded area between 1492 and 1530 therefore remains unresolved after research [K2].\n\nWhat can be stated with confidence is that the Pennacook occupied lands in present-day Massachusetts, New Hampshire, and southern Maine, and that the spatial record for their territory changed twice during this interval, growing from 18792 km² to 46228 km² without any recorded net gain or loss [K2]. Further evidence would be required to explain the circumstances and drivers of this transition.",
+      "data_note": "Data basis for 1492–1530: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:pennacook:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pennacook: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the Pennacook—also recorded under the names Penacook and Pennacock, an Algonquian Indigenous people living in what is now Massachusetts, New Hampshire, and southern Maine—occupied a territory whose extent did not change. The recorded spatial measurements show an area of 46228 km² at the beginning of the interval and 46228 km² at the end, with no area added, none lost, and a net change of 0 km² across two recorded changes [K2]. In other words, whatever processes were at work during this seventy-year period, they did not produce a measurable net gain or loss of territory.\n\nBecause the classification of this interval is a historical transition, the stability of the measured area raises the question of what social, political, or demographic developments may have occurred among the Pennacook during these decades. The available spatial evidence documents only that the total extent remained constant [K2]; it does not identify any event, actor, or mechanism behind the transition. The direct cause of this classification as a transition, despite the unchanged measured area, remains unresolved after research. No additional passage or statement evidence is available to explain internal developments, leadership, relations with neighbors, or specific dated events within the interval, and none can be inferred from the measurements alone [K2].",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:avanti",
+  "entity_name": "Avanti",
+  "contexts": [
+    {
+      "context_id": "ctx:avanti:-500--500",
+      "from": -500,
+      "to": -500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Avanti, -500–-500",
+      "narrative_text": "Avanti was an ancient Indian Mahajanapada, roughly corresponding to the present-day Malwa region. It is recorded as a historical country [S3] and is placed in Asia [S6]. The dated observation at 500 BCE, the point at which the surviving account of the polity opens or closes, shows two changes of shape against an area of 0 km² at both ends, with nothing added, nothing lost, and no net change [K2]. No ruler, dynasty, seat of power, or dated event of any kind is carried in the evidence for this date, and the political course of Avanti across these centuries therefore remains unresolved after research; neither a founding nor a dissolution is recorded, only the state of the polity at the observation date itself.",
+      "data_note": "Data basis for -500–-500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (5 Avanti (region):outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

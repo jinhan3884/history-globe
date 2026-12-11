@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:aymara_kingdoms",
+  "entity_name": "Aymara kingdoms",
+  "contexts": [
+    {
+      "context_id": "ctx:aymara_kingdoms:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aymara kingdoms, 1279–1300",
+      "narrative_text": "The Aymara lordships — also called the Aymara kingdoms, or the lake kingdoms — were a group of native polities that flourished towards the Late Intermediate Period, after the fall of the Tiwanaku Empire, their societies geographically located in the Qullaw. They are recorded as a realm [S2], governed under monarchical rule [S9], and situated in Peru [S1]. Across the interval from 1279 to 1300 the extent of the kingdoms is recorded without change: two changes of shape stand against an area of 416045 km² at both ends, with nothing added, nothing lost, and no net change [K2].\n\nThe recorded history of the region turns on the Collas. With one victory the Collas became the dominant kingdom in all of Qullaw, annexing land along the Pacific [P4]. Later Pachacuti defeated the Collas: the kuraka of the Collas at that time was called Chuqui Capac, and he was taken prisoner by the Incas after a long battle near Hatunqulla [P4]. At the time of the conquest of the Collas, their territory spanned from the Pacific coast, passing through the Qullaw plateau, to the Mojeños mountains in the east [P4].\n\nThe evidence does not date the rise of the Collas, the annexation along the Pacific, or the defeat of the Collas by Pachacuti to any year within the interval from 1279 to 1300, and it does not establish that these events fell inside those decades; their direct chronology relative to the interval therefore remains unresolved after research.",
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (7 Aymara lordships:outOfScopeParagraphs, 4 Aymara lordships:inScopeParagraphs, 4 passages); WIKIDATA: USED (2 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:aymara_kingdoms:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aymara kingdoms, 1300–1400",
+      "narrative_text": "In the centuries after the fall of the Tiwanaku Empire, the Aymara lordships — known also as the Aymara kingdoms or the lake kingdoms — flourished towards the Late Intermediate Period, their societies located in the Qullaw. The evidence classes this polity as a realm [S3] and records it as organized under monarchy [S10], with its territory lying within Peru [S1]. In the Late Intermediate Period, conventionally dated from 1000 to 1400, the major cultures of the Andean region included, alongside the Aymara kingdoms, Chimor and the Chimú culture, the Ica-Nazca culture, the Huanca (Wanka) culture, the Kingdom of Cusco, the Sican culture, the Chiribaya culture, and the Chancay culture [P3]. The surviving record for the interval contains no dated internal events before the intervention of outside powers, and the internal political development of the lordships across the fourteenth century remains unresolved after research.\n\nA defining condition of the Aymara world in this period was intense rivalry between the Aymara kurakas of Chucuito, of the Lupaca Kingdom, and Hatunqulla, of the Colla Kingdom. These confrontations were known to the Incas, and the Viracocha Inca was the first to try to take advantage of them, promising aid to both sides while secretly agreeing with the Lupacas of Chucuito. This treason was discovered by Cari, the Colla leader, who attacked the Lupacas near Paucarcolla before the Inca army arrived to help them [P3].\n\nWith this victory the Collas became the dominant kingdom in all of Qullaw, annexing land along the Pacific. Later, Pachacuti defeated the Collas: the kuraka of the Collas at that time was called Chuqui Capac, and he was taken prisoner by the Incas after a long battle near Hatunqulla. At the time of the conquest of the Collas, its territory spanned from the Pacific coast, passing through the Qullaw plateau, to the Mojeños mountains in the east [P4].\n\nWithin the interval itself the extent of the polity stands recorded as unchanged, with an area holding at 416045 square kilometres, nothing added, nothing lost, and a net change of zero [K2]. The evidence dates the end of the Aymara kingdoms to 1438 [S2], which falls beyond the close of the period covered here; how the lordships passed from the condition described above to that termination remains unresolved after research.",
+      "data_note": "Data basis for 1300–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (7 Aymara lordships:outOfScopeParagraphs, 4 Aymara lordships:inScopeParagraphs, 4 passages); WIKIDATA: USED (1 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

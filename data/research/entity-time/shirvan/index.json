@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:shirvan",
+  "entity_name": "Shirvan",
+  "contexts": [
+    {
+      "context_id": "ctx:shirvan:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shirvan, 1000–1100",
+      "narrative_text": "Shirvan is a historical Iranian region in the eastern Caucasus, known both during the pre-Islamic Sasanian era and the early Islamic period [P1][P6]. The region comprised the easternmost spurs of the Caucasus range and the lands that sloped down from these mountains to the banks of the Kur river, with its rulers striving to control the western shores of the Caspian Sea from Quba in the district of Maskat in the north to Baku in the south; to the north lay Bab al-Abwab (Derbend) and to the west, beyond the modern Goychay, the region of Shaki [P3]. In medieval Islamic times and apparently in pre-Islamic Sasanid times as well, Shirwan included the district of Layzan, which probably corresponds to modern Lahidj and was often ruled as a separate fief by a collateral branch of the Yazidi Shirwan Shahs [P4]. According to the 19th-century native historian and writer Abbasgulu Bakikhanov, the country of Shirvan to the east borders on the Caspian Sea and to the south on the river Kur, which separates it from the provinces of Moghan and Armenia [P4].\n\nVladimir Minorsky believed that names such as Sharvān (Shirwān), Lāyzān and Baylaqān are Iranian names from the Iranian languages of the coast of the Caspian Sea [P1][P5]. Shirvan or Sharvan may be corrupted forms of the word \"Shahrbān\" (Persian for \"the governor\"), a term used since the Achaemenian dynasty as \"Xshathrapawn\" (satrap) to refer to different states of the kingdom, while Shervan in Persian also means cypress tree [P1][P5]. According to Khaqani's poems the original and correct pronunciation of the name was Sharvān, and etymologies relating the name to sher/shir (lion in Persian) or Anushiravan are most probably folk etymology [P2].\n\nThe Shirvanshahs—a Persianized dynasty of Arabic origin—ruled the area independently or as a vassal of larger empires from 809 AD up to 1607 AD, when Safavid rule became firmly established [P4][P6]. During the period 1000 to 1100, three territorial changes were recorded though the net area remained unchanged [K2]. The direct cause of the stability of Shirvan's boundaries during this interval remains unresolved after research [K2].",
+      "data_note": "Data basis for 1000–1100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (9 Shirvan:outOfScopeParagraphs, 8 Shirvan:inScopeParagraphs, 6 passages); WIKIDATA: USED (2 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

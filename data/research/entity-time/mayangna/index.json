@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mayangna",
+  "entity_name": "Mayangna",
+  "contexts": [
+    {
+      "context_id": "ctx:mayangna:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mayangna: historical territory and polity, 1492–1492",
+      "narrative_text": "The Mayangna appear in the available record at the year 1492, the earliest dated observation for this polity. At that date, the recorded spatial measurements show two changes of type 2, yet the areas involved register as zero in both directions: nothing was added, nothing was lost, and the net change in territory is zero square kilometres, with the recorded area remaining at zero both before and after the observation. [K2]\n\nThese figures indicate that, for the year 1492, no measurable territorial expansion or contraction is documented for the Mayangna. The two recorded changes of type 2 suggest that some form of alteration was noted at this time, but the associated measurements record no gain or loss of area, leaving the nature of these changes without further specification in the available material. [K2]\n\nBecause 1492 stands as the first or last available dated observation, the description above reflects the historical state of the Mayangna at that point in time only. No evidence establishes why the two type-2 changes were recorded without any accompanying change in area, and the direct cause of this pattern remains unresolved after research. Similarly, the absence of a measured territory in the record cannot be attributed to any documented event, and no founding, dissolution, or other historical development may be inferred from the figures as they stand. [K2]\n\nWhat can be stated factually is therefore limited: in 1492, the Mayangna were observed with two recorded changes of type 2 and a net territorial change of zero square kilometres. [K2]",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

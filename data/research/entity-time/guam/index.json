@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:guam",
+  "entity_name": "Guam",
+  "contexts": [
+    {
+      "context_id": "ctx:guam:1938-1938",
+      "from": 1938,
+      "to": 1938,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Guam, 1938–1938",
+      "narrative_text": "At the recorded observation for 1938, Guam stood as United States territory, an association recorded since 1898 [S8], situated in Oceania [S10], its recorded position at latitude 13.5, longitude 144.8 [S20] and its recorded extent 544.0 km² [S64], with English recorded as its official language and as the population's first language [S11][S81].\n\nThe island's infrastructure at this date rested on the American naval establishment built up over the previous decades: a U.S. Navy yard established at Piti in 1899 and a United States Marine Corps barracks established at Sumay in 1901 [P6][P22]; the Commercial Pacific Cable Company's telegraph/telephone station of 1903, built for the first trans-Pacific communications cable; and a seaplane base at Sumay established by Pan American World Airways for its trans-Pacific China Clipper route [P7][P23].\n\nNo narrative record of dated events in 1938 itself survives in the documented evidence; no founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. No territorial change is recorded for the date, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (44 Guam:outOfScopeParagraphs, 53 Guam:inScopeParagraphs, 97 History of Guam:outOfScopeParagraphs, 67 History of Guam:inScopeParagraphs, 103 passages); WIKIDATA: USED (79 outOfScopeStatements, 159 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

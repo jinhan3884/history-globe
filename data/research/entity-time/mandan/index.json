@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mandan",
+  "entity_name": "Mandan",
+  "contexts": [
+    {
+      "context_id": "ctx:mandan:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mandan, 1530–1600",
+      "narrative_text": "The documented record for the Mandan in the interval from 1530 to 1600 consists solely of registry statements without readable historical content [S1][S2][S7]: classification entries, a location within the United States, and a language-registry reference [S9]. No dated narrative events, founding or dissolution events, or conditions of the period survive in the evidence.\r\n\r\nNo territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The direct causes of change for this interval remain unresolved after research.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mandan:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mandan, 1600–1650",
+      "narrative_text": "The documented record for the Mandan in the interval from 1600 to 1650 consists solely of registry statements without readable historical content [S1][S2][S7]: classification entries, a location within the United States, and a language-registry reference [S9]. No dated narrative events, founding or dissolution events, or conditions of the period survive in the evidence.\r\n\r\nNo territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The direct causes of change for this interval remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mandan:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mandan, 1650–1700",
+      "narrative_text": "The documented record for the Mandan in the interval from 1650 to 1700 consists solely of registry statements without readable historical content [S1][S2][S7]: classification entries, a location within the United States, and a language-registry reference [S9]. No dated narrative events, founding or dissolution events, or conditions of the period survive in the evidence.\r\n\r\nNo territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The direct causes of change for this interval remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mandan:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mandan, 1700–1715",
+      "narrative_text": "The documented record for the Mandan in the interval from 1700 to 1715 consists solely of registry statements without readable historical content [S1][S2][S7]: classification entries, a location within the United States, and a language-registry reference [S9]. No dated narrative events, founding or dissolution events, or conditions of the period survive in the evidence.\r\n\r\nNo territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The direct causes of change for this interval remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

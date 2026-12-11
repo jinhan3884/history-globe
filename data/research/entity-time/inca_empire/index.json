@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:inca_empire",
+  "entity_name": "Inca Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:inca_empire:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inca Empire, 1500–1530",
+      "narrative_text": "First contact and conquest preparations marked the interval. Aleixo Garcia (died 1525), a Portuguese castaway living in Brazil, explored Paraguay and Bolivia and, on a raiding expedition with a Guaraní army, he and a few colleagues were the first Europeans known to have come into contact with the Inca Empire [P19][P47]. Spanish conquistadors led by Francisco Pizarro and his brothers explored south from what is today Panama, reaching Inca territory by 1526; after another expedition in 1529, Pizarro travelled to Spain and received royal approval to conquer the region and be its viceroy — in July 1529 the Queen of Spain signed a charter allowing Pizarro to conquer the Incas, naming him governor and captain of all conquests in Peru, or New Castile [P20][P48]. Perhaps more importantly, smallpox, influenza, typhus, and measles had potentially spread from Central America — the first epidemic of European disease in the Inca Empire possibly occurred in the 1520s, killing Sapa Inca Huayna Capac, his designated heir Ninan Cuyochi, and probably a large number of other subjects, weakening the empire ahead of the conquistadors' return [P48].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S30]; the recorded official language is given in registry form [S11]. Two recorded changes left the measured extent falling from 1,659,798 km² to 1,229,820 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1500–1530: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (64 Inca Empire:outOfScopeParagraphs, 73 Inca Empire:inScopeParagraphs, 68 passages); WIKIDATA: USED (5 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inca_empire:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inca Empire, 1530–1600",
+      "narrative_text": "The interval covered the Spanish conquest and its aftermath. Atahualpa was executed by the Spaniards in August 1533 — one of the charges being alleged killings at his orders [P54]. Many of the diverse ethnic groups ruled by the Inca \"welcomed the Spanish invaders as liberators\", and regional leaders known as kurakas continued to serve the Spanish overlords, called encomenderos [P54]. The section headed \"Inca Civil War and Spanish conquest\" frames what follows: Pizarro and his brothers had explored south from Panama and reached Inca territory by 1526, and the civil-war-weakened empire faced their return [P49]. Manco Inca recaptured Cusco in 1536 using an intra-Spanish feud, but the Spaniards retook the city; he retreated to the mountains of Vilcabamba and established the small Neo-Inca State, where he and his successors ruled for another 36 years, sometimes raiding the Spanish or inciting revolts against them [P56]. In 1572 the last Inca stronghold was conquered and the last ruler, Topa Amaru — Manco's son — was captured and executed, ending resistance to the Spanish conquest under the political authority of the Inca state [P27][P56].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S30]; the recorded official language is given in registry form [S12]. Two recorded changes left the measured extent of 1,229,820 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (62 Inca Empire:outOfScopeParagraphs, 81 Inca Empire:inScopeParagraphs, 69 passages); WIKIDATA: USED (5 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

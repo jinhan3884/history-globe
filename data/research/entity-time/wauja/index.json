@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wauja",
+  "entity_name": "Waujá",
+  "contexts": [
+    {
+      "context_id": "ctx:wauja:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Waujá: historical territory and polity, 1492–1492",
+      "narrative_text": "At the dated observation of 1492, the historical record offers a limited but specific picture of the Waujá. The descriptive information associated with this date identifies Waurá (Wauja) as an Arawakan language, spoken in the Xingu Indigenous Park of Brazil by the Waujá people. No dated passages or recorded statements from actors of the period are available to elaborate on political organization, leadership, or events within the community at that time, and the direct causes behind any subsequent developments remain unresolved after research.\n\nThe spatial measurements for this observation register two recorded changes, with an area recorded as 0 km² at both the start and end values, no area added, none lost, and a net change of 0 km² [K2]. The absence of measurable territorial extent in these figures, alongside the total of two recorded changes, indicates that the observation captures a state for which quantified extent was not recorded, rather than a documented expansion or contraction of land. No passage or statement evidence supplements these measurements, so any account of how the Waujá related to surrounding peoples in 1492, or of how their circumstances changed over time, cannot be reconstructed from the material at hand. What can be stated is the linguistic and communal identification noted for the Waujá and the spatial figures recorded for this date [K2], with all further questions left open by the available evidence.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

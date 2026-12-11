@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-09-05T11:20:16.039Z",
+  "sourceHashes": {
+    "events": "a89092e783b42b864af02542df3b9cf790a9217d2aa3a6a85a909721e9d1e17a",
+    "changes": "12202f027bc6a1a7b2ec49067124e5caa9e24058970127cc425599545bd05700",
+    "relationships": "7c9993c19954dedf7ee5b3551c23a33686d3f73588008183fad546048f8528fb",
+    "patterns": "2861651a752360992c9d1ba68296602b659660e57a2b8c4893b8f000956b741c",
+    "associations": "ccae7ce7a28de503f29affc748ee4f2162cb082069aeefbfd5de4ee952707bc3"
+  },
+  "counts": {
+    "entitiesWithChanges": 2871,
+    "entitiesWithEvents": 564,
+    "entitiesWithRelations": 2702,
+    "entitiesWithPatterns": 1538
+  }
+}

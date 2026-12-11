@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nyasaland",
+  "entity_name": "Nyasaland",
+  "contexts": [
+    {
+      "context_id": "ctx:nyasaland:1945-1945",
+      "from": 1945,
+      "to": 1945,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Nyasaland, 1945–1945",
+      "narrative_text": "At the recorded boundary date of 1945, the documented record describes the protectorate's demographic standing. The colonial censuses were imprecise: those conducted before 1945 may have substantially under-recorded the number of Africans and the full extent of the territory [P6]. From 1931 to 1945, natural increase doubled, probably through improved medical services, and infant mortality declined [P7]. In 1937, it was estimated that over 90,000 adult males were migrant workers, of whom a quarter were thought not to return [P10]. The 'native' category was large, but there was no general definition of the term in a Nyasaland court case [P3]. The country is recorded in registry form with English among its official languages [S17]. The state's recorded position lay at the coordinates given for the territory [S23].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1945–1945: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 Nyasaland:outOfScopeParagraphs, 36 Nyasaland:inScopeParagraphs, 36 passages); WIKIDATA: USED (0 outOfScopeStatements, 23 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:emirate_of_cordoba",
+  "entity_name": "Emirate of Córdoba",
+  "contexts": [
+    {
+      "context_id": "ctx:emirate_of_cordoba:800-900",
+      "from": 800,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Emirate of Córdoba, 800–900",
+      "narrative_text": "The Emirate of Córdoba in this interval stood under the Umayyad emirs. Despite the realm's independence from Baghdad, its rulers used the titles of emir or sultan and nominally recognised the suzerainty and legitimacy of the Abbasid Caliphs; the founder's descendants continued to rule as emirs of Córdoba, with nominal control over the rest of al-Andalus and sometimes parts of the western Maghreb, while real control was always in question, particularly over the marches along the Christian border [P1]. Raids increased the emirate's territory, such as one to Corsica in 806; in 818 the inhabitants of the al-Rabad suburb of Córdoba rose against Al-Hakam I, and after the revolt's suppression the inhabitants were expelled — some settling in Fez or Alexandria, while others formed the Emirate of Crete in the 820s [P2][P15][P16]. The founder Abd al-Rahman I had used Berbers and the saqaliba for a permanent army of 40,000 to end the conflicts that had plagued the emirate; in the time of Emir Al-Hakam I a palatine guard of 3,000 riders and 2,000 infantry was manned by Slavic slaves, and under Emir Muhammad I the army reached 35,000 to 40,000 combatants, half of them Syrian military contingents [P16].\r\n\r\nThe emir's authority could shrink dramatically: the power of emir Abdullah ibn Muhammad al-Umawi (c. 900) did not extend beyond Córdoba itself [P15]. Monumental building continued: in 785 Abd al-Rahman I founded the Great Mosque of Córdoba, one of the most important monuments of western Islamic architecture, and the mosque was expanded by Abd al-Rahman II in 836, preserving the original design while extending its dimensions, with later embellishment by Muhammad I, Al-Mundhir, and Abdallah [P27][P28]. Abd al-Rahman II improved the water supply for the city and the palace gardens, possibly building the Albolafia and other norias along the Guadalquivir [P27]. The first sabbat was built by the Umayyad emir Abdallah (r. 888–912) for security reasons, and the original Great Mosque of Seville — the Ibn Addabas Mosque — was built or enlarged by Abd al-Rahman II c. 830 [P29].\r\n\r\nThe state is recorded as a monarchy in Europe [S11][S13], its recorded position at latitude 37.88, longitude -4.78 [S19], with Arabic recorded as its official language and among its spoken languages [S9][S15].\r\n\r\nThree recorded changes left the measured extent of 634,411 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 800–900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (96 Umayyad state of Córdoba:outOfScopeParagraphs, 46 Umayyad state of Córdoba:inScopeParagraphs, 32 passages); WIKIDATA: USED (3 outOfScopeStatements, 22 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

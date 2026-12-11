@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:surasena",
+  "entity_name": "Surasena",
+  "contexts": [
+    {
+      "context_id": "ctx:surasena:-500--500",
+      "from": -500,
+      "to": -500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Surasena, -500–-500",
+      "narrative_text": "Surasena was a historical country and ancient Indian kingdom, ruled as a monarchy, corresponding to the present-day Braj region in Uttar Pradesh, with Mathura as its capital city, and located in Asia [S1][S2][S3][S4][S5][K2]. No further documented events or developments are recorded for this single-date observation.",
+      "data_note": "Data basis for -500–-500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (2 Surasena:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:anuu",
+  "entity_name": "Añuu",
+  "contexts": [
+    {
+      "context_id": "ctx:anuu:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Añuu: historical territory and polity, 1492–1492",
+      "narrative_text": "The historical record for Aunuʻu within the interval of 1492 offers limited direct testimony, and the available evidence describes the deeper past of the Samoan archipelago rather than events of that specific year. According to the historical passage, the earliest human settlement of the Samoan archipelago is estimated to be around 2900–3500 years before the present, corresponding to 1500–900 BCE [P1]. This dating rests on the ancient Lapita pottery shards found throughout the islands, which form the basis of the settlement estimate [P1]. By 1492, then, the archipelago had a long history of human presence inferred from this archaeological evidence, though the passage itself records nothing specific about Aunuʻu in that year, and the direct cause of any change at that date remains unresolved after research. The spatial measurements record two changes of type 2, with the area at 0 km² before and after, nothing added, nothing lost, and a net change of 0 km² [K2]. Aunuʻu is described as a small volcanic island lying off the southeastern shore of Tutuila in Saʻole County, American Samoa. No founding or dissolution event can be dated to 1492 on the basis of the evidence examined; the state at that date is known only through the settlement chronology of the wider archipelago and the unchanged spatial measurements [P1] [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

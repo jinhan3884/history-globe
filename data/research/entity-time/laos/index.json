@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:laos",
+  "entity_name": "Laos",
+  "contexts": [
+    {
+      "context_id": "ctx:laos:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1492–1500",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of prehistoric/archaeological narrative and registry data for the modern state rather than an account of the interval. In the area that later is northern and central Laos, the Mon people established kingdoms during the 8th century CE, outside the reach of the contracting Chenla kingdoms [P17][P18]; in the 8th century CE, Sri Gotapura (Sikhottabong) controlled trade throughout the middle Mekong region [P19]. The earliest works of Lao literature and the Hoabinhian tradition are recorded in the evidence [P14]. The state's recorded position lay at the coordinates given for the country [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (91 Laos:outOfScopeParagraphs, 13 Laos:inScopeParagraphs, 74 History of Laos:outOfScopeParagraphs, 10 History of Laos:inScopeParagraphs, 23 passages); WIKIDATA: USED (229 outOfScopeStatements, 243 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1500–1530",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of prehistoric/archaeological narrative and registry data for the modern state rather than an account of the interval. In the area that later is northern and central Laos, the Mon people established kingdoms during the 8th century CE, outside the reach of the contracting Chenla kingdoms [P17][P18]; in the 8th century CE, Sri Gotapura (Sikhottabong) controlled trade throughout the middle Mekong region [P19]. The earliest works of Lao literature and the Hoabinhian tradition are recorded in the evidence [P14]. The state's recorded position lay at the coordinates given for the country [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1500–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (91 Laos:outOfScopeParagraphs, 13 Laos:inScopeParagraphs, 74 History of Laos:outOfScopeParagraphs, 10 History of Laos:inScopeParagraphs, 23 passages); WIKIDATA: USED (229 outOfScopeStatements, 243 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1530–1600",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of prehistoric/archaeological narrative and registry data for the modern state rather than an account of the interval. In the area that later is northern and central Laos, the Mon people established kingdoms during the 8th century CE, outside the reach of the contracting Chenla kingdoms [P17][P18]; in the 8th century CE, Sri Gotapura (Sikhottabong) controlled trade throughout the middle Mekong region [P19]. The earliest works of Lao literature and the Hoabinhian tradition are recorded in the evidence [P14]. The state's recorded position lay at the coordinates given for the country [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (92 Laos:outOfScopeParagraphs, 12 Laos:inScopeParagraphs, 74 History of Laos:outOfScopeParagraphs, 10 History of Laos:inScopeParagraphs, 22 passages); WIKIDATA: USED (229 outOfScopeStatements, 243 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1600-1800",
+      "from": 1600,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1600–1800",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period; the evidence consists of prehistoric/archaeological narrative and registry data for the modern state rather than an account of the interval. In the area that later is northern and central Laos, the Mon people established kingdoms during the 8th century CE, outside the reach of the contracting Chenla kingdoms [P17][P18]; in the 8th century CE, Sri Gotapura (Sikhottabong) controlled trade throughout the middle Mekong region [P19]. The earliest works of Lao literature and the Hoabinhian tradition are recorded in the evidence [P14]. The state's recorded position lay at the coordinates given for the country [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (90 Laos:outOfScopeParagraphs, 14 Laos:inScopeParagraphs, 73 History of Laos:outOfScopeParagraphs, 17 History of Laos:inScopeParagraphs, 31 passages); WIKIDATA: USED (229 outOfScopeStatements, 243 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1800-1938",
+      "from": 1800,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1800–1938",
+      "narrative_text": "The interval opens with Laos under Siamese suzerainty. The Siamese had installed Anouvong as a vassal king of Vientiane; he patronized Lao arts and literature while seeking closer ties with Luang Prabang, and under Vietnamese pressure he launched an unsuccessful rebellion against Siam in 1826, after which Vientiane was ransacked and Anouvong died as a captive in Bangkok [P22][P3]. In the aftermath of Vientiane's destruction the Siamese divided the Lao lands into three administrative regions [P59]. From the 1830s through the 1860s, rebellions took place across Lao lands and the Khorat Plateau, with no Lao region allowed a buildup of forces [P60]. A British observer described an 1876 Siamese military campaign in Laos as \"transformed into slave-hunting raids on a large scale\" [P23]. The population transfers and slave raids ameliorated toward the end of the nineteenth century [P62]. The French would use the existence of slavery in Siam as one of the major professed motivations for establishing a Protectorate of Laos during the 1880s and 1890s [P61]; by the 1860s, the first French explorers were pushing north charting the path of the Mekong River [P63]. In the 19th century, Luang Prabang was ransacked by the Chinese Black Flag Army; France rescued King Oun Kham and included Luang Prabang in the protectorate of French Indochina, with the Kingdom of Champasak and the territory of Vientiane later added; King Sisavang Vong became ruler of a unified Laos under French control [P25][P4]. By 1920, the majority of French Laos was at peace and colonial order had been established; in 1928 further administrative steps followed, though the worldwide Great Depression restricted funds; in the 1920s and 1930s the first strings of Lao identity emerged due to the work of Prince Phetsarath Rattanavongsa [P65][P66]. Laos produced tin, rubber, and coffee, never accounting for more than 1% of French Indochina's exports; by 1940 around 600 French citizens lived in Laos, and the Vietnamese were encouraged to migrate [P26][P71]. In February 1945, a detachment from the Japanese Imperial Army moved into Xieng Khouang, preempting a replacement of the Vichy administration [P72].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (62 Laos:outOfScopeParagraphs, 42 Laos:inScopeParagraphs, 55 History of Laos:outOfScopeParagraphs, 38 History of Laos:inScopeParagraphs, 78 passages); WIKIDATA: USED (198 outOfScopeStatements, 274 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1938–1945",
+      "narrative_text": "The interval covers late colonial and wartime Laos. By 1940, around 600 French citizens lived in Laos; under French rule the Vietnamese were encouraged to migrate, seen by French colonists as a rational solution to a labour shortage; by 1943 the Vietnamese population had grown substantially, so that 53% of the population of Vientiane, 85% of Thakhek, and 62% of Pakse were Vietnamese, the exception being Luang Prabang where the population was predominantly Lao [P4][P25]. Laos produced tin, rubber, and coffee, never accounting for more than 1% of French Indochina's exports [P24]. In February 1945, a detachment from the Japanese Imperial Army moved into Xieng Khouang; the Japanese preempted that the Vichy administration of French Indochina under Admiral Decoux would be replaced by a representative of the Free French loyal to Charles DeGaulle and initiated Operation Meigo (\"bright moon\") [P61]. On 9 March 1945, a nationalist group declared Laos independent, with Luang Prabang as its capital; on 7 April two battalions of Japanese troops occupied the city [P26]. The Japanese attempted to force Sisavang Vong (the king of Luang Prabang) to declare Laotian independence, and on 8 April he instead declared an end to Laos's status as a French protectorate; the king then secretly sent Prince Kindavong to represent Laos to the Allied forces [P6]. Under Japanese pressure, King Sisavangvong declared independence in April 1945; the move allowed the independence movements in Laos including the Lao Seri and Lao Pen Lao to coalesce into the Lao Issara or \"Free Lao\" movement led by Prince Phetsarath, which opposed the return of Laos to the French [P62][P67]. In 1945, the French drew up a plan to move some of the Vietnamese to the Vientiane Plain, Savannakhet region, and the Bolaven Plateau, which was derailed by the Japanese invasion of Indochina; otherwise, according to Martin Stuart-Fox, the Lao might well have lost control over their own country [P5].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (63 Laos:outOfScopeParagraphs, 41 Laos:inScopeParagraphs, 60 History of Laos:outOfScopeParagraphs, 33 History of Laos:inScopeParagraphs, 72 passages); WIKIDATA: USED (191 outOfScopeStatements, 281 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1945–1960",
+      "narrative_text": "The interval covers post-war Laos from the Lao Issara period to full independence. Under Japanese pressure, King Sisavangvong declared independence in April 1945; the move allowed the independence movements in Laos, including the Lao Seri and Lao Pen Lao, to coalesce into the Lao Issara or \"Free Lao\" movement led by Prince Phetsarath, which opposed the return of Laos to the French; the Japanese surrender on 15 August 1945 emboldened pro-French factions [P78][P72]. On 12 October 1945 the Lao Issara government was declared under the civil administration of Prince Phetsarath; in the next six months the French rallied against the Lao Issara and were able to reassert control over Indochina in April 1946; the Lao Issara government fled to Thailand, where they maintained opposition to the French until 1949, when the group split over questions regarding relations with the Vietminh and the communists [P79][P73]. The Franco-Lao General Convention of 1949 provided most members of the Lao Issara with a negotiated amnesty and sought appeasement by establishing the Kingdom of Laos a quasi-independent constitutional monarchy within the French Union [P80]. In 1950, additional powers were granted to the Royal Lao Government including training and assistance for a national army; on 22 October 1953, the Franco–Lao Treaty of Amity and Association transferred remaining French powers to the independent Royal Lao Government; by 1954 the defeat at Dien Bien Phu brought eight years of war to an end [P74]. During the First Indochina War, the Indochinese Communist Party had formed the Pathet Lao independence organization, which began a war against the French colonial forces with the aid of the Viet Minh; in 1950 the French were forced to give Laos semi-autonomy as an \"associated state\" within the French Union, with France remaining in de facto control [P28][P6].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S22], with Lao recorded among its languages in registry form [S15]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (60 Laos:outOfScopeParagraphs, 44 Laos:inScopeParagraphs, 49 History of Laos:outOfScopeParagraphs, 44 History of Laos:inScopeParagraphs, 84 passages); WIKIDATA: USED (152 outOfScopeStatements, 320 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1960–1994",
+      "narrative_text": "The interval covers the Laotian Civil War and its aftermath. Kingdom of Laos and the Lao Civil War (1953-1975): a second Geneva conference, held in 1961-62, provided for the independence and neutrality of Laos, and the war resumed; growing [P146]. In 1960, amidst a series of rebellions in the Kingdom of Laos, fighting broke out between the Royal Lao Army and the communist Pathet Lao, a group allied with North Vietnam and the Soviet Union; a second provisional government of \"National Union\" formed by Pri [P8]. In response, the United States initiated an aerial bombing campaign against the PAVN positions, supported regular and irregular anti-communist forces in Laos, and supported incursions into Laos by the Army of the Republic of Vietnam; aerial bombardments agains [P9]. Pathet Lao soldiers in Vientiane, 1973; in 1975, the Pathet Lao overthrew the royalist government, forcing King Savang Vatthana to abdicate on 2 December 1975; he later died in a re-education camp in Vietnam; between 20,000 and 62,000 Laotians died during the c [P63]. Lao People's Democratic Republic (1975-): the government's policies prompted about 10% of the Lao population to leave the country; Laos depended on Soviet aid channeled through Vietnam until the Soviet collapse [P149]. Some 80 million bombs failed to explode and remain scattered throughout the country; unexploded ordnance, including cluster munitions and mines, kill or maim approximately 50 people every year; as a result Laos became an advocate of the Convention on Cluster M [P10]. Lao is recorded in registry form [S15]; the state's recorded position lay at the coordinates given for the country [S25].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (16 Laos:outOfScopeParagraphs, 88 Laos:inScopeParagraphs, 16 History of Laos:outOfScopeParagraphs, 71 History of Laos:inScopeParagraphs, 150 passages); WIKIDATA: USED (0 outOfScopeStatements, 465 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Laos's deeper history and registry data. Lao is recorded in registry form [S15]; the state's recorded position lay at the coordinates given for the country [S25].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Laos:outOfScopeParagraphs, 81 Laos:inScopeParagraphs, 27 History of Laos:outOfScopeParagraphs, 60 History of Laos:inScopeParagraphs, 134 passages); WIKIDATA: USED (2 outOfScopeStatements, 463 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:laos:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Laos, 2000–2010",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Laos's deeper history and registry data. Lao is recorded in registry form [S15]; the state's recorded position lay at the coordinates given for the country [S25].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record carries the 1975 takeover framing: after the fall of South Vietnam to communist forces in April 1975, the Pathet Lao with the backing of North Vietnam were able to take total power; on 2 December 1975, the king was forced to abdicate his throne and the Lao People's Democrati [P129].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (24 Laos:outOfScopeParagraphs, 80 Laos:inScopeParagraphs, 26 History of Laos:outOfScopeParagraphs, 59 History of Laos:inScopeParagraphs, 132 passages); WIKIDATA: USED (6 outOfScopeStatements, 459 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

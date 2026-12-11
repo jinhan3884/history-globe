@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ibadan",
+  "entity_name": "Ibadan",
+  "contexts": [
+    {
+      "context_id": "ctx:ibadan:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ibadan, 1880–1900",
+      "narrative_text": "Ibadan's martial and commercial character defined the interval. Its location at the fringe of the forest — the origin of the city's name — promoted its emergence as a trade centre for traders and goods from both the forest and grassland areas; Ibadan had begun as a military state and retained its martial character until the last decade of the 19th century, and between the 1860s and 1890s the city-state became the centre of an empire extending over much of northern and eastern Yorubaland [P1][P7]. While most Yoruba cities practiced hereditary kingship, Ibadan has been described as a military republic: the city was administered by four 'chiefs', three of whose offices were attainable by all freeborn males and one reserved for female residents, with the warrior class the dominant population and military success offering significant opportunity for individual progression [P2][P8]. By the end of 1829 Ibadan already dominated the Yoruba region militarily, politically, and economically — the foundation on which the later empire stood [P3].\r\n\r\nTwo recorded changes left the measured extent of 42,106 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 Ibadan:outOfScopeParagraphs, 6 Ibadan:inScopeParagraphs, 6 History of Ibadan:outOfScopeParagraphs, 6 History of Ibadan:inScopeParagraphs, 12 passages); WIKIDATA: USED (3 outOfScopeStatements, 30 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

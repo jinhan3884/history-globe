@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:louisiana",
+  "entity_name": "Louisiana",
+  "contexts": [
+    {
+      "context_id": "ctx:louisiana:1715-1715",
+      "from": 1715,
+      "to": 1715,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Louisiana, 1715–1715",
+      "narrative_text": "At the recorded boundary date of 1715, the documented record contains no dated narrative events of the period; the evidence consists of narrative covering other eras of the territory and registry data for the later state. The territory is recorded in registry form as located in the United States [S2][S15], with its recorded founder given as Louis XIV of France in registry form [S7]. The state's recorded position lay at the coordinates given for the territory [S14].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (210 Louisiana:outOfScopeParagraphs, 45 Louisiana:inScopeParagraphs, 110 History of Louisiana:outOfScopeParagraphs, 43 History of Louisiana:inScopeParagraphs, 81 passages); WIKIDATA: USED (30 outOfScopeStatements, 178 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

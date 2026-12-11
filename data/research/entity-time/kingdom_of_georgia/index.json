@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kingdom_of_georgia",
+  "entity_name": "Kingdom of Georgia",
+  "contexts": [
+    {
+      "context_id": "ctx:kingdom_of_georgia:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of Georgia, 1000–1100",
+      "narrative_text": "The interval covers the unification and the Seljuk challenge of Georgia. In 978 the Abkhazian aristocracy invited Bagrat to claim the throne of Abkhazia; Gurgen died in 1008, leaving his throne to Bagrat, who became the first king of a unified Abkhazia and Iberia, annexing Khakheti-Hereti in 1010 [P5]. To secure the throne for his son George I, Bagrat tricked his cousins into a meeting and imprisoned them, ending the power struggles that had plagued the region for centuries [P6]. War with Byzantium followed: its roots lay in the 990s, when David III, after losing a rebellion against Basil II, agreed to cede his Tao lands upon his death; George I occupied Tao from 1015 or 1016 during the Byzantine war with Bulgaria, and when Bulgaria was dealt with in 1021, Basil II turned on Georgia, forcing George to abandon his claims in Tao and surrender southwestern lands — made into the theme of Iberia — while his son, the future Bagrat IV, was held hostage in Constantinople until 1025 [P7][P39][P40][P8]. George I's death in 1027 brought the 8-year-old Bagrat IV to the throne, with the Bagratids' unification drive already gaining momentum, though many Georgian lands — Tao, Tbilisi, Kakheti, Hereti — remained under foreign empires or independent kings and the nobles' loyalty was questionable [P8][P9][P41]. In the later half of the 11th century the Seljuq Turks invaded, prompting Georgian–Byzantine cooperation; Bagrat's daughter Maria married the co-emperor Michael VII Doukas between 1066 and 1071, but in 1065 Alp Arslan attacked Kartli, taking Tbilisi and building a mosque; George II defeated Sarang of Ganja at Partskhisi in 1074, and in 1076 Malik Shah I attacked again, Georgia submitting and paying annual tribute for peace [P42][P10][P43]. In 1089 George II ceded the crown to his 16-year-old son David IV, who — under George of Chqondidi — suppressed the feudal lords, centralized power, and in 1089–1100 organized military action against Seljuk troops, beginning the resettlement of occupied regions; in 1099 David IV refused to pay tribute to the Seljuqs [P44][P53]. This began the Georgian Reconquista that opened the Georgian Golden Age, in which the unified monarchy maintained its precarious independence from the Byzantine and Seljuk empires and flourished under David the Builder [P58].\r\n\r\nThe state is recorded with its official language given in registry form [S18]. Three recorded changes left the measured extent of 97,699 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1000–1100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (106 Kingdom of Georgia:outOfScopeParagraphs, 87 Kingdom of Georgia:inScopeParagraphs, 71 passages); WIKIDATA: USED (2 outOfScopeStatements, 54 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

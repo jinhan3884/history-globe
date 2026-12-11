@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mughal_empire",
+  "entity_name": "Mughal Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:mughal_empire:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mughal Empire, 1530–1600",
+      "narrative_text": "The interval covers the empire's establishment and Akbar's consolidation. The Mughal Empire was founded by Babur (reigned 1526-1530), a Central Asian ruler descended from Timur on his father's side and from Genghis Khan on his mother's side [P1]. Babur's forces defeated Ibrahim Lodi, Sultan of Delhi, in the First Battle of Panipat in 1526; through his use of firearms and cannons he shattered Ibrahim's armies despite a numerical disadvantage, expanding his dominion up to the mid Indo-Gangetic Plain, with the centre of Mughal power shifting to Agra; in the decisive Battle of Khanwa a year later, the Timurid forces of Babur defeated the combined Rajput armies of Rana Sanga [P2]. The instability of the empire became evident under Babur's son Humayun (reigned 1530-1556), who was forced into exile in Persia by the rebellious Sher Shah Suri (reigned 1540-1545); Humayun's exile established diplomatic ties between the Safavid and Mughal courts and led to increasing Persian cultural influence [P3]. Akbar (reigned 1556-1605) was born Jalal-ud-din Muhammad in the Umarkot Fort to Humayun and Hamida Banu Begum, a Persian princess; he succeeded to the throne under the regent Bairam Khan, who helped consolidate the Mughal Empire in India [P4]. Akbar created a new ruling elite loyal to him, implemented a modern administration, and encouraged cultural developments; he increased trade with European trading companies, allowed freedom of religion at his court, and attempted to resolve socio-political and cultural differences by establishing a new religion, Din-i-Ilahi [P5]. The state is recorded in registry form as an empire in Asia, founded in 1526, with an absolute-monarchy government form and Persian recorded as its liturgical language [S5][S12][S4][S13][S21].\r\n\r\nTwo recorded changes left the measured extent of 1,766,258 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (87 Mughal Empire:outOfScopeParagraphs, 41 Mughal Empire:inScopeParagraphs, 31 passages); WIKIDATA: USED (5 outOfScopeStatements, 49 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mughal_empire:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mughal Empire, 1600–1650",
+      "narrative_text": "The interval covers the reigns of Jahangir and Shah Jahan. Akbar died in 1605 leaving his son an internally stable state, which was in the midst of its golden age, but before long signs of political weakness emerged [P3]. Jahangir distinguished himself from Akbar by making substantial efforts to gain the support of the Islamic orthodoxy [P4]. Shah Jahan's era followed; his reign ushered in the golden age of Mughal architecture [P6]. Shah Jahan's eldest son, the liberal Dara Shikoh, became regent in 1658 as a result of his father's illness [P7]. The empire's literary patronage continued: the literary works Akbar and Jahangir ordered to be illustrated ranged from epics [P22]. The state is recorded in registry form as an empire in Asia, with an absolute-monarchy government form and Persian recorded as its liturgical language [S4][S11][S12][S20]. The measured extent is recorded as rising from 1,766,258 km² to 3,120,453 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (87 Mughal Empire:outOfScopeParagraphs, 41 Mughal Empire:inScopeParagraphs, 29 passages); WIKIDATA: USED (6 outOfScopeStatements, 48 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mughal_empire:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mughal Empire, 1650–1700",
+      "narrative_text": "The interval covers Aurangzeb's reign and the empire's greatest extent. Shah Jahan's eldest son, the liberal Dara Shikoh, became regent in 1658 as a result of his father's illness; Dara championed a syncretistic Hindu-Muslim culture, emulating his great-grandfather Akbar; with the support of the Islamic orthodoxy, however, a younger son of Shah Jahan, Aurangzeb (r. 1658-1707), seized the throne, defeating Dara in 1659 and having him executed [P7]. Although Shah Jahan fully recovered from his illness, Aurangzeb kept Shah Jahan imprisoned until he died in 1666; Aurangzeb brought the empire to its greatest territorial extent and oversaw an increase in the Islamicisation of the Mughal state; he encouraged conversion to Islam, reinstated the jizya on non-Muslims, and compiled the Fatawa 'Alamgiri, a collection of Islamic law; he also ordered the execution of the Sikh guru Tegh Bahadur [P8]. From the imperial perspective, conversion to Islam integrated local elites into the king's vision of a network of shared identity joining disparate groups throughout the empire in obedience to the Mughal emperor; he led campaigns from 1682 in the Deccan, annexing its remaining Muslim powers of Bijapur and Golconda, though engaged in a prolonged conflict in the region which had a ruinous effect on the empire [P9]. The state is recorded in registry form as an empire in Asia, with an absolute-monarchy government form, Persian as its liturgical language, and a recorded population of 150,000,000 [S4][S10][S11][S20][S19]. The measured extent is recorded as expanding from 3,120,453 km² to 4,414,122 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (85 Mughal Empire:outOfScopeParagraphs, 43 Mughal Empire:inScopeParagraphs, 28 passages); WIKIDATA: USED (6 outOfScopeStatements, 48 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mughal_empire:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mughal Empire, 1700–1715",
+      "narrative_text": "The interval covers the beginning of the Mughal decline. Historians have offered numerous accounts of the several factors involved in the rapid collapse of the Mughal Empire between 1707 and 1720, after a century of growth and prosperity; a succession of short-lived incompetent and weak rulers, and civil wars over the succession, created political instability at the centre; the Mughals appeared virtually unassailable during the 17th century, but once gone the decline set in [P13][P22]. Aurangzeb's son, Bahadur Shah I, repealed the religious policies of his father and attempted to reform the administration; after he died in 1712, the Mughal dynasty began to sink into chaos and violent feuds [P10's decline passage]. In 1719 alone, four emperors successively ascended the throne, as figureheads under the rule of a brotherhood of nobles belonging to the Indian Muslim caste known as the Sadaat-e-Bara, whose leaders, the Sayyid Brothers, became the de facto sovereigns of the empire [P10]. An album of Mughal emperors created c. 1707-12 appears in the record [P4]. The state is recorded in registry form as an empire in Asia, with an absolute-monarchy government form and Persian as its liturgical language [S4][S10][S11][S20]. Two recorded changes left the measured extent falling from 4,414,122 km² to 4,323,186 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (84 Mughal Empire:outOfScopeParagraphs, 44 Mughal Empire:inScopeParagraphs, 29 passages); WIKIDATA: USED (6 outOfScopeStatements, 48 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

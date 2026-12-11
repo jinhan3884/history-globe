@@ -1,0 +1,25 @@
+{
+ "generatedAt": "2026-09-12T14:22:42.925Z",
+ "contexts": {
+  "total": 8467,
+  "accounted": 8467,
+  "missingFiles": 0,
+  "duplicateIds": 0,
+  "stages": {
+   "APPROVED_DEPLOYED": 2128,
+   "AUTHORING_IN_PROGRESS": 315,
+   "AUTHORING_PENDING": 0,
+   "MAPPING_REVIEW_REQUIRED": 6024,
+   "SOURCE_RETRIEVAL_PENDING": 0
+  }
+ },
+ "entities": {
+  "total": 3004,
+  "corpusComplete": 463,
+  "mappingReviewRequired": 2453,
+  "retrievalPending": 0,
+  "retrievalInFlight": "supervised process n5-retrieval"
+ },
+ "missingFileIds": [],
+ "duplicateContextIds": []
+}

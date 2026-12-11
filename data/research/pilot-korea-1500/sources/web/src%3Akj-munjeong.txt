@@ -1,0 +1,4 @@
+Binary artifact — no text extracted. The quote audit cannot verify excerpts against this snapshot.
+source: https://accesson.kr/kj/assets/pdf/8351/journal-54-2-62.pdf
+bytes: 596198
+sha256: 4c727e436f58b87e3b0b970c0cbc73e46a72790198140c0b906ed7490e3a57f4

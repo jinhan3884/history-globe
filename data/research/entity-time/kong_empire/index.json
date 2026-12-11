@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kong_empire",
+  "entity_name": "Kong Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:kong_empire:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kong Empire, 1783–1800",
+      "narrative_text": "The interval fell in the Kong Empire's post-Seku consolidation. The area around Kong had been settled by Gur-speaking agriculturalists — the Senufo and Tyefo — with Mandé Dyula merchants migrating from the Mali Empire from the 14th century, founding the trading cities of Begho, Bouna, Bondoukou, and Kong [P1]. In the early 1700s Seku Watara, a Dyula claiming descent from the Malinké Keita lineage, deposed and killed Lasiri Gbambele by uniting Dyula forces [P2]. After Seku's death around 1745, a son took power in Kong but could not assert authority over the entire Watara War House against established warlords like Famagan — who had defeated a Timbuktu army at Djenne, attacked Segou, and besieged it for nine months until a Fula relief column broke the siege [P3][P4][P12][P13]. Without Seku's leadership, the imperial centre weakened into a constellation of mostly-separate Watara fiefdoms that nonetheless cooperated against common threats [P5]. The empire became notable for its Islamic clerics and scholars and regular mosque construction; in the mid-18th century conflict with the Ashanti Empire destroyed Begho, with Dyula refugees resettling in Kong, ending in a stalemate that recognized Kong's independence [P6][P7]. In 1840 the empire took limited control of the gold trade out of Lobi country [P8].\r\n\r\nThe state's recorded position lay at the coordinates given for the empire [S9], with Kong Walé among its recorded languages [S6]. Two recorded changes left the measured extent of 98,159 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (24 Kong Empire:outOfScopeParagraphs, 20 Kong Empire:inScopeParagraphs, 16 passages); WIKIDATA: USED (3 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kong_empire:1800-1880",
+      "from": 1800,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kong Empire, 1800–1880",
+      "narrative_text": "The interval covers the Kong Empire's later decades. The background of Dyula settlement and the Watara rise under Seku Watara in the early 1700s — deposing Lasiri Gbambele and uniting Dyula forces [P1][P14] — gave way to post-Seku fragmentation into separate Watara fiefdoms [P4]. The empire became notable for Islamic clerics and scholars and mosque construction [P5]. The mid-18th-century conflict with the Ashanti destroyed Begho, with Dyula refugees resettling in Kong, ending in stalemate with Ashanti recognizing Kong's independence [P6]. In 1840, the empire took limited control of the gold trade out of Lobi country [P7]. Kong's power decreased significantly in the later 1800s, though commerce and Islamic study persisted [P7]. On 20 February 1888, Louis Gustave Binger entered Kong and made agreements with the leaders as part of French efforts to take control of the region; these agreements made Kong a target, and by the early 1890s Samory Touré set his sights on conquering Kong [P8][P18].\r\n\r\nThe state's recorded position lay at the coordinates given for the empire [S11], with Kong Walé among its recorded languages [S8]. Two recorded changes left the measured extent rising from 98,159 km² to 243,866 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1800–1880: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (19 Kong Empire:outOfScopeParagraphs, 25 Kong Empire:inScopeParagraphs, 21 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

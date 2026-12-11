@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:polish_lithuanian_commonwealth",
+  "entity_name": "Polish–Lithuanian Commonwealth",
+  "contexts": [
+    {
+      "context_id": "ctx:polish_lithuanian_commonwealth:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Polish–Lithuanian Commonwealth, 1650–1700",
+      "narrative_text": "The interval covers the Commonwealth's twilight before the Saxon era. John Sobieski's death in 1696 arguably ended the period of national sovereignty, and Poland's relative authority over the region dwindled swiftly [P41]. For its centuries-long opposition to Muslim advances, the Commonwealth had gained the name of Antemurale Christianitatis (bulwark of Christianity); during the next 16 years, the Great Turkish War would drive the Turks permanently south of the Danube River, never again to threaten central Europe [P16]. Political turmoil and the enlightenment (1697-1771) followed, with Augustus II the Strong becoming King of Poland and Elector of Saxony [P41]. The country's recorded position lay at the coordinates given for the Commonwealth [S10], with Polish recorded among its official languages in registry form [S3].\r\n\r\nThe measured extent is recorded as falling from 1,384,361 km² to 1,162,500 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (100 Polish–Lithuanian Commonwealth:outOfScopeParagraphs, 60 Polish–Lithuanian Commonwealth:inScopeParagraphs, 55 passages); WIKIDATA: USED (15 outOfScopeStatements, 78 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:polish_lithuanian_commonwealth:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Polish–Lithuanian Commonwealth, 1700–1715",
+      "narrative_text": "The interval covers the Great Northern War in the Commonwealth. At the height of the Great Northern War a coalition (Warsaw Confederation) against Augustus II was formed by Stanisław Leszczyński and other magnates sponsored by Sweden; the Polish-Lithuanian Commonwealth was formally neutral at this point, as Augustus entered the war as Elector of Saxony [P13][P31]. Disregarding Polish negotiation proposals supported by the Swedish parliament, Charles crossed into the Commonwealth and vanquished the Saxe-Polish forces at the Battle of Kliszów in 1702 and at the Battle of Pułtusk in 1703; Charles then succeeded in dethroning Augustus and coercing the Sejm [P31]. The background was one of decline: under the Treaty of Bromberg in 1657, Catholic Poland had been forced to renounce its suzerainty over Protestant Prussia; in 1701 the once-insignificant duchy was transformed into the Kingdom of Prussia [P7]. Russian annexation of Zaporizhian Ukraine had gradually supplanted Polish influence in that part of Europe, and in the years following, Polish settlers, nobles, Catholics and Jews became the victims of retaliation massacres instigated by the Cossacks in their dominions [P24]. The country's recorded position lay at the coordinates given for the Commonwealth [S10], with Polish recorded among its official languages in registry form [S3].\r\n\r\nThe measured extent is recorded as rising from 1,162,500 km² to 1,279,207 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (118 Polish–Lithuanian Commonwealth:outOfScopeParagraphs, 42 Polish–Lithuanian Commonwealth:inScopeParagraphs, 39 passages); WIKIDATA: USED (17 outOfScopeStatements, 76 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

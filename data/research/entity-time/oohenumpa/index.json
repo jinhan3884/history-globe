@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:oohenumpa",
+  "entity_name": "Oohenumpa",
+  "contexts": [
+    {
+      "context_id": "ctx:oohenumpa:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Oohenumpa: historical territory and polity, 1492–1492",
+      "narrative_text": "At the date recorded, 1492, the historical record offers only the most limited testimony concerning the Oohenumpa. The Two Kettles or Two Boilings are one of the seven subtribes of the Lakota people who, together with the Dakota, make up the Očhéthi Šakówiŋ. For this observation, no spatial change is registered: the recorded changes number two, yet the area remains 0 km² before and after, with nothing added, nothing lost, and a net change of 0 km². No passage or statement evidence survives to elaborate on the circumstances of the subtribe at this date, and no direct cause for this state can be determined from the available material; the reason the record shows zero measured extent despite the two recorded changes remains unresolved after research. What can be said is strictly factual: the Oohenumpa existed as one of the seven subtribes of the Lakota within the Očhéthi Šakówiŋ, and the 1492 observation, whether first or last of the dated record, captures a moment in which the two recorded changes produced no measurable alteration in area [K2]. Beyond this, the evidence is silent, and any fuller account of the Two Kettles' activities, territorial situation, or relations with neighboring peoples at that time would require sources that are not presently available; the researcher must therefore rest with the identity of the subtribe and the null spatial measurement of 1492 [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

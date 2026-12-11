@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nunatukavut",
+  "entity_name": "NunatuKavut",
+  "contexts": [
+    {
+      "context_id": "ctx:nunatukavut:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "NunatuKavut: historical territory and polity, 1492–1492",
+      "narrative_text": "NunatuKavummiut territory in central and southern Labrador is proposed as NunatuKavut, and this description concerns the earliest dated observation for that territory, placed in 1492 [Status line]. At that date, no recorded change in the territory's measured extent is available: two changes are recorded, yet the area stands at zero before and after, with nothing added or lost [K2]. The direct cause of this absence of measurable extent remains unresolved after research.\n\nThe surrounding evidence situates the region's inhabitants in the centuries that follow. Archaeological studies confirm widespread Inuit occupation of the Sandwich Bay area over several centuries, confirming the continued presence of Inuit living year-round in areas south of Hamilton Inlet from the early to mid-16th century until at least the late 19th century [P1]. The earliest recorded contact between Inuit and post-Nordic Europeans occurred in 1501, when the Anglo-Azorean expedition visited Labrador and took three Inuit to England; these Inuit were presented to Henry VII of England by Sebastian Cabot and were described as \"clothed in beastes skinnes, who eat raw flesh\" [P2]. Further scholarly work on the region addresses sod-house occupation in Sandwich Bay [P3], Paleo-Eskimo culture history in southern Quebec-Labrador and Newfoundland [P4], Indigenous navigation and relations with Basques around the Gulf of Saint Lawrence ca. 1500–1700 [P5], and the onomastics of Inuit/Iberian names in southern Labrador in the historic past [P6]. At 1492 itself, the historical state of NunatuKavut remains unrecorded in the available evidence.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (6 n3Passages, 6 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:dhirari",
+  "entity_name": "Dhirari",
+  "contexts": [
+    {
+      "context_id": "ctx:dhirari:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dhirari: historical territory and polity, 1600–1650",
+      "narrative_text": "The territory of Dhirari between 1600 and 1650 is classified as a historical transition, yet the available spatial evidence records no measurable change in its extent. Across the recorded changes, the territory's area remained 38440 km², with no land added, none lost, and a net change of 0 km² [K2]. This indicates that whatever transitional process the polity underwent during this half-century, it did not manifest as an alteration in the territorial footprint captured in the record [K2].\n\nThe nature of the transition itself remains unresolved after research, as no passage or statement evidence is available to explain what political, dynastic, or administrative changes occurred within these bounds. It cannot be determined from the evidence whether the transition involved a change of rulers, a shift in status, or a reorganization of authority. What can be stated is only that the territory's size was stable throughout the interval [K2], and that any events producing the transition classification left the measured extent untouched [K2]. The direct cause of the transition thus remains unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:dhirari:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dhirari: historical territory and polity, 1650–1700",
+      "narrative_text": "Dhirari, between 1650 and 1700, presents a case of territorial continuity amid classification as a historical transition. Spatial measurements indicate that the territory remained stable throughout this interval, with its extent unchanged at 38440 km²; no land was added, none was lost, and the net change was zero km² [K2].\n\nBecause no passage or statement evidence is available for this entity and interval, the historical processes underlying this period cannot be reconstructed from the surviving record. It is not possible to identify the actors who governed Dhirari, the events that took place within its bounds, or the political, social, or economic circumstances of its inhabitants during these decades [K2]. The designation of the interval as a historical transition suggests that change of some kind occurred, but the nature of that change cannot be established from the evidence at hand [K2].\n\nWhy the territory remained exactly constant in area, and what wider forces shaped Dhirari in the second half of the seventeenth century, are questions for which no documentary support has been found. The direct cause of the recorded transition remains unresolved after research [K2]. Any further explanation would require additional evidence concerning Dhirari's governance, boundaries, and inhabitants during the years from 1650 to 1700 [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:dhirari:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dhirari: historical territory and polity, 1700–1715",
+      "narrative_text": "Dhirari during the interval from 1700 to 1715 is classified as a historical transition. The available spatial measurements indicate that the territory remained entirely stable across this period: its extent measured 38440 square kilometres in 1700 and 38440 square kilometres in 1715, with no area added, no area lost, and a net change of zero square kilometres [K2]. On the basis of this evidence, Dhirari's territorial extent can be described as unchanged throughout the fifteen-year interval [K2].\n\nBeyond this continuity of extent, no further evidence is available for this entity and interval. The political character of Dhirari, the identity of its rulers or governing authorities, its relations with neighbouring polities, and the internal events of the years 1700 to 1715 are not documented in the surviving evidence. The direct cause of the territorial stability likewise remains unresolved after research, as no passages or statements bear on why the extent held constant [K2]. Researchers seeking to explain this transition would require additional sources concerning the polity and its territorial administration during the early eighteenth century.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:dhirari:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dhirari: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, Dhirari underwent a historical transition that left its territorial extent unchanged. The spatial measurements record an area of 38440 km² at the beginning of the interval and an identical area of 38440 km² at its end, with no territory added, none lost, and a net change of 0 km² [K2]. This stability in extent stands in contrast to the classification of the period as a transition, indicating that while Dhirari's boundaries held steady across these decades, the nature of the transition itself is not documented by the available evidence [K2]. The causes of the transition, and indeed the specific events or processes that constituted it, remain unresolved after research; the evidence establishes only the territorial continuity of the polity throughout the interval, not the internal or external developments that accompanied it [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:dhirari:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dhirari: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the polity of Dhirari underwent a historical transition in its territorial arrangement. The recorded measurements for these years document two changes touching Dhirari during the interval [K2]. Yet the measured extent of the territory remained unchanged throughout: its area stood at 38440 square kilometres before the changes and at 38440 square kilometres after them, with no land added, none lost, and a net change of zero square kilometres [K2]. In territorial terms, Dhirari thus ended the period with precisely the same measured extent it had held at the outset, even though two changes were nonetheless registered against it [K2]. Whatever altered in Dhirari's arrangement across these seventeen years, it did so without enlarging or diminishing the territory as measured [K2].\n\nBeyond these figures, the evidence is silent. No rulers, wars, treaties, or administrative acts are documented for Dhirari in these years, and the specific character of the two recorded changes—whether they concerned boundaries, status, or internal organization—cannot be established. The direct cause of the changes likewise remains unresolved after research. What can be affirmed is only that Dhirari's extent held steady at 38440 square kilometres from 1783 to 1800 while two changes were recorded [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

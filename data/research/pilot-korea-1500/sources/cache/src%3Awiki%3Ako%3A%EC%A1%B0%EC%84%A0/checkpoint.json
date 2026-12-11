@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:20.285Z",
+  "updatedAt": "2026-12-11T03:22:22.454Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:ko:조선",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:22.454Z",
+      "completedAt": "2026-12-11T03:22:22.454Z",
+      "sourceRevision": "42944505",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Ako%3A%EC%A1%B0%EC%84%A0\\__.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

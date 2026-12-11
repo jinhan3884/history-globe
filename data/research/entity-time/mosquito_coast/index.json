@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mosquito_coast",
+  "entity_name": "Mosquito Coast",
+  "contexts": [
+    {
+      "context_id": "ctx:mosquito_coast:1715-1715",
+      "from": 1715,
+      "to": 1715,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mosquito Coast, 1715–1715",
+      "narrative_text": "At the recorded boundary date of 1715, the documented record contains no dated narrative events; the evidence consists solely of registry statements for the later polity [S1][S2]: its classification as a historical country and a kingdom, with registry cross-references distinguishing it from related entities [S3][S4] and recording its successor and predecessor entities [S5][S6].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:duchy_of_swabia",
+  "entity_name": "Duchy of Swabia",
+  "contexts": [
+    {
+      "context_id": "ctx:duchy_of_swabia:1000-1000",
+      "from": 1000,
+      "to": 1000,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Duchy of Swabia, 1000–1000",
+      "narrative_text": "At the date 1000, the Duchy of Swabia — known in Latin as \"ducatus Sueviae\" [S21] — stood as one of the five stem duchies of the medieval German Kingdom. Its ducal office had recently passed to Hermann II, who succeeded Conrad I, a relative of Duke Hermann I, upon the latter's death in 997 [P1] [P4]; Hermann II was possibly a son of Conrad [P1] [P4]. Conrad himself had taken rule after Otto, the son of Liudolf and afterwards duke of Bavaria, who had held the duchy to 982, following Burchard III, son of Burchard II, who had ruled from 954 to 973 [P1] [P4]. During these years the Swabians were loyal to the kings of the Saxon house, probably owing to the influence of the bishops [P2] [P4].\n\nNo net change in the duchy's extent accompanied the two recorded boundary changes of the period, which added and lost no area [K2]. What followed the date — the further course of Hermann II's rule and the succession after him — lies beyond the documented state at this date and remains unresolved on the evidence at hand.",
+      "data_note": "Data basis for 1000–1000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (19 Duchy of Swabia:outOfScopeParagraphs, 5 Duchy of Swabia:inScopeParagraphs, 5 passages); WIKIDATA: USED (2 outOfScopeStatements, 34 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

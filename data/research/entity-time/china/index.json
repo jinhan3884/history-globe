@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:china",
+  "entity_name": "China",
+  "contexts": [
+    {
+      "context_id": "ctx:china:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "China: historical territory and polity, 1945–1960",
+      "narrative_text": "Between 1945 and 1960, the territory recorded under the name China underwent a measured expansion in extent, with its area changing from 6595952 km² to 10395546 km² [K2]. This change of roughly 3.8 million km² represented a substantial growth in the recorded territorial footprint over the fifteen-year interval [K2].\n\nThe interval is classified as a historical transition, and the entity is identified as China, officially the People's Republic of China, a country in East Asia [K2]. The recorded changes number two, while the area added and area lost both equal zero and the net change is zero, a pattern consistent with the measured expansion being expressed through boundary adjustment rather than additive or subtractive territorial accounting [K2].\n\nThe evidence available for this interval consists solely of these spatial measurements. It does not identify which specific territories were incorporated into the recorded extent, the dates at which the two recorded changes occurred within the interval, or the political and military processes through which the expansion took place. Nor does the evidence link the measured growth to any particular actor, treaty, or event. The direct cause of this territorial change therefore remains unresolved after research; only the magnitude and direction of the measured shift in area, from 6595952 km² to 10395546 km², can be stated with confidence for the period 1945 to 1960 [K2].",
+      "data_note": "Data basis for 1945–1960: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:china:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "China: historical territory and polity, 1960–1994",
+      "narrative_text": "Between 1960 and 1994, the territory associated with China, officially the People's Republic of China, a country in East Asia, underwent a mixed spatial change. The recorded area grew from 10399546 km² to 11737947 km², an increase of 1338401 km² [K2]. Despite this substantial rise in measured area, no territory was added and none was lost in net terms, with both added and lost extents recorded as 0 km² [K2]. This combination of a marked change in area alongside zero net addition or loss characterizes the transition as mixed in type [K2].\n\nThe specific processes behind this measured transformation cannot be described further here, because no passage or statement evidence is available for this interval. The direct cause of the area change therefore remains unresolved after research; no particular event, decision, or actor can be identified as driving it on the basis of the evidence at hand [K2]. What can be stated with confidence is the magnitude and direction of the change: the territory's recorded extent rose by roughly 1.34 million km² over the period from 1960 to 1994, while the balance of additions and losses remained exactly neutral [K2]. Any explanation of how a country in East Asia could register such a change in measured area without recorded net gains or losses must await further evidence.",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:china:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "China: historical territory and polity, 1994–2000",
+      "narrative_text": "China, officially the People's Republic of China, is a country in East Asia. Between 1994 and 2000, the territory attributed to China remained unchanged: measurements show a stable extent of 11737947 km² at both the start and the end of the interval, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. On this basis, the period 1994 to 2000 constitutes a transition classified as stable in territorial terms rather than one of expansion or contraction [K2]. No passage or statement evidence is available for this interval, and the direct cause of this territorial stability remains unresolved after research.",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:china:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "China: historical territory and polity, 2000–2010",
+      "narrative_text": "During the interval from 2000 to 2010, China, officially the People's Republic of China, a country in East Asia, underwent a transition classified as historical in nature, yet its territorial extent remained unchanged. Spatial measurements for this period record two changes of type 2, while the area held constant at 11737947 km², with 0 km² added, 0 km² lost, and a net change of 0 km² [K2].\n\nIn other words, although the polity is recorded as having passed through a transition during these years, the boundaries of the territory it occupied at the beginning of the period were identical in extent to those at the end, and no land was gained or lost at any point within the interval [K2]. The two recorded changes therefore did not translate into any measurable difference in area [K2].\n\nWhat the transition itself consisted of, and what actors or events brought it about, cannot be established from the available evidence, and the direct cause remains unresolved after research. No passage or statement evidence speaks to the internal character of the transition, the identity of the historical actors involved, or the relationship between the two recorded changes and the stable territorial extent; these questions remain open. What can be affirmed with confidence is only the continuity of the territory: across 2000 to 2010, the People's Republic of China in East Asia maintained a constant area of 11737947 km² [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

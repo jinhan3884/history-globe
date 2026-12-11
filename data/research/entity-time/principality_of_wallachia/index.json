@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:principality_of_wallachia",
+  "entity_name": "Principality of Wallachia",
+  "contexts": [
+    {
+      "context_id": "ctx:principality_of_wallachia:1400-1400",
+      "from": 1400,
+      "to": 1400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Principality of Wallachia, 1400–1400",
+      "narrative_text": "At the recorded boundary date of 1400, the documented record describes Wallachia's medieval history. Wallachia's creation is held by local traditions to have been the work of Radu Negru [P1]. Basarab refused to grant Hungary the lands of Făgăraș, Almaș and Severin and pay tribute to Charles I of Hungary, who invaded Wallachia but was decisively defeated at the Battle of Posada [P2]. The medieval structure of Wallachia was modelled after the Bulgarian one, including the adoption of Old Church Slavonic feudal terminology such as ocină (inherited land) [P10]. The principality's recorded position lay at the coordinates given for the territory [S29], with Romanian recorded among its languages in registry form [S10].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1400–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (78 Wallachia:outOfScopeParagraphs, 18 Wallachia:inScopeParagraphs, 15 passages); WIKIDATA: USED (14 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

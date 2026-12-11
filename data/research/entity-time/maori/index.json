@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:maori",
+  "entity_name": "Maori",
+  "contexts": [
+    {
+      "context_id": "ctx:maori:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1300–1400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1400–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1492–1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1500-1650",
+      "from": 1500,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1500–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:maori:1715-1815",
+      "from": 1715,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1715–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

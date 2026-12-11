@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nanzan",
+  "entity_name": "Nanzan",
+  "contexts": [
+    {
+      "context_id": "ctx:nanzan:1400-1400",
+      "from": 1400,
+      "to": 1400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Nanzan, 1400–1400",
+      "narrative_text": "At the recorded boundary date of 1400, the documented record describes the kingdom's standing situation. Though its ports were not nearly as active as Naha, the chief port of Chūzan, the kingdom enjoyed its share of trade with Southeast Asia and China [P1]. Though these missions were meant to be limited to formal trade between the governments of Okinawa and China, it was not unknown for Nanzan officials to engage in other trade [P2]. Theories abound about whether the process of succession in Nanzan was a natural, peaceful one, or whether each successive king achieved his position by force [P3]. Previously, China had only ever recognized one head of state on Okinawa, but now all three kingdoms sent envoys and vied for prestige [P4]. The kingdom is recorded in registry form as a historical country, with its dissolution entered in the registry for 1429 [S2][S1]. The state's recorded position lay at the coordinates given for the territory [S7].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1400–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (2 Nanzan:outOfScopeParagraphs, 12 Nanzan:inScopeParagraphs, 7 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

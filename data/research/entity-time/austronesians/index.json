@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:austronesians",
+  "entity_name": "Austronesians",
+  "contexts": [
+    {
+      "context_id": "ctx:austronesians:-10000--8000",
+      "from": -10000,
+      "to": -8000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -10000–-8000",
+      "narrative_text": "During the interval from 10000 to 8000 years before the present, the territory associated with the Austronesian peoples underwent recorded spatial changes numbering two, yet the overall extent remained constant [K2]. The area measured 1524610 square kilometres at the start of the interval and the same 1524610 square kilometres at its conclusion, with nothing added and nothing lost, yielding a net change of zero square kilometres [K2].\n\nThe Austronesian peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar [K2].\n\nThe transition is classified as a historical transition for this interval [K2]. What the recorded changes consisted of beyond the stable total area remains unspecified in the available evidence. The direct cause of this transition, and of the absence of net territorial change despite the two recorded changes, remains unresolved after research [K2].",
+      "data_note": "Data basis for -10000–-8000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-8000--5000",
+      "from": -8000,
+      "to": -5000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -8000–-5000",
+      "narrative_text": "Between 8000 and 5000 BCE, the Austronesians were a people defined by movement from the coast of southeastern China toward Taiwan. The Neolithic pre-Austronesians from that coastline are believed to have migrated to Taiwan between approximately 10000 and 6000 BCE, a timeframe that overlaps the early portion of this interval [P1][P3]. Through these pre-Austronesians, the Austronesians may also share a common ancestry with neighboring groups in Neolithic southern China [P1][P3].\n\nA second line of evidence, based on radiocarbon dates, suggests the migration from mainland China to Taiwan may have occurred as late as 4000 BCE, associated with the Dapenkeng culture [P2][P4]. According to the same research, after settling Taiwan these peoples continued to maintain regular contact with the mainland until 1500 BCE, a continuity that extends beyond the end of this interval [P2][P4].\n\nThe interval is classified as a historical transition, and spatial measurements indicate a contraction from 1524610 to 1437373 km², with no area added or recorded as lost [K2]. The evidence does not explain what produced this reduction, so the direct cause remains unresolved after research. Likewise, the two migration chronologies — one placing the crossing to Taiwan between approximately 10000 and 6000 BCE, the other as late as 4000 BCE — are not reconciled in the evidence, and the exact timing of the movement to Taiwan therefore remains unresolved after research [P1][P2][P3][P4].",
+      "data_note": "Data basis for -8000–-5000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 n3Passages, 4 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-5000--4000",
+      "from": -5000,
+      "to": -4000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -5000–-4000",
+      "narrative_text": "Between 5000 and 4000 BCE, the territory associated with the Austronesians underwent an expansion, growing from 1437373 square kilometres to 1524610 square kilometres [K2]. This change is classified as a historical transition [K2]. The growth of roughly 87237 square kilometres is recorded as expansion without any territory being added or lost at the boundaries in net terms beyond the overall increase, with added and lost extents both given as zero and a net change computed accordingly [K2].\n\nThe Austronesian peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar [K2].\n\nWhat the available evidence does not establish is the mechanism behind this expansion. No passages or statements accompany the spatial measurement, so the direct cause of the territorial growth during this interval remains unresolved after research. It cannot be determined from the evidence whether the increase reflects migration, settlement, or other processes, nor how the expanded territory related to the specific regions listed in the status description [K2]. Similarly, no evidence clarifies the internal dynamics of the Austronesian peoples during these two millennia or the precise chronology of the change within the interval from 5000 to 4000 BCE [K2]. These questions require further evidence before they can be answered.",
+      "data_note": "Data basis for -5000–-4000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-4000--3000",
+      "from": -4000,
+      "to": -3000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -4000–-3000",
+      "narrative_text": "During the interval from 4000 BCE to 3000 BCE, the territory associated with the Austronesian peoples remained unchanged in extent, measuring 1524610 square kilometers at both the beginning and the end of the period, with no land added or lost. [K2] The Austronesian peoples, also referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, and they came to settle in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar. [K2]\n\nBecause no passage or statement evidence is available for this interval, the reasons why the spatial extent remained stable, as well as any specific actions, movements, or events undertaken by the Austronesian peoples during these thousand years, cannot be established from the evidence at hand. The direct cause of the stability observed across the interval remains unresolved after research. Further textual evidence would be required to explain the processes behind the distributions noted above and to attribute any change or continuity during this period to particular actors or events. [K2]",
+      "data_note": "Data basis for -4000–-3000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-3000--2000",
+      "from": -3000,
+      "to": -2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -3000–-2000",
+      "narrative_text": "During the interval from 3000 BCE to 2000 BCE, the territory associated with the Austronesian peoples remained stable, measuring 1524610 km² at both the beginning and the end of the period, with no area added or lost [K2]. The Austronesian peoples are a large collection of peoples who speak Austronesian languages, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar [K2]. No passage or statement evidence is available for this interval, so the direct causes of this territorial stability remain unresolved after research, and no specific events or developments within the period can be established from the surviving evidence.",
+      "data_note": "Data basis for -3000–-2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-2000--1500",
+      "from": -2000,
+      "to": -1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -2000–-1500",
+      "narrative_text": "Between 2000 BCE and 1500 BCE, the territory associated with the Austronesian peoples underwent a contraction in extent. The spatial record indicates a decrease from 1524610 km² to 1286231 km² during this interval, a reduction of 238379 km², with no areas added and no areas lost being recorded as separate components of that change [K2].\n\nThe Austronesian peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar. This settlement distribution characterizes the polity in question [K2].\n\nThe direct cause of this contraction remains unresolved after research. The available evidence records the quantitative change in territory but does not supply passages or statements explaining why the extent diminished over the interval from 2000 BCE to 1500 BCE, and no historical events can be attributed to this transition on the basis of the present evidence [K2].",
+      "data_note": "Data basis for -2000–-1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-1500--1000",
+      "from": -1500,
+      "to": -1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -1500–-1000",
+      "narrative_text": "Between 1500 BCE and 1000 BCE, the territory associated with the Austronesians remained spatially stable, with the measured area holding at 1286231 square kilometres throughout the interval; no area was added and none was lost, yielding a net change of zero square kilometres [K2]. This stability in extent suggests continuity in the geographic range occupied during this period [K2].\n\nThe Austronesian peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar. The specific movements, settlements, or processes by which these distributions came about during the interval under consideration, however, are not detailed in the available evidence.\n\nThe reasons for the stability observed in this period remain uncertain: the evidence records the spatial continuity but does not establish the direct cause of that stability, and this cause remains unresolved after research [K2].",
+      "data_note": "Data basis for -1500–-1000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-1000--700",
+      "from": -1000,
+      "to": -700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -1000–-700",
+      "narrative_text": "Between 1000 and 700 BCE, the territory associated with the Austronesian peoples remained stable, with no area added or lost over the interval, giving a net change of zero square kilometres [K2]. This stability indicates that the spatial extent of the Austronesian polity did not contract or expand during this period [K2].\n\nThe Austronesian peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages [K2]. Their settlement range is recorded as encompassing Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar [K2].\n\nBeyond the stability of the measured extent and this description of the peoples and their settlement areas, the evidence provides no further information. In particular, the evidence does not establish whether the stability of the territory reflects active continuity of settlement, deliberate maintenance of boundaries, or simply the absence of recorded change. The direct cause of the territorial stability during this interval remains unresolved after research, as does any account of the specific activities, movements, or political developments of the Austronesian peoples between 1000 and 700 BCE. No events within the interval can be affirmed from the available evidence.",
+      "data_note": "Data basis for -1000–-700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-700--500",
+      "from": -700,
+      "to": -500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -700–-500",
+      "narrative_text": "Between 700 and 500 BCE, the Austronesian peoples occupied a broad maritime and insular realm, having settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar. During the interval, the measured extent of their territory changed from 1286231 km² to 1430758 km², an increase of 144527 km² recorded as a mixed change, with no area added and none lost in terms of discrete territorial units, yielding a net change of 0 km² in those terms [K2]. Because no passage or statement evidence is available for this period, the specific historical processes that drove the transition remain unresolved after research, as does any account of the mechanisms underlying the simultaneous numerical growth in measured extent alongside the absence of added or lost units [K2]. What can be stated with confidence is the spatial trajectory itself: the Austronesian presence, distributed across the regions enumerated above, grew in measured area between 700 and 500 BCE [K2]. The classification of this period as a historical transition reflects this measured change in territory, though the underlying causes of that transition cannot be determined from the available evidence [K2].",
+      "data_note": "Data basis for -700–-500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:austronesians:-500--400",
+      "from": -500,
+      "to": -400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Austronesians: historical territory and polity, -500–-400",
+      "narrative_text": "During the interval from 500 to 400 years before the common era, the Austronesian peoples persisted across the broad range attributed to them in the historical record. These peoples, sometimes referred to as Austronesian-speaking peoples, are a large collection of peoples who speak Austronesian languages, and they had settled in Taiwan, maritime Southeast Asia, parts of mainland Southeast Asia, Micronesia, coastal New Guinea, Island Melanesia, Polynesia, and Madagascar. The spatial extent associated with them during this transition remained constant: the measured area stood at 1430758 square kilometres both before and after the interval, with nothing added and nothing lost, yielding a net change of zero square kilometres [K2]. Two recorded changes are documented for this period, yet neither altered the overall territorial extent [K2].\n\nWhat this stability means remains limited by the evidence at hand. The record establishes that the territory did not expand or contract across these two centuries, but it does not explain the nature of the two recorded changes, nor does it identify any events, movements, or processes that may have produced them. The direct cause of the recorded changes remains unresolved after research, and no specific developments among the Austronesian peoples during 500 to 400 BCE can be asserted beyond the territorial continuity and the recorded count of changes themselves [K2].",
+      "data_note": "Data basis for -500–-400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

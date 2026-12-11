@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:portuguese_guinea",
+  "entity_name": "Portuguese Guinea",
+  "contexts": [
+    {
+      "context_id": "ctx:portuguese_guinea:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry data and later-period narrative. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddies [P2]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 6,202 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (36 Portuguese Guinea:outOfScopeParagraphs, 2 Portuguese Guinea:inScopeParagraphs, 2 passages); WIKIDATA: USED (4 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry data and later-period narrative. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddies [P2]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 6,202 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (36 Portuguese Guinea:outOfScopeParagraphs, 2 Portuguese Guinea:inScopeParagraphs, 2 passages); WIKIDATA: USED (4 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1715–1783",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry data and later-period narrative. Britain's interest in the Upper Guinea region declined with the end of the British slave trade in 1807 [P1]. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddies [P3]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 6,202 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (35 Portuguese Guinea:outOfScopeParagraphs, 3 Portuguese Guinea:inScopeParagraphs, 3 passages); WIKIDATA: USED (4 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1783–1800",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry data and later-period narrative. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddies [P3]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 6,202 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (35 Portuguese Guinea:outOfScopeParagraphs, 3 Portuguese Guinea:inScopeParagraphs, 3 passages); WIKIDATA: USED (4 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry data and later-period narrative. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddies [P3]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 6,202 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (34 Portuguese Guinea:outOfScopeParagraphs, 4 Portuguese Guinea:inScopeParagraphs, 4 passages); WIKIDATA: USED (4 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1815–1880",
+      "narrative_text": "The interval covers the Bolama arbitration and the scramble's approach. In 1840-1880, \"legitimate commerce\" and peanut production developed in Portuguese Guinea [P7]. Britain and Portugal agreed in 1868 to international arbitration over Bolama; President Ulysses S. Grant of the United States acted as arbiter, and in 1870 awarded the island to Portugal; Portugal's precarious financial position and military weakness threatened its ability to retain its colonies [P4][P3]. Had the doctrine of effective occupation been as prominent in 1870 as after 1884, Portugal might also have lost Bolama to Britain [P3]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nThe measured extent is recorded as rising from 6,202 km² to 13,409 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1815–1880: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (25 Portuguese Guinea:outOfScopeParagraphs, 13 Portuguese Guinea:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1880–1900",
+      "narrative_text": "The interval covers the post-Berlin-Conference scramble. The existence of plantations run by the French and Senegalese brought a risk of French claims south of the Casamance River; after the Berlin Conference of 1885 introduced the principle of effective occupation, negotiations with France led to the loss of the valuable Casamance region to French West Africa; in exchange, the French agreed to Portuguese Guinea's boundaries; Portugal occupied half a dozen coastal areas [P1]. The modest increase in government income between 1895 and 1910 did not cover the cost of the troops used to impose the taxes; Enes' policies largely failed, with resistance continuing in the interior, on the islands, and at the coast; however, once military occupation had begun, Portugal persisted, hoping for future benefits [P4]. The territory's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nThe measured extent of 13,409 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (23 Portuguese Guinea:outOfScopeParagraphs, 15 Portuguese Guinea:inScopeParagraphs, 15 passages); WIKIDATA: USED (3 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:portuguese_guinea:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Portuguese Guinea, 1900–1914",
+      "narrative_text": "The interval covers the consolidation of Portuguese rule and the peanut economy. The modest increase in government income between 1895 and 1910 did not cover the cost of the troops used to impose the taxes; Enes' policies largely failed, with resistance continuing in the interior, on the islands, and at the coast; however, once military occupation had begun, Portugal persisted, hoping for future benefits [P4]. Guinea's income increased as peanut prices rose, tax collection improved and its budget showed a surplus; between 1913 and 1915, João Teixeira Pinto used Askari troops to impose Portuguese rule and crush resistance to the hut tax by destroying villag [P5]. It had a small domestic market and was unattractive to colonists; most of its land and people were engaged in food production and it could n [P16]. By the 19th century, the coastal Balanta people, who lived outside Portuguese control, had developed a sophisticated agricultural system, growing paddy-rice in reclaimed coastal swamps [P14]. The territory's recorded position lay at the coordinates given for the territory [S4], with its category reference in registry form [S16].\r\n\r\nTwo recorded changes left the measured extent recorded, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1900–1914: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (19 Portuguese Guinea:outOfScopeParagraphs, 19 Portuguese Guinea:inScopeParagraphs, 19 passages); WIKIDATA: USED (2 outOfScopeStatements, 17 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

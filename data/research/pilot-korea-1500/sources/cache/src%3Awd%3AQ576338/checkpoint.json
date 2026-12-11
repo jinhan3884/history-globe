@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikidata",
+  "generatedAt": "2026-12-11T03:22:40.205Z",
+  "updatedAt": "2026-12-11T03:22:41.572Z",
+  "entries": [
+    {
+      "entityId": "src:wd:Q576338",
+      "source": "wikidata",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:41.572Z",
+      "completedAt": "2026-12-11T03:22:41.572Z",
+      "sourceRevision": null,
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awd%3AQ576338\\Q576338.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

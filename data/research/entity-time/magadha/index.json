@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:magadha",
+  "entity_name": "Magadha",
+  "contexts": [
+    {
+      "context_id": "ctx:magadha:-500--400",
+      "from": -500,
+      "to": -400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Magadha, -500–-400",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the passages in the evidence describe later dynasties of the region — the Kanva dynasty (73 BCE-28 BCE), the Mitra dynasty of Kosambi (1st century BCE to 2nd century CE), and the Kushan Empire and Mahameghavahana dynasty (2nd-3rd century CE) — all after this interval [P1][P2][P3]. Magadha is recorded in registry form as a historical country in Asia, located in India, with a recorded government form of absolute monarchy [S7][S12][S16][S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -500–-400: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (20 Magadha:outOfScopeParagraphs, 3 Magadha:inScopeParagraphs, 3 passages); WIKIDATA: USED (3 outOfScopeStatements, 19 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:magadha:-400--323",
+      "from": -400,
+      "to": -323,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Magadha, -400–-323",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the passages in the evidence describe later dynasties of the region — the Kanva dynasty (73 BCE-28 BCE) and the Mitra dynasty of Kosambi (1st century BCE to 2nd century CE) — all after this interval [P1][P2]. Magadha is recorded in registry form as a historical country in Asia, located in India, with a recorded government form of absolute monarchy [S7][S12][S16][S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -400–-323: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 2 events, 2 relationships, 1 patterns); WIKIPEDIA: USED (20 Magadha:outOfScopeParagraphs, 3 Magadha:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:magadha:-323-200",
+      "from": -323,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Magadha, -323–200",
+      "narrative_text": "The interval covers the rise of the Maurya Empire in Magadha. The region's dynastic background is documented: the Haryanka dynasty ruled for some 130 years, c. 543 to 413 BCE, though dates are uncertain; the most important sources are the Buddhist Pāli Canon, the Jain Agamas, and the Hindu Puranas, and the ancient kingdom is also mentioned in the Ramayana and the Mahabharata [P15][P1]. Rajagriha was initially known as 'Girivrijja' and later came to be known as such during the reign of Ajatashatru; Magadha expanded to include most of Bihar and Bengal with the conquest of the Vajjika League and Anga, respectively [P4]. According to historian John Keay, a proponent of the \"Long Chronology\", Bimbisara must have been reigning in the late 5th century BCE, and Ajatashatru in the early 4th century BCE; there is great uncertainty about the royal succession after Ajatashatru's death, probably because of a period of \"court intrigues and murders\" [P17]. The Nanda dynasty (c. 345 BCE-c. 322 BCE) preceded the Maurya Empire (322 BCE-185 BCE), whose span covers this interval; the Shunga Empire (185 BCE-73 BCE) followed at its close [P24][P26]. Magadha is recorded in registry form as a historical country in Asia, located in India, with a recorded government form of absolute monarchy and a recorded dissolution entered in the registry for 345 BC [S8][S13][S17][S6][S5].\r\n\r\nNo founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -323–200: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (28 Magadha:outOfScopeParagraphs, 55 Magadha:inScopeParagraphs, 46 passages); WIKIDATA: USED (2 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

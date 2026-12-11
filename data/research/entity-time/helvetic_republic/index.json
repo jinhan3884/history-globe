@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:helvetic_republic",
+  "entity_name": "Helvetic Republic",
+  "contexts": [
+    {
+      "context_id": "ctx:helvetic_republic:1800-1800",
+      "from": 1800,
+      "to": 1800,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Helvetic Republic, 1800–1800",
+      "narrative_text": "At the recorded observation for 1800, the Helvetic Republic — established in 1798, when French Revolutionary troops overran Switzerland after the Swiss failed to take up arms — stood as a republic in Europe, recorded as a historical country spanning 1798 to 1803 [S2][S24][S14][S9]. The new régime had abolished cantonal sovereignty and feudal rights, establishing a centralised state on the ideas of the French Revolution [P3]. The occupation had met armed resistance: the Cantons of Uri, Schwyz and Nidwalden raised an army of about 10,000 men under Alois von Reding, deployed along the line from Napf to Rapperswil; Reding besieged French-controlled Lucerne and marched across the Brünig pass into the Berner Oberland [P4]. French General Schauenburg marched out of occupied Zürich against Zug, Lucerne and the Sattel pass; though Reding won victories at Rothenthurm and Morgarten, Schauenburg's victory near Sattel threatened Schwyz, whose town council surrendered on 4 May 1798, with a cease-fire agreed on 13 May merging the rebel cantons into a single one [P5]. Before the year was out there was another uprising in Nidwalden, crushed with towns and villages burnt down by French troops; opinion split between the Unitaires, who wanted a united republic, and the Federalists, who demanded a return to cantonal sovereignty, and coup attempts became frequent [P6]. The occupying forces insisted that the accommodation and feeding of the soldiers be paid for by the local populace, draining the economy; the treaty of alliance of 19 August with France reaffirmed the French annexation of the Prince-Bishopric of Basel and broke the tradition of neutrality established by the Confederation [P7].\r\n\r\nThe record for the remaining years to the next dated observation is thin; the direct causes of change in those years remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (9 Helvetic Republic:inScopeParagraphs, 9 passages); WIKIDATA: USED (0 outOfScopeStatements, 36 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

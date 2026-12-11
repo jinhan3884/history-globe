@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:accra",
+  "entity_name": "Accra",
+  "contexts": [
+    {
+      "context_id": "ctx:accra:1900-1900",
+      "from": 1900,
+      "to": 1900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Accra: historical territory and polity, 1900–1900",
+      "narrative_text": "The territory of Accra in the year 1900 can be described only within narrow evidentiary limits. The recorded spatial measurements for the polity indicate two recorded changes, yet the figures associated with them show an area of 0 km², with nothing added, nothing lost, and a net change of 0 km² [K2]. No territorial growth or contraction can therefore be demonstrated from these measurements, and the direct cause of this recorded state remains unresolved after research.\n\nThe evidence does supply one dated anchor: the year 1898 is recorded as the inception date for the entity [S1]. This date precedes the 1900 observation interval, so at the time in question the polity had already passed that recorded point of inception; no event of founding or dissolution within 1900 itself may be inferred.\n\nA further statement records a successor or related reference in the form of Q106638847, though it carries no accompanying references [S2], and its precise relationship to the 1900 situation cannot be established from the available evidence.\n\nFor later context, the historical status line identifies the Accra Metropolitan District as one of the 254 Metropolitan, Municipal and Districts in Ghana, and among the 29 such districts in the Greater Accra Region, with a population of 284,124 as of 2021. This description pertains to the modern administrative entity and cannot be projected back onto conditions in 1900, where the direct historical circumstances remain unresolved after research.",
+      "data_note": "Data basis for 1900–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (2 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

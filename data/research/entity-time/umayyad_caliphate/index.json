@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:umayyad_caliphate",
+  "entity_name": "Umayyad Caliphate",
+  "contexts": [
+    {
+      "context_id": "ctx:umayyad_caliphate:700-700",
+      "from": 700,
+      "to": 700,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Umayyad Caliphate, 700–700",
+      "narrative_text": "Under Caliph Abd al-Malik (r. 685–705), the Umayyad Caliphate launched a series of centralization, Islamization, and Arabization measures following the Second Fitna [P24]. An independent Islamic currency, the gold dinar, was introduced in 693, and figural depictions on coinage were replaced by Qur'anic inscriptions in 697 [P23]. The Dome of the Rock was completed in Jerusalem in 691–692 as a monument of religious and political significance [P25]. In 694, Kufa and Basra were combined as a single province under the governorship of al-Hajjaj, who oversaw the suppression of Kharijite revolts [P19]. To prevent further rebellions, al-Hajjaj founded a permanent Syrian garrison in Wasit and instituted a more rigorous administrative control over Iraq [P21]. The Umayyad Caliphate was the second caliphate established after the death of the Islamic prophet Muhammad, ruled by the Umayyad dynasty from 661 to 750 [S1].\n\nIn 700, Arabic officially replaced Greek as the language of the Syrian dīwān (bureaucracy), as part of the Arabization reforms of Caliph Abd al-Malik; Persian had already been replaced in the Iraqi dīwān in 697, and Greek and Coptic would be replaced in the Egyptian dīwān in 705 [P92]. These measures formed part of a broader program of administrative centralization that included the creation of Arabic-inscribed administrative media to proliferate Umayyad political and religious authority [P89]. The Umayyad Caliphate is a former empire [S2].",
+      "data_note": "Data basis for 700–700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (62 Umayyad Caliphate:outOfScopeParagraphs, 148 Umayyad Caliphate:inScopeParagraphs, 117 passages); WIKIDATA: USED (4 outOfScopeStatements, 59 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

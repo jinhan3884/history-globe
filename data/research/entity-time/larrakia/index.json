@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:larrakia",
+  "entity_name": "Larrakia",
+  "contexts": [
+    {
+      "context_id": "ctx:larrakia:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Larrakia remained spatially stable. The measured extent of the polity was three thousand six hundred fifty-six square kilometres at the start of the interval and three thousand six hundred fifty-six square kilometres at its end, with no area added and none lost, yielding a net change of zero square kilometres across two recorded changes [K2]. This indicates that whatever transitions occurred within the interval, they did not involve an expansion or contraction of the territory's boundaries.\n\nBeyond this measurement, the historical record supplied for study is limited. The status material identifies Larrakia as a name associated with an ethnic group of Australia and their language, as well as with a range of later places, institutions, and vessels, including a suburb and military base in Darwin, a community radio station, a park, two ships of the Royal Australian Navy, and a tugboat operating at the Wickham Point LNG terminal. However, none of these identifications is dated to the 1600–1650 interval, and no passage or statement evidence describes events, actors, or causes within it.\n\nConsequently, the nature of the transition classified for this period remains unresolved after research. It cannot be determined from the available evidence whether political, social, or demographic changes occurred within the unchanged three thousand six hundred fifty-six-square-kilometre territory, and no causal explanation for the classification can be offered without inventing events.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:larrakia:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Larrakia remained unchanged in extent. Spatial measurements for this interval record a stable configuration: an area of 3656 km² at the beginning of the period and the same 3656 km² at its end, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. This indicates that, within the resolution of the available evidence, no territorial expansion or contraction can be documented for the Larrakia during this fifty-year span [K2].\n\nThe historical status line identifies the Larrakia as an ethnic group of Australia and notes a Larrakia language associated with them, alongside a range of later namesakes including the suburb of Larrakeyah in Darwin, Larrakeyah Barracks, Radio Larrakia, Larrakia Park, two ships of the Royal Australian Navy named HMAS Larrakia, and the tugboat Adsteam Larrakia [K2]. None of these references provide dated events for the interval 1650 to 1700 itself.\n\nBecause no passage or statement evidence is available for this period, the specific political, social, or environmental developments affecting the Larrakia between 1650 and 1700 remain unresolved after research. Whether the stability in recorded extent reflects genuine continuity of the polity's territory or simply a lack of documented change cannot be determined from the evidence at hand.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:larrakia:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Larrakia remained unchanged in extent. At the beginning of the interval it measured 3656 km², and at the end it measured the same 3656 km², with no land added and none lost, yielding a net change of zero [K2]. The period is nonetheless classified as a historical transition, yet the measurements themselves record stability rather than the movement of any boundary. The reason for this transitional designation is not established by the evidence at hand, and no account of the interval survives to indicate what occurred among the Larrakia during these years. Who acted, what events took place, and why the period is marked as transitional all remain unresolved after research; in particular, the direct cause of the transition classification cannot be determined from the spatial measurements alone. What can be stated with confidence is narrow: throughout 1700 to 1715 the Larrakia's territorial extent was stable at 3656 km², neither expanding nor contracting across the full span of the interval, so that any historical change during this period left no trace in the measured area [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:larrakia:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Larrakia remained stable in extent, measuring 3656 km² at both the beginning and end of this interval, with no area added, lost, or exchanged [K2]. The classification of this period as a historical transition therefore rests not on any documented change in territorial dimensions but on the passage of the interval itself, since the spatial record shows continuity rather than transformation [K2].\n\nThe evidence available for this entity is limited. It establishes only that \"Larrakia\" may refer to an ethnic group of Australia and to their language, alongside later namesakes including a suburb, a military base, a radio station, a park, naval ships, and a vessel [K2]. No passage or statement evidence is available for this interval, and none of these references can be dated to the period under consideration or connected to specific historical actors or events within it.\n\nAs a result, several matters remain unresolved after research. The historical status line provides no information about political organization, leadership, conflicts, alliances, or demographic change among the Larrakia during 1715 to 1783. The relationship between the stable territorial extent shown in the spatial record and any social, political, or environmental developments in this period cannot be established, since the direct cause of the observed continuity—or whether any meaningful transition occurred at all beyond the passage of time—cannot be determined from the available evidence [K2]. Any narrative of events during these decades would therefore exceed what the evidence supports.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:larrakia:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the spatial extent associated with the Larrakia remained unchanged. The measured territory held at 3656 km² throughout the interval, with no area added and none lost, yielding a net change of 0 km² and a classification of stable [K2]. The evidence also indicates that Larrakia may refer to the Larrakia people, an ethnic group of Australia, and to the Larrakia language, their language [K2].\n\nBeyond these points, the evidence is limited. No passages or statements describe events, actors, political developments, or causes of change within the 1783–1800 interval, and the status line provides only disambiguation references rather than dated historical narrative [K2]. Consequently, the direct cause of the territorial stability remains unresolved after research; it cannot be attributed to any specific event or process on the basis of the available evidence [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:larrakia:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Larrakia: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the territory associated with the Larrakia measured 3656 km² at the outset of the interval and 3656 km² at its close, a difference of zero [K2]. Two recorded changes fall within these years, yet neither produced a gain or a loss of land: 0 km² was added and 0 km² was lost, leaving a net change of 0 km² [K2]. Taken together, these measurements indicate that the adjustments recorded during the period offset one another exactly, so that the measured extent in 1815 was identical to that of 1800 [K2].\n\nBecause the surviving evidence consists only of these measurements, nothing can be established about who carried out the two recorded changes, why they occurred, or what events, if any, accompanied them; the direct cause of the changes therefore remains unresolved after research [K2]. Likewise, whether the Larrakia underwent any political, social, or territorial developments between 1800 and 1815 beyond this measured continuity cannot be determined, and that question too remains unresolved after research [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

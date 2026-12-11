@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:yakima",
+  "entity_name": "Yakima",
+  "contexts": [
+    {
+      "context_id": "ctx:yakima:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yakima, 1530–1600",
+      "narrative_text": "The city of Yakima, located in Yakima County, Washington, United States, was not yet established during the period from 1530 to 1600 [S7][S11]. The available evidence describes the modern settlement at coordinates 46.602°N, 120.508°W [S9], which is a city and county seat [S5][S6][S29] with the official English name \"Yakima\" [S36]. No evidence documents any events, developments, or conditions during this interval. The historical circumstances of the territory that would later become Yakima in this period remain undocumented in the available evidence.",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (21 Yakima, Washington:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (8 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yakima:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yakima, 1600–1650",
+      "narrative_text": "The city of Yakima, located in Yakima County, Washington, United States, was not yet established during the period from 1600 to 1650 [S7][S11]. The available evidence describes the modern settlement at coordinates 46.602°N, 120.508°W [S9], which is a city and county seat [S5][S6][S29] with the official English name \"Yakima\" [S36]. No evidence documents any events, developments, or conditions during this interval. The historical circumstances of the territory that would later become Yakima in this period remain undocumented in the available evidence.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (21 Yakima, Washington:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (8 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yakima:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yakima, 1650–1700",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yakima, Washington, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yakima during 1650–1700. The Wikidata statements in the evidence describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) [S5][S6], its location within the United States (Q30) [S7], its administrative position as part of Yakima County (Q156629) [S11], and its role as county seat of that county [S29]. Further statements record the city's official name in English [S36], its elevation of 325 metres and 1,066 feet [S14][S15], its total area of approximately 72.99 km² (28.21 sq mi) [S20][S21], its coordinates at 46.60°N, 120.51°W [S9], its area code of 509 [S19], its postal codes (98901–98909) [S22][S23][S24][S25][S26][S27][S28], its sister-city relationships with Q200252, Q1347574, Q131416, and Q249996 [S1][S2][S3][S4], its official website [S17], its locator map image [S12], its skyline image [S13], its category for people born there [S16], its Commons category [S8], its category for maps [S18], its category for films shot there [S30], its distinction as different from Q415014 [S31], its category for views from the location [S32], the rivers flowing through it (Q1861254, Q2341440) [S33][S34], its monument designation (Q125812978) [S35], and its membership in Q138812596 [S37], as well as its topic's main category [S10] and its category for views — all of which are modern metadata unconnected to any events of the 1650–1700 period. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (21 Yakima, Washington:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (8 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yakima:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yakima, 1700–1715",
+      "narrative_text": "The evidence for this interval pertains to the modern city of Yakima, Washington, United States. No evidence from the provided materials documents specific historical events, developments, or changes affecting Yakima during 1700–1715. The Wikidata statements in the evidence describe the city's contemporary classification as a city (Q1093829) and county seat (Q62049) [S5][S6], its location within the United States (Q30) [S7], its administrative position within Yakima County (Q156629) [S11], and its role as county seat of that county [S29]. Further statements record the city's official name in English [S36], its elevation of 325 metres and 1,066 feet [S14][S15], its total area of approximately 72.99 km² (28.21 sq mi) [S20][S21], its coordinates at 46.60°N, 120.51°W [S9], its area code of 509 [S19], its postal codes (98901–98909) [S22][S23][S24][S25][S26][S27][S28], its sister-city relationships with Q200252, Q1347574, Q131416, and Q249996 [S1][S2][S3][S4], its official website [S17], its locator map image [S12], its skyline image [S13], its category for people born there [S16], its Commons category [S8], its category for maps [S18], its category for films shot there [S30], its distinction from Q415014 [S31], its category for views from the location [S32], the rivers flowing through it (Q1861254, Q2341440) [S33][S34], its monument designation (Q125812978) [S35], its membership in Q138812596 [S37], as well as its topic's main category [S10] and its category for views — all of which are modern metadata unconnected to any events of the 1700–1715 period. The direct causes of any developments in this interval remain unresolved after research, as no documentary evidence of events in this period has been found.",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (21 Yakima, Washington:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (8 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

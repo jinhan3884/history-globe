@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sinkyone",
+  "entity_name": "Sinkyone",
+  "contexts": [
+    {
+      "context_id": "ctx:sinkyone:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sinkyone: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Sinkyone territory is recorded with no measurable spatial extent, its area assessed as zero square kilometers. The available record for that year shows two recorded changes, yet the same measurements indicate that no land was added, none was lost, and the net change remained zero square kilometers. [K2] The pairing of recorded changes with a stable total suggests that whatever alterations were noted did not translate into a measurable difference in territorial extent for that year. [K2] Because the evidence consists solely of these spatial measurements, no description of the Sinkyone people, their political organization, or the causes behind the recorded entries can be established; the direct cause of the zero measured area remains unresolved after research. [K2] This observation stands as the sole dated record for the territory in 1492, characterizing the historical state at that moment as one without quantifiable extent despite the presence of recorded changes. [K2]",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

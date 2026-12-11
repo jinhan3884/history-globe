@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:guane",
+  "entity_name": "Guane",
+  "contexts": [
+    {
+      "context_id": "ctx:guane:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Guane, 1492–1492",
+      "narrative_text": "At the recorded observation for 1492, Guane stood within Cuba [S1], its recorded position at latitude 22.200555555556, longitude -84.083888888889 [S2], at a recorded elevation of 25 metres [S7] and a recorded extent of 717 km² [S8].\n\nNo narrative record of events at this date survives in the documented evidence; no founding or dissolution event is established, and the direct causes of change at this date remain unresolved after research. No territorial change is recorded for the date, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Guane:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

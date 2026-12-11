@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mongols",
+  "entity_name": "Mongols",
+  "contexts": [
+    {
+      "context_id": "ctx:mongols:1100-1100",
+      "from": 1100,
+      "to": 1100,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mongols: historical territory and polity, 1100–1100",
+      "narrative_text": "In the year 1100, the territory associated with the Mongols lay within a region whose recorded spatial extent shows no measured change, with area figures recorded as 0 to 0 km² and no territory added, lost, or gained in net terms [K2]. The historical context of the broader region at this date was shaped by earlier developments: the Khitans, who had been independent since their separation from the Kumo Xi in 388, had continued as a minor power in Manchuria until Abaoji (872–926) established the Liao dynasty (916–1125), which was still in existence in 1100 [P1]. The destruction of the Uyghur Khaganate by the Kirghiz had resulted in the end of Turkic dominance in Mongolia, a transformation that formed part of the backdrop against which later Mongol power would emerge [P1]. At 1100, the Liao dynasty retained its position, though remnants led by Yelü Dashi would later flee west through Mongolia after defeat by the Jurchen-led Jin dynasty, founding the Qara Khitai in 1124 and maintaining control over western Mongolia [P2]. The direct cause of the spatial measurements recorded for 1100 remains unresolved after research [K2].",
+      "data_note": "Data basis for 1100–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (2 n3Passages, 2 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

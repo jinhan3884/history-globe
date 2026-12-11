@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pergamon",
+  "entity_name": "Pergamon",
+  "contexts": [
+    {
+      "context_id": "ctx:pergamon:-200--200",
+      "from": -200,
+      "to": -200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Pergamon, -200–-200",
+      "narrative_text": "At the recorded boundary date of 200 BC, the documented record contains no dated narrative events; the evidence consists solely of registry statements for Pergamon: its classification as a historical country located in Turkey, and its native name recorded in Ancient Greek as το Πέργαμον [S19][S31]. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for -200–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (9 Pergamon:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (5 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

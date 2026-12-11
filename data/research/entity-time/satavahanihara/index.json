@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:satavahanihara",
+  "entity_name": "Satavahanihara",
+  "contexts": [
+    {
+      "context_id": "ctx:satavahanihara:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -1–100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:satavahanihara:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:satavahanihara:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:satavahanihara:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 300–400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

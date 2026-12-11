@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:goryeo",
+  "entity_name": "Goryeo",
+  "contexts": [
+    {
+      "context_id": "ctx:goryeo:1200-1200",
+      "from": 1200,
+      "to": 1200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Goryeo, 1200–1200",
+      "narrative_text": "At the recorded observation for 1200, Goryeo stood as a historical country [S7] — a monarchy in Asia [S15][S10] — its recorded position at latitude 37.966667, longitude 126.55 [S23], with Korean recorded among its languages alongside Classical Chinese in literary use [S12][S13]. Politics were dominated by the soldier class: since 1170 the government had been de facto controlled by a succession of powerful warrior families, most notably the Ch'oe family, in a military dictatorship; effective power lay with a succession of generals who used an elite guard unit known as the Tobang to control the throne [P31][P32]. Ch'oe Ch'unghŏn's coup — which assassinated Yi Ŭimin and took supreme power in 1197 — had begun what the record sets down as 61 years of Ch'oe house rule [P15][P33]. After King Sinjong's death, Ch'oe forced his son onto the throne as Huijong [P16]. What distinguished Ch'oe from earlier military leaders was the active involvement of scholars in his control, notably the Confucian scholar-official Prime Minister Yi Kyu-bo [P34]. The aristocracy engaged with high literature and court poetry in Classical Chinese, and the official histories of early Korea — the Samguk sagi and Samguk yusa — remained among the most important historical works in Korean historiography [P36][P38].\r\n\r\nNo dated events of 1200 itself survive in the documented evidence, so the direct causes of change at this date remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1200–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (227 Goryeo:outOfScopeParagraphs, 44 Goryeo:inScopeParagraphs, 39 passages); WIKIDATA: USED (10 outOfScopeStatements, 41 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

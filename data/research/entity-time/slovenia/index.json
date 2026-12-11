@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:slovenia",
+  "entity_name": "Slovenia",
+  "contexts": [
+    {
+      "context_id": "ctx:slovenia:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Slovenia, 1994–2000",
+      "narrative_text": "The number of people immigrating into Slovenia rose steadily from 1995 and continued to increase in subsequent years [P90]. Slovenia joined the World Trade Organization on 1 January 1995 [S173]. No territorial change is indexed for this interval [K2].\n\nMilan Kučan, who had been elected the first president of Slovenia in December 1992, won another five-year term in the 1997 presidential election, running again as an independent and again winning the majority in the first round [P166]. Janez Drnovšek served as Prime Minister from 1992 to 2002. He was chosen as a compromise candidate and an expert in economic policy, transcending ideological and programmatic divisions between parties. Drnovšek's governments reoriented Slovenia's trade away from Yugoslavia towards the West, and contrary to some other former communist countries in Eastern Europe, the economic and social transformation followed a gradualist approach [P31,P47]. After six months in opposition from May 2000 to Autumn 2000, Drnovšek returned to power again [P31,P47]. No territorial change is indexed for this interval [K2].",
+      "data_note": "Data basis for 1994–2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (58 Slovenia:outOfScopeParagraphs, 120 Slovenia:inScopeParagraphs, 31 History of Slovenia:outOfScopeParagraphs, 123 History of Slovenia:inScopeParagraphs, 210 passages); WIKIDATA: USED (1 outOfScopeStatements, 614 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:slovenia:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Slovenia, 2000–2010",
+      "narrative_text": "The number of people immigrating into Slovenia rose steadily from 1995, and after Slovenia joined the EU in 2004, the annual number of immigrants doubled by 2006 and increased by half yet again by 2009 [P90]. In 2007, Slovenia had one of the fastest growing net migration rates in the European Union [P91]. No territorial change is indexed for this interval [K2].\n\nIn 2002, Janez Drnovšek was elected president of Slovenia, a position he held from 2002 to 2007, having previously served as prime minister since 1992. During his presidential term, in March 2003, Slovenia held two referendums on joining the European Union and NATO. Slovenia joined NATO on 29 March 2004 and the European Union on 1 May 2004 [P185]. On 1 January 2007, Slovenia joined the Eurozone and adopted the euro as its currency [P185].\n\nJanez Janša served as Prime Minister of Slovenia from November 2004 to November 2008. His term was characterized by over-enthusiasm after joining the EU; between 2005 and 2008 Slovenian banks experienced loan-deposit ratios veering out of control, over-borrowing from foreign banks and then over-crediting the private sector, leading to unsustainable growth [P186].\n\nDanilo Türk held the position of president from 2007 to 2012 [P188]. Borut Pahor became Prime Minister from November 2008. Faced by the global economic crisis, his government proposed economic reforms, but they were rejected by the opposition leader Janez Janša and blocked by referendums in 2011 [P52,P54]. In 2010, Slovenia joined the OECD [P189]. The number of people immigrating into Slovenia rose steadily from 1995, and after joining the EU in 2004, the annual number of immigrants doubled by 2006 and increased by half yet again by 2009. No territorial change is indexed for this interval [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (58 Slovenia:outOfScopeParagraphs, 120 Slovenia:inScopeParagraphs, 31 History of Slovenia:outOfScopeParagraphs, 123 History of Slovenia:inScopeParagraphs, 210 passages); WIKIDATA: USED (1 outOfScopeStatements, 614 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

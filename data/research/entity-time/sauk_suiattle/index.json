@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sauk_suiattle",
+  "entity_name": "Sauk Suiattle",
+  "contexts": [
+    {
+      "context_id": "ctx:sauk_suiattle:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sauk Suiattle: historical territory and polity, 1492–1492",
+      "narrative_text": "The available evidence for the Sauk Suiattle territory consists solely of a dated observation for 1492. At that date, the spatial measurements record two changes of type 2, with an area of 0 km² at both the start and end of the interval, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. Thus, the measured extent remained constant at zero across the interval [K2].\n\nThe Sauk-Suiattle Indian Tribe, commonly known as the Sauk-Suiattle Tribe, is a federally recognized tribe of Sauk people located in western Washington state; this is the historical status associated with the record [K2]. Beyond these points, the evidence does not establish the historical state of the polity or its territory at 1492 in further detail, and the direct cause of the recorded changes remains unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

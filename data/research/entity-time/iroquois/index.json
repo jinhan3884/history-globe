@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:iroquois",
+  "entity_name": "Iroquois",
+  "contexts": [
+    {
+      "context_id": "ctx:iroquois:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Iroquois: historical territory and polity, 1500–1530",
+      "narrative_text": "Between 1500 and 1530, the territory associated with the Iroquois, the confederacy of Iroquoian-speaking indigenous peoples in northeast North America also known as the Haudenosaunee Confederacy, underwent a recorded transition in its spatial extent [K2]. The measured area contracted from 308240 km² to 112648 km² over this interval, a substantial reduction in recorded extent, while the accounting of changes records two modifications with no area added and none lost, a net change of zero [K2]. The classification of this interval as a historical transition indicates a period of change rather than continuity, yet the available evidence does not specify which historical actors carried out the recorded adjustments, nor does it identify any events connected to the contraction [K2]. The apparent tension between the large decrease in measured area and the zero net balance of added and lost area also cannot be explained from the evidence currently available [K2]. The direct cause of the territorial change between 1500 and 1530 therefore remains unresolved after research, as does the precise mechanism reconciling the recorded figures; further evidence would be required to attribute the transition to any specific historical process or actor [K2].",
+      "data_note": "Data basis for 1500–1530: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:iroquois:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Iroquois: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the territory associated with the Iroquois remained unchanged in extent, measuring 112648 square kilometres at the start of the interval and 112648 square kilometres at its end, with no land added and none lost, yielding a net change of zero square kilometres [K2]. This stability marks the interval as a period of territorial continuity rather than expansion or contraction [K2].\n\nThe people associated with this territory were the Haudenosaunee Confederacy, also known as the Iroquois, a confederacy of Iroquoian-speaking indigenous peoples in northeast North America [K2]. The continuity of the measured area across the interval indicates that the confederacy's territorial footprint held steady through these decades [K2].\n\nBeyond this territorial stability and the confederacy's identity as described, the available evidence does not record the political, social, or demographic developments that unfolded among the Haudenosaunee between 1530 and 1600 [K2]. The reasons why the territory remained stable during this period, and whether any internal or external factors shaped that stability, are not documented in the evidence examined, and the direct cause of the unchanged boundaries remains unresolved after research [K2]. No events of expansion, loss, or boundary adjustment can be affirmed for this interval on the basis of what has been established [K2].",
+      "data_note": "Data basis for 1530–1600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:iroquois:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Iroquois: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory of the Iroquois—the Haudenosaunee Confederacy, a confederacy of Iroquoian-speaking indigenous peoples in northeast North America—remained stable in extent. The measured area was 112648 km² at the start of the interval and 112648 km² at its end, with no territory added, none lost, and a net change of 0 km² [K2]. No passage or statement evidence is available for this interval, so the political, military, or social developments affecting the confederacy during these years, and the causes of the territorial stability observed, remain unresolved after research [K2]. What the evidence establishes is limited to the geographic continuity of the confederacy's holdings across the first half of the seventeenth century [K2].",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:iroquois:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Iroquois: historical territory and polity, 1650–1700",
+      "narrative_text": "The Haudenosaunee Confederacy, also known as the Iroquois, were a confederacy of Iroquoian-speaking indigenous peoples in northeast North America during the period from 1650 to 1700. Over these fifty years, the territory held by the confederacy remained unchanged in extent. It measured 112648 km² at the start of the interval and 112648 km² at its close, with no land added, no land lost, and a net change of 0 km² [K2]. In spatial terms, the period was one of stability [K2].\n\nThe interval is nonetheless marked as one of historical transition, meaning that some change affecting the polity is understood to have taken place between 1650 and 1700. No documentary evidence is available to describe what that change involved. Whether it concerned internal political arrangements, relations with neighboring peoples, warfare, diplomacy, disease, or population movement cannot be determined from the material at hand. The direct cause of the transition therefore remains unresolved after research. What can be affirmed is limited to two points: the identity of the Haudenosaunee as a confederacy of Iroquoian-speaking peoples in northeast North America, and the fixed extent of 112648 km² that characterized their territory without addition or loss throughout the period from 1650 to 1700 [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:iroquois:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Iroquois: historical territory and polity, 1700–1715",
+      "narrative_text": "During the interval from 1700 to 1715, the Haudenosaunee Confederacy—a confederacy of Iroquoian-speaking indigenous peoples in northeast North America—underwent significant diplomatic reorientation. In July 1701, they concluded the \"Nanfan Treaty\", deeding some of their conquered land, a large tract north of the Ohio River, to the English. In that same year, the Haudenosaunee negotiated peace with the French, and together they signed the Great Peace of Montreal, with the participation of the leading Huron diplomat Kondiaronk [P2]. These agreements marked a shift after the decades-long Beaver Wars, which beginning in 1609 the League had fought against the French, their Huron allies, and neighboring tribes including the Petun, Erie, and Susquehannock [P1]. A map of the period indicates Haudenosaunee claims extending through the 1700s [P1].\n\nThe recorded territorial extent changed over this interval from 112648 to 108063 square kilometres, with no area added or lost and a net change of zero square kilometres [K2]. Whether this measured change relates to the treaty cessions of 1701 remains unresolved after research, as the evidence does not establish a direct cause.\n\nThe population context of the confederacy in this period was also shaped by movement of peoples. A. de Lahontan had estimated the Haudenosaunee population around 1690 at 70000 people, averaging 14000 in each of five tribes [P7]. In the years following this interval, from 1713 to 1722, the Haudenosaunee population was augmented when the Tuscarora migrated north to New York and joined them as the sixth nation [P8]. During the 18th century, the Catholic Canadian Haudenosaunee outside Montreal also reestablished ties with the League Haudenosaunee [P4].",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (9 n3Passages, 9 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

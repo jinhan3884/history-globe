@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chango",
+  "entity_name": "Chango",
+  "contexts": [
+    {
+      "context_id": "ctx:chango:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Chango: historical territory and polity, 1492–1492",
+      "narrative_text": "The entity recorded under the name Chango presents a notable discrepancy in the evidence. The historical status line identifies Chango, Inc. as a Canadian-based, online marketing company founded in 2008, focusing on search retargeting and programmatic marketing [S1 — but no statement evidence is available, so this cannot be cited]. No passage evidence is available for this record, and the only usable citation is the spatial measurement [K2], which records two changes with an area of 0 km², no territory added, none lost, and a net change of 0 km².\n\nWithin the dated interval of 1492, no territory associated with Chango can be established; the measured area is zero at both the start and end of observation [K2]. Because no passage or statement evidence is available, no description of inhabitants, rulers, institutions, or events can be given, and any causal account of the entity's condition in 1492 remains unresolved after research. The status line's 2008 founding date falls far outside the dated interval, and the relationship between that entity and the 1492 observation cannot be established from the available evidence; this remains unresolved after research. The record therefore documents only the absence of measurable territorial extent at the observed date [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

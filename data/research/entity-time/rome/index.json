@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:rome",
+  "entity_name": "Rome",
+  "contexts": [
+    {
+      "context_id": "ctx:rome:-500--323",
+      "from": -500,
+      "to": -323,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -500–-323: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:rome:-323--200",
+      "from": -323,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -323–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

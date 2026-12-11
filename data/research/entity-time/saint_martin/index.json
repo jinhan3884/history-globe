@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:saint_martin",
+  "entity_name": "Saint Martin",
+  "contexts": [
+    {
+      "context_id": "ctx:saint_martin:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1715–1783",
+      "narrative_text": "During the 18th century, the French and Dutch on Saint Martin developed cotton, tobacco, and sugar plantations, leading to the importation of a significant number of African slaves, who eventually outnumbered the European settlers on the island [P1]. In 1763, Saint Martin was administratively merged into France's Guadeloupe colony [P2]. Throughout this period, the precise alignment of the border between the French and Dutch sides remained unsettled; between 1648 and 1816, conflicts changed the boundary sixteen times [P5].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (21 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 13 History of Saint Martin:outOfScopeParagraphs, 3 History of Saint Martin:inScopeParagraphs, 5 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the island of Saint Martin remained divided between French and Dutch control, with the precise alignment of the border continuing to shift. Between 1648 and 1816, conflicts changed the boundary sixteen times [P5]. The plantation economy, based on cotton, tobacco, and sugar and reliant on enslaved African labour that had been established earlier in the 18th century, continued during this period [P1].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (21 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 13 History of Saint Martin:outOfScopeParagraphs, 3 History of Saint Martin:inScopeParagraphs, 5 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1800–1815",
+      "narrative_text": "During the early 19th century, various adjustments to the precise alignment of the border between the French and Dutch sides of Saint Martin continued, with the boundary eventually settling at its current position by 1817 [P1][P7]. The French held the northern part of the island and the coast facing Anguilla, while the Dutch controlled the area around the fort on the south coast [P7]. Relations between the two sides were not always cordial; between 1648 and 1816, conflicts changed the border sixteen times [P7].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (19 Collectivity of Saint Martin:outOfScopeParagraphs, 6 Collectivity of Saint Martin:inScopeParagraphs, 12 History of Saint Martin:outOfScopeParagraphs, 4 History of Saint Martin:inScopeParagraphs, 8 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1815–1880",
+      "narrative_text": "Following the final adjustments to the border between the French and Dutch sides of Saint Martin, the boundary settled at its current position by 1817 [P1]. During the 18th century, the French and Dutch had developed cotton, tobacco, and sugar plantations on the island, leading to the importation of a significant number of African slaves, who eventually outnumbered the European settlers [P1][P8]. Subjected to cruel treatment, slaves staged rebellions, and their overwhelming numbers made them impossible to ignore [P8]. The French abolished slavery on 28 May 1848 following a decree by the provisional government, which had immediate repercussions on the Dutch side; the entire enslaved population of the Diamond Estate Plantation fled to the French side, where they were recognized as free individuals [P1]. Slaves on the Dutch side of the island protested and threatened to flee to the French side to seek asylum. The local Dutch authorities relented and emancipated the colonies' slaves. While this decree was respected locally, it was not until 1 July 1863, when the Dutch abolished slavery in all of their island colonies, that the slaves became legally free [P1][P9].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (20 Collectivity of Saint Martin:outOfScopeParagraphs, 5 Collectivity of Saint Martin:inScopeParagraphs, 11 History of Saint Martin:outOfScopeParagraphs, 5 History of Saint Martin:inScopeParagraphs, 9 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1880–1900",
+      "narrative_text": "The period from 1880 to 1900 in Saint Martin followed the abolition of slavery on the French side in 1848 and on the Dutch side in 1863 [P1][P7][P8]. The precise alignment of the border between the French and Dutch sides of the island had already settled at its current position by 1817 [P1]. Beyond these developments, the available evidence does not describe specific events on the island during this interval.",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (21 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 12 History of Saint Martin:outOfScopeParagraphs, 4 History of Saint Martin:inScopeParagraphs, 8 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1900–1914",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P2][P4]. No territorial change is indexed for this interval [K2]. Beyond these developments, the available evidence does not describe specific events on the island during this interval.",
+      "data_note": "Data basis for 1900–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 13 History of Saint Martin:outOfScopeParagraphs, 3 History of Saint Martin:inScopeParagraphs, 7 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1914–1920",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P1][P2]. No territorial change is indexed for this interval [K2]. Beyond these developments, the available evidence does not describe specific events on the island during this interval.",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (25 Collectivity of Saint Martin:outOfScopeParagraphs, 2 Collectivity of Saint Martin:inScopeParagraphs, 14 History of Saint Martin:outOfScopeParagraphs, 2 History of Saint Martin:inScopeParagraphs, 4 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1920–1930",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P1][P2]. No territorial change is indexed for this interval [K2]. Beyond these developments, the available evidence does not describe specific events on the island during this interval.",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (25 Collectivity of Saint Martin:outOfScopeParagraphs, 2 Collectivity of Saint Martin:inScopeParagraphs, 14 History of Saint Martin:outOfScopeParagraphs, 2 History of Saint Martin:inScopeParagraphs, 4 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1930–1938",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P1][P3]. No territorial change is indexed for this interval [K2]. Beyond these developments, the available evidence does not describe specific events on the island during this interval.",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 14 History of Saint Martin:outOfScopeParagraphs, 2 History of Saint Martin:inScopeParagraphs, 5 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1938–1945",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P1][P3]. Things improved during the Second World War as the Americans built an airstrip on the Dutch side of the island [P1][P3]. No territorial change is indexed for this interval [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Collectivity of Saint Martin:outOfScopeParagraphs, 4 Collectivity of Saint Martin:inScopeParagraphs, 13 History of Saint Martin:outOfScopeParagraphs, 3 History of Saint Martin:inScopeParagraphs, 6 passages); WIKIDATA: USED (26 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1945-1994",
+      "from": 1945,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1945–1994",
+      "narrative_text": "By the first decades of the 20th century Saint Martin's economy was in a poor state, prompting many to emigrate [P2]. During the Second World War the Americans built an airstrip on the Dutch side of the island, which brought improvement [P2][P14]. In 1946 Saint Martin, along with Saint Barthélemy, was formally subsumed as an arrondissement into the Guadeloupe département [P2][P14]. Tourism started expanding from the 1960s–70s onward, eventually becoming the dominant sector of Saint Martin's economy [P2][P14]. No territorial change is indexed for this interval [K2].",
+      "data_note": "Data basis for 1945–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (8 Collectivity of Saint Martin:outOfScopeParagraphs, 19 Collectivity of Saint Martin:inScopeParagraphs, 11 History of Saint Martin:outOfScopeParagraphs, 5 History of Saint Martin:inScopeParagraphs, 20 passages); WIKIDATA: USED (0 outOfScopeStatements, 90 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 1994–2000",
+      "narrative_text": "In 1995, Hurricane Luis struck Saint Martin, causing immense destruction and resulting in 12 deaths [P2]. The direct cause of the hurricane's particular severity remains unresolved after research. Life expectancy on the island stood at 76.77 years in 1999 [S56]. Population data for the period remains unresolved, as the earliest census figures available are from 2011 [S35].\n\nNo territorial change is indexed for the 1994–2000 interval [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (10 Collectivity of Saint Martin:outOfScopeParagraphs, 17 Collectivity of Saint Martin:inScopeParagraphs, 11 History of Saint Martin:outOfScopeParagraphs, 5 History of Saint Martin:inScopeParagraphs, 19 passages); WIKIDATA: USED (0 outOfScopeStatements, 90 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_martin:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Martin, 2000–2010",
+      "narrative_text": "In 2007, Saint Martin was detached from Guadeloupe and became a territorial collectivity with its own Prefect and Territorial Council [P2]. Life expectancy on the island rose from 76.97 years in 2000 [S57] to 77.17 years in 2001 [S58], 77.37 in 2002 [S59], 77.57 in 2003 [S60], 77.72 in 2004 [S61], 77.87 in 2005 [S62], 78.07 in 2006 [S63], 78.22 in 2007 [S64], 78.37 in 2008 [S65], 78.57 in 2009 [S66], and 78.72 in 2010 [S67]. The population was recorded at 36,286 in the 2011 census [S35]. No territorial change is indexed for the 2000–2010 interval [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (10 Collectivity of Saint Martin:outOfScopeParagraphs, 17 Collectivity of Saint Martin:inScopeParagraphs, 11 History of Saint Martin:outOfScopeParagraphs, 5 History of Saint Martin:inScopeParagraphs, 19 passages); WIKIDATA: USED (0 outOfScopeStatements, 90 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

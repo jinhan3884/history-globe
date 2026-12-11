@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:new_south_wales",
+  "entity_name": "New South Wales",
+  "contexts": [
+    {
+      "context_id": "ctx:new_south_wales:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "New South Wales, 1815–1815",
+      "narrative_text": "At the recorded boundary date of 1815, the documented record describes the colony's standing situation under Governor Lachlan Macquarie, who served as the last autocratic Governor of New South Wales from 1810 to 1821 [P55]. Central to Macquarie's policy was his treatment of the emancipists, whom he decreed should be treated as social equals to free-settlers in the colony; against opposition, he appointed emancipists to key government positions including Francis Greenway as colonial architect and William Redfern as a magistrate; London judged his public works to be too expensive and society was scandalised by his treatment of emancipists [P56]. The state's recorded position lay at the coordinates given for the colony [S168].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (89 New South Wales:outOfScopeParagraphs, 43 New South Wales:inScopeParagraphs, 66 History of New South Wales:outOfScopeParagraphs, 25 History of New South Wales:inScopeParagraphs, 67 passages); WIKIDATA: USED (14 outOfScopeStatements, 273 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

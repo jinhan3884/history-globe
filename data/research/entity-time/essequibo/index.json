@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:essequibo",
+  "entity_name": "Essequibo",
+  "contexts": [
+    {
+      "context_id": "ctx:essequibo:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Essequibo, 1650–1700",
+      "narrative_text": "The interval covers the Dutch colony's struggles. Around the river, plantations were created where slaves cultivated cotton, indigo and cacao; somewhat further downstream, on Forteiland or \"Great Flag Island\", Fort Zeelandia was built; from 1624 the area was permanently inhabited and from 1632, together with Pomeroon, it was put under the jurisdict [P3]. From then on Pomeroon was called 'Nova Zeelandia'; in 1658, cartographer Cornelis Goliath created a map of the colony, planned to build a new city, and built a fortress there called \"New Middelburg\", but the Second Anglo-Dutch War (1665-1667) put an end to these plans [P4]. The following years the Zeelanders sent a squadron of ships to retake the area; in 1667 Surinam (English colony) to the east was captured from the English by Abraham Crijnssen, and by then abandoned Essequibo was occupied by Matthys Bergenaar; in 1670 the Chamber of the WIC in Zeeland took over cont [P5]. In 1689 Pomeroon was destroyed by French pirates, and abandoned; the Chamber of the WIC in Zeeland kept control over the colonies, which sometimes led to criticism from the Chamber of the WIC in Amsterdam, who also wanted to start plantations there; the Zeelanders however, had established the colony [P6]. The colony's recorded position lay at the coordinates given for the territory [S1].\r\n\r\nThree recorded changes left the measured extent of 63,137 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (30 Essequibo (colony):outOfScopeParagraphs, 6 Essequibo (colony):inScopeParagraphs, 6 passages); WIKIDATA: USED (1 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:saint_vincent_and_the_grenadines",
+  "entity_name": "Saint Vincent and the Grenadines",
+  "contexts": [
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1715-1815",
+      "from": 1715,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1715–1815",
+      "narrative_text": "The first Europeans to occupy Saint Vincent were the French, who settled at Barrouallie on the leeward side of the island in 1719 [P1][P6][P10]. They imported enslaved Black Africans to work plantations producing sugar, coffee, indigo, tobacco, cotton, and cocoa [P1][P6][P11]. During the Seven Years' War, the British captured the island and drove the French out of Barrouallie, a claim confirmed by the Treaty of Paris in 1763 [P1][P6][P11]. On taking control, the British laid the foundations of Fort Charlotte and continued the importation of slaves to work the plantations [P2][P6].\n\nThe Garifuna, an Afro-Indigenous creole people on the island, opposed the British presence and entered into open conflict, starting the First Carib War, which lasted from 1772 to 1773 [P2][P5][P7][P12]. The conflict arose from British attempts to extend colonial settlements into Black Carib territories; a military assault was launched in 1772 with the objective of subjugating and deporting the Caribs [P13]. British unfamiliarity with the windward lands and effective Carib defence of the island's difficult mountain terrain blunted the advance, and political opposition in London prompted calls for the expedition to be ended [P13]. The peace agreement signed in 1773 delineated boundaries between British and Carib areas of the island [P13].\n\nDuring the Anglo-French War (1778–1783), the French recaptured Saint Vincent in 1779 [P2][P5][P7][P14]. However, the British regained control under the Treaty of Versailles in 1783 [P2][P5][P7][P14]. The Second Carib War began in March 1795, led by paramount chief Joseph Chatoyer and supported by French Revolutionary advisors including Victor Hugues from Martinique [P3][P14]. The Caribs gained control of most of the island except the immediate area around Kingstown, which was saved by the timely arrival of British reinforcements [P14]. A major military expedition by General Ralph Abercromby crushed the Carib opposition in 1797 [P3][P15]. More than 5,000 Black Caribs were deported from Saint Vincent first to the island of Baliceaux, off Bequia, where half of them died, and then to the island of Roatán off the coast of present-day Honduras, where they later became known as the Garifuna people [P3][P15].\n\nIn 1806, the construction of Fort Charlotte was completed [P3]. The La Soufrière volcano erupted in 1812, resulting in considerable destruction [P4][P16]. No territorial change is indexed for the 1715–1815 interval [K2].",
+      "data_note": "Data basis for 1715–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (46 Saint Vincent and the Grenadines:outOfScopeParagraphs, 9 Saint Vincent and the Grenadines:inScopeParagraphs, 5 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 11 History of Saint Vincent and the Grenadines:inScopeParagraphs, 18 passages); WIKIDATA: USED (169 outOfScopeStatements, 139 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1815-1914",
+      "from": 1815,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1815–1914",
+      "narrative_text": "The British abolished slavery in Saint Vincent, as in all other British West Indies colonies, in 1834, and an apprenticeship period followed which ended in 1838 [P3]. Labour shortages on the plantations resulted, initially addressed by the immigration of indentured servants; starting from 1845, Portuguese Catholic settlers arrived from Madeira, with around 2,100 arrivals from Portugal recorded from 1845 to 1850 [P3]. Between 1861 and 1888, a new wave of immigration occurred, with shiploads of Indian labourers arriving [P3]. Many landowners abandoned their estates, leaving the land to be cultivated by formerly enslaved people, and conditions remained harsh for both former slaves and immigrant agricultural workers as depressed world sugar prices kept the economy stagnant until the turn of the 20th century [P12].\n\nA representative assembly was authorised in 1876, and Crown Colony government was installed in 1877 [P4][P6][P12]. Britain made several attempts to unify Saint Vincent with the other Windward Islands under a single administration [P4][P6][P13]. In 1902, the La Soufrière volcano erupted, killing 1,500 to 2,000 people; much farmland was damaged and the economy deteriorated [P3][P6][P13]. No territorial change is indexed for the 1815–1914 interval [K2].",
+      "data_note": "Data basis for 1815–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (47 Saint Vincent and the Grenadines:outOfScopeParagraphs, 8 Saint Vincent and the Grenadines:inScopeParagraphs, 7 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 9 History of Saint Vincent and the Grenadines:inScopeParagraphs, 15 passages); WIKIDATA: USED (168 outOfScopeStatements, 140 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1914–1920",
+      "narrative_text": "In the aftermath of the 1902 eruption of La Soufrière, much farmland remained damaged and the economy continued to deteriorate [P1][P3]. The exact course of events in Saint Vincent during this period remains unresolved after research, as the evidence does not document specific developments on the island. A Crown Colony government had been installed in 1877 and remained in place [P4][P5]. No territorial change is indexed for the 1914–1920 interval [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (51 Saint Vincent and the Grenadines:outOfScopeParagraphs, 4 Saint Vincent and the Grenadines:inScopeParagraphs, 11 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 5 History of Saint Vincent and the Grenadines:inScopeParagraphs, 8 passages); WIKIDATA: USED (167 outOfScopeStatements, 141 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1920–1930",
+      "narrative_text": "A legislative council was created in 1925 with a limited franchise, marking a development in the island's colonial governance [P2][P4][P7]. The economy, which had remained stagnant since the turn of the century due to depressed world sugar prices, continued to face challenges, with the exact details of recovery unresolved after research [P7]. No territorial change is indexed for the 1920–1930 interval [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (49 Saint Vincent and the Grenadines:outOfScopeParagraphs, 6 Saint Vincent and the Grenadines:inScopeParagraphs, 11 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 6 History of Saint Vincent and the Grenadines:inScopeParagraphs, 11 passages); WIKIDATA: USED (157 outOfScopeStatements, 151 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1930–1938",
+      "narrative_text": "The 1930s marked a period of quiet colonial administration on Saint Vincent. A legislative council had been created in 1925 with a limited franchise, but no further constitutional changes occurred during this interval [P2][P5][P8]. The island's economy, still recovering from the devastating 1902 eruption of La Soufrière, continued to struggle with depressed agricultural conditions [P1][P5][P8]. In 1932, Saint Vincent received the ISO code \"WV\" as British colonial administrative codification was extended [S126]. No territorial change is indexed for the 1930–1938 interval [K2].",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (48 Saint Vincent and the Grenadines:outOfScopeParagraphs, 7 Saint Vincent and the Grenadines:inScopeParagraphs, 11 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 6 History of Saint Vincent and the Grenadines:inScopeParagraphs, 12 passages); WIKIDATA: USED (148 outOfScopeStatements, 160 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1938–1945",
+      "narrative_text": "The Second World War years brought little documented change to Saint Vincent's colonial status. The legislative council established in 1925 with a limited franchise remained the sole representative body, and the Crown Colony government installed in 1877 continued to administer the island [P2][P5][P8]. No territorial change is indexed for the 1938–1945 interval [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (41 Saint Vincent and the Grenadines:outOfScopeParagraphs, 14 Saint Vincent and the Grenadines:inScopeParagraphs, 11 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 6 History of Saint Vincent and the Grenadines:inScopeParagraphs, 17 passages); WIKIDATA: USED (131 outOfScopeStatements, 177 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1945-1994",
+      "from": 1945,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1945–1994",
+      "narrative_text": "The post-war period brought significant constitutional and political change to Saint Vincent. Universal adult suffrage was granted in 1951, extending the franchise beyond the limited electorate of the legislative council created in 1925 [P2][P5][P8][P13]. In the 1960s, Britain made another attempt to unify its Windward Islands, including Saint Vincent, into a single politically unified entity called the West Indies Federation, driven by a desire to grant the region independence; however, the federation collapsed in 1962 [P3][P6][P9][P14]. Saint Vincent was granted associate statehood status on 27 October 1969, giving it complete control over its internal affairs while falling short of full independence in law [P3][P6][P9][P12][P17].\n\nIn April 1979, La Soufrière erupted once more. Although no one was killed, thousands were evacuated and extensive agricultural damage occurred [P4][P10][P15][P36]. Later that year, on 27 October 1979, Saint Vincent and the Grenadines gained full independence, the last of the Windward Islands to do so; the date is now celebrated as Independence Day [P4][P10][P15][P17][P36]. The country opted to remain within the Commonwealth of Nations, retaining Queen Elizabeth II as monarch, represented locally by a Governor-General [P4][P37]. Independence had been preceded by a referendum in 1979 [P17][P53]. The country joined the Commonwealth of Nations in 1979 and the United Nations in 1980 [S31][S32].\n\nMilton Cato of the centre-left Saint Vincent Labour Party, who had been Premier since 1974, became the country's first Prime Minister [P4][P5]. During Cato's time in office, a brief rebellion erupted on Union Island in December 1979, led by Lennox 'Bumba' Charles. Inspired by the recent revolution on Grenada, Charles alleged neglect of the island by the central government, but the revolt was swiftly put down and Charles was arrested [P5][P7]. A series of strikes also occurred in the early 1980s [P6]. In the 1984 Vincentian general election, Cato was defeated by James Fitz-Allen Mitchell of the centre-right New Democratic Party [P4][P5]. Mitchell remained Prime Minister for 16 years, winning three consecutive elections, and was at the forefront of attempts to improve regional integration [P6]. In 1980 and 1987, hurricanes damaged many banana and coconut plantations on the islands [P6]. The population grew from approximately 81,000 in 1960 to around 108,000 by 1994 [S65][S66][S67][S68][S69][S70][S71][S72][S73][S74][S75][S76][S77][S78][S79][S80][S81][S82][S83][S84][S85][S86][S87][S88][S89][S90][S91][S92][S93][S94][S95][S96][S97][S98][S99]. Life expectancy at birth rose from about 69 years in 1999 to over 72 years by the end of the interval [S225][S226][S227][S228][S229][S230][S231]. No territorial change is indexed for the 1945–1994 interval [K2].",
+      "data_note": "Data basis for 1945–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (6 Saint Vincent and the Grenadines:outOfScopeParagraphs, 51 Saint Vincent and the Grenadines:inScopeParagraphs, 8 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 9 History of Saint Vincent and the Grenadines:inScopeParagraphs, 54 passages); WIKIDATA: USED (0 outOfScopeStatements, 304 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 1994–2000",
+      "narrative_text": "James Fitz-Allen Mitchell of the New Democratic Party remained Prime Minister throughout this interval, having won three consecutive elections since 1984 [P5][P6]. He continued his efforts to improve regional integration [P6]. In 1998 and 1999, hurricane seasons were very active; Hurricane Lenny in 1999 caused extensive damage to the west coast of the island [P6]. The population remained relatively stable at around 108,000 throughout the period [S99][S100][S101][S102][S103][S104]. In 2000, Arnhim Eustace became Prime Minister after taking over the leadership of the NDP following Mitchell's retirement [P6]. No territorial change is indexed for the 1994–2000 interval [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (8 Saint Vincent and the Grenadines:outOfScopeParagraphs, 49 Saint Vincent and the Grenadines:inScopeParagraphs, 9 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 8 History of Saint Vincent and the Grenadines:inScopeParagraphs, 51 passages); WIKIDATA: USED (1 outOfScopeStatements, 303 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_vincent_and_the_grenadines:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Vincent and the Grenadines, 2000–2010",
+      "narrative_text": "Arnhim Eustace served briefly as Prime Minister after replacing James Mitchell in 2000, but was defeated a year later by Ralph Gonsalves of the Unity Labour Party, the successor to the Saint Vincent Labour Party [P6]. Gonsalves, a left-winger known in the country as \"Comrade Ralph\", argued that European nations owe Caribbean nations reparations for their role in the Atlantic slave trade [P6]. He won a second term in 2005 and a third in 2010 [P6]. The economy showed a GDP per capita rising from about US$2,400 in 1999 to around US$2,070 by 2010 [S188][S189][S190][S191][S192][S193][S194][S195][S196][S197][S198][S199]. In 2009, a referendum was held on a proposal to adopt a new constitution that would make the country a republic, replacing Queen Elizabeth II as head of state with a non-executive president. The proposal, supported by Gonsalves, required a two-thirds majority but was defeated, with 29,019 votes (55.64 per cent) in favour and 22,493 (43.13 per cent) against [P7]. The population grew modestly from about 108,000 in 2000 to around 109,300 by 2010 [S104][S105][S106][S107][S108][S109][S110][S111][S112][S113][S114]. No territorial change is indexed for the 2000–2010 interval [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (8 Saint Vincent and the Grenadines:outOfScopeParagraphs, 49 Saint Vincent and the Grenadines:inScopeParagraphs, 9 History of Saint Vincent and the Grenadines:outOfScopeParagraphs, 8 History of Saint Vincent and the Grenadines:inScopeParagraphs, 51 passages); WIKIDATA: USED (1 outOfScopeStatements, 303 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

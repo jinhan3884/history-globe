@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:takelma",
+  "entity_name": "Takelma",
+  "contexts": [
+    {
+      "context_id": "ctx:takelma:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Takelma: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the historical record places the Takelma as a language spoken by the Latgawa and Takelma peoples and by the Cow Creek band of the Upper Umpqua, in Oregon, United States. The recorded spatial measurements for this date show an area of 0 km², with 0 km² added, 0 km² lost, and a net change of 0 km² across two recorded changes [K2]. No passages or statements supply further detail about the peoples or their territory at this date, and the direct cause of these spatial measurements remains unresolved after research. The available evidence establishes only the linguistic affiliation of these groups and their location in Oregon, without describing founding events, territorial extent beyond the figures given, or any later development [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

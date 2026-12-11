@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:gondwana",
+  "entity_name": "Gondwana",
+  "contexts": [
+    {
+      "context_id": "ctx:gondwana:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Gondwana: historical territory and polity, 1492–1492",
+      "narrative_text": "Gondwana is described in the available evidence as a large landmass, sometimes referred to as a supercontinent [P1]. For the dated observation in 1492, the record provides no account of any founding, formation event, or dissolution, and no specific historical actors or dated actions are attested for that year [P1]. The formation section of the source material includes references to scholarly works concerning the birth of Gondwanaland in the interval 600–530 Ma, but these concern deep geological time and do not supply events for 1492 [P1]. Nor does the evidence identify any direct cause of change affecting the entity at that date; accordingly, any direct cause remains unresolved after research [P1].\n\nThe spatial record for 1492 lists two recorded changes of type 2, yet the measured area remained 0 km² on both occasions, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, the two recorded changes produced no measurable alteration in territory [K2]. Whether these entries reflect observational limits or genuine historical conditions cannot be determined from the evidence provided, and the direct cause of the recorded changes remains unresolved after research [K2]. What can be affirmed is only the descriptive status: that Gondwana was regarded as a large landmass, sometimes called a supercontinent [P1], observed at the first or last available dated point in 1492 [P1], with no territorial gain or loss recorded for that year [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mongol_empire",
+  "entity_name": "Mongol Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:mongol_empire:1200-1200",
+      "from": 1200,
+      "to": 1200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mongol Empire, 1200–1200",
+      "narrative_text": "At the recorded boundary date of 1200, the documented record describes the background of the Mongol rise. The major tribes of the Mongolian plateau and nearby polities shaped the mid-12th century landscape; one nephew of Qutula Khan, named Yesugei, had some success fighting against the Tatars and was a great friend of Toghrul, the khan of the Kereit [P1][P2]. As an adult, Temüjin formed alliances with his father's ally Toghrul and an old friend named Jamukha, then leader of his own tribe [P3]. In 1187, Jamukha decisively defeated Temüjin, who took refuge in China; sponsored by the Jin, he returned to the steppe in 1196 and gained power [P4]. Relations with Toghrul ruptured in 1203, but Temüjin managed to avoid utter defeat and overcome Toghrul; the Naimans were subjugated [P5]. In 1206, Temüjin was proclaimed Genghis Khan of the united Mongol Empire [P6]. The empire's recorded position lay at the coordinates given for the realm [S52], with Mongolian recorded among its languages in registry form [S19].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1200–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (121 Mongol Empire:outOfScopeParagraphs, 69 Mongol Empire:inScopeParagraphs, 47 passages); WIKIDATA: USED (13 outOfScopeStatements, 52 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

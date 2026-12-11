@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:shoshone_bannock",
+  "entity_name": "Shoshone-Bannock",
+  "contexts": [
+    {
+      "context_id": "ctx:shoshone_bannock:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Shoshone-Bannock: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the available record for the Shoshone-Bannock contains no measured territorial extent: the recorded area stands at 0 km², with no land added or lost and a net change of 0 km² [K2]. No textual passages or statements survive in this record to describe the polity's people, leadership, or activities at that date, so any account of their circumstances in 1492 cannot be constructed from the evidence at hand. What can be stated is the state of the record itself: two changes are noted for the interval, yet they produced no measurable alteration in territory [K2]. The direct cause of this absence of measured area remains unresolved after research, since the record offers no explanatory information. The year 1492 should be understood simply as the earliest available dated observation for the Shoshone-Bannock in this record, not as a founding moment; no evidence establishes when the polity came into being [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

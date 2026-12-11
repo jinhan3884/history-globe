@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:british_guiana",
+  "entity_name": "British Guiana",
+  "contexts": [
+    {
+      "context_id": "ctx:british_guiana:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Guiana, 1783–1800",
+      "narrative_text": "British Guiana lay on the northern coast of South America [S17], its language English [S21][S27]. At the end of the eighteenth century the lands that would later be known as British Guiana were Dutch possessions: the Dutch had established two colonies in the area, Essequibo, administered by the Dutch West India Company, and Berbice, administered by the Berbice Association, and the Company had founded a third colony, Demerara, in the mid-18th century; the English had made at least two unsuccessful attempts in the 17th century to colonise these lands [P1]. During the French Revolutionary Wars of the late 18th century, when the Netherlands were occupied by the French and Great Britain and France were at war, Britain took over the colony in 1796 [P1]. A British expeditionary force was dispatched from its colony of Barbados to seize the colonies from the French-dominated Batavian Republic, and the colonies surrendered without a struggle [P2]. Initially very little changed, as the British agreed to allow the long-established laws of the colonies to remain in force [P2]. Across the period the territory's extent recorded no net change, its area holding at 207,147 km², with nothing added and nothing lost [K2]. What the evidence does not supply is any record of internal developments within the colonies between 1783 and 1796 or of the conditions of their administration under the British occupation after 1796; the direct causes of the quietness of the 1796 surrender, beyond the French occupation of the Netherlands recorded in the evidence, remain unresolved after research.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (1 British Guiana:outOfScopeParagraphs, 4 British Guiana:inScopeParagraphs, 4 passages); WIKIDATA: USED (6 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:british_guiana:1800-1880",
+      "from": 1800,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Guiana, 1800–1880",
+      "narrative_text": "At the opening of the nineteenth century the three colonies of Essequibo, Demerara, and Berbice on the northern coast of South America stood under British occupation, which had begun in 1796 when Britain, at war with France and with the Netherlands occupied by the French, took over the Dutch colonies during the French Revolutionary Wars [P1]. Very little changed at first, for the British agreed to allow the long-established laws of the colonies to remain in force; in 1802, under the terms of the Treaty of Amiens, Britain returned the colonies to the Batavian Republic [P2]. After Britain resumed hostilities with France in the Napoleonic Wars in 1803, it seized the colonies again less than a year later [P3]. The Netherlands officially ceded the three colonies to the United Kingdom in the Anglo-Dutch Treaty of 1814, the same year recorded as the inception of British Guiana [P3][S9]. The United Kingdom continued the separate administration of the individual colonies until 1822, when the administration of Essequibo and Demerara was combined; in 1831 the administration of Essequibo-Demerara and Berbice was combined in turn, and the united colony became known as British Guiana [P3].\n\nThe territory of the united colony stood at 207147 km² at the start of the interval and at 125491 km² at its end, with nothing added and nothing lost in between [K2]. Postal life acquired a distinctive institution in these decades: the colony's early postage stamps were first issued in 1850, and among them was the unique British Guiana 1c magenta of 1856, which came to rank among the rarest and most expensive stamps in the world [P5]. From 1875 the colony flew a first flag that remained in service until 1906 [S4].",
+      "data_note": "Data basis for 1800–1880: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 2 events, 2 relationships, 3 patterns); WIKIPEDIA: USED (1 British Guiana:outOfScopeParagraphs, 5 British Guiana:inScopeParagraphs, 5 passages); WIKIDATA: USED (3 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:british_guiana:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Guiana, 1880–1900",
+      "narrative_text": "British Guiana remained a British colony on the northern coast of South America throughout the last two decades of the nineteenth century. The territorial extent recorded for the colony stood at 125491 km² at both the beginning and the end of the interval; two changes were recorded, but nothing was added and nothing lost, and the net change was 0 km² [K2]. In 1896 a map delineating the boundary lines of British Guiana was produced, a trace of the continuing attention given to the colony's borders, although the record does not document the boundary events or negotiations behind it, and their direct causes remain unresolved after research [S9]. The colonial flag introduced in 1875 was still in use across these years, remaining in service until 1906 [S4].",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (3 British Guiana:outOfScopeParagraphs, 3 British Guiana:inScopeParagraphs, 3 passages); WIKIDATA: USED (3 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

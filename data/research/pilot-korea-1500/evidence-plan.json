@@ -1,0 +1,421 @@
+{
+  "region": "ha:polity:korea",
+  "regionLabel": "Joseon (조선), atlas entity ha:polity:korea / Wikidata Q28179",
+  "note": "Sources the Korea-1500 pilot pins to disk. Declared here so the run is data-driven, not code. `web` covers the pages the research slices cited for the published rows, so their quoted excerpts can be verified offline. `wikitext` pins article source text for sources whose evidence is infobox/table markup, which the plaintext extract omits. Extended 2026-12-11 with the sources cited by published century rows, so every panel-facing citation has a pinned snapshot.",
+  "wikipedia": [
+    {
+      "source_id": "src:wiki:en:Joseon",
+      "lang": "en",
+      "title": "Joseon",
+      "entityId": "ha:polity:korea"
+    },
+    {
+      "source_id": "src:wiki:en:History_of_Joseon",
+      "lang": "en",
+      "title": "History of Joseon",
+      "entityId": "ha:polity:korea"
+    },
+    {
+      "source_id": "src:wiki:ko:조선",
+      "lang": "ko",
+      "title": "조선",
+      "entityId": "ha:polity:korea"
+    },
+    {
+      "source_id": "src:wiki:ko:연산군",
+      "lang": "ko",
+      "title": "연산군",
+      "entityId": null
+    },
+    {
+      "source_id": "src:wiki:ko:중종반정",
+      "lang": "ko",
+      "title": "중종반정",
+      "entityId": null
+    },
+    {
+      "source_id": "src:wiki:ko:신증동국여지승람",
+      "lang": "ko",
+      "title": "신증동국여지승람",
+      "entityId": null
+    },
+    {
+      "source_id": "src:wiki:ko:임진왜란",
+      "lang": "ko",
+      "title": "임진왜란",
+      "entityId": null
+    },
+    {
+      "source_id": "src:wiki:ko:병자호란",
+      "lang": "ko",
+      "title": "병자호란",
+      "entityId": null
+    },
+    {
+      "source_id": "src:enwiki-imjin-war",
+      "lang": "en",
+      "title": "Imjin War",
+      "entityId": null
+    },
+    {
+      "source_id": "src:enwiki-jungjong",
+      "lang": "en",
+      "title": "Jungjong of Joseon",
+      "entityId": null
+    },
+    {
+      "source_id": "src:enwiki-literati-purges",
+      "lang": "en",
+      "title": "Korean literati purges",
+      "entityId": null
+    },
+    {
+      "source_id": "src:enwiki-seonjo",
+      "lang": "en",
+      "title": "Seonjo of Joseon",
+      "entityId": null
+    },
+    {
+      "source_id": "src:enwiki-three-ports",
+      "lang": "en",
+      "title": "Disturbance of the Three Ports",
+      "entityId": null
+    },
+    {
+      "source_id": "src:kowiki-history-of-joseon",
+      "lang": "ko",
+      "title": "조선의 역사",
+      "entityId": null
+    },
+    {
+      "source_id": "src:kowiki-history-of-joseon-war",
+      "lang": "ko",
+      "title": "조선의 역사",
+      "entityId": null
+    }
+  ],
+  "wikidata": [
+    {
+      "source_id": "src:wd:Q28179",
+      "qid": "Q28179"
+    },
+    {
+      "source_id": "src:wd:Q576338",
+      "qid": "Q576338"
+    }
+  ],
+  "wikidataSearch": [
+    {
+      "source_id": "src:wd:search:연산군",
+      "search": "연산군",
+      "lang": "ko"
+    },
+    {
+      "source_id": "src:wd:search:중종반정",
+      "search": "중종반정",
+      "lang": "ko"
+    },
+    {
+      "source_id": "src:wd:search:신증동국여지승람",
+      "search": "신증동국여지승람",
+      "lang": "ko"
+    },
+    {
+      "source_id": "src:wd:search:병자호란",
+      "search": "병자호란",
+      "lang": "ko"
+    }
+  ],
+  "encykorea": [
+    {
+      "source_id": "src:ek:E0025215",
+      "articleId": "E0025215"
+    },
+    {
+      "source_id": "src:ek:E0036803",
+      "articleId": "E0036803"
+    },
+    {
+      "source_id": "src:ek:E0053933",
+      "articleId": "E0053933"
+    },
+    {
+      "source_id": "src:ek:E0033401",
+      "articleId": "E0033401"
+    },
+    {
+      "source_id": "src:encykorea-eulsa",
+      "articleId": "E0042955"
+    },
+    {
+      "source_id": "src:encykorea-gichuk",
+      "articleId": "E0008462"
+    },
+    {
+      "source_id": "src:encykorea-gimyo",
+      "articleId": "E0008223"
+    },
+    {
+      "source_id": "src:encykorea-hyangnyeonggwa",
+      "articleId": "E0063316"
+    }
+  ],
+  "web": [
+    {
+      "source_id": "src:sillok-kja-1500-10-22",
+      "url": "https://sillok.history.go.kr/id/kja_10610022_002",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 10월 22일 계묘 2/2 기사",
+      "publisher": "국사편찬위원회"
+    },
+    {
+      "source_id": "src:sillok-kja-1500-10-28",
+      "url": "https://sillok.history.go.kr/id/kja_10610028_002",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 10월 28일 기유 2/2 기사",
+      "publisher": "국사편찬위원회"
+    },
+    {
+      "source_id": "src:sillok-kja-1500-11-28",
+      "url": "https://sillok.history.go.kr/id/kja_10611028_001",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 11월 28일 무인 1/2 기사",
+      "publisher": "국사편찬위원회"
+    },
+    {
+      "source_id": "src:sillok-kja-1500-12-29",
+      "url": "https://sillok.history.go.kr/id/kja_10612029_001",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 12월 29일 기유 1/2 기사",
+      "publisher": "국사편찬위원회"
+    },
+    {
+      "source_id": "src:encykorea-eonyang-eupseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036174",
+      "docTitle": "울주 언양읍성 (蔚州 彦陽邑城)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-gim-geukseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0008797",
+      "docTitle": "김극성 (金克成)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-gim-yeongjeong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0009876",
+      "docTitle": "김영정 (金永貞)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-gwon-geon",
+      "url": "https://encykorea.aks.ac.kr/Article/E0006822",
+      "docTitle": "권건 (權健)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-hwangbangchon-yumul",
+      "url": "https://encykorea.aks.ac.kr/Article/E0065146",
+      "docTitle": "황방촌 유물 (黃尨村 遺物)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-hyeonsu-jeseung-beopsu",
+      "url": "https://encykorea.aks.ac.kr/Article/E0078046",
+      "docTitle": "현수제승법수 (賢首諸乘法數)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-igukgyun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0043802",
+      "docTitle": "이극균 (李克均)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-jindo-namdo-jinseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0011867",
+      "docTitle": "진도 남도진성 (珍島 南桃鎭城)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-sin-galpa-jin",
+      "url": "https://encykorea.aks.ac.kr/Article/E0032608",
+      "docTitle": "신갈파진 (新乫坡鎭)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-woljeongsa-tripitaka",
+      "url": "https://encykorea.aks.ac.kr/Article/E0041065",
+      "docTitle": "월정사 팔만대장경 (月精寺 八萬大藏經)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:encykorea-yeonsangun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036803",
+      "docTitle": "연산군 (燕山君)",
+      "publisher": "한국학중앙연구원"
+    },
+    {
+      "source_id": "src:enwiki-yeonsangun-reign",
+      "url": "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+      "docTitle": "Yeonsangun of Joseon",
+      "publisher": "Wikipedia (CC BY-SA)"
+    },
+    {
+      "source_id": "src:kowiki-1500",
+      "url": "https://ko.wikipedia.org/wiki/1500%EB%85%84",
+      "docTitle": "1500년",
+      "publisher": "위키백과 (CC BY-SA)"
+    },
+    {
+      "source_id": "src:cache-wikipedia-korea",
+      "url": "https://en.wikipedia.org/wiki/Korea",
+      "docTitle": "Korea (offline cache)",
+      "publisher": "Wikipedia (CC BY-SA)"
+    },
+    {
+      "source_id": "src:cache-wiki-korea",
+      "url": "data/sources/wikipedia/Korea.json",
+      "docTitle": "Korea (English Wikipedia snapshot)",
+      "publisher": "Wikipedia (offline 03a cache)",
+      "localPath": "data/sources/wikipedia/Korea.json"
+    },
+    {
+      "source_id": "src:wikidata-q28179",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28179.json",
+      "docTitle": "Wikidata Q28179 (Joseon)",
+      "publisher": "Wikidata"
+    },
+    {
+      "source_id": "src:cache-wikidata-q28179",
+      "url": "data/sources/wikidata/Q28179.json",
+      "docTitle": "Wikidata Q28179 (offline cache)",
+      "publisher": "Wikidata (offline 03b cache)",
+      "localPath": "data/sources/wikidata/Q28179.json"
+    },
+    {
+      "source_id": "src:heritage-sosu",
+      "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1333700550000&ctptUid=13898859673940200689",
+      "docTitle": "영주 소수서원 (Sosu Seowon, Yeongju) — 국가유산 디지털 서비스",
+      "publisher": "국가유산청"
+    },
+    {
+      "source_id": "src:historynet-dongin",
+      "url": "https://contents.history.go.kr/front/tg/view.do?levelId=tg_003_0190",
+      "docTitle": "동인 (東人) — 교과서 용어 해설",
+      "publisher": "국사편찬위원회 (우리역사넷)"
+    },
+    {
+      "source_id": "src:historynet-gimyo",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i301600",
+      "docTitle": "기묘사화 — 한국사 연대기",
+      "publisher": "국사편찬위원회 (우리역사넷)"
+    },
+    {
+      "source_id": "src:historynet-imjin",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i305500",
+      "docTitle": "임진왜란 — 한국사 연대기",
+      "publisher": "국사편찬위원회 (우리역사넷)"
+    },
+    {
+      "source_id": "src:historynet-jeongyeorip",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n310800",
+      "docTitle": "정여립 (鄭汝立) — 한국사 연대기",
+      "publisher": "국사편찬위원회 (우리역사넷)"
+    },
+    {
+      "source_id": "src:keaf-banjeong",
+      "url": "https://keaf.org/en/book/EAF_Policy_Debates/Impeachment_During_the_Chosun_Dynasty_and_Its_Contemporary_Significance",
+      "docTitle": "Impeachment During the Chosun Dynasty and Its Contemporary Significance",
+      "publisher": "East Asia Foundation"
+    },
+    {
+      "source_id": "src:khs-1575",
+      "url": "http://www.koreanhistory.org/archive/view/3279",
+      "docTitle": "[조선을 움직인 사건과 인물] 1575년 동인과 서인의 분당",
+      "publisher": "www.koreanhistory.org"
+    },
+    {
+      "source_id": "src:khs-1583",
+      "url": "https://www.koreanhistory.org/archive/view/3278",
+      "docTitle": "[조선을 움직인 사건과 인물] 1583년 이이의 십만양병설과 그 진실공방",
+      "publisher": "www.koreanhistory.org"
+    },
+    {
+      "source_id": "src:khs-seonjo",
+      "url": "https://www.koreanhistory.org/archive/view/3280",
+      "docTitle": "[조선을 움직인 사건과 인물] 선조의 즉위, 독배인가 축복인가?",
+      "publisher": "www.koreanhistory.org"
+    },
+    {
+      "source_id": "src:kj-hyujeong",
+      "url": "https://accesson.kr/kj/assets/pdf/8415/ART002207358.pdf",
+      "docTitle": "The Seon Monk Hyujeong and Buddhist Ritual in Sixteenth-Century Korea",
+      "publisher": "한국학술지 (PDF)"
+    },
+    {
+      "source_id": "src:kj-munjeong",
+      "url": "https://accesson.kr/kj/assets/pdf/8351/journal-54-2-62.pdf",
+      "docTitle": "Queen Munjeong's (1501-1565) Statecraft and Buddhist View in Confucian Joseon",
+      "publisher": "한국학술지 (PDF)"
+    },
+    {
+      "source_id": "src:yeongju-sosu",
+      "url": "https://www.yeongju.go.kr/open_content/sosuseowon/page.do?mnu_uid=3337",
+      "docTitle": "세계문화유산 소수서원 — 서원의 역사적 의의",
+      "publisher": "www.yeongju.go.kr"
+    }
+  ],
+  "wikitext": [
+    {
+      "source_id": "src:kowiki-joseon",
+      "lang": "ko",
+      "title": "조선",
+      "docTitle": "조선 (위키백과, 위키텍스트)"
+    },
+    {
+      "source_id": "src:kowiki-1500",
+      "lang": "ko",
+      "title": "1500년",
+      "docTitle": "1500년 (위키백과, 위키텍스트)"
+    },
+    {
+      "source_id": "src:enwiki-joseon",
+      "lang": "en",
+      "title": "Joseon",
+      "docTitle": "Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-history-of-joseon",
+      "lang": "en",
+      "title": "History of Joseon",
+      "docTitle": "History of Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-yeonsangun",
+      "lang": "en",
+      "title": "Yeonsangun of Joseon",
+      "docTitle": "Yeonsangun of Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-yeonsangun-reign",
+      "lang": "en",
+      "title": "Yeonsangun of Joseon",
+      "docTitle": "Yeonsangun of Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-yeonsangun-dethrone",
+      "lang": "en",
+      "title": "Yeonsangun of Joseon",
+      "docTitle": "Yeonsangun of Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-jungjong",
+      "lang": "en",
+      "title": "Jungjong of Joseon",
+      "docTitle": "Jungjong of Joseon (Wikipedia, wikitext)"
+    },
+    {
+      "source_id": "src:enwiki-seonjo",
+      "lang": "en",
+      "title": "Seonjo of Joseon",
+      "docTitle": "Seonjo of Joseon (Wikipedia, wikitext)"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "producer": "fixed-sample",
+  "producedAt": "2026-12-11T13:05:00.000Z",
+  "note": "Fixed comparison samples from the work order's §5 table. These rows were handed to the fixture author, so they are never counted as independent discovery; they exist to pin window behaviour. Evidence excerpts are verbatim strings inside the pinned snapshots referenced below.",
+  "sources": [
+    {
+      "source_id": "src:ek:E0036803",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036803",
+      "doc_title": "연산군 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "locator": "개요 (인물 정보)",
+      "retrieved_at": "2026-12-11T12:30:00.000Z",
+      "excerpt": "조선시대 제10대 국왕(재위: 1494~1506)"
+    },
+    {
+      "source_id": "src:ek:E0025215",
+      "url": "https://encykorea.aks.ac.kr/Article/E0025215",
+      "doc_title": "비융사 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "locator": "내용",
+      "retrieved_at": "2026-12-11T12:30:00.000Z",
+      "excerpt": "1500년(연산군 6) 영의정 한치형(韓致亨)의 건의로 창설되었다가 1504년(연산군 10)에 혁파되었다."
+    },
+    {
+      "source_id": "src:ek:E0053933",
+      "url": "https://encykorea.aks.ac.kr/Article/E0053933",
+      "doc_title": "중종반정 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "locator": "정의 · 내용",
+      "retrieved_at": "2026-12-11T12:30:00.000Z",
+      "excerpt": "1506년(연산군 12) 성희안(成希顔)·박원종(朴元宗) 등 이른바 훈구세력이 임사홍(任士洪)·신수근(愼守勤) 등의 궁금세력(宮禁勢力)과 결탁해 학정을 거듭하던 연산군을 폐위시킨 사건이다"
+    },
+    {
+      "source_id": "src:ek:E0033401",
+      "url": "https://encykorea.aks.ac.kr/Article/E0033401",
+      "doc_title": "신증동국여지승람 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "locator": "정의 · 내용",
+      "retrieved_at": "2026-12-11T12:30:00.000Z",
+      "excerpt": "1530년에 편찬한 관찬 지리서이다"
+    },
+    {
+      "source_id": "src:wd:search:중종반정",
+      "url": "https://www.wikidata.org/wiki/Q626301",
+      "doc_title": "Q626301 — Jungjong coup",
+      "publisher": "Wikidata",
+      "locator": "Q626301#P585",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": null,
+      "excerpt": "\"time\":\"+1506-09-02T00:00:00Z\""
+    },
+    {
+      "source_id": "src:wd:search:신증동국여지승람",
+      "url": "https://www.wikidata.org/wiki/Q5371659",
+      "doc_title": "Q5371659 — Sinjŭng Tongguk yŏji sŭngnam",
+      "publisher": "Wikidata",
+      "locator": "Q5371659#P585",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": null,
+      "excerpt": "\"time\":\"+1530-00-00T00:00:00Z\""
+    },
+    {
+      "source_id": "src:wiki:ko:임진왜란",
+      "url": "https://ko.wikipedia.org/wiki/임진왜란",
+      "doc_title": "임진왜란 — 위키백과",
+      "publisher": "위키백과 (CC BY-SA)",
+      "locator": "머리말",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": 42914489,
+      "excerpt": "1592년부터 1598년까지 한반도에서 조선과 일본 그리고 명(중국)사이에 벌어진 국제전이다"
+    },
+    {
+      "source_id": "src:wd:Q576338",
+      "url": "https://www.wikidata.org/wiki/Q576338",
+      "doc_title": "Q576338 — Japanese invasions of Korea",
+      "publisher": "Wikidata",
+      "locator": "Q576338#P580 / Q576338#P582",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": null,
+      "excerpt": "\"time\":\"+1592-05-23T00:00:00Z\""
+    },
+    {
+      "source_id": "src:wiki:ko:병자호란",
+      "url": "https://ko.wikipedia.org/wiki/병자호란",
+      "doc_title": "병자호란 — 위키백과",
+      "publisher": "위키백과 (CC BY-SA)",
+      "locator": "머리말",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": 42464396,
+      "excerpt": "1636년 12월 8일(양력 1637년 1월 3일)부터 1637년 1월 30일(양력 2월 24일)까지 조선과 청나라 사이에 벌어진 전쟁이다"
+    },
+    {
+      "source_id": "src:wd:search:병자호란",
+      "url": "https://www.wikidata.org/wiki/Q487757",
+      "doc_title": "Q487757 — Second Manchu invasion of Korea",
+      "publisher": "Wikidata",
+      "locator": "Q487757#P585",
+      "retrieved_at": "2026-12-11T12:21:00.000Z",
+      "revision_id": null,
+      "excerpt": "\"time\":\"+1636-12-09T00:00:00Z\""
+    }
+  ],
+  "events": [
+    {
+      "event_id": "kv:fix:yeonsangun-reign-1494-1506",
+      "label": "연산군 재위",
+      "label_en": "Reign of Yeonsangun",
+      "type": "REIGN",
+      "agent": "연산군",
+      "source_period_text": "재위: 1494~1506",
+      "start_year": 1494,
+      "end_year": 1506,
+      "precision": "RANGE",
+      "end_precision": "RANGE",
+      "place_name": "한양",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "ONGOING_STATE",
+      "evidence_ids": ["src:ek:E0036803"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "Reign span as the encyclopedia states it; no day-level dates are claimed."
+    },
+    {
+      "event_id": "kv:fix:biyungsa-established-1500",
+      "label": "비융사 설치",
+      "label_en": "Establishment of the Biyungsa armoury office",
+      "type": "OFFICE_FOUNDED",
+      "agent": "조선 조정 (한치형 건의)",
+      "source_period_text": "1500년(연산군 6)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": null,
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:ek:E0025215"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "No source gives the office's street address, so no point is placed on the globe."
+    },
+    {
+      "event_id": "kv:fix:biyungsa-operating-1500-1504",
+      "label": "비융사 운영",
+      "label_en": "Biyungsa in operation",
+      "type": "OFFICE_IN_OPERATION",
+      "agent": "조선 조정",
+      "source_period_text": "1500년(연산군 6) 창설 … 1504년(연산군 10)에 혁파",
+      "start_year": 1500,
+      "end_year": 1504,
+      "precision": "RANGE",
+      "end_precision": "YEAR",
+      "place_name": null,
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "ONGOING_STATE",
+      "evidence_ids": ["src:ek:E0025215"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "State row for the office; counted separately from the installation row."
+    },
+    {
+      "event_id": "kv:fix:biyungsa-abolished-1504",
+      "label": "비융사 혁파",
+      "label_en": "Abolition of the Biyungsa",
+      "type": "OFFICE_ABOLISHED",
+      "agent": "조선 조정",
+      "source_period_text": "1504년(연산군 10)",
+      "start_year": 1504,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": null,
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:ek:E0025215"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "End row for the same office; only the century window shows it."
+    },
+    {
+      "event_id": "kv:fix:jungjong-coup-1506",
+      "label": "중종반정",
+      "label_en": "Jungjong coup",
+      "type": "COUP",
+      "agent": "성희안·박원종 등 훈구세력",
+      "source_period_text": "1506년(연산군 12) / P585 = +1506-09-02",
+      "start_year": 1506,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "한양",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:ek:E0053933", "src:wd:search:중종반정"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "Deposes the king in power during 1500; must not appear in the 1500 window."
+    },
+    {
+      "event_id": "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+      "label": "신증동국여지승람 편찬",
+      "label_en": "Compilation of the Sinjeung Dongguk Yeoji Seungnam",
+      "type": "PUBLICATION",
+      "agent": "조선 조정 (이행 등)",
+      "source_period_text": "1530년",
+      "start_year": 1530,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": null,
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:ek:E0033401", "src:wd:search:신증동국여지승람"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "Non-political activity: keeps the century account from being war-only."
+    },
+    {
+      "event_id": "kv:fix:imjin-war-1592-1598",
+      "label": "임진왜란",
+      "label_en": "Imjin War (Japanese invasions of Korea)",
+      "type": "WAR",
+      "agent": "조선 · 일본 · 명",
+      "source_period_text": "1592년부터 1598년까지 / P580 = +1592-05-23, P582 = +1598-12-16",
+      "start_year": 1592,
+      "end_year": 1598,
+      "precision": "RANGE",
+      "end_precision": "RANGE",
+      "place_name": "한반도",
+      "spatial_relation": "MULTI_SITE",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:wiki:ko:임진왜란", "src:wd:Q576338"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "Listed by both Wikipedia and Wikidata; merged into one record."
+    },
+    {
+      "event_id": "kv:fix:manchu-invasion-1636-1637",
+      "label": "병자호란",
+      "label_en": "Second Manchu invasion of Korea",
+      "type": "WAR",
+      "agent": "조선 · 청",
+      "source_period_text": "1636년 12월 8일(양력 1637년 1월 3일)부터 1637년 1월 30일(양력 2월 24일)까지",
+      "start_year": 1636,
+      "end_year": 1637,
+      "precision": "RANGE",
+      "end_precision": "RANGE",
+      "place_name": "한반도",
+      "spatial_relation": "MULTI_SITE",
+      "kind": "OCCURRENCE",
+      "evidence_ids": ["src:wiki:ko:병자호란", "src:wd:search:병자호란"],
+      "discovery_path": "fixed comparison sample (work order §5)",
+      "review_status": "ADOPTED",
+      "notes": "Out of both windows; present only to prove the window filter excludes it."
+    }
+  ],
+  "expectations": [
+    {
+      "case": "yeonsangun-reign",
+      "record_ids": ["kv:fix:yeonsangun-reign-1494-1506"],
+      "year_1500": "included",
+      "century": "included"
+    },
+    {
+      "case": "biyungsa-office",
+      "record_ids": [
+        "kv:fix:biyungsa-established-1500",
+        "kv:fix:biyungsa-operating-1500-1504",
+        "kv:fix:biyungsa-abolished-1504"
+      ],
+      "year_1500": "included",
+      "century": "included"
+    },
+    {
+      "case": "jungjong-coup-1506",
+      "record_ids": ["kv:fix:jungjong-coup-1506"],
+      "year_1500": "excluded",
+      "century": "included"
+    },
+    {
+      "case": "sinjeung-donggukyeojiseungnam-1530",
+      "record_ids": ["kv:fix:sinjeung-donggukyeojiseungnam-1530"],
+      "year_1500": "excluded",
+      "century": "included"
+    },
+    {
+      "case": "imjin-war-1592-1598",
+      "record_ids": ["kv:fix:imjin-war-1592-1598"],
+      "year_1500": "excluded",
+      "century": "included"
+    },
+    {
+      "case": "manchu-invasion-1636-1637",
+      "record_ids": ["kv:fix:manchu-invasion-1636-1637"],
+      "year_1500": "excluded",
+      "century": "excluded"
+    }
+  ],
+  "search_log": [
+    {
+      "query": "(fixed sample — no query executed)",
+      "target_window": "1500, 1500-1599",
+      "path": "work_order_fixture",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0025215",
+        "https://encykorea.aks.ac.kr/Article/E0036803",
+        "https://encykorea.aks.ac.kr/Article/E0033401",
+        "https://en.wikipedia.org/wiki/History_of_Joseon",
+        "https://www.wikidata.org/wiki/Q576338"
+      ],
+      "decision": "FIXED_SAMPLE",
+      "reason": "Rows injected from the work order's comparison table; counted as fixed-sample regression only, never as discovery."
+    }
+  ],
+  "holds": []
+}

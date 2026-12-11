@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:22.862Z",
+  "updatedAt": "2026-12-11T03:22:25.047Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:ko:연산군",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:25.047Z",
+      "completedAt": "2026-12-11T03:22:25.047Z",
+      "sourceRevision": "42753992",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Ako%3A%EC%97%B0%EC%82%B0%EA%B5%B0\\___.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

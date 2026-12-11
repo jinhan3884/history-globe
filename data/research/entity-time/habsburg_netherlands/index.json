@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:habsburg_netherlands",
+  "entity_name": "Habsburg Netherlands",
+  "contexts": [
+    {
+      "context_id": "ctx:habsburg_netherlands:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Habsburg Netherlands, 1530–1600",
+      "narrative_text": "The interval fell within the transformation of the Habsburg Netherlands from the personal dominions of Charles V to a divided realm. Charles — born in Ghent, a native Netherlander who attained full age in 1515, ruled his Burgundian heritage as a native Netherlander, acquired the lands of Overijssel and the Bishopric of Utrecht, purchased Friesland from Duke George of Saxony, and regained Groningen and Gelderland [P2]. In 1516 Charles became king of Spain but continued to rule his domains in the Netherlands and Burgundy, creating a personal bond between those regions and Spain without annexation, since all of those regions remained within the Holy Roman Empire; his Seventeen Provinces were re-organised in the Burgundian treaty of 1548, whereby the Imperial estates represented in the Imperial Diet at Augsburg acknowledged a certain autonomy of the Netherlands, followed by the Emperor's Pragmatic Sanction of 1549, which established the Seventeen Provinces as an entity held by a single prince [P3].\r\n\r\nFollowing a series of abdications between 1555 and 1556 — the point to which the entity's recorded dissolution is dated [S11] — Charles V divided the House of Habsburg into an Austrian-German and a Spanish branch; his brother Ferdinand I became suo jure monarch in Austria, Bohemia and Hungary as well as the new Holy Roman Emperor, while Philip II of Spain, Charles' son, inherited the Seventeen Provinces and incorporated them into the Spanish Crown, which included also Southern Italy and the American possessions [P3] [P4] [P6]. King Philip II of Spain became infamous for his despotism, and Catholic persecutions sparked the Dutch Revolt and the subsequent Eighty Years' War; the Spanish hold on the northern provinces was more and more tenuous [P4] [P6] [P7]. In 1579 the northern provinces established the Protestant Union of Utrecht, in which they declared themselves independent as the Seven United Provinces by the 1581 Act of Abjuration; after the secession of 1581 the southern provinces — Flandria, Artois, the Tournaisis, Cambrai, Luxembourg, Limburg, Hainaut, Namur, Mechelen, Brabant, and Upper Guelders — remained with the Spanish Habsburgs [P5] [P7].\r\n\r\nIn 1598, king Philip II of Spain ceded the Spanish Netherlands and the Free County of Burgundy to his daughter Isabella Clara Eugenia, who ruled as sovereign of those lands jointly with her husband Archduke Albert VII of Austria; after Albert's death in 1621 those regions returned to the Spanish Habsburgs, with Isabella continuing to rule as governess until her death in 1633 under the sovereignty of her nephew Philip IV of Spain — events beyond the interval covered here [P5] [P7] [P8]. Three recorded boundary changes across the interval reduced the territory's area from 97,037 to 70,733 square kilometres, matching the secession of the northern provinces from the Habsburg lands [K2].",
+      "data_note": "Data basis for 1530–1600: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (3 Habsburg Netherlands:outOfScopeParagraphs, 8 Habsburg Netherlands:inScopeParagraphs, 8 passages); WIKIDATA: USED (2 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

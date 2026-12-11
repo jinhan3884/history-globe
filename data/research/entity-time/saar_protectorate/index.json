@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:saar_protectorate",
+  "entity_name": "Saar Protectorate",
+  "contexts": [
+    {
+      "context_id": "ctx:saar_protectorate:1945-1945",
+      "from": 1945,
+      "to": 1945,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Saar Protectorate, 1945–1945",
+      "narrative_text": "The Saar Protectorate, known in German as Saarland and in French as Sarre, was a territory in Europe that after the Second World War was separated from Germany under French administration [S16][S19][S20]. It was located near coordinates 49.383° N, 6.883° E [S17]. Its official languages were German and French [S21][S22]. The Saar Protectorate was a member of Interpol as a founding member [S25].\n\nIn July 1945, two months after the Second World War had ended in Europe, the Allied forces were redeploying from the areas they had conquered into their respective zones of occupation [P3][P22]. On 10 July 1945, United States forces left the Saar, and French troops established their occupational administration [P3][P22]. This marked the beginning of French control over the territory, which would later be formally constituted as the Saar Protectorate in 1947 [P3][P4][P22].",
+      "data_note": "Data basis for 1945–1945: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (2 Saar Protectorate:outOfScopeParagraphs, 35 Saar Protectorate:inScopeParagraphs, 33 passages); WIKIDATA: USED (0 outOfScopeStatements, 26 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

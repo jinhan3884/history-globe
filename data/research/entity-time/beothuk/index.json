@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:beothuk",
+  "entity_name": "Beothuk",
+  "contexts": [
+    {
+      "context_id": "ctx:beothuk:800-900",
+      "from": 800,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 800–900",
+      "narrative_text": "From 800 to 900 the Beothuk lived as the indigenous people of Newfoundland, carrying their language — Beothuk, also called Beothukan — a language isolate that is remembered as extinct. The recorded geography of the language places it in Canada, at a documented position of latitude 48 and longitude -57 [S5][S6]. In the language authority of the European publications office the Beothuk tongue is registered under the code BUE [S7].\n\nWithin the interval two changes to the territory were recorded, yet the measured extent of the land the Beothuk held remained 154745 square kilometres at both the beginning and the end of the period, with nothing added and nothing lost and a net change of zero [K2]. What those two recorded changes consisted of, when within the interval they occurred, and what drove them all remain unresolved after research; the evidence does not date or describe them.\n\nThe linguistic record attached to the Beothuk for this span is sparse. It preserves a section devoted to numerals in Beothuk, but the references attached to that numeral material — one named Hewson-Vocabularies and one named Latham — were invoked and never defined, so the numeral forms themselves cannot be recovered from the evidence [P1]. Beyond the people's continued presence in Newfoundland and the unchanged measured extent of their territory, what the Beothuk experienced between 800 and 900 remains unresolved after research.",
+      "data_note": "Data basis for 800–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:900-1279",
+      "from": 900,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 900–1279",
+      "narrative_text": "Between 900 and 1279 the Beothuk remained the indigenous people of Newfoundland, speakers of Beothuk — also called Beothukan — a language isolate that is remembered as extinct. The language is recorded as belonging to Canada, with a documented position at latitude 48 and longitude -57 [S5][S6], and it is registered under the code BUE in the language authority of the European publications office [S7].\n\nAcross these centuries the territory held steady: no changes to its outline were recorded, and the measured extent stood at 154745 square kilometres at both 900 and 1279, with nothing added and nothing lost [K2].\n\nThe documentation that survives for the Beothuk language includes a section on numerals in Beothuk, but the references behind that material — one named Hewson-Vocabularies and one named Latham — were invoked and never defined, leaving the numeral forms themselves unrecoverable from the evidence [P1]. For the long span from 900 to 1279, beyond this steady extent and the people's continued presence in Newfoundland, the course of Beothuk history remains unresolved after research.",
+      "data_note": "Data basis for 900–1279: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1279–1300",
+      "narrative_text": "Between 1279 and 1300 the Beothuk lived on in Newfoundland as the indigenous people of that island, the speakers of a language known as Beothukan, which stands alone as a language isolate with no demonstrated relatives. [S1] The classification of the people's language places it within a broader recorded class of speech, while also marking it as a distinct entry in its own right, [S3] and a further cross-reference ties it to a companion entity in the same classificatory scheme. [S4] The land the people occupied is recorded as lying within Canada, the country that contains their island home. [S5] Their tongue was likewise carried into the European authority records of languages, where it is matched exactly to the code BUE assigned to Beothuk among the world's documented languages. [S7]\n\nThrough this whole interval the extent of Beothuk territory held steady. It measured 154745 square kilometres at the beginning of the period and 154745 square kilometres at its end, with nothing added and nothing lost, a net change of zero. [K2] No movement of boundaries, no expansion, and no contraction is documented for these years.\n\nBeyond this stable holding of land and the continuity of the people and their isolate language, the surviving evidence for the interval is meagre. No events, leaders, conflicts, or transitions within the years from 1279 to 1300 are documented, and what daily life, population, or relations with neighbouring peoples amounted to in this period remains unresolved after research. The numeral vocabulary of the Beothuk language, which later record-keepers attempted to collect, survives only in fragments whose sources are cited but never defined, so even that corner of the language's history for this era cannot be reconstructed. [P1]",
+      "data_note": "Data basis for 1279–1300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1300–1400",
+      "narrative_text": "From 1300 to 1400 the Beothuk continued to occupy Newfoundland, the island where they were the indigenous people and where their tongue, called Beothukan, endured as a language isolate unrelated to any documented neighbour. [S1] The classificatory records treat that language as a distinct instance standing within a broader class of speech, [S3] and they tie it by a further cross-reference to a companion entity in the same scheme. [S4] The country containing the people's island home is recorded as Canada. [S5] The Beothuk language also entered the European authority records of the world's languages, where it is matched exactly to the code BUE. [S7]\n\nAcross the whole of the fourteenth century the extent of Beothuk territory did not change. It stood at 154745 square kilometres in 1300 and at 154745 square kilometres in 1400, with nothing added and nothing lost, a net change of zero. [K2] The people thus held their island range intact through these years, so far as the surviving measurements show.\n\nApart from this unbroken holding of land and the persistence of the people and their isolate language, the record for the interval is thin. No events, internal developments, or outside contacts within the years from 1300 to 1400 are documented, and how the community lived, how numerous it was, and whom it met in this century remain unresolved after research. Attempts to gather the numeral vocabulary of the Beothuk language survive only as fragments whose named sources were invoked but never defined, leaving even that part of the language's history untraceable for this era. [P1]",
+      "data_note": "Data basis for 1300–1400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1400–1492",
+      "narrative_text": "Through the interval from 1400 to 1492 the Beothuk remained the indigenous people of Newfoundland, speakers of Beothukan, a language standing alone as an isolate among the tongues of the world. [S1] The classificatory scheme treats that language as a distinct instance within a broader class of speech, [S3] and binds it by a further cross-reference to a companion entity of the same order. [S4] The island home of the people lies, in the records, within Canada. [S5] The language itself was entered among the European authority records of languages, matched exactly to the code BUE assigned to Beothuk. [S7]\n\nAcross the fifteenth century up to 1492 the extent of Beothuk territory held unchanged. It measured 154745 square kilometres in 1400 and still measured 154745 square kilometres in 1492, with nothing added and nothing lost, a net change of zero. [K2] So far as the surviving measurements show, the people's island range remained whole through these decades.\n\nBeyond the stability of the land and the persistence of the people and their isolate language, little can be said. No events, contacts, or transformations inside the years from 1400 to 1492 are documented, and the character of the community's life, its numbers, and its dealings with any seafarers who might have reached the island in that age remain unresolved after research. The effort to record the numeral vocabulary of the Beothuk language has come down only in fragments that invoke sources which were never defined, so that part of the language's story for the period cannot be recovered. [P1]",
+      "data_note": "Data basis for 1400–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1492–1500",
+      "narrative_text": "In the years from 1492 to 1500 the Beothuk persisted on Newfoundland as its indigenous people, their tongue Beothukan continuing as a language isolate with no demonstrated kin. [S1] The classificatory scheme records that language as a distinct instance standing within a broader class of speech, [S3] tied by a further cross-reference to a companion entity of the same order. [S4] The people's island home is recorded as lying within Canada. [S5] The language had also been entered among the European authority records of the world's languages, matched exactly to the code BUE. [S7]\n\nThe spatial record for the interval is designated a mixed change, yet the measurements themselves show no movement: the extent of Beothuk territory stood at 154745 square kilometres in 1492 and at 154745 square kilometres in 1500, with nothing added, nothing lost, and a net change of zero. [K2] Whatever the mixed character of the interval's boundary history consisted of, its substance is not described in the surviving evidence and remains unresolved after research.\n\nBeyond the holding of their island range and the endurance of the people and their isolate language, these years are barely documented. No landfall, encounter, or disturbance within the interval is recorded, and how the community fared in the earliest years after 1492 remains unresolved. The surviving attempt to set down the numeral vocabulary of the Beothuk language exists only in fragments that invoke sources which were never defined, leaving that thread of the people's linguistic history unrecoverable for the period. [P1]",
+      "data_note": "Data basis for 1492–1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1500–1530",
+      "narrative_text": "In the years from 1500 to 1530 the Beothuk were the indigenous people of Newfoundland, speakers of Beothuk, also called Beothukan, a language isolate now extinct. Their language is recorded as belonging to Canada, at a documented position of latitude 48 and longitude -57 [S5][S6], and it carries the code BUE in the language authority of the European publications office [S7].\n\nThrough the interval the territory the Beothuk held showed no recorded change: its measured extent was 154745 square kilometres at both 1500 and 1530, with nothing added, nothing lost, and no net change [K2].\n\nThe linguistic evidence for the Beothuk includes a section of numerals in Beothuk, but the references attached to it — Hewson-Vocabularies and Latham — were invoked and never defined, so the numeral forms are not recoverable from the evidence [P1]. What the Beothuk experienced in these decades, beyond their continued hold on an unchanged 154745 square kilometres of Newfoundland, remains unresolved after research.",
+      "data_note": "Data basis for 1500–1530: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:beothuk:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Beothuk, 1530–1600",
+      "narrative_text": "From 1530 to 1600 the Beothuk continued as the indigenous people of Newfoundland, speakers of Beothuk — also called Beothukan — an extinct language isolate. The language is recorded as belonging to Canada, with a documented position at latitude 48 and longitude -57 [S5][S6], and it is registered under the code BUE in the language authority of the European publications office [S7].\n\nTwo changes to the Beothuk territory were recorded within the interval, but neither altered its measured size: the extent stood at 154745 square kilometres at both 1530 and 1600, with nothing added, nothing lost, and no net change [K2]. The content and timing of the two recorded changes, and the causes behind them, remain unresolved after research.\n\nThe surviving linguistic documentation for the Beothuk includes a section on numerals in Beothuk, but its references — one named Hewson-Vocabularies and one named Latham — were invoked and never defined, leaving the numeral forms themselves unrecoverable from the evidence [P1]. Beyond this unchanged measured extent and the people's continued presence in Newfoundland, what the Beothuk experienced between 1530 and 1600 remains unresolved after research.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 Beothuk language:inScopeParagraphs, 1 passages); WIKIDATA: USED (4 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

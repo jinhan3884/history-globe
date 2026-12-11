@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nepal",
+  "entity_name": "Nepal",
+  "contexts": [
+    {
+      "context_id": "ctx:nepal:1200-1492",
+      "from": 1200,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1200–1492",
+      "narrative_text": "The interval covers the late Malla era and the valley's division. Yaksha Malla, the grandson of Jayasthiti Malla, ruled the Kathmandu valley until almost the end of the 15th century; after his demise, the valley was divided into four independent kingdoms — Kathmandu, Bhaktapur, Patan, and Banepa — in about 1484 CE; Banepa, however, soon came under the control of Bhaktapur; this division led the Malla rulers into internecine clashes and wars for territorial and commercial gains [P21][P27]. The Karnat (Simroun, Simroon, or Dev) dynasty had originated with Nanyadeva, with the mutually debilitating wars of the period [P29][P22]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1200–1492: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (135 Nepal:outOfScopeParagraphs, 14 Nepal:inScopeParagraphs, 137 History of Nepal:outOfScopeParagraphs, 38 History of Nepal:inScopeParagraphs, 42 passages); WIKIDATA: USED (267 outOfScopeStatements, 303 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1492-1650",
+      "from": 1492,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1492–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the fourfold division of the Kathmandu valley into Kathmandu, Bhaktapur, Patan, and Banepa in about 1484 CE, with the Malla rulers' internecine clashes and wars for territorial and commercial gains, and registry data [P21][P27]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (135 Nepal:outOfScopeParagraphs, 14 Nepal:inScopeParagraphs, 148 History of Nepal:outOfScopeParagraphs, 39 History of Nepal:inScopeParagraphs, 42 passages); WIKIDATA: USED (267 outOfScopeStatements, 303 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1650-1783",
+      "from": 1650,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1650–1783",
+      "narrative_text": "The interval covers the Gorkha rise and the unification wars. Prithvi Narayan Shah, the ninth generation descendant of Dravya Shah (1559-1570), founder of the ruling house of Gorkha, succeeded his father Nara Bhupal Shah to the throne of Gorkha in 1743 CE; a Mohar coin of the king dated Saka Era 1685 (CE 1763) appears in the record [P32][P39]. The occupation of the Kuti Pass in about 1756 stopped the valley's trade with Tibet; Prithvi Narayan Shah entered the valley; after the victory in Kirtipur, King Jaya Prakash Malla of Kathmandu sought help from the British, and the East India Company sent a contingent of soldiers under Captain Kinloch in 1767; the British force was defeated in Sindhuli by the Gorkhali army [P34]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (125 Nepal:outOfScopeParagraphs, 29 Nepal:inScopeParagraphs, 137 History of Nepal:outOfScopeParagraphs, 47 History of Nepal:inScopeParagraphs, 54 passages); WIKIDATA: USED (266 outOfScopeStatements, 304 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1783–1800",
+      "narrative_text": "The interval covers the early Shah expansion. After decades of rivalry between the medieval kingdoms, modern Nepal was unified in the latter half of the 18th century, when Prithvi Narayan Shah, the ruler of the small principality of Gorkha, formed a unified country from a number of independent hill high states; after his death, the Shah dynasty began to expand their kingdom into much of the Indian subcontinent [P40][P49]. Between 1788 and 1791, during the Sino-Nepalese War, Nepal invaded Tibet and robbed Tashilhunpo Monastery in Shigatse; alarmed, the Qianlong Emperor of the Chinese Qing dynasty appointed Fuk'anggan commander-in-chief of the Tibetan campaign; Fuk'anggan signed a treaty to protect his troops, thus attaining a draw [P40][P49]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (127 Nepal:outOfScopeParagraphs, 27 Nepal:inScopeParagraphs, 135 History of Nepal:outOfScopeParagraphs, 49 History of Nepal:inScopeParagraphs, 54 passages); WIKIDATA: USED (266 outOfScopeStatements, 304 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader arc of the Shah kingdom and registry data. After the death of Prithvi Narayan Shah, the Shah dynasty began to expand their kingdom into much of the Indian subcontinent; between 1788 and 1791, during the Sino-Nepalese War, Nepal invaded Tibet, and the campaign of the Qianlong Emperor's commander Fuk'anggan ended in a treaty draw [P40]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (124 Nepal:outOfScopeParagraphs, 30 Nepal:inScopeParagraphs, 134 History of Nepal:outOfScopeParagraphs, 50 History of Nepal:inScopeParagraphs, 56 passages); WIKIDATA: USED (266 outOfScopeStatements, 304 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1815–1880",
+      "narrative_text": "The interval covers the rise of the Rana regime. During Bhimsen Thapa's premiership, Nepal reached its zenith; Jung Bahadur Rana established the autocratic Rana regime in 1846 and instituted a pro-British foreign policy [P7]. The king was made a titular figure, and the post of prime minister was made powerful and hereditary; the Ranas were staunchly pro-British and assisted them during the Indian Rebellion of 1857 [P10]. In 1860, some parts of the western Terai region were gifted to Nepal by the British as a friendly gesture because of its military help to sustain British control in India during the rebellion — known as Naya Muluk (new country) [P10][P44]. The Rana regime, a tightly centralized autocracy, pursued a policy of isolating Nepal from external influences; this policy helped Nepal maintain its independence during the British colonial era, but it also impeded the country's economic development and modernisation [P46]. The four noble families largely involved in the active politics of the kingdom were the Shah rulers, the Thapas, the Basnyats, and the Pandes before the rise of the Rana dynasty [P44]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (123 Nepal:outOfScopeParagraphs, 31 Nepal:inScopeParagraphs, 128 History of Nepal:outOfScopeParagraphs, 57 History of Nepal:inScopeParagraphs, 64 passages); WIKIDATA: USED (265 outOfScopeStatements, 305 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1880–1900",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader arc of the Rana era — the autocratic regime established in 1846, pro-British assistance in the Indian Rebellion of 1857, and the 1860 Naya Muluk restoration — and registry data [P7][P10][P44]. The country's recorded position lay at the coordinates given for the state [S27], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (121 Nepal:outOfScopeParagraphs, 33 Nepal:inScopeParagraphs, 129 History of Nepal:outOfScopeParagraphs, 49 History of Nepal:inScopeParagraphs, 59 passages); WIKIDATA: USED (264 outOfScopeStatements, 306 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1900–1914",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader arc of the Rana era and registry data. The Rana regime, a tightly centralized autocracy, pursued a policy of isolating Nepal from external influences, which helped Nepal maintain its independence during the British colonial era but impeded economic development and modernisation [P46]. The country's recorded position lay at the coordinates given for the state [S28], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1900–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (120 Nepal:outOfScopeParagraphs, 34 Nepal:inScopeParagraphs, 121 History of Nepal:outOfScopeParagraphs, 60 History of Nepal:inScopeParagraphs, 70 passages); WIKIDATA: USED (260 outOfScopeStatements, 310 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader arc of the Rana era and registry data. The Ranas were staunchly pro-British and assisted the British during the Indian Rebellion of 1857 and later in both World Wars; the Rana regime's policy of isolation helped Nepal maintain its independence during the British colonial era but impeded economic development and modernisation [P59][P46]. The country's recorded position lay at the coordinates given for the state [S31], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (118 Nepal:outOfScopeParagraphs, 36 Nepal:inScopeParagraphs, 120 History of Nepal:outOfScopeParagraphs, 64 History of Nepal:inScopeParagraphs, 75 passages); WIKIDATA: USED (255 outOfScopeStatements, 315 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1920–1930",
+      "narrative_text": "The interval covers the treaty era and abolition of slavery. At the same time, despite Chinese claims, the British supported Nepalese independence at the beginning of the twentieth century; in December 1923, Britain and Nepal formally signed a \"treaty of perpetual peace and friendship\" superseding the Sugauli Treaty of 1816 and upgrading the British resident in Kathmandu to an envoy [P47][P66]. Slavery was abolished in Nepal in 1924 under the premiership of Chandra Shamsher Jang Bahadur Rana [P47]. The country's recorded position lay at the coordinates given for the state [S38], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (116 Nepal:outOfScopeParagraphs, 38 Nepal:inScopeParagraphs, 115 History of Nepal:outOfScopeParagraphs, 69 History of Nepal:inScopeParagraphs, 80 passages); WIKIDATA: USED (236 outOfScopeStatements, 334 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no dated narrative events apart from a reference point: the 1934 Nepal-Bihar earthquake is recorded in the evidence as the worst natural disaster to strike the country up to that era, later invoked as the benchmark against which the 2015 earthquake was measured [P55][P76]. The country's recorded position lay at the coordinates given for the state [S38], with Nepal Bhasa recorded among its languages in registry form [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (115 Nepal:outOfScopeParagraphs, 39 Nepal:inScopeParagraphs, 118 History of Nepal:outOfScopeParagraphs, 65 History of Nepal:inScopeParagraphs, 77 passages); WIKIDATA: USED (226 outOfScopeStatements, 344 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1938–1945",
+      "narrative_text": "The documented record for Nepal in the interval from 1938 to 1945 contains no events dated within it; the evidence consists of Nepal's broader history and registry data. The state's recorded position lay at the coordinates given for the state [S200], with Nepal Bhasa recorded among its languages in registry form [S80].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (113 Nepal:outOfScopeParagraphs, 41 Nepal:inScopeParagraphs, 114 History of Nepal:outOfScopeParagraphs, 69 History of Nepal:inScopeParagraphs, 82 passages); WIKIDATA: USED (218 outOfScopeStatements, 352 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1945–1960",
+      "narrative_text": "The interval covers the 1951 revolution and the panchayat turn. After a decade of power wrangling between the king and the government, King Mahendra (ruled 1955-1972) scrapped the democratic experiment in 1960, and a \"partyless\" panchayat system was made to govern Nepal [P11]. Federal Democratic Republic of Nepal (2008-present): Nepal became a secular state, and on 28 May 2008, it was declared a federal republic, ending its time-honoured status as the world's only Hindu kingdom; after [P13]. Once Japan entered the conflict, sixteen battalions of the Nepali Army fought on the Burmese front; in addition to military support, Nepal contributed guns, equipment as well as hundreds of thousand of pounds o [P59]. During the 1950s, efforts were made to frame a constitution for Nepal that would establish a representative form of government, based on a British model; a 10-member cabinet under Prime Minister Mohan Shumsher [P62]. So, on 16 November 1951, the king formed a new government of 14 ministers under Matrika Prasad Koirala, which was later dissolved; panchayat system [P63]. Revolution of 1951: the revolution of 1951 started when dissatisfaction against the family rule of the Ranas started emerging from among the few educated people, who had [P87]. This eventually ended in the return of the Shah family to power and the appointment of a non-Rana as prime minister following a tri-partite agreement signed called 'Delhi Compromise'; a period of quasi-constitu [P89]. Panchayat system: the first democratic elections were held in 1959, and B. P. Koirala was elected prime minister; but declaring parliamentary democracy a failure, King Mahend [P91]. Nepali is recorded in registry form [S5]; the state's recorded position lay at the coordinates given for the kingdom [S41].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. Nepali is recorded in registry form [S6]; the state's recorded position lay at the coordinates given for the kingdom [S42].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (104 Nepal:outOfScopeParagraphs, 50 Nepal:inScopeParagraphs, 108 History of Nepal:outOfScopeParagraphs, 89 History of Nepal:inScopeParagraphs, 105 passages); WIKIDATA: USED (184 outOfScopeStatements, 386 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1960–1994",
+      "narrative_text": "The interval covers the panchayat era and the 1990 People's Movement. After a decade of power wrangling between the king and the government, King Mahendra (ruled 1955-1972) scrapped the democratic experiment in 1960, and a \"partyless\" panchayat system was made to govern Nepal [P12]. The panchayat rule modernised the country, introducing reforms and developing infrastructure, but curtailed liberties and imposed heavy censorship; in 1990, the People's Movement forced King Birendra to accept reforms [P79]. So, on 16 November 1951, the king formed a new government of 14 ministers under Matrika Prasad Koirala, which was later dissolved; panchayat system [P133]. Panchayat system: the first democratic elections were held in 1959, and B. P. Koirala was elected prime minister; but declaring parliamentary democracy a failure, King Mahend [P182]. Nepali is recorded in registry form [S5]; the state's recorded position lay at the coordinates given for the kingdom [S53].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The referendum was held in May 1980, and the Panchayat system gained a narrow victory [P185]. One-state-one-language became the national policy in an effort to carry out state unification [P184]. \"Why is Nepal's new constitution controversial?\" (BBC News, 19 September 2015) is recorded among the sources [P164]. Nepal votes to abolish monarchy (CNN, 28 December 2007) is recorded among the sources [P162]. When promised land reforms failed to appear, people in some districts started to organize to enact their own land reform [P140]; led by Dr. Baburam Bhattarai and Pushpa Kamal Dahal (also known as \"Prachanda\"), the insurgency began in five districts in Nepal [P141]. Panchayat system: the first democratic elections were held in 1959, and B. P. Koirala was elected prime [P182]; he dismissed the elected Koirala government, declared that a \"partyless\" system would govern Nepal, and promulgated a new constitution on 16 [P183]. Nepali is recorded in registry form [S6]; the state's recorded position lay at the coordinates given for the kingdom [S54].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Nepal:outOfScopeParagraphs, 126 Nepal:inScopeParagraphs, 44 History of Nepal:outOfScopeParagraphs, 155 History of Nepal:inScopeParagraphs, 213 passages); WIKIDATA: USED (2 outOfScopeStatements, 563 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no events dated within it beyond civil-war framing; the evidence consists of Nepal's political history and registry data. From 1996 to 2006, the war resulted in approximately 13,000 deaths; according to the NGO Informal Sector Service Centre, 85 per cent of civilian killings are attributable to government actions; Republic: on 28 M [P139]. In the elections held on 10 April 2008, the Maoists secured a simple majority, with the prospect of forming a government to rule the proposed 'Republic of Nepal'; from 1996 to 2006, the war resulted in approxim [P183]. Nepali is recorded in registry form [S5].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record continues with the blockade and later framing. From 1996 to 2006, the war resulted in approximately 13,000 deaths; according to the NGO Informal Sector Service Centre, 85 per cent of civilian killings are attributable to government actions; Republic: on 28 M [P139]. On 11 June 2008, the deposed King Gyanendra left the palace; Ram Baran Yadav of the Nepali Congress became the first President of the Federa [P140]. The then United Nations Secretary-General, Ban Ki-moon, alleged that the denial of petroleum and medicine to Nepal constituted a violation of human rights, adding to the humanitarian crisis [P145]. India has denied enacting the blockade; the blockade choked imports of not only petroleum, but also medicines and earthquake relief material; the then United Nations Secretary-General, Ban Ki-moon, alleged [P191]. In the elections held on 10 April 2008, the Maoists secured a simple majority, with the prospect of forming a government to rule the proposed 'Republic of Nepal'; from 1996 to 2006, the war resulted in approxim [P183]. The Blanket and the Guardian's \"When a king's looking-glass world is paid for in blood\" (2 February 2006) are recorded among the sources [P184]. 2017 to present: in June 2017, Nepali Congress leader Sher Bahadur Deuba was elected the 40th Prime M [P197]. The state's recorded position lay at the coordinates given for the country [S52].\r\n\r\nThe bibliography records \"British Diplomatic Views on Nepal and the Final Stage of the Ch'ing Empire (1910-1911)\" [P161], and People, politics and ideology: Democracy and Social Change in Nepal (Mandala Book Point, 1999) [P163]. In the face of unstable governments and a siege on the Kathmandu Valley in August 2004, popular support f [P181]. Municipal elections in February 2006 were described by the European Union as \"a backward step for democracy\", as the major parties boycotted the elect [P182]. The measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (36 Nepal:outOfScopeParagraphs, 119 Nepal:inScopeParagraphs, 54 History of Nepal:outOfScopeParagraphs, 142 History of Nepal:inScopeParagraphs, 200 passages); WIKIDATA: USED (8 outOfScopeStatements, 557 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nepal:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nepal, 2000–2010",
+      "narrative_text": "The interval covers the massacre, the civil war, and the republic. In 1996, the Maoist Party started a violent bid to replace the royal parliamentary system with a people's republic; this led to the long Nepalese Civil War and more than 16,000 deaths; with the death of both Ki [P11]. With the death of both King Birendra and the Crown Prince Dipendra in a massacre in the royal palace perpetrated by Dipendra, King Birendra's brother Gyanendra inherited the throne in 2001 and subsequently assu [P78]. The Dravidian presence in Nepal is minimal, as they primarily settled in the southern parts of India after Indo-Aryan expansion pushed them southward [P89]. Nepali is recorded in registry form [S5]; the state's recorded position lay at the coordinates given for the country [S49].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. Nepali is recorded in registry form [S6]; the state's recorded position lay at the coordinates given for the country [S50].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (36 Nepal:outOfScopeParagraphs, 119 Nepal:inScopeParagraphs, 56 History of Nepal:outOfScopeParagraphs, 140 History of Nepal:inScopeParagraphs, 198 passages); WIKIDATA: USED (11 outOfScopeStatements, 554 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

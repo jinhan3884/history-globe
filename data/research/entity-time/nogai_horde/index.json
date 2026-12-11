@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nogai_horde",
+  "entity_name": "Nogai Horde",
+  "contexts": [
+    {
+      "context_id": "ctx:nogai_horde:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nogai Horde, 1530–1600",
+      "narrative_text": "The interval covers the Nogai Horde's raids and decline. A long chronology of Nogai raids on Russia and Poland is recorded: in 1552 Moscow burned; in 1577 Crimean Tatars and Nogais continued to raid the southern Muscovite lands and led Temnikov to ruins; in 1577 the capital of the Horde, Saraychik, was captured by the Kazakh khan Haqnazar; endless internal strife brought an end to the Horde as an independent entity [P4][P5][P11]. Trepalov V. V. identifies three periods of strife and the agony of the Horde; in 1580/81 or 1577, Saraichick was destroyed by the Cossack raiders [P5]. Nogais captured \"countless Slavic people\"; in 1588 many Nogais moved to the Don, with very destructive fighting between the Big and Small Hordes; in 1593 Nogais operated in Voronezh and Livni; in 1594 Nogais (up to 8 thousand) raided southern Muscovite lands, storming the besieged city; in 1598 Moscow pushed fortifications south; in 1600 Moscow 'appointed' a Nogai Bey for the first time, beginning the civil war among Nogais [P6]. The Horde is recorded with Nogai among its languages in registry form [S11].\r\n\r\nTwo recorded changes left the measured extent falling from 2,881,573 km² to 544,298 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 Nogai Horde:outOfScopeParagraphs, 21 Nogai Horde:inScopeParagraphs, 14 passages); WIKIDATA: USED (1 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nogai_horde:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nogai Horde, 1600–1650",
+      "narrative_text": "The interval covers the Nogai Horde's raids during the Time of Troubles and its decline. In 1600 Moscow 'appointed' a Nogai Bey for the first time, beginning the civil war among the Nogais [P5]. During the Time of Troubles (1605-1618), so many captives were taken that the price of a slave at Kaffa dropped to fifteen or twenty gold pieces; Nogais ravaged and burned many of the \"Ukraine and Seversk\" cities, towns, villages and suburbs, killing and taking prisoners from the locals; in 1616, raids on Russian borders by large numbers of Nogais; in 1617 Nogais and Azov Tatars invaded southern Russia [P6][P9]. The Russian population expanded southward, occupying the forest-steppe and steppe [P9]. In 1628, Crimean Tatars and Nogais began to ravage the surrounding towns and villages of Poland, killing and capturing the local population; in 1633 the last Crimean-Nogai raid reached the Oka; in 1634 a major defeat of the Nogais by the Kalmyks; in 1637 and 1641-1643, raids by Nogais and Crimean nobles without permission of the Khan; in 1640 Crimean Tatars and Nogais terribly ravaged Volhynia, Podolia and Galicia; the status of the Beyship was uncertain after this [P10]. The Horde is recorded with Nogai among its languages in registry form [S11].\r\n\r\nThe measured extent of 544,298 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 1 patterns); WIKIPEDIA: USED (9 Nogai Horde:outOfScopeParagraphs, 16 Nogai Horde:inScopeParagraphs, 10 passages); WIKIDATA: USED (1 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nogai_horde:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nogai Horde, 1650–1700",
+      "narrative_text": "The interval covers the Nogai Horde's later raiding era. In 1664, Crimean Tatar and Nogai noblemen with their troops took part in the military campaign against the Polish king and devastated the Livny and Bryansk counties; in 1693 the Kalmyks attacked the Nogais as agents of Russia; in 1699 Nogai forces continued to raid the southern Russian cities [P3][P8]. The status of the Beyship was uncertain after the preceding decades, when Crimean Tatars and Nogais had begun to ravage the towns and villages of Poland, the last Crimean-Nogai raid to reach the Oka had come in 1633, and the Nogais had suffered a major defeat by the Kalmyks in 1634 [P8]. The Horde is recorded with Nogai among its languages in registry form [S11].\r\n\r\nThe measured extent of 544,298 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (12 Nogai Horde:outOfScopeParagraphs, 11 Nogai Horde:inScopeParagraphs, 9 passages); WIKIDATA: USED (1 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:nogai_horde:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nogai Horde, 1700–1715",
+      "narrative_text": "The interval covers the devastating Kalmyk-Russian attack on Kuban. In 1711, 20,474 Kalmyks and 4,100 Russians attacked Kuban; they killed 11,460 Nogays, drowned 5,060 others, and returned with 2,000 camels, 39,200 horses, 190,000 cattle, 220,000 sheep, and 22,100 human captives, of whom only 700 were adult males; on the way home they met and defeated a returning Nogai war party and freed 2,000 Russian captives [P3][P7]. The background of preceding decades — Crimean-Nogai raids on Poland, the 1633 last raid to reach the Oka, and the 1634 defeat by the Kalmyks — frames the Horde's weakened position [P7]. The Horde is recorded with Nogai among its languages in registry form [S10].\r\n\r\nTwo recorded changes left the measured extent of 544,298 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (13 Nogai Horde:outOfScopeParagraphs, 10 Nogai Horde:inScopeParagraphs, 8 passages); WIKIDATA: USED (2 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

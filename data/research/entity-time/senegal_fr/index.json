@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:senegal_fr",
+  "entity_name": "Senegal (FR)",
+  "contexts": [
+    {
+      "context_id": "ctx:senegal_fr:1880-1880",
+      "from": 1880,
+      "to": 1880,
+      "classification": "DATASET_BOUNDARY",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1880–1880: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:denendeh",
+  "entity_name": "Dënéndeh",
+  "contexts": [
+    {
+      "context_id": "ctx:denendeh:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1492–1492: no indexed territorial change in this interval; KG: USED (1 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

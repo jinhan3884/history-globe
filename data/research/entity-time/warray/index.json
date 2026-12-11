@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:warray",
+  "entity_name": "Warray",
+  "contexts": [
+    {
+      "context_id": "ctx:warray:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1600–1650",
+      "narrative_text": "Warray was an Australian language spoken in the Adelaide River area of the Northern Territory [K2][S7][S8]. It was classified as a language (Q34770) [S1], specifically as a modern language (Q45762) [S2] belonging to the Australian language family (Q2521428) [S4]. The languages of the Kunwinjkuan family (Q29051561) [S6] and the Gunwinggic family (Q38058796) [S3] also shared this classification. By the early period of record, the language had zero known speakers [S9]. Warray was assigned the identifier WRZ in the EU's official language authority [S10]. The language was closely related to Djeebbana (Q34279) [S11].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:warray:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1650–1700",
+      "narrative_text": "Warray was an Australian language spoken in the Adelaide River area of the Northern Territory [K2][S7][S8]. It was classified as a language (Q34770) [S1], specifically as a modern language (Q45762) [S2] belonging to the Australian language family (Q2521428) [S4]. The languages of the Kunwinjkuan family (Q29051561) [S6] and the Gunwinggic family (Q38058796) [S3] also shared this classification. By the period of record, the language had zero known speakers [S9]. Warray was assigned the identifier WRZ in the EU's official language authority [S10]. The language was closely related to Djeebbana (Q34279) [S11].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:warray:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1700–1715",
+      "narrative_text": "Warray was an Australian language spoken in the Adelaide River area of the Northern Territory [K2][S7][S8]. It was classified as a language (Q34770) [S1], specifically as a modern language (Q45762) [S2] belonging to the Australian language family (Q2521428) [S4]. The languages of the Kunwinjkuan family (Q29051561) [S6] and the Gunwinggic family (Q38058796) [S3] also shared this classification. By the period of record, the language had zero known speakers [S9]. Warray was assigned the identifier WRZ in the EU's official language authority [S10]. The language was closely related to Djeebbana (Q34279) [S11].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:warray:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1715–1783",
+      "narrative_text": "Warray (also known as Waray) is classified as a language [S1] belonging to the Gunwinyguan family of Australian Aboriginal languages [S4]. It was indigenous to the Adelaide River area of the Northern Territory, Australia [S7][S8]. During the period from 1715 to 1783, the language was already dead — no longer spoken by any community [S2] — and its Ethnologue status was recorded as 10 Extinct, meaning it had no living speakers [S3][S6][S9]. It is distinct from the Waray language spoken in the Philippines [S11]. The territory of the Warray people in the Adelaide River region remained stable during this period, covering approximately 8,335 square kilometres [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:warray:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1783–1800",
+      "narrative_text": "Warray (also known as Waray) is classified as a language [S1] belonging to the Gunwinyguan family of Australian Aboriginal languages [S4]. It was indigenous to the Adelaide River area of the Northern Territory, Australia [S7][S8]. During the period from 1783 to 1800, the language remained dead — no longer spoken by any community [S2] — and its Ethnologue status continued as 10 Extinct, with no living speakers [S3][S6][S9]. It is distinct from the Waray language spoken in the Philippines [S11]. The territory of the Warray people in the Adelaide River region remained stable during this period, covering approximately 8,335 square kilometres [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:warray:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Warray, 1800–1815",
+      "narrative_text": "Warray (also known as Waray) is classified as a language [S1] belonging to the Gunwinyguan family of Australian Aboriginal languages [S4]. It was indigenous to the Adelaide River area of the Northern Territory, Australia [S7][S8]. During the period from 1800 to 1815, the language remained dead — no longer spoken by any community [S2] — and its Ethnologue status continued as 10 Extinct, with no living speakers [S3][S6][S9]. It is distinct from the Waray language spoken in the Philippines [S11]. The territory saw two recorded boundary adjustments during this period, though the net extent remained approximately 8,335 square kilometres [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

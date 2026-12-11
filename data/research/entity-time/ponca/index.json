@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ponca",
+  "entity_name": "Ponca",
+  "contexts": [
+    {
+      "context_id": "ctx:ponca:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ponca, 1492–1530",
+      "narrative_text": "The documented record for the Ponca in the interval from 1492 to 1530 contains no events dated within it; the evidence consists of registry data for the later people. The people's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (11 Ponca, Nebraska:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ponca:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ponca, 1530–1600",
+      "narrative_text": "The documented record for the Ponca in the interval from 1530 to 1600 contains no events dated within it; the evidence consists of registry data for the later people. The people's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (11 Ponca, Nebraska:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ponca:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ponca, 1600–1650",
+      "narrative_text": "The documented record for the Ponca in the interval from 1600 to 1650 contains no events dated within it; the evidence consists of registry data for the later people. The people's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (11 Ponca, Nebraska:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ponca:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ponca, 1650–1700",
+      "narrative_text": "The documented record for the Ponca in the interval from 1650 to 1700 contains no events dated within it; the evidence consists of registry data for the later people. The people's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (11 Ponca, Nebraska:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ponca:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ponca, 1700–1715",
+      "narrative_text": "The documented record for the Ponca in the interval from 1700 to 1715 contains no events dated within it; the evidence consists of registry data for the later people. The people's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (11 Ponca, Nebraska:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (7 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:qataban",
+  "entity_name": "Qataban",
+  "contexts": [
+    {
+      "context_id": "ctx:qataban:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Qataban, -323–-300",
+      "narrative_text": "The documented record for Qataban in the interval from 323 BC to 300 BC contains no events dated within it; the evidence consists solely of registry statements for the later polity: its classification as a realm and historical country located in Yemen, with the Qataban category reference [S2][S3][S5][S10][S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 260,053 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -323–-300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (4 Qataban:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:qataban:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Qataban, -300–-200",
+      "narrative_text": "The documented record for Qataban in the interval from 300 BC to 200 BC contains no events dated within it; the evidence consists solely of registry statements for the later polity: its classification as a realm and historical country located in Yemen, with the Qataban category reference [S2][S3][S5][S10][S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 260,053 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -300–-200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (4 Qataban:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:qataban:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Qataban, -200–-100",
+      "narrative_text": "The documented record for Qataban in the interval from 200 BC to 100 BC contains no events dated within it; the evidence consists solely of registry statements for the later polity: its classification as a realm and historical country located in Yemen, with the Qataban category reference [S2][S3][S5][S10][S4].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 260,053 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for -200–-100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (4 Qataban:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T04:43:57.725Z",
+  "updatedAt": "2026-12-11T04:44:01.494Z",
+  "entries": [
+    {
+      "entityId": "src:enwiki-three-ports",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T04:44:01.494Z",
+      "completedAt": "2026-12-11T04:44:01.494Z",
+      "sourceRevision": "1370615611",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Aenwiki-three-ports\\Disturbance_of_the_Three_Ports.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

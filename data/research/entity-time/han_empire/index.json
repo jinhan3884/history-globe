@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:han_empire",
+  "entity_name": "Han Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:han_empire:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Han Empire: historical territory and polity, -200–-100",
+      "narrative_text": "Liu Bang defeated Xiang Yu of Chu at the Battle of Gaixia (202 BC) and reigned as Emperor Gaozu (202–195 BC) [P3], after the Qin (221–206 BC) had united the Warring States [P1]. Chang'an (modern Xi'an) was capital of the reunified empire from 202 BC [S1][P4]. Thirteen centrally controlled commanderies initially lay in the western third, while ten semi-autonomous kingdoms covered the eastern two-thirds [P4].\n\nGaozu's embargo on Han iron weapons reaching the Xiongnu prompted a retaliatory invasion of Shanxi and defeat at Baideng in 200 BC [P7]. The 198 BC heqin agreement nominally made the two rulers equal partners in a marriage alliance but forced the Han to send tribute [P8]; despite negotiations between Laoshang Chanyu and Emperor Wen to reopen border markets, subordinates periodically raided Han territories south of the Great Wall [P9]. Emperor Wu accepted his ministers' 135 BC consensus to retain heqin [P10], but after a plot failed in 133 BC he launched massive invasions, culminating at the Battle of Mobei (119 BC), where Huo Qubing and Wei Qing forced the Xiongnu court north of the Gobi [P11][P12]. In 121 BC Han forces expelled the Xiongnu from the Hexi Corridor to Lop Nur, repelled a joint Xiongnu-Qiang invasion in 111 BC, and established four frontier commanderies [P14].\n\nThe territory expanded from 3104493 to 3176798 km² across three changes, with zero additions and losses recorded [K2]; its direct cause remains unresolved after research. Inception is dated to 206 BC [S2], dissolution to 220 [S3].",
+      "data_note": "Data basis for -200–-100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (39 n3Passages, 39 passages); WIKIDATA: USED (7 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

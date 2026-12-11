@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-09-18T00:11:05.793Z",
+  "totalRegistryEntities": 5,
+  "apiCallsAttempted": 0,
+  "qidBboxCalls": 1,
+  "qidNoBboxCalls": 0,
+  "nameBboxCalls": 4,
+  "nameOnlyCalls": 0,
+  "elapsedSeconds": 2.5,
+  "dryRun": false,
+  "preview": true,
+  "endpoint": "https://overpass-api.openhistoricalmap.org/api/interpreter",
+  "COMPLETE_WITH_DATA": 0,
+  "COMPLETE_NO_DATA": 0,
+  "AMBIGUOUS_QUERY": 0,
+  "FAILED": 0,
+  "SKIPPED_CACHE_VALID": 0,
+  "reconciliationCheck": false
+}

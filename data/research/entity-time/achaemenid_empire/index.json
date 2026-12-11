@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:achaemenid_empire",
+  "entity_name": "Achaemenid Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:achaemenid_empire:-500--400",
+      "from": -500,
+      "to": -400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Achaemenid Empire, -500–-400",
+      "narrative_text": "At the opening of the interval in 500 BC the Achaemenid Empire, the ancient Iranian empire founded by Cyrus the Great of the Achaemenid dynasty in 550 BC, stood recorded as a historical country under a monarchy [S3][S18]. Its people were known by the names Achaemenid and Persian [S6][S7], and in the Old Persian script the empire's own name was written 𐎧𐏁𐏂 [S48]. The realm reached across the continents of Asia, Europe, and Africa [S61][S62][S63], covering an area assessed at 5,500,000 km² in 500 BC [S38], with a population assessed at between 17,000,000 and 35,000,000 people in the same year [S44][S45]. Across the interval from 500 BC to 400 BC the territorial extent of the empire registered no net change, with nothing added and nothing lost [K2]. Dates in the surviving chronology of the period are approximate [P1], and beyond these standing conditions the evidence records no further dated event for the span; how the empire's affairs developed between 500 BC and 400 BC remains unresolved after research.",
+      "data_note": "Data basis for -500–-400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (14 Achaemenid Empire:outOfScopeParagraphs, 1 Achaemenid Empire:inScopeParagraphs, 1 passages); WIKIDATA: USED (5 outOfScopeStatements, 77 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

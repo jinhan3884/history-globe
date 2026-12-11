@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ostrogoths",
+  "entity_name": "Ostrogoths",
+  "contexts": [
+    {
+      "context_id": "ctx:ostrogoths:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ostrogoths: historical territory and polity, 400–500",
+      "narrative_text": "The Ostrogoths emerge in the sources late: the Greuthungi, Vesi, and Ostrogothi are all attested no earlier than 388, and the Ostrogoths were first definitely mentioned in 399, more than a century after the Tervingi [P1]. Historians generally believe that the Phrygian settlement of Greuthingi, referred to as including Ostrogoths, belonged to the force led by Odotheus in 386 rather than the Greuthungi who entered the empire in 376 under Alatheus and Saphrax; from Jordanes onward, a tradition equated Greuthungi with Ostrogothi [P2]. A group of Ostrogoths and Greuthungi was settled in Phrygia in the 380s by the Romans, but the name otherwise appears only when the Gothic political entity formed in the Balkans during the 5th century [P8]. The older terminology of a divided Gothic people disappeared gradually after entry into the Roman Empire [P5], with Wolfram arguing that the geographical terms Tervingi and Greuthungi dropped from use around 400 while \"Vesi\" and \"Ostrogothi\" remained [P3].\n\nLike other tribal peoples, the Ostrogoths became Hunnic vassals, as at the Battle of Chalons in 451 [P10]. Their recorded history as a political entity begins with independence after Attila's death in 453, confirmed by the Battle of Nedao in 454 [P11]. Under Valimir they occupied land between Vindobona and Sirmium, came into conflict with the Suebian kingdom of Hunimund and the Sciri, and achieved victory at the Battle of Bolia in 469 under Theodemir [P12]. In 473/474 Theodemir brought the Goths into East Roman territory [P13], and in 484 they were called Valameriaci because they followed Theodoric, descendant of Valamir [P6]. The precise relationship between the names Greuthungi and Ostrogothi remains contested, and the direct cause of the dramatic territorial expansion recorded between 400 and 500 is not resolved by the evidence consulted here.",
+      "data_note": "Data basis for 400–500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (30 n3Passages, 30 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ostrogoths:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ostrogoths: historical territory and polity, 500–600",
+      "narrative_text": "During the interval from 500 to 600, the territory associated with the Ostrogoths underwent a marked reduction in spatial extent, recorded as two changes in which the measured area declined from 789919 km² to 42545 km² [K2]. No area was added and none was lost in net terms beyond this recorded shrinkage, yielding a net change of 0 km² in the addition and loss columns [K2]. The entity is classified as a historical transition over this period [K2]. The Ostrogoths were a Roman-era Germanic people who, in the 5th and 6th centuries, established one of the two major Gothic kingdoms within the Western Roman Empire [K2].\n\nThe evidence available records the magnitude and timing of the territorial contraction but does not identify the specific events, actors, or processes responsible for the decline in area. The direct cause of this transition therefore remains unresolved after research. Likewise, while the classification marks the period 500 to 600 as one of historical transition consistent with the end of the Ostrogothic polity within the timeframe of the 5th and 6th centuries [K2], the supplied evidence does not document the internal developments or external pressures involved, and no further causal explanation can be advanced without additional evidence.",
+      "data_note": "Data basis for 500–600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

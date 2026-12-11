@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:east_francia",
+  "entity_name": "East Francia",
+  "contexts": [
+    {
+      "context_id": "ctx:east_francia:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "East Francia, 900–900",
+      "narrative_text": "At the recorded observation for 900, East Francia stood as a sovereign state of Europe — a monarchy whose official language was Latin, recorded as such from the kingdom's formation [S1][S2][S20][S15]. The West Frankish Annales Bertiniani described the extent of Louis's lands: \"at the assigning of portions, Louis obtained all the land beyond the Rhine river, but on this side of the Rhine also the cities of Speyer, Worms and Mainz with their counties\". The kingdom of West Francia had gone to Charles the Bald, and between their realms a kingdom of Middle Francia, incorporating Italy, was given to Lothair; East Francia contained about a third of Austrasia, the rest consisting mostly of lands annexed to the Frankish empire between the 5th and the 8th century — the duchies of Alamannia, Bavaria, Saxony and Thuringia, as well as the northern and eastern marches with the Danes and Slavs [P1]. The contemporary chronicler Regino of Prüm wrote that the \"different peoples\" (diversae nationes populorum) of East Francia, mostly Germanic- and Slavic-speaking, could be \"distinguished from each other by race, customs, language and laws\" [P2]. The kingdom was a successor state of the Carolingian Empire, ruled by the Carolingian dynasty; the increasing weakness of royal power meant that the dukes of Bavaria, Swabia, Franconia, Saxony and Lotharingia had turned from appointed nobles into hereditary rulers of their territories, and kings increasingly had to deal with regional rebellions [P3]. In 900 the recorded head of state was a king whose tenure had begun that year [S6].\r\n\r\nNo territorial change is recorded for the date, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (1 East Francia:outOfScopeParagraphs, 5 East Francia:inScopeParagraphs, 5 passages); WIKIDATA: USED (5 outOfScopeStatements, 27 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

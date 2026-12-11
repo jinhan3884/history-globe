@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:barbados_uk",
+  "entity_name": "Barbados (UK)",
+  "contexts": [
+    {
+      "context_id": "ctx:barbados_uk:1715-1715",
+      "from": 1715,
+      "to": 1715,
+      "classification": "DATASET_BOUNDARY",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1715–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:rio_de_oro",
+  "entity_name": "Rio De Oro",
+  "contexts": [
+    {
+      "context_id": "ctx:rio_de_oro:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Rio De Oro, 1914–1920",
+      "narrative_text": "Río de Oro is a town and municipality in the Colombian Department of Cesar [S4][S5]. Its territory lies in Colombia, with geographic coordinates near 8.2917° N, 73.3872° W [S2][S3]. The municipality covers an area of approximately 548.6 square kilometres at an elevation of about 1150 metres above sea level [S8][S10]. During the interval from 1914 to 1920, Río de Oro recorded no measurable spatial change, with its area remaining stable at approximately 179,756 square kilometres [K2]. The direct cause of any developments during this period remains unresolved after research, as the documented evidence for this interval records only the basic municipal geography without describing specific events, population changes, or administrative developments.",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:rio_de_oro:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Rio De Oro, 1920–1930",
+      "narrative_text": "Río de Oro is a town and municipality in the Colombian Department of Cesar, with its territory lying in Colombia at geographic coordinates near 8.2917° N, 73.3872° W, covering an area of approximately 548.6 square kilometres at an elevation of about 1150 metres above sea level [S2][S3][S4][S5][S8][S10]. During the interval from 1920 to 1930, Río de Oro was classified as stable in spatial terms, with its area remaining effectively unchanged at approximately 179,756 square kilometres [K2]. The direct cause of conditions during this period remains unresolved after research, as the documented evidence for this interval records only the municipality's basic geographic and administrative state without describing specific events, population dynamics, or administrative changes.",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:rio_de_oro:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Rio De Oro, 1930–1938",
+      "narrative_text": "Río de Oro is a town and municipality in the Colombian Department of Cesar, with its territory lying in Colombia at geographic coordinates near 8.2917° N, 73.3872° W, covering an area of approximately 548.6 square kilometres at an elevation of about 1150 metres above sea level [S2][S3][S4][S5][S8][S10]. During the interval from 1930 to 1938, Río de Oro recorded two spatial changes with its area remaining at approximately 179,756 square kilometres and no net change in territory [K2]. The direct cause of any developments during this period remains unresolved after research, as the documented evidence for this interval records only the municipality's basic geographic and administrative state without describing specific events, population changes, or administrative developments.",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

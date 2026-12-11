@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wanapum",
+  "entity_name": "Wanapum",
+  "contexts": [
+    {
+      "context_id": "ctx:wanapum:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Wanapum: historical territory and polity, 1492–1492",
+      "narrative_text": "At the dated observation of 1492, the Wanapum stand recorded as a Sahaptin-speaking Native American people living along the Columbia River, primarily in the area around Priest Rapids, a location identified as lying within Washington state in the United States. This description represents the historical state of the people at that date; no founding event is recorded for 1492, and no such event should be inferred. The measurements attached to this date note two recorded changes, yet these produce no measurable alteration of territory: the recorded area stands at zero both before and after, with zero area added, zero lost, and a net change of zero [K2]. Whatever the two recorded changes represent, they did not translate into any gain or loss of measured land for the Wanapum at this date [K2]. Why the record registers changes alongside a null area is not established by the evidence at hand, and the direct cause remains unresolved after research. The Wanapum of 1492 are thus attested as a riverine, Sahaptin-speaking people centred on the Columbia River around Priest Rapids, whose recorded territorial measure neither grew nor shrank at the moment of observation.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

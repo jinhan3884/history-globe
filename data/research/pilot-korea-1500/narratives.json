@@ -1,0 +1,250 @@
+[
+  {
+    "narrativeId": "narrative:korea:1500",
+    "window": "1500",
+    "headline": "Joseon in 1500 (연산군 6년)",
+    "sentences": [
+      {
+        "text": "Joseon spent 1500 in the seventh year of King Yeonsangun's reign — the encyclopedia dates that reign to 1494–1506, the English article from 29 January 1495 — and the state stayed in force throughout the year.",
+        "claimIds": [
+          "kv:fix:yeonsangun-reign-1494-1506"
+        ],
+        "evidenceIds": [
+          "src:ek:E0036803",
+          "src:enwiki-yeonsangun-reign"
+        ]
+      },
+      {
+        "text": "The court created the Biyungsa (備戎司), a special office for producing iron armour, on the proposal of chief state councillor Han Chihyŏng; the same article dates its abolition to 1504, so the office was in operation during the year.",
+        "claimIds": [
+          "kv:fix:biyungsa-established-1500",
+          "kv:fix:biyungsa-operating-1500-1504"
+        ],
+        "evidenceIds": [
+          "src:ek:E0025215"
+        ]
+      },
+      {
+        "text": "The best-documented domestic affair of the year is the hunt for the bandit Hong Gildong: the Veritable Records report his capture on the 22nd day of the tenth lunar month, a debate over the punishment of the official accused of protecting him, and in the twelfth month the removal to the frontier of headmen who had known of him and not reported it.",
+        "claimIds": [
+          "kv:evt:hong-gildong-captured",
+          "kv:evt:eom-gwiseon-punishment-debated",
+          "kv:evt:hong-collaborators-exiled"
+        ],
+        "evidenceIds": [
+          "src:sillok-kja-1500-10-22",
+          "src:sillok-kja-1500-10-28",
+          "src:sillok-kja-1500-12-29"
+        ]
+      },
+      {
+        "text": "Provincial building is recorded as well: the Ŭnyang town wall in Ulju was rebuilt in stone, and a stone fortress was raised at Sin'galpajin.",
+        "claimIds": [
+          "kv:evt:eonyang-eupseong-stone-rebuilt",
+          "kv:evt:sin-galpa-jin-fortress"
+        ],
+        "evidenceIds": [
+          "src:encykorea-eonyang-eupseong",
+          "src:encykorea-sin-galpa-jin"
+        ]
+      },
+      {
+        "text": "Court appointments and book production continued: Yi Kŭkkyun became Right State Councillor, chief academician Sŏng Hyŏn submitted a compilation of earlier kings' writings, Kwŏn Kŏn and others compiled the Yŏktae Myŏnggam, and the Hyeonsu Jeseung Beopsu was printed at Pongsŏsa in the seventh month.",
+        "claimIds": [
+          "kv:evt:igukgyun-woouijeong",
+          "kv:evt:yeokdae-jewang-simun-compiled",
+          "kv:evt:gwon-geon-yeokdae-myeonggam",
+          "kv:evt:hyeonsu-jeseung-beopsu-printed"
+        ],
+        "evidenceIds": [
+          "src:encykorea-igukgyun",
+          "src:sillok-kja-1500-12-29",
+          "src:encykorea-gwon-geon",
+          "src:encykorea-hyeonsu-jeseung-beopsu"
+        ]
+      },
+      {
+        "text": "On the southern coast the Mado waebyeon is dated to 1500, and the Namdo fortress on Jindo is placed in about 1500–1501 by the article that records both.",
+        "claimIds": [
+          "kv:evt:mado-waebyeon",
+          "kv:evt:namdo-jinseong-built"
+        ],
+        "evidenceIds": [
+          "src:encykorea-jindo-namdo-jinseong"
+        ]
+      },
+      {
+        "text": "Diplomacy and printing also left dated traces: the Tripitaka was printed for Wŏlchŏngsa, Kim Kŭksŏng returned from a mission to Ming as secretary, and a property deed (byeolgeup mungi) was drawn up in the Hwangbangchon papers.",
+        "claimIds": [
+          "kv:evt:woljeongsa-tripitaka-printed",
+          "kv:evt:gim-geukseong-ming-envoy",
+          "kv:evt:hwangbangchon-byeolgeup-mungi"
+        ],
+        "evidenceIds": [
+          "src:encykorea-woljeongsa-tripitaka",
+          "src:encykorea-gim-geukseong",
+          "src:encykorea-hwangbangchon-yumul"
+        ]
+      },
+      {
+        "text": "Two states of affairs run through the year rather than happening in it: Joseon's tributary relationship with Ming, and the wider cultural and scientific flourishing that the English summary places in the fifteenth and sixteenth centuries.",
+        "claimIds": [
+          "kv:evt:joseon-ming-tribute-1500-1600",
+          "kv:evt:joseon-golden-age-16c"
+        ],
+        "evidenceIds": [
+          "src:cache-wikipedia-korea",
+          "src:cache-wiki-korea"
+        ]
+      }
+    ],
+    "dataNote": "Boundary: the research space is the 1500 slice's polygon whose NAME is \"Korea\" and which contains Hanyang (bbox and geometry hash in scope.json). That slice fixes the query year; it is not evidence that frontiers stayed unchanged afterwards. Rows shown for this window: 17 dated occurrences plus 4 states in force.",
+    "coverageNote": "The year's documentation is uneven. Court records cluster in the tenth to twelfth lunar months (the Hong Gildong affair), while trade volumes, prices, and population are absent from the material collected. Two rows were kept off the panel because their quoted sentence could not be verified against a pinned snapshot: the Haeinsa reading of E0078046 and the Kim Yŏngjŏng embassy.",
+    "producedBy": "Korea-1500 pilot authoring (evidence-linked, no inference)",
+    "verified": true
+  },
+  {
+    "narrativeId": "narrative:korea:1500-1599",
+    "window": "1500–1599",
+    "headline": "Joseon, 1500–1599: purges, pacts, and two invasions",
+    "sentences": [
+      {
+        "text": "The century opens with political violence at court: the gapja purge of 1504, the coup of September 1506 that deposed Yeonsangun in favour of Jungjong, the gimyo purge of 1519, the eulsa purge of 1545, and the gichuk treason case of 1589.",
+        "claimIds": [
+          "kv:evt:gapja-sahwa-1504",
+          "kv:fix:jungjong-coup-1506",
+          "kv:evt:gimyo-sahwa-1519",
+          "kv:evt:eulsa-sahwa-1545",
+          "kv:evt:gichuk-oksa-1589"
+        ],
+        "evidenceIds": [
+          "src:encykorea-gimyo",
+          "src:encykorea-eulsa",
+          "src:encykorea-gichuk",
+          "src:ek:E0053933",
+          "src:enwiki-literati-purges"
+        ]
+      },
+      {
+        "text": "Royal power changed hands repeatedly: Jungjong reigned 1506–1544 and was followed by Injong's brief reign and the accession of the child king Myeongjong under Queen Munjeong's regency (1545–1553), then by Myeongjong's personal rule from 1553, Munjeong's death in 1565, and Seonjo's accession in 1567.",
+        "claimIds": [
+          "kv:evt:jungjong-reign-1506",
+          "kv:evt:jungjong-death-1544",
+          "kv:evt:injong-death-myeongjong-1545",
+          "kv:evt:munjeong-regent-1545",
+          "kv:evt:myeongjong-personal-rule-1553",
+          "kv:evt:munjeong-death-1565",
+          "kv:evt:seonjo-accession-1567",
+          "kv:evt:seonjo-reign-1567"
+        ],
+        "evidenceIds": [
+          "src:enwiki-jungjong",
+          "src:enwiki-seonjo",
+          "src:kowiki-joseon-mid",
+          "src:kj-munjeong"
+        ]
+      },
+      {
+        "text": "Relations with Japan were settled and unsettled by turns: the Sampo disturbance of 1510, the Imsin compact of 1512, the Saryangjin raid of 1544, the Chongmi compact of 1547, the Ulmyo raid of 1555, the Chongsa compact of 1557, a mission to Hideyoshi in 1590, and Hideyoshi's demand for passage through Korea in 1591.",
+        "claimIds": [
+          "kv:evt:sampo-waeran-1510",
+          "kv:evt:imshin-yakjo-1512",
+          "kv:evt:saryangjin-waebyeon-1544",
+          "kv:evt:jeongmi-yakjo-1547",
+          "kv:evt:eulmyo-waebyeon-1555",
+          "kv:evt:jeongsa-yakjo-1557",
+          "kv:evt:tongsinsa-1590",
+          "kv:evt:hideyoshi-request-1591"
+        ],
+        "evidenceIds": [
+          "src:enwiki-three-ports",
+          "src:enwiki-seonjo",
+          "src:historynet-imjin"
+        ]
+      },
+      {
+        "text": "Institutions, learning, and religion moved too: the Sogyeokseo was abolished and the hyangnyeonggwa examination introduced (1518–1519), the Sinjeung Dongguk Yeoji Seungnam was compiled in 1530, Baegundong seowon was founded in 1543, Munjeong restored the Seon and Gyo orders in 1550 and the monastic examination in 1552, and the east–west factional split took shape in 1575.",
+        "claimIds": [
+          "kv:evt:sogyeokseo-abolition-1518",
+          "kv:evt:hyangnyeonggwa-1518-1519",
+          "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+          "kv:evt:baegundong-seowon-1543",
+          "kv:evt:seon-gyo-orders-1550",
+          "kv:evt:monastic-exam-reinstated-1552",
+          "kv:evt:dongseo-bundang-1575"
+        ],
+        "evidenceIds": [
+          "src:encykorea-hyangnyeonggwa",
+          "src:ek:E0033401",
+          "src:heritage-sosu",
+          "src:kj-munjeong",
+          "src:historynet-dongin"
+        ]
+      },
+      {
+        "text": "Political conflict continued away from the throne: Kim Allo was executed in 1537, the Yangjae placard case of 1547 brought a further purge, the Nitanggae rising is dated to 1583, and the gichuk case of 1589 widened into further arrests in 1590.",
+        "claimIds": [
+          "kv:evt:kim-alleo-execution-1537",
+          "kv:evt:yangjae-byeokseo-1547",
+          "kv:evt:itanngae-1583",
+          "kv:evt:gichuk-oksa-1589",
+          "kv:evt:gichuk-aftermath-1590"
+        ],
+        "evidenceIds": [
+          "src:historynet-jeongyeorip",
+          "src:encykorea-gichuk",
+          "src:khs-1583"
+        ]
+      },
+      {
+        "text": "The last decade is dominated by war: Japanese forces landed at Busan on 13 April 1592, Hanseong fell the same year, the Ming army retook Pyongyang in 1593, Yi Sun-sin won at Myeongnyang in 1597, Hideyoshi's death in 1598 ended the invasion, and the fighting destroyed palaces, temples, and archives across the peninsula.",
+        "claimIds": [
+          "kv:evt:imjin-war-1592",
+          "kv:evt:busan-landing-1592",
+          "kv:evt:hanseong-fall-1592",
+          "kv:evt:pyongyang-retaken-1593",
+          "kv:evt:myeongnyang-1597",
+          "kv:evt:hideyoshi-death-1598",
+          "kv:evt:cultural-destruction-1592-1598"
+        ],
+        "evidenceIds": [
+          "src:wiki:ko:임진왜란",
+          "src:wd:Q576338",
+          "src:historynet-imjin",
+          "src:enwiki-imjin-war",
+          "src:enwiki-seonjo"
+        ]
+      },
+      {
+        "text": "The war years also produced lasting institutions and losses: the Hunryeondogam military training agency was established in 1593, the Ming intervened from 1593, and the Japanese withdrawal followed in 1598.",
+        "claimIds": [
+          "kv:evt:hunryeondogam-1593",
+          "kv:evt:ming-intervention-1593",
+          "kv:evt:japanese-withdrawal-1598"
+        ],
+        "evidenceIds": [
+          "src:historynet-imjin",
+          "src:kowiki-history-of-joseon-war"
+        ]
+      },
+      {
+        "text": "Long-running conditions frame the century: Joseon remained Ming's nominal tributary, monk and temple numbers rose in the 1530s, Seonjo's early reign promoted Confucian reform, and the English summary describes the fifteenth and sixteenth centuries as a period of cultural and scientific flourishing.",
+        "claimIds": [
+          "kv:evt:joseon-ming-tribute-1500-1600",
+          "kv:evt:monks-temples-increase-1530s",
+          "kv:evt:seonjo-reforms-1567",
+          "kv:evt:joseon-golden-age-16c"
+        ],
+        "evidenceIds": [
+          "src:cache-wikipedia-korea",
+          "src:kj-hyujeong",
+          "src:cache-wiki-korea"
+        ]
+      }
+    ],
+    "dataNote": "The 1500–1599 window is a query window over the ledger, not a claim that the 1500 polygon held for a century. 78 published rows fall inside it; 31 raw research rows were folded into 14 merged clusters before publishing.",
+    "coverageNote": "Density is uneven: 36 of the 100 years carry a dated occurrence — 1500–1501, 1504, 1506, 1510, 1512, 1518–1519, 1521, 1523, 1530, 1537, 1543–1545, 1547, 1550, 1552–1553, 1555, 1557, 1559, 1565, 1567, 1575, 1583, 1589–1598. The remaining 64 years carry no dated event in the material collected: 1502–1503, 1505, 1507–1509, 1511, 1513–1517, 1520, 1522, 1524–1529, 1531–1536, 1538–1542, 1546, 1548–1549, 1551, 1554, 1556, 1558, 1560–1564, 1566, 1568–1574, 1576–1582, 1584–1588, 1599. Nothing was written to fill them.",
+    "producedBy": "Korea-1500 pilot authoring (evidence-linked, no inference)",
+    "verified": true
+  }
+]

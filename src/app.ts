@@ -15,6 +15,8 @@ import {
   createKnowledgePanel,
   type KnowledgePanelController,
 } from './ui/knowledgePanel';
+
+export type { KnowledgePanelController };
 import { createYearSelector } from './ui/yearSelector';
 import { createTooltip } from './ui/tooltip';
 import { loadYear } from './geojson/loadYear';
@@ -57,28 +59,57 @@ function rendering(
   }
 
   const tooltip = createTooltip(root);
+  console.info('[history-atlas] tooltip-created');
   const knowledgePanel = createKnowledgePanel(root);
-  // Diagnostic seam: lets a user open the panel from DevTools without a
-  // click, separating rendering issues from input issues.
+  console.info('[history-atlas] panel-created-by-app');
   (
     window as unknown as { __historyAtlasPanel?: KnowledgePanelController }
   ).__historyAtlasPanel = knowledgePanel;
   installInteraction(viewer, tooltip, {
     onHoverName(name) {
-      // Hover name is surfaced via the tooltip element only in M1.
       void name;
     },
     onClick(name) {
-      // Polygon click → entity → knowledge layer → side panel (M5).
       void knowledgePanel.openForName(name);
     },
   });
 
   mountAttribution(root);
 
+  // WO-UI1-HF1: visible click hint until the first panel opens (fixes the
+  // "no panel visible" UX — the panel only opens on a polygon click).
+  const hint = document.createElement('div');
+  hint.className = 'panel-open-hint';
+  hint.setAttribute('role', 'status');
+  hint.textContent = '클릭하여 역사 정보 확인';
+  root.append(hint);
+  const originalOpen = knowledgePanel.openForEntity.bind(knowledgePanel);
+  knowledgePanel.openForEntity = ((entityId) => {
+    hint.remove();
+    originalOpen(entityId);
+  }) as typeof knowledgePanel.openForEntity;
+  const originalOpenName = knowledgePanel.openForName.bind(knowledgePanel);
+  knowledgePanel.openForName = ((name) => {
+    hint.remove();
+    originalOpenName(name);
+  }) as typeof knowledgePanel.openForName;
+
+  const params = new URLSearchParams(window.location.search);
+  const deepEntity = params.get('entity');
+  console.info('[history-atlas] deep-link entity:', deepEntity);
+  // Deep links accept both the bare slug (historical convention) and the
+  // full entity id; resolveFeatureToEntity matches registry names, and the
+  // panel's lookups key on 'ha:polity:<slug>'.
+  if (deepEntity) {
+    knowledgePanel.openForEntity(
+      deepEntity.startsWith('ha:') ? deepEntity : `ha:polity:${deepEntity}`,
+    );
+  }
+
   // Year selector
   const yearSelector = createYearSelector(root, {
-    onYearChange(_year: number, file: string) {
+    onYearChange(year: number, file: string) {
+      knowledgePanel.setYear(year);
       loading.setText('Loading historical data…');
       loadYear(file)
         .then((collection) => {
@@ -98,11 +129,27 @@ function rendering(
     },
   });
 
+  const deepYearRaw = params.get('year');
+  const deepYear =
+    deepYearRaw !== null && Number.isFinite(Number(deepYearRaw)) ? Number(deepYearRaw) : null;
+
   // Fetch years.json and populate selector
   fetch('/data/years.json')
     .then((res) => res.json())
     .then((entries) => {
       yearSelector.setYears(entries);
+      if (deepYear !== null) {
+        // Deep link (WO-N5 §10.1): the latest dataset slice at or before the
+        // deep year carries the panel year; the panel resolves the exact
+        // Entity–Time context itself.
+        const covered = [...entries]
+          .filter((e: { year: number }) => e.year <= deepYear)
+          .sort((a: { year: number }, b: { year: number }) => b.year - a.year)[0];
+        if (covered) {
+          yearSelector.selectYear(covered.year);
+          return;
+        }
+      }
       const defaultEntry =
         entries.find((e: { year: number }) => e.year === 100) ?? entries[0];
       if (defaultEntry) {

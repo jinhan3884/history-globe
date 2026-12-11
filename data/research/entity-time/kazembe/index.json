@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kazembe",
+  "entity_name": "Kazembe",
+  "contexts": [
+    {
+      "context_id": "ctx:kazembe:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kazembe, 1815–1815",
+      "narrative_text": "At the recorded observation for 1815, Mwata Kazembe's kingdom was recorded as a powerful state: the Portuguese said he could raise a force of 20,000 men, his lands stretching west to the Lualaba River and east to the Luba-Bemba country, and the Portuguese hoped to establish a route through it connecting Angola and Mozambique [P1]. Arab and Swahili traders had long visited Mwata Kazembe to trade in copper, ivory, and slaves, with routes such as that from Zanzibar via Ujiji on Lake Tanganyika well established [P5]. Portuguese expeditions are recorded: in 1802 the pombeiros Pedro João Baptista and Amaro José travelled through, and in 1831 Major Monteiro and António Gamito arrived with twenty soldiers and a hundred and twenty slaves as porters, sent from Sena by the Portuguese governor of that district; Gamito wrote that they never expected to find so much ceremonial, pomp, and ostentation [P2]. Later visitors found the kingdom diminished — one observer reported that tyranny made it difficult to raise a thousand men and that the kingdom was not as prosperous as the Portuguese had reported [P4].\r\n\r\nLater still, the Andersons responded to Swan differently: while Mr Anderson kept Mwata Kazembe's men at Mambilima, Mrs Anderson took the Mwata alone to the British officers at his burnt capital, asking them to be kind to him; disarmed, and with the Mwata's agreement to accept their rule, the British let him come back, and Mwata Kazembe rebuilt his capital at Mwansabombwe [P6].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (56 Kazembe:outOfScopeParagraphs, 39 Kazembe:inScopeParagraphs, 31 passages); WIKIDATA: USED (2 outOfScopeStatements, 6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

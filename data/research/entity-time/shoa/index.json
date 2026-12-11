@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:shoa",
+  "entity_name": "Shoa",
+  "contexts": [
+    {
+      "context_id": "ctx:shoa:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shoa: historical territory and polity, 1279–1300",
+      "narrative_text": "Between 1279 and 1300, the territory associated with Shoa registered no change in spatial extent: two changes were recorded, yet the area remained 49624 square kilometers at both endpoints, with nothing added, nothing lost, and a net change of zero [K2]. The classification of the interval as a historical transition therefore rests not on a shift in territory but on the status of the polity itself, which the evidence identifies as Shewa — formerly romanized as Shua, Shoa, Showa, or Shuwa — a historical region of Ethiopia formerly an autonomous kingdom within the Ethiopian Empire.\n\nWhat can be stated with confidence is thus limited. The measured boundaries of the territory were stable across the interval [K2], and the polity is characterized as an autonomous kingdom situated within the larger imperial framework of Ethiopia. Beyond this, the evidence does not establish why the transition occurred during these years, nor does it identify any political, dynastic, or military developments that might explain the change in classification. The direct cause of the transition remains unresolved after research, since no passage or statement evidence bears on events within 1279 to 1300. Likewise, whether the autonomy of the kingdom was affirmed, contested, or altered during this period cannot be determined from the available evidence. Any account of internal governance, succession, or relations with the Ethiopian Empire in these years would go beyond what the evidence supports; only the territorial constancy and the described status of Shewa may be asserted.",
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:shoa:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shoa: historical territory and polity, 1300–1400",
+      "narrative_text": "Shoa, also historically rendered as Shua, Showa, or Shuwa, was a historical region of Ethiopia that had formerly constituted an autonomous kingdom within the Ethiopian Empire. For the interval from 1300 to 1400, the evidence classifies the entity's situation as a historical transition. The spatial record shows two recorded changes during this period, while the measured extent remained constant at 49624 km², with no territory added and none lost, yielding a net change of 0 km² [K2]. This indicates that whatever transition occurred between 1300 and 1400, it did not manifest as a change in territorial extent.\n\nSeveral statements concern the end of the polity's existence and its succession. One statement records 1995 as a date of dissolution or end [S1]. Successor relationships are recorded to four distinct entities: Q203009 [S2], Q202107 [S3], Q3624 [S4], and Q122415622 [S5]. These statements establish that Shoa was replaced by or succeeded by multiple entities, though the evidence does not indicate the dates or circumstances under which each succession took place, nor which of the four held which portion or role.\n\nWhat remains unresolved after research is considerable. The direct cause of the transition during the 1300–1400 interval is not established by the available evidence, and no events, rulers, or political developments within that interval can be described. Furthermore, the relationship between the documented 1300–1400 transition and the 1995 end date [S1] cannot be determined from the evidence, leaving the full chronology and the mechanics of succession to the four successor entities [S2][S3][S4][S5] open questions.",
+      "data_note": "Data basis for 1300–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

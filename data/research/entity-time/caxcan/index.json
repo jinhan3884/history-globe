@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:caxcan",
+  "entity_name": "Caxcan",
+  "contexts": [
+    {
+      "context_id": "ctx:caxcan:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Caxcan: historical territory and polity, 1492–1492",
+      "narrative_text": "The Caxcan are an Indigenous ethnic group native to western and north-central Mexico, inhabiting regions that correspond to modern-day Zacatecas, southern Durango, Jalisco, Colima, Aguascalientes, and Nayarit. In 1492, the available record consists of a dated observation of their territory, and the spatial measurements associated with this observation show no recorded change in extent: no area was added or lost, and the net change was 0 km² [K2]. This indicates that, at the observed date, the territory associated with the Caxcan remained stable with respect to the measured extent [K2]. No further events affecting the group or its territory are documented in the available evidence for this date, and any direct causes behind the absence of recorded territorial change remain unresolved after research. The historical state in 1492 is therefore one of continuity, with the Caxcan established as an Indigenous people across their known regions of western and north-central Mexico, and with the spatial record showing neither growth nor contraction in their territory at that moment [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

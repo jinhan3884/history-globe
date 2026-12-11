@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:papal_states",
+  "entity_name": "Papal States",
+  "contexts": [
+    {
+      "context_id": "ctx:papal_states:800-1100",
+      "from": 800,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 800–1100",
+      "narrative_text": "The interval covers the Carolingian donation and the empire's early relationship with the papacy. Pepin had led a Frankish army into Italy in 754 and 756, defeated the Lombards, and made a gift of the lands formerly constituting the Exarchate of Ravenna to the pope; some later claimed that in 781 Charlemagne extended the regions over which the pope would be temporal sovereign: the Duchy of Rome, Ravenna, the Duchy of the Pentapolis, parts of the Duchy of Benevento, Tuscany, Corsica, Lombardy, and a number of Italian cities; the cooperation between the papacy and the Carolingian dynasty climaxed in 800 when Pope Leo III crowned Charlemagne 'Emperor of the Romans' [P2][P29]. From the 9th century to the 12th century, the precise nature of the relationship between the popes and emperors — and between the Papal States and the Empire — was disputed; it was unclear whether the Papal States were a separate realm with the Pope as their sovereign ruler, or a part of the Frankish Empire over which the popes had administrative control [P19]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nTwo recorded changes left the measured extent rising from 39,248 km² to 44,651 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 800–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (89 Papal States:outOfScopeParagraphs, 29 Papal States:inScopeParagraphs, 89 History of Papal States:outOfScopeParagraphs, 29 History of Papal States:inScopeParagraphs, 54 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1100–1200",
+      "narrative_text": "The interval covers the Papal States' relationship with the Holy Roman Empire. From the 9th century to the 12th century, the precise nature of the relationship between the popes and emperors — and between the Papal States and the Empire — was disputed; it was unclear whether the Papal States were a separate realm with the Pope as their sovereign ruler, or a part of the Frankish Empire over which the popes had administrative control [P9][P2]. Over the next two centuries, popes and emperors squabbled over a variety of issues, and the German rulers routinely treated the Papal States as part of their realms when they projected power into Northern and Central Italy [P11]. As the Gregorian Reform worked to free the administration of the church from imperial interference, the independence of the Papal States increased in importance; in response to the struggle between the Guelphs and Ghibellines, the Treaty of Venice was signed in 1177, leaving the rights of the Crown in Rome and in the Patrimony of Saint Peter vague while recognizing papal rights of possession, including the Prefecture of the City of Rome, \"saving all the rights of the empire\" [P4][P11]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1100–1200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (105 Papal States:outOfScopeParagraphs, 13 Papal States:inScopeParagraphs, 105 History of Papal States:outOfScopeParagraphs, 13 History of Papal States:inScopeParagraphs, 24 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1200-1279",
+      "from": 1200,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1200–1279",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Papal States' broader relationship with the Holy Roman Empire. Popes and emperors squabbled over a variety of issues, with the German rulers routinely treating the Papal States as part of their realms when they projected power into Northern and Central Italy; as the Gregorian Reform worked to free the administration of the church from imperial interference, the independence of the Papal States increased in importance; control was always contested, taking until the 16th century for the Pope to have any genuine control over all his territories [P23][P17]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1200–1279: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (98 Papal States:outOfScopeParagraphs, 20 Papal States:inScopeParagraphs, 98 History of Papal States:outOfScopeParagraphs, 20 History of Papal States:inScopeParagraphs, 38 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1279–1300",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Papal States' broader relationship with the Holy Roman Empire. From the 9th century to the 12th century, the precise nature of the relationship between the popes and emperors — and between the Papal States and the Empire — was disputed; it was unclear whether the Papal States were a separate realm with the Pope as their sovereign ruler, or a part of the Frankish Empire over which the popes had administrative control [P10][P2]. Control was always contested; indeed it took until the 16th century for the Pope to have any genuine control over all his territories [P6]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1279–1300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (100 Papal States:outOfScopeParagraphs, 18 Papal States:inScopeParagraphs, 100 History of Papal States:outOfScopeParagraphs, 18 History of Papal States:inScopeParagraphs, 34 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1300–1400",
+      "narrative_text": "The interval covers the Avignon Papacy and the reassertion of control. By 1300, the Papal States, along with the rest of the Italian principalities, were effectively independent; from 1305 to 1378, the popes lived in the papal enclave of Avignon, surrounded by Provence and under the influence of the French kings — the period known as the \"Avignonese\" or \"Babylonian Captivity\"; during this period the city of Avignon itself and the surrounding Comtat Venaissin were added to the Papal States [P4][P15]. In Ferrara, the death of Azzo VIII d'Este without legitimate heirs (1308) encouraged Pope Clement V to bring Ferrara under his direct rule, though it was governed by his appointed vicar, King Robert of Naples, for only nine years before the citizens recalled the Este from exile (1317); in 1332, John XXII was obliged to name three Este brothers as his vicars [P16]. The resulting aristocratic anarchy in the city provided the setting for the fantastic dreams of universal democracy of Cola di Rienzo, acclaimed Tribune of the People in 1347, who met a violent death in early October 1354 [P6]. The last holdouts against full Papal control were Giovanni Manfredi of Faenza and Francesco II Ordelaffi of Forlì; Albornoz, at the point of being recalled, in a meeting with all the Papal vicars on 29 April 1357, promulgated the Constitutiones Sanctæ Matris Ecclesiæ, which replaced the mosaic of local law with a uniform code of civil law; these Constitutiones Aegidianae mark a watershed in the legal history of the Papal States [P7][P18]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1300–1400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (97 Papal States:outOfScopeParagraphs, 21 Papal States:inScopeParagraphs, 97 History of Papal States:outOfScopeParagraphs, 21 History of Papal States:inScopeParagraphs, 40 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1400–1492",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Papal States' broader arc and registry data. The Rienzo episode had engendered renewed attempts from the absentee papacy to re-establish order in the dissolving Papal States [P17]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent is recorded as rising from 44,651 km² to 59,718 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1400–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (93 Papal States:outOfScopeParagraphs, 25 Papal States:inScopeParagraphs, 93 History of Papal States:outOfScopeParagraphs, 25 History of Papal States:inScopeParagraphs, 44 passages); WIKIDATA: USED (15 outOfScopeStatements, 62 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1492–1500",
+      "narrative_text": "The interval covers the centralised government of the late 15th century. Although the Papal States underwent significant administrative centralisation, in practice their government rested on two pillars: a clerical core at the centre and a network of urban patriciates in the provincial towns, especially in regions such as the March of Ancona, where this civic nobility formed a kind of diarchic arrangement between the Roman curia and the local urban patriciates [P13]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 59,718 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1492–1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (101 Papal States:outOfScopeParagraphs, 17 Papal States:inScopeParagraphs, 101 History of Papal States:outOfScopeParagraphs, 17 History of Papal States:inScopeParagraphs, 28 passages); WIKIDATA: USED (15 outOfScopeStatements, 62 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1500–1530",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. The state's recorded position lay at the coordinates given for the territory [S15], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1500–1530: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (101 Papal States:outOfScopeParagraphs, 17 Papal States:inScopeParagraphs, 101 History of Papal States:outOfScopeParagraphs, 17 History of Papal States:inScopeParagraphs, 28 passages); WIKIDATA: USED (15 outOfScopeStatements, 62 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1530–1600",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. The state's recorded position lay at the coordinates given for the territory [S15], with Latin recorded among its official languages in registry form [S30].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (99 Papal States:outOfScopeParagraphs, 21 Papal States:inScopeParagraphs, 99 History of Papal States:outOfScopeParagraphs, 21 History of Papal States:inScopeParagraphs, 36 passages); WIKIDATA: USED (13 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1600–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. The state's recorded position lay at the coordinates given for the territory [S15], with Latin recorded among its official languages in registry form [S30].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (101 Papal States:outOfScopeParagraphs, 19 Papal States:inScopeParagraphs, 101 History of Papal States:outOfScopeParagraphs, 19 History of Papal States:inScopeParagraphs, 32 passages); WIKIDATA: USED (14 outOfScopeStatements, 63 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. The state's recorded position lay at the coordinates given for the territory [S15], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 44,651 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (104 Papal States:outOfScopeParagraphs, 16 Papal States:inScopeParagraphs, 104 History of Papal States:outOfScopeParagraphs, 16 History of Papal States:inScopeParagraphs, 26 passages); WIKIDATA: USED (15 outOfScopeStatements, 62 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S30].\r\n\r\nThe measured extent of 59,718 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (109 Papal States:outOfScopeParagraphs, 11 Papal States:inScopeParagraphs, 109 History of Papal States:outOfScopeParagraphs, 11 History of Papal States:inScopeParagraphs, 20 passages); WIKIDATA: USED (16 outOfScopeStatements, 61 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1715–1783",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Papal States' broader history and registry data. Pope Paul V commissioned the Quirinal Palace — a Renaissance-era item in the record [P5]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S31].\r\n\r\nThe measured extent of 59,718 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (92 Papal States:outOfScopeParagraphs, 31 Papal States:inScopeParagraphs, 92 History of Papal States:outOfScopeParagraphs, 31 History of Papal States:inScopeParagraphs, 56 passages); WIKIDATA: USED (15 outOfScopeStatements, 62 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1783–1800",
+      "narrative_text": "The interval covers the Revolutionary French assault on the Papal States. In 1792 the Papal army had a mere 5,000 regular soldiers for a state that controlled most of Central Italy; in theory this could be augmented by 80,000 reserves and citizen-militia, though nowhere near as many were actually called up; control over the military was divided among the Commissioner of Arms, the Treasurer General, and other officials [P27]. In 1791 a referendum in Comtat Venaissin and Avignon was followed by occupation by Revolutionary France; later, with the French invasion of Italy in 1796, the Legations (the Papal States' northern territories) were seized and became part of the Cispadane Republic; two years later, French forces invaded the remaining area of the Papal States, and in February 1798 General Louis-Alexandre Berthier declared a Roman Republic [P8]. Imperial officer Michelangelo Alessandro Colli-Marchi was made commander-in-chief of the Papal army in hopes he could restore quality; instead, the French invaded again in 1797-1798 after defeating the Imperial armies in the Italian campaign of 1796-1797; the Papal troops were quickly routed and the entire territory seized [P29]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S33].\r\n\r\nThe measured extent of 59,718 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (91 Papal States:outOfScopeParagraphs, 32 Papal States:inScopeParagraphs, 91 History of Papal States:outOfScopeParagraphs, 32 History of Papal States:inScopeParagraphs, 58 passages); WIKIDATA: USED (13 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:papal_states:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Papal States, 1800–1815",
+      "narrative_text": "The interval covers the Napoleonic annexations and restoration. In October 1799, Neapolitan troops under King Ferdinand had invaded the newfound republic and restored the Papal States; the French quickly drove the Neapolitans out and reoccupied the Papal States; in June 1800, the French Consulate formally concluded the occupation and restored the papal temporal authority [P9]. Yet in 1808 the French Empire under Napoleon invaded again; on 2 April 1808, Napoleon decreed that the Papal territories of Urbino, Ancona, Macerata, and Camerino (essentially the Marches) were to be annexed to the Napoleonic Kingdom of Italy; approximately 13 months later, on 17 May 1809, the remainder of the Papal States (including Rome) was annexed to the First French Empire [P22]. Italian nationalism had been stoked during the Napoleonic period but dashed by the settlement of the Congress of Vienna; the Papal States in central Italy were restored; upon restitution of sovereignty, Pius VII decided to abolish feudalism [P11]. From 1814 the popes followed a reactionary policy in the Papal States [P24]. The state's recorded position lay at the coordinates given for the territory [S2], with Latin recorded among its official languages in registry form [S33].\r\n\r\nTwo recorded changes left the measured extent falling from 59,718 km² to 59,634 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (89 Papal States:outOfScopeParagraphs, 34 Papal States:inScopeParagraphs, 89 History of Papal States:outOfScopeParagraphs, 34 History of Papal States:inScopeParagraphs, 62 passages); WIKIDATA: USED (13 outOfScopeStatements, 64 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

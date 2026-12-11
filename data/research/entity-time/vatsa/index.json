@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:vatsa",
+  "entity_name": "Vatsa",
+  "contexts": [
+    {
+      "context_id": "ctx:vatsa:-500--500",
+      "from": -500,
+      "to": -500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Vatsa, -500–-500",
+      "narrative_text": "Vatsa, also known as Vamsa, was one of the sixteen Mahajanapadas of Uttarapatha of ancient India, situated on the Asian continent [S5]. It was classified as a historical country [S1]. The capital of Vatsa was located at Kaushambi (modern Kosambi) [S4]. The kingdom was distinct from the related entity Q2334016 [S3], and its classification also encompassed the instance Q846025 [S2]. By approximately 500 BCE, Vatsa was ruled by King Udayana, the son of Śatānīka II by a Videha princess, who had succeeded his father [P1]. Udayana became celebrated as the romantic hero of the Sanskrit plays Svapnavāsavadattā and Pratijñā-Yaugandharāyaṇa, as well as numerous other legends. He was a contemporary of both the Buddha and Pradyota, the king of Avanti [P1].",
+      "data_note": "Data basis for -500–-500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (3 Vatsa:outOfScopeParagraphs, 1 Vatsa:inScopeParagraphs, 1 passages); WIKIDATA: USED (2 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

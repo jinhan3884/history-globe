@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mali",
+  "entity_name": "Mali",
+  "contexts": [
+    {
+      "context_id": "ctx:mali:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1000–1100",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes early Mali through later literary references. References to Mali appear sporadically in early Islamic literature: the 11th-century geographer al-Bakri (writing in 1068 CE) mentions the regions of \"Pene\" and \"Malal,\" which may correspond to areas within early Mali; the historian Ibn Khaldun, writing in the late 14th century, recounts the conversion to Islam of an early Malian ruler known as Barmandana; additional geographical details are found in the 12th-century works of al-Idrisi [P31]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1000–1100: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (209 Mali:outOfScopeParagraphs, 36 Mali:inScopeParagraphs, 104 History of Mali:outOfScopeParagraphs, 29 History of Mali:inScopeParagraphs, 53 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1100–1200",
+      "narrative_text": "The interval precedes the Mali Empire's founding; the evidence describes the background arc. The empire that expanded throughout West Africa from the 8th century until 1078, when it was conquered by the Almoravids, forms the background; the Battle of Kirina in 1235 culminated in a victory for the Mandinka under the exiled prince Sundiata Keita, leading to the downfall of the Sosso Empire [P2]. Beginning in 1230, the Mali Empire became the largest empire in West Africa, founded by Sundiata Keïta, profoundly influencing the culture of the region through the spread of its language, laws, and customs along the Niger River; it became known for the wealth of its rulers, especially Mansa Musa I [P45]. After Soumaoro Kanté's defeat in the Battle of Kirina in 1235, the Ghana Empire became permanent allies with the Mali Empire and later submitted to its increasing dominance [P40]. References to \"Pene\" and \"Malal\" in the work of al-Bakri in 1068 are among the early literary mentions [P1]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1100–1200: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (215 Mali:outOfScopeParagraphs, 30 Mali:inScopeParagraphs, 108 History of Mali:outOfScopeParagraphs, 27 History of Mali:inScopeParagraphs, 48 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1200-1279",
+      "from": 1200,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1200–1279",
+      "narrative_text": "The interval covers the empire's founding era. The Battle of Kirina in 1235 culminated in a victory for the Mandinka under the command of the exiled prince Sundiata Keita, which led to the downfall of the Sosso Empire [P1]. The Mali Empire, beginning in 1230, became the largest empire in West Africa, profoundly influencing the culture of the region through the spread of its language, laws, and customs along the Niger River; founded by Sundiata Keïta, it became known for the wealth of its rulers, especially Mansa Musa I, extending over a large area with numerous vassal kingdoms and provinces [P37][P33]. After Soumaoro Kanté's defeat at Kirina, the Ghana Empire became permanent allies with the Mali Empire and later submitted to its increasing dominance as a submissive state [P32][P35]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1200–1279: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 114 History of Mali:outOfScopeParagraphs, 21 History of Mali:inScopeParagraphs, 40 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1279–1300",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Mali Empire's general character: it extended over a large area and consisted of numerous vassal kingdoms and provinces; until the 19th century the city of Timbuktu remained important as an outpost at the southwestern fringe of the Muslim world and a hub of the trans-Saharan slave trade; and the empire was known for its abundant gold resources, used to finance impressive architecture [P31]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1279–1300: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (221 Mali:outOfScopeParagraphs, 24 Mali:inScopeParagraphs, 117 History of Mali:outOfScopeParagraphs, 18 History of Mali:inScopeParagraphs, 36 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1300–1400",
+      "narrative_text": "The interval falls within the Mali Empire's height. Early literary references frame the record: \"Pene\" and \"Malal\" in the work of al-Bakri in 1068, the story of the conversion of an early ruler known to Ibn Khaldun (by 1397) as Barmandana, and a few geographical details in the work of al-Idrisi [P1]. Mali was once part of three famed West African empires which controlled trans-Saharan trade in gold, salt, other precious commodities, and slaves majorly during the 14th century reign of Mansa Musa [P1]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1300–1400: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 115 History of Mali:outOfScopeParagraphs, 20 History of Mali:inScopeParagraphs, 39 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1400–1492",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Mali Empire's general arc, with early literary references — \"Pene\" and \"Malal\" in al-Bakri's work of 1068, the conversion story of Barmandana known to Ibn Khaldun (by 1397), and al-Idrisi's geographical details — and its fame during the 14th century reign of Mansa Musa, when it controlled trans-Saharan trade in gold, salt, other precious commodities, and slaves [P1]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1400–1492: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 115 History of Mali:outOfScopeParagraphs, 20 History of Mali:inScopeParagraphs, 39 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1492–1500",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the region's general arc. The fall of the Songhai Empire marked the end of the region's role as a trading crossroads; following the establishment of sea routes by the European powers, the trans-Saharan trade routes lost significance; at that time, the Mali Empire's abundance in wealth expanded its commercial assets of salt and gold [P1]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (221 Mali:outOfScopeParagraphs, 24 Mali:inScopeParagraphs, 115 History of Mali:outOfScopeParagraphs, 20 History of Mali:inScopeParagraphs, 38 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1500-1650",
+      "from": 1500,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1500–1650",
+      "narrative_text": "The interval covers the collapse of the Songhai Empire and its aftermath. The Mali Empire had formed on the upper Niger River and reached its height of power in the 14th century, with Djenné and Timbuktu as centers of both trade and Islamic learning; in the late 14th century, the Songhai gradually gained independence from the Mali Empire and expanded, ultimately subsuming the entire eastern portion of the Mali Empire [P1]. The Songhai Empire's eventual collapse was largely the result of the Moroccan invasion of 1591 under the command of the Saadi dynasty; the turning point was the Battle of Tondibi of March 13, 1591 [P1][P40]. Morocco subsequently controlled Gao, Timbuktu, Djenné, and related trade routes with much difficulty until around the end of the 17th century [P40]. The fall of the Songhai Empire marked the end of the region's role as a trading crossroads; following the establishment of sea routes by the European powers, the trans-Saharan trade routes lost significance; at that time the Mali Empire's abundance in wealth expanded its commercial assets of salt and gold [P2]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1500–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 116 History of Mali:outOfScopeParagraphs, 24 History of Mali:inScopeParagraphs, 43 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1650–1700",
+      "narrative_text": "According to John Iliffe, \"The worst crises were in the 1680s, when famine extended from the Senegambian coast to the Upper Nile and 'many sold themselves for slaves, only to get a sustenance'\" [P2]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo other dated events within the interval survive in the evidence; no founding or dissolution event is established, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 117 History of Mali:outOfScopeParagraphs, 23 History of Mali:inScopeParagraphs, 42 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1700–1715",
+      "narrative_text": "The interval opens in the aftermath of the Moroccan occupation. The Moroccans only succeeded in occupying a few portions of the country, and even in those locations where they did attempt to rule, their hold was weak and challenged by rivals; several small successor kingdoms arose [P38]. The most notable in what is now Mali was the Bambara Empire, or the Kingdom of Segou, which existed as a centralized state from 1712 to 1861; it was based at Ségou and Timbuktu and ruled parts of central and southern Mali [P41]. The state's recorded position lay at the coordinates given for the territory [S44], with Songhay recorded among its languages in registry form [S25].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (219 Mali:outOfScopeParagraphs, 26 Mali:inScopeParagraphs, 115 History of Mali:outOfScopeParagraphs, 25 History of Mali:inScopeParagraphs, 44 passages); WIKIDATA: USED (223 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1715-1945",
+      "from": 1715,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1715–1945",
+      "narrative_text": "The interval spans the successor kingdoms, the 1738-1756 crisis, and French colonial rule. The Bambara Empire, or the Kingdom of Segou, existed as a centralized state from 1712 to 1861, based at Ségou and Timbuktu and ruling parts of central and southern Mali [P82]. A split in the Coulibaly dynasty in Ségou led to the establishment of a second Bambara state, the kingdom of Kaarta, in what is now western Mali, in 1753; it was defeated in 1854 by Umar Tall, leader of the Toucouleur Empire, before his war with Ségou [P83]. The Senufo Kenedugu Kingdom originated in the 17th century in the area around what is now the border of Mali and Burkina Faso; in 1876 the capital was moved to Sikasso; it resisted the effort of Samori Ture, leader of the Wassoulou Empire, in 1887, and was one of the last kingdoms in the area to fall to the French in 1898 [P79]. An Islamic-inspired uprising in the largely Fula Inner Niger Delta region against rule by Ségou in 1818 led to the establishment of a separate Massina state, which later allied with the Bambara Empire against Umar Tall's Toucouleur Empire and was also defeated by it in 1862 [P84]. Umar Tall's mujahideen readily defeated the Bambara, seizing Ségou itself on March 10, 1861, and declaring an end to the empire [P78]. According to John Iliffe, the worst crises were especially in 1738-1756, when West Africa's greatest recorded subsistence crisis, due to drought and locusts, reportedly killed half the population of Timbuktu [P3]. Mali fell under the control of France during the Scramble for Africa in the late 19th century; by 1905, most of the area was under firm French control as a part of French Sudan; in November 1915 a large anti-French uprising took place [P36]. The state's recorded position lay at the coordinates given for the territory [S73], with Songhay recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (176 Mali:outOfScopeParagraphs, 69 Mali:inScopeParagraphs, 84 History of Mali:outOfScopeParagraphs, 59 History of Mali:inScopeParagraphs, 100 passages); WIKIDATA: USED (179 outOfScopeStatements, 308 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1945–1960",
+      "narrative_text": "The interval covers the end of French rule and independence. French colonial rule and independence, 1905-1960: see also French West Africa; cotton being processed in Niono into 180 kg (400 lb) bales for export to other parts of Africa and to France, c. 1950; Mali fell under the cont [P42]. In 1958 the renamed Sudanese Republic obtained complete internal autonomy and joined the French Community; in early 1959, the Sudanese Republic and Senegal formed the Federation of Mali; on March 31, 1960, France agreed [P88]. Keïta regime, 1960-1968: Modibo Keïta was elected the first president; he quickly established a one-party state, adopted an independent African and socialist orientation with close ties to the East, and implemented extens [P4]. The government introduced a national civil service programme, service civique rural, to help the development of Mali as a socialist and self-sustaining independent country; the service targeted men in rural Mali aged 18- [P6]. Nationalising the banking industry gave the Malian government more control, reducing economic dependence and influence from foreign countries including France; protestors of the Malian franc were arrested and sent to pri [P12]. French is recorded in registry form [S27].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the federation [S88].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (165 Mali:outOfScopeParagraphs, 80 Mali:inScopeParagraphs, 84 History of Mali:outOfScopeParagraphs, 55 History of Mali:inScopeParagraphs, 108 passages); WIKIDATA: USED (144 outOfScopeStatements, 343 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1960–1994",
+      "narrative_text": "The Mali Federation gained independence from France on 20 June 1960 [P3]. Senegal withdrew from the federation in August 1960, which allowed the Sudanese Republic to become the independent Republic of Mali on 22 September 1960 [P3]. Modibo Keïta was elected the first president [P4]. He quickly established a one-party state, adopted an independent African and socialist orientation with close ties to the East, and implemented extensive nationalization of economic resources [P4]. The government announced a socialist plan for development, introducing policies aimed at transforming rural populations and communities [P4].\n\nThe government introduced a national civil service programme to help develop Mali as a socialist and self-sustaining independent country, targeting men aged 18-21 and assembling around 40,000 young men in the early 1960s [P5]. The programme saw the use of young people as labourers for the state, leading to significant desertions and declining recruitment [P6]. In 1964 the government passed the Educational Reform Law which introduced 9 years of mandatory education across Mali, and by 1964 the number of school-age Malians in education had more than tripled the pre-independence numbers with 24% in school [P7].\n\nIn 1962 Keïta created the Bank of the Republic of Mali responsible for minting its own currency, the Malian franc, declaring that \"monetary power is inseparable from national sovereignty\" [P8]. Throughout the 1960s, inflation increased, the economy declined, and the Malian franc was devalued by 50% against the CFA franc in 1967 [P9]. To further control the economy, Keïta created state-owned enterprises across textiles, food processing, tobacco, cotton, and radio manufacturing [P10]. On 19 November 1968, following progressive economic decline, the Keïta regime was overthrown in a bloodless military coup led by Moussa Traoré [P10].\n\nThe subsequent military-led regime, with Traoré as president, attempted to reform the economy but was frustrated by political turmoil and a devastating drought from 1968 to 1974, in which famine killed thousands of people [P11]. The Traoré regime faced student unrest beginning in the late 1970s and three coup attempts, repressing all dissenters until the late 1980s [P11]. During the 1980s, strict programs imposed to satisfy demands of the International Monetary Fund brought increased hardship, while elites close to the government lived in growing wealth [P12]. In response to growing demands for multi-party democracy, the Traoré regime allowed some limited political liberalization in the late 1980s but refused to usher in a full-fledged democratic system [P12].\n\nIn 1990, cohesive opposition movements began to emerge, complicated by the rise of ethnic violence in the north following the return of many Tuaregs [P13]. Peaceful student protests in January 1991 were brutally suppressed, with mass arrests and torture of leaders and participants [P13]. In March 1991, mass pro-democracy rallies and a nationwide strike became known as the March Revolution [P13]. On 26 March, Lieutenant Colonel Amadou Toumani Touré announced he had arrested Traoré, who was later tried and convicted [P13]. The date is now commemorated as Liberation Day [P13]. Opposition parties were legalized, a transitional government was formed, and a national congress met to draft a democratic constitution [P14]. In 1992, Alpha Oumar Konaré won Mali's first democratic, multi-party presidential election [P14]. [K2]\n\n\n\n",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (18 Mali:outOfScopeParagraphs, 227 Mali:inScopeParagraphs, 32 History of Mali:outOfScopeParagraphs, 107 History of Mali:inScopeParagraphs, 261 passages); WIKIDATA: USED (0 outOfScopeStatements, 484 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 1994–2000",
+      "narrative_text": "Throughout the democratic period in the 1990s, Mali was regarded as one of the most politically and socially stable countries in Africa [P14].\n\nAlpha Oumar Konaré was re-elected in 1997 [P128]. During this democratic period Mali was regarded as one of the most politically and socially stable countries in Africa [P128].\n\n",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (18 Mali:outOfScopeParagraphs, 227 Mali:inScopeParagraphs, 32 History of Mali:outOfScopeParagraphs, 107 History of Mali:inScopeParagraphs, 261 passages); WIKIDATA: USED (0 outOfScopeStatements, 484 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mali:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mali, 2000–2010",
+      "narrative_text": "Mali, officially the Republic of Mali, is a landlocked country in West Africa. During the period 2000 to 2010, Mali was regarded as one of the most politically and socially stable countries in Africa [P20]. In 2002, Amadou Toumani Touré was elected president, continuing the democratic trajectory that had begun in the early 1990s [P19]. No territorial change is indexed for this interval, with no area added, no area lost, and a net change of 0 km² [K2].\n\nThe country's population grew significantly over the decade, from 10,882,662 in 2002 to 11,941,258 in 2005 and reaching 13,138,299 by 2008 [S85][S88][S91]. The male population stood at 2,002,971 in 2010 [S214]. Life expectancy at birth rose steadily, from 48.758 years in 2001 to 51.224 in 2004, 53.553 in 2007, and 55.249 in 2010 [S283][S286][S289][S292]. The total fertility rate declined gradually from 6.861 in 2002 to 6.794 in 2005 and 6.67 in 2008 [S184][S187][S190]. The Human Development Index improved from 0.338 in 2002 to 0.366 in 2005 and 0.390 in 2008 [S424][S427][S430].\n\nIn 2006, HIV prevalence among adults was estimated at 6.1% [S388], and the maternal mortality ratio stood at 6.43 per unit that year [S397]. The direct causes of these demographic and health trends remain unresolved after research.\n\nNo territorial change is indexed for this interval, with no area added, no area lost, and a net change of 0 km² [K2].\n\nThe year 2000 saw a population of 10,260,577 [S83]. In 2002, President Alpha Oumar Konaré stepped down after his constitutionally mandated limit of two terms and did not run in that year's elections [P207]. The 2002 election was a milestone, marking Mali's first successful transition from one democratically elected president to another, despite the persistence of electoral irregularities and low voter turnout [P208]. Amadou Toumani Touré reemerged from his earlier role in the transitional government of 1991–92, this time as a civilian, running as an independent on a platform of national unity [P207]. He won the presidency in a runoff against the candidate of Adema, which had been divided by infighting and suffered from the creation of a spin-off party, the Rally for Mali [P207]. In the 2002 legislative elections, no party gained a majority; Touré then appointed a politically inclusive government and pledged to tackle Mali's pressing social and economic development problems [P208]. During this democratic period, Mali was regarded as one of the most politically and socially stable countries in Africa [P128].\n\nThe population grew to 11,219,737 in 2003, 12,325,545 in 2006, and 14,528,662 in 2009 [S86][S89][S92]. Life expectancy at birth rose from 49.54 years in 2002 to 52.057 in 2005, and then to 54.193 in 2008 [S284][S287][S290]. The total fertility rate declined from 6.897 in 2000 to 6.842 in 2003, 6.76 in 2006, and 6.612 in 2009 [S182][S185][S188][S191]. The Human Development Index rose from 0.317 in 2000 to 0.350 in 2003, 0.375 in 2006, and 0.397 in 2009 [S422][S425][S428][S431]. In 2008, HIV prevalence among adults was estimated at 6.16% and the maternal mortality ratio stood at 6.22 per unit [S389][S398]. The direct causes of these demographic changes remain unresolved after research.\n\nNo territorial change is indexed for this interval, with no area added, no area lost, and a net change of 0 km² [K2].\n\nThe 2002 elections, in which Konaré stepped down after his constitutionally mandated limit of two terms and Touré won the presidency running as an independent on a platform of national unity, marked Mali's first successful transition from one democratically elected president to another [P240]. Freedom in the World rated Mali a partly free country during this period [S300].\n\nThe population expanded steadily: from 10,562,768 in 2001 to 11,572,936 in 2004, 12,725,629 in 2007, and reaching 15,370,000 in 2010 [S84][S87][S90][S93]. The male population in 2009 was 1,984,207 [S213]. Life expectancy at birth rose from 48.069 years in 2000 to 50.373 in 2003, 52.839 in 2006, and 54.756 in 2009 [S282][S285][S288][S291]. The total fertility rate declined from 6.878 in 2001 to 6.821 in 2004, 6.719 in 2007, and 6.547 in 2010 [S183][S186][S189][S192]. The Human Development Index improved from 0.329 in 2001 to 0.357 in 2004, 0.382 in 2007, and 0.404 in 2010 [S423][S426][S429][S432].\n\nIn 2010, HIV prevalence among adults was estimated at 5.93% and the maternal mortality ratio stood at 6.16 per unit [S390][S399]. The direct causes of these demographic changes remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (18 Mali:outOfScopeParagraphs, 227 Mali:inScopeParagraphs, 32 History of Mali:outOfScopeParagraphs, 107 History of Mali:inScopeParagraphs, 261 passages); WIKIDATA: USED (0 outOfScopeStatements, 484 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

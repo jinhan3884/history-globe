@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:salinan",
+  "entity_name": "Salinan",
+  "contexts": [
+    {
+      "context_id": "ctx:salinan:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Salinan, 1492–1492",
+      "narrative_text": "Salinan is recorded as an extinct language, classified among the Hokan language family as a language isolate within that grouping [S1][S2][S4]. It is also categorised as a historical language [S3]. The language is indigenous to the United States, specifically to the Salinan people of the central coast of California [S6][S7][S8]. No further historical events are documented for this single-date observation [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (2 Salinan language:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chinese_warlords",
+  "entity_name": "Chinese Warlords",
+  "contexts": [
+    {
+      "context_id": "ctx:chinese_warlords:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Chinese Warlords: historical territory and polity, 1920–1930",
+      "narrative_text": "The entity identified as the Chinese Warlords is recorded for the interval 1920 to 1930 and is classified as a historical transition [K2]. Within this ten-year span, the spatial record documents exactly two recorded changes to the territory under warlord control [K2]. Despite these recorded changes, the measurements show that the territory's extent remained constant across the interval: the area is given as 6595952 km² both before and after, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, whatever the two recorded changes consisted of, they did not alter the overall measured area of the territory during this period [K2].\n\nThe nature of these two changes cannot be specified further on the basis of the available evidence, and the evidence does not identify which actors or events produced them [K2]. Likewise, the reasons why the overall area remained unchanged despite the recorded changes remain unresolved after research [K2]. No passage or statement evidence is available to describe the political developments, internal arrangements, or external relations of the warlord polity during 1920 to 1930, so no account of those matters can be given here [K2]. What can be stated factually is that the polity persisted across the full interval as a transition entity, its spatial footprint measured at 6595952 km² at both endpoints, with no measurable net territorial gain or loss over the decade [K2].",
+      "data_note": "Data basis for 1920–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:chinese_warlords:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Chinese Warlords: historical territory and polity, 1930–1938",
+      "narrative_text": "Between 1930 and 1938, the polity identified as the Chinese Warlords persisted as a territorial entity undergoing what is classified as a historical transition. The spatial record for this interval shows two recorded changes during the period, yet the measured territory remained remarkably stable in extent: the area stood at 6595952 km² both before and after these changes, with nothing added and nothing lost, yielding a net change of zero square kilometres [K2].\n\nThis combination of two recorded transitions and an unchanged overall area indicates that whatever adjustments occurred within the entity's territorial definition during these years did not alter its total measured extent. The entity neither expanded nor contracted in net terms across the interval [K2].\n\nWhat the available evidence does not show is equally significant. No passage or statement evidence survives to explain the nature of the two recorded changes, the actors involved in them, or the circumstances that produced them. The direct cause of these changes therefore remains unresolved after research; it cannot be determined from the present evidence whether internal reorganisation, external agreement, or other processes were responsible. Similarly, while the interval from 1930 to 1938 spans events that may have touched this polity, no specific events, participants, or outcomes can be asserted without supporting evidence. What can be stated with confidence is the chronological span of the entity's recorded existence, its classification as a historical transition, and the territorial continuity evidenced by the unchanged measurement of 6595952 km² across two recorded changes [K2].",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

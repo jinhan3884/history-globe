@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:colchis",
+  "entity_name": "Colchis",
+  "contexts": [
+    {
+      "context_id": "ctx:colchis:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Colchis, -323–-300",
+      "narrative_text": "Throughout the interval Colchis persisted as a historical country [S4]. In classical antiquity and Greco-Roman geography, Colchis was an exonym for the Georgian polity of Egrisi, located on the eastern coast of the Black Sea, centered in present-day western Georgia and also including the region of Abkhazia; the country is recorded as situated on the continent of Europe [S16]. Across the interval three recorded changes were registered, with an area of 55438 km² both before and after, 0 added, 0 lost, and a net change of 0 km² — a territorial extent that remained stable across the period [K2]. The evidence available for this period establishes Colchis's classification, geographic situation, and persistent territorial extent, but records no dated events within the interval itself; the direct causes of any political developments among the Georgian polities of these years remain unresolved after research.",
+      "data_note": "Data basis for -323–-300: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Colchis:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 19 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

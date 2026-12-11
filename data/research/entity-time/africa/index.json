@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:africa",
+  "entity_name": "Africa",
+  "contexts": [
+    {
+      "context_id": "ctx:africa:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Africa: historical territory and polity, 1783–1800",
+      "narrative_text": "Africa is a peer-reviewed academic journal published by Cambridge University Press on behalf of the International African Institute, and the inception year recorded for it is 1928 [S1]. That year falls outside the years examined here, 1783 to 1800, and the evidence supplies no dated event, no actor, and no circumstance belonging to those years.\n\nAcross the same span the recorded measurements register 3 recorded changes, yet the extent they describe did not move: it stands at 15189 km² at both ends, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. Whatever the three recorded changes consisted of, they neither enlarged nor diminished the measured area [K2]. No actor or event is tied to these changes, so the direct cause of the transition recorded for 1783 to 1800 remains unresolved after research. Equally unresolved is how the years 1783 to 1800 relate to the inception year of 1928 [S1], since nothing in the record connects the two; what can be affirmed is only that the measured extent held constant at 15189 km² throughout [K2].",
+      "data_note": "Data basis for 1783–1800: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

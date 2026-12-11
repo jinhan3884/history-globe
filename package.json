@@ -13,7 +13,15 @@
     "test:watch": "vitest",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lint": "oxlint ."
+    "lint": "oxlint .",
+    "validate:sources": "tsx scripts/validate-sources.ts",
+    "build:change-cause": "tsx scripts/build-change-cause-db.ts",
+    "sample:poc": "tsx scripts/sample-poc-changes.ts",
+    "enrich:causes": "tsx scripts/enrich-causes.ts",
+    "build:narratives": "tsx scripts/build-narratives.ts",
+    "build:ui-bundle": "tsx scripts/build-ui-bundle.ts",
+    "build:wo-c1": "npm run build:change-cause && npm run sample:poc && npm run enrich:causes && npm run build:narratives && npm run build:ui-bundle",
+    "build:n1-report": "tsx scripts/build-n1-report.ts"
   },
   "dependencies": {
     "@mapbox/polylabel": "^1.0.2",
@@ -26,6 +34,7 @@
     "@vitest/coverage-v8": "^4.1.10",
     "oxlint": "^1.71.0",
     "prettier": "^3.4.0",
+    "tsx": "^4.23.13",
     "typescript": "~6.0.2",
     "vite": "^8.1.1",
     "vite-plugin-static-copy": "^4.1.1",

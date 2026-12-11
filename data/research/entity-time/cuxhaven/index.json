@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:cuxhaven",
+  "entity_name": "Cuxhaven",
+  "contexts": [
+    {
+      "context_id": "ctx:cuxhaven:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cuxhaven, 1783–1800",
+      "narrative_text": "Cuxhaven stands in the record as a place within Germany [S4], positioned at latitude 53.866666666667 and longitude 8.7 [S17], with a recorded area of 161.91 square kilometers [S53] and an elevation of about 2 meters, within bounds running from 1 to 3 meters [S46]. The spatial measurements for the years from 1783 to 1800 record two changes with no land added or lost, the area holding steady at 28 km² [K2], while a separate record gives the place's area as 161.91 square kilometers [S53]. The evidence for these years is otherwise undated, and the direct causes of any local developments remain unresolved after research.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (8 Cuxhaven:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (23 outOfScopeStatements, 65 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cuxhaven:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cuxhaven, 1800–1815",
+      "narrative_text": "Cuxhaven is documented for the years from 1800 to 1815 as a port town and the seat of the Cuxhaven district in Lower Saxony, Germany [S4]. The spatial record for this interval shows two recorded changes, yet the measured extent of the town stood at 28 km² at the beginning of the period and at the same 28 km² at its end, with 0 km² added and 0 km² lost, a net change of 0 km² [K2].\n\nThe dated narrative evidence surrounding this window lies outside it. Ritzebüttel, today a part of Cuxhaven, had belonged to the Land of Hadeln and, after Hamburg conquered the fortress of Ritzebüttel in 1394, served as that city's stronghold to protect the estuary of the river Elbe, which connects Hamburg with the open sea [P1]. The developments that followed the interval — a population of about 800 inhabitants recorded in 1848 and the large ocean liner terminal opened in 1900 — are likewise documented only beyond these years [P1]. No passage places a dated event inside 1800 to 1815, and the direct causes of conditions within the interval remain unresolved after research.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 Cuxhaven:outOfScopeParagraphs, 2 Cuxhaven:inScopeParagraphs, 2 passages); WIKIDATA: USED (23 outOfScopeStatements, 65 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

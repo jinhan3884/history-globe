@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:miami",
+  "entity_name": "Miami",
+  "contexts": [
+    {
+      "context_id": "ctx:miami:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Miami, 1530–1600",
+      "narrative_text": "The interval covers early European contact with the Miami area. In 1513, Juan Ponce de León was the first European to visit the Miami area by sailing into Biscayne Bay; he wrote in his journal that he reached Chequescha, which was Miami's first recorded name, but it is unknown whether or not he came ashore or made contact with the natives [P12][P7]. Pedro Menéndez de Avilés and his men made the first recorded landing in this area when they visited the Tequesta settlement in 1566 while looking for Menéndez's missing son, who had been shipwrecked a year earlier [P7][P12]. The territory's recorded position lay at the coordinates given for the area [S38].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (20 Miami:outOfScopeParagraphs, 4 Miami:inScopeParagraphs, 80 History of Miami:outOfScopeParagraphs, 17 History of Miami:inScopeParagraphs, 20 passages); WIKIDATA: USED (47 outOfScopeStatements, 178 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:miami:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Miami, 1600–1650",
+      "narrative_text": "The interval falls in the Spanish colonial era of Florida. In 1566, admiral Pedro Menéndez de Avilés, Florida's first governor, claimed the area for Spain; a Spanish mission was constructed one year later; Florida was ruled by Spain for centuries — aside from a brief British interlude (1763-1783) that ended with Britain losing the territory back to Spain — until Spain ceded it to the United States [P1]. The territory's recorded position lay at the coordinates given for the area [S38].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (20 Miami:outOfScopeParagraphs, 4 Miami:inScopeParagraphs, 83 History of Miami:outOfScopeParagraphs, 14 History of Miami:inScopeParagraphs, 18 passages); WIKIDATA: USED (47 outOfScopeStatements, 178 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:miami:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Miami, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern-era narrative of Miami and registry data for the later city. The Spanish colonial rule of Florida across the centuries forms the standing background of the era [P1]. The territory's recorded position lay at the coordinates given for the area [S38].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (21 Miami:outOfScopeParagraphs, 3 Miami:inScopeParagraphs, 84 History of Miami:outOfScopeParagraphs, 13 History of Miami:inScopeParagraphs, 16 passages); WIKIDATA: USED (47 outOfScopeStatements, 178 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:miami:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Miami, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern-era narrative of Miami and registry data for the later city. The Spanish colonial rule of Florida across the centuries forms the standing background of the era [P1]. The territory's recorded position lay at the coordinates given for the area [S38].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (21 Miami:outOfScopeParagraphs, 3 Miami:inScopeParagraphs, 82 History of Miami:outOfScopeParagraphs, 15 History of Miami:inScopeParagraphs, 18 passages); WIKIDATA: USED (47 outOfScopeStatements, 178 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

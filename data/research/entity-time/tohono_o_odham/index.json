@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:tohono_o_odham",
+  "entity_name": "Tohono O'odham",
+  "contexts": [
+    {
+      "context_id": "ctx:tohono_o_odham:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Tohono O'odham: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Tohono O'odham appear in the available record as a Native American people of the Sonoran Desert, residing primarily in the U.S. state of Arizona and the northern Mexican state of Sonora [K2]. The spatial record for that date notes two recorded changes, while the measured area remains at zero square kilometers with nothing added, lost, or changed in net terms [K2]. Because no passage or statement evidence is available, the circumstances behind these recorded changes remain unresolved after research [K2]. No founding event, migration, or political transformation can be established from the surviving evidence for this date, and the direct cause of the recorded observations cannot be determined beyond what the measurements themselves indicate [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

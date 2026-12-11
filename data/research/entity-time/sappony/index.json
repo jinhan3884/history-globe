@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sappony",
+  "entity_name": "Sappony",
+  "contexts": [
+    {
+      "context_id": "ctx:sappony:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sappony: historical territory and polity, 1492–1492",
+      "narrative_text": "The Sappony appear in the historical record for 1492 with a recorded territorial extent of zero square kilometers, and the spatial measurements show no change across the observation: no area added, none lost, and a net change of zero square kilometers, with two changes recorded [K2]. This means that at the observed date, the polity's territory registers as absent from measurement, while the measured record nonetheless captures two recorded changes with no resulting difference in area [K2]. No passage or statement evidence explains why the recorded extent is zero or what the two recorded changes represent, so their direct cause remains unresolved after research [K2]. The interval covers only the year 1492, so no earlier or later state can be described on this basis [K2]. Beyond the spatial record, the Sappony are known as a state-recognized tribe in North Carolina, United States, a status line that identifies the polity's present standing but does not describe the situation in 1492 [K2]. Because no additional evidence is available, no founding event, dissolution event, or other historical development can be attributed to the Sappony for this date, and the historical state at 1492 must remain characterized solely by the zero-area measurement, the recorded changes, and the absence of net territorial change [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

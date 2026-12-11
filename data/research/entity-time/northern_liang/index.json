@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:northern_liang",
+  "entity_name": "Northern Liang",
+  "contexts": [
+    {
+      "context_id": "ctx:northern_liang:400-400",
+      "from": 400,
+      "to": 400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Northern Liang, 400–400",
+      "narrative_text": "At the recorded boundary date of 400, the documented record describes the Northern Liang's early struggles. For most of its existence the dynasty was ruled by the Juqu house of Lushuihu ethnicity [P1]. To distinguish from the other Liang states, historiographers refer to the state as Northern Liang; in 400, the Administrator of Dunhuang, Li Gao rebelled in his commandery and established the Western Liang, taking over the westernmost region and attracting the local Han Chinese; tension also arose between Mengxun, Nancheng and Duan Ye; in 401, Mengxun manoeuvred into killing Nancheng and Duan Ye, seizing power for himself [P4]. The state is recorded in registry form as established in 397, with a recorded dissolution in 439, located in Asia [S4][S5][S8].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 400–400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 Northern Liang:outOfScopeParagraphs, 21 Northern Liang:inScopeParagraphs, 13 passages); WIKIDATA: USED (0 outOfScopeStatements, 14 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

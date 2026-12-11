@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "collectorVersion": "03b-v1.0",
+  "revision": null,
+  "fetchedAt": "2026-12-11T03:22:46.224Z",
+  "snapshot": {
+    "qid": "Q626301",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Jungjong coup"
+      }
+    },
+    "descriptions": {
+      "en": {
+        "language": "en",
+        "value": "Joseon coup (1506)"
+      }
+    },
+    "claims": {
+      "P585": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P585",
+            "hash": "65eddedcd8b7834f66c51ea445d1400e18281cb8",
+            "datavalue": {
+              "value": {
+                "time": "+1506-09-02T00:00:00Z",
+                "timezone": 0,
+                "before": 0,
+                "after": 0,
+                "precision": 11,
+                "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+              },
+              "type": "time"
+            },
+            "datatype": "time"
+          },
+          "type": "statement",
+          "id": "Q626301$E3C8EDDF-4EFE-46B8-A4E6-C428473EAE8B",
+          "rank": "normal",
+          "references": [
+            {
+              "hash": "420c74c61e17384c431aaee154f664278fca504e",
+              "snaks": {
+                "P143": [
+                  {
+                    "snaktype": "value",
+                    "property": "P143",
+                    "hash": "e4f6d9441d0600513c4533c672b5ab472dc73694",
+                    "datavalue": {
+                      "value": {
+                        "entity-type": "item",
+                        "numeric-id": 328,
+                        "id": "Q328"
+                      },
+                      "type": "wikibase-entityid"
+                    },
+                    "datatype": "wikibase-item"
+                  }
+                ],
+                "P4656": [
+                  {
+                    "snaktype": "value",
+                    "property": "P4656",
+                    "hash": "a4592c5ef928cb818221fac83ce81fe2385b6962",
+                    "datavalue": {
+                      "value": "https://en.wikipedia.org/w/index.php?title=Jungjong_coup&oldid=940271788",
+                      "type": "string"
+                    },
+                    "datatype": "url"
+                  }
+                ]
+              },
+              "snaks-order": [
+                "P143",
+                "P4656"
+              ]
+            }
+          ]
+        }
+      ],
+      "P646": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P646",
+            "hash": "1f954cdcd9ea9d1710deb74250c9ee03706f8dc6",
+            "datavalue": {
+              "value": "/m/0nbgtp2",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q626301$CC00142A-36A0-4A03-9D1A-8C63FA41FAA0",
+          "rank": "normal"
+        }
+      ],
+      "P9475": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P9475",
+            "hash": "66776d1c71c3c31c1ef1f9cf81433d48477fee65",
+            "datavalue": {
+              "value": "E0053933",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q626301$2b973cfe-414d-3002-9530-86de7f3eaa05",
+          "rank": "normal"
+        }
+      ],
+      "P31": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P31",
+            "hash": "b2a68e8cfc81efeaf6891b539ecc2c920f8d8129",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 45382,
+                "id": "Q45382"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$38aca31d-4d1a-8f72-4c2d-51d09be6ead3",
+          "rank": "normal"
+        }
+      ],
+      "P17": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P17",
+            "hash": "5cca003cb9989d5104d640b8e508f9568e4ae260",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 28179,
+                "id": "Q28179"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$0efc9275-490c-be67-278c-4b1e8cb67c7c",
+          "rank": "normal"
+        }
+      ],
+      "P1705": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P1705",
+            "hash": "e94120773c139440dc1524ede6d505380ccf8e29",
+            "datavalue": {
+              "value": {
+                "text": "중종반정",
+                "language": "ko"
+              },
+              "type": "monolingualtext"
+            },
+            "datatype": "monolingualtext"
+          },
+          "type": "statement",
+          "qualifiers": {
+            "P2001": [
+              {
+                "snaktype": "value",
+                "property": "P2001",
+                "hash": "2f9087dfe008b31af9ebe5a30ebabb38056f7e51",
+                "datavalue": {
+                  "value": "Jungjong Banjeong",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ],
+            "P1942": [
+              {
+                "snaktype": "value",
+                "property": "P1942",
+                "hash": "4193b604e5588aff525e5e8de96685ae99b88476",
+                "datavalue": {
+                  "value": "Chungjong Panjŏng",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ]
+          },
+          "qualifiers-order": [
+            "P2001",
+            "P1942"
+          ],
+          "id": "Q626301$138442b7-4df6-39aa-d04c-596c5bec88a3",
+          "rank": "normal"
+        }
+      ],
+      "P710": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "f476fbfadc73eb7eaaa06f19148722cc40b429a2",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 7451572,
+                "id": "Q7451572"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$e593c3be-4fee-5322-c7bf-e4fb88a905c4",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "4fbcc4a9f1e255768c446a68a08c9de3bc0fb5e3",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 485471,
+                "id": "Q485471"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$1e2fce44-4f39-1743-9d7a-de2720f32c3b",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "98a92311c21b0b7a3098d4be4972541df3030cb4",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 485278,
+                "id": "Q485278"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$efacb423-4109-022e-8f9a-6a9d7d21039f",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "8bac57fbecf9076dbaa47dac88db947ecf3645f3",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 626149,
+                "id": "Q626149"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$2176110e-4e8f-4377-9132-20033a7d4d9e",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "64f8cef93d773c8fc05fe1f64f32d0eb47b45aea",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 489646,
+                "id": "Q489646"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$246c2816-4f2d-54c8-0c1a-0c89c71b7bc6",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P710",
+            "hash": "51ea9cff88b4b556d1dc3f1a96c0cc8f64bad49a",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 483008,
+                "id": "Q483008"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q626301$7fbafb52-4bb1-0c43-c9c1-56ad69d70526",
+          "rank": "normal"
+        }
+      ],
+      "P8885": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P8885",
+            "hash": "d40769e7ecdc37ea03ee03b2a31b0eed09ab39e3",
+            "datavalue": {
+              "value": "중종반정",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q626301$87d864fc-4f11-b64b-d553-04a9f1c59fcd",
+          "rank": "normal"
+        }
+      ]
+    },
+    "sitelinks": {
+      "enwiki": {
+        "site": "enwiki",
+        "title": "Jungjong Restoration",
+        "badges": []
+      },
+      "frwiki": {
+        "site": "frwiki",
+        "title": "Coup d'État de Jungjong",
+        "badges": []
+      },
+      "jawiki": {
+        "site": "jawiki",
+        "title": "中宗反正",
+        "badges": []
+      },
+      "kowiki": {
+        "site": "kowiki",
+        "title": "중종반정",
+        "badges": []
+      },
+      "thwiki": {
+        "site": "thwiki",
+        "title": "รัฐประหารพระเจ้าชุงจง",
+        "badges": []
+      },
+      "zhwiki": {
+        "site": "zhwiki",
+        "title": "中宗反正",
+        "badges": []
+      }
+    },
+    "retrievedAt": "2026-12-11T03:22:46.224Z"
+  }
+}

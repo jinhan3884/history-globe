@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pancala",
+  "entity_name": "Pancala",
+  "contexts": [
+    {
+      "context_id": "ctx:pancala:-500--500",
+      "from": -500,
+      "to": -500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Pancala, -500–-500",
+      "narrative_text": "At the recorded boundary date of 500 BC, the documented record contains no dated narrative events; the evidence consists solely of registry statements for Panchala: its classification as a historical country located in India [S2][S4]. The state's recorded position lay at the coordinates given for the territory [S8].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for -500–-500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (2 Panchala:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

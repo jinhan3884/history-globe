@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:omaha",
+  "entity_name": "Omaha",
+  "contexts": [
+    {
+      "context_id": "ctx:omaha:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Omaha, 1530–1600",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern city's history and registry data for the later place. The area is recorded in registry form as located in the United States, with its telephone area code recorded [S2][S10]. The territory's recorded position lay at the coordinates given for the place [S8].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (169 Omaha, Nebraska:outOfScopeParagraphs, 12 Omaha, Nebraska:inScopeParagraphs, 89 History of Omaha:outOfScopeParagraphs, 7 History of Omaha:inScopeParagraphs, 15 passages); WIKIDATA: USED (12 outOfScopeStatements, 111 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:omaha:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Omaha, 1600–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern city's history and registry data for the later place. The area is recorded in registry form as located in the United States, with its telephone area code recorded [S2][S10]. The territory's recorded position lay at the coordinates given for the place [S8].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (169 Omaha, Nebraska:outOfScopeParagraphs, 12 Omaha, Nebraska:inScopeParagraphs, 89 History of Omaha:outOfScopeParagraphs, 7 History of Omaha:inScopeParagraphs, 15 passages); WIKIDATA: USED (12 outOfScopeStatements, 111 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:omaha:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Omaha, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern city's history and registry data for the later place. The area is recorded in registry form as located in the United States, with its telephone area code recorded [S2][S10]. The territory's recorded position lay at the coordinates given for the place [S8].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (169 Omaha, Nebraska:outOfScopeParagraphs, 12 Omaha, Nebraska:inScopeParagraphs, 89 History of Omaha:outOfScopeParagraphs, 7 History of Omaha:inScopeParagraphs, 15 passages); WIKIDATA: USED (12 outOfScopeStatements, 111 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:omaha:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Omaha, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the modern city's history and registry data for the later place. The area is recorded in registry form as located in the United States, with its telephone area code recorded [S2][S10]. The territory's recorded position lay at the coordinates given for the place [S8].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (169 Omaha, Nebraska:outOfScopeParagraphs, 12 Omaha, Nebraska:inScopeParagraphs, 89 History of Omaha:outOfScopeParagraphs, 7 History of Omaha:inScopeParagraphs, 15 passages); WIKIDATA: USED (12 outOfScopeStatements, 111 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

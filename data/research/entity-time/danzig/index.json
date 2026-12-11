@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:danzig",
+  "entity_name": "Danzig",
+  "contexts": [
+    {
+      "context_id": "ctx:danzig:1930-1930",
+      "from": 1930,
+      "to": 1930,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Danzig, 1930–1930",
+      "narrative_text": "At the recorded boundary date of 1930, the documented record describes the Free City's arrangements and rising tensions. A customs union with Poland was created by the victorious allies of World War I, and Poland's rights also included free use of the harbour, a Polish post office and a Polish garrison in Westerplatte district; this arrangement was inspired by the history of the city, which for hundreds of years was p [P13]. Pro-Germany rally at the Long Market (1933): with the growth of Nazism among Germans, anti-Polish sentiment increased and both Germanisation and segregation policies intensified; in the 1930s the rights of local Poles were commonly violated and limited by the local administration; Polish children wer [P20].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1930–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (84 Danzig (band):outOfScopeParagraphs, 2 Danzig (band):inScopeParagraphs, 230 History of Danzig:outOfScopeParagraphs, 129 History of Danzig:inScopeParagraphs, 99 passages); WIKIDATA: USED (2 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nukini",
+  "entity_name": "Nukini",
+  "contexts": [
+    {
+      "context_id": "ctx:nukini:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Nukini: historical territory and polity, 1492–1492",
+      "narrative_text": "For the year 1492, the available evidence concerning the Nukini records two recorded territorial changes, yet the spatial measurements show an area of 0 km² both before and after, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, although the record registers change events, these produced no measurable alteration in the size of the territory associated with the Nukini at that date [K2]. The evidence does not describe the political organization, population, or activities of the Nukini in 1492, nor does it identify any actors or events connected with the recorded changes [K2]. Because the net territorial extent remains zero throughout, the record cannot be read as indicating expansion or contraction of Nukini-held land in that year [K2]. The direct cause of the two recorded changes remains unresolved after research, as no passage or statement evidence explains what prompted them or what they represented on the ground [K2]. What can be stated with confidence is limited to the measurements themselves: at 1492, the Nukini entry shows a registered count of two changes coinciding with an unchanged, zero-measured area [K2]. Any further characterization of the Nukini at this date would go beyond the evidence currently available.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

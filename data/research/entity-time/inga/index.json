@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:inga",
+  "entity_name": "Inga",
+  "contexts": [
+    {
+      "context_id": "ctx:inga:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Inga, 1492–1492",
+      "narrative_text": "At the recorded observation for 1492, Ingå is recorded in registry form as a municipality located in Finland, on the country's southern coast [S6][S7]. Its recorded position lies at latitude 60.045833, longitude 24.005556 [S9]. Its extent is recorded in registry form as coextensive with a paired entity [S1].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (28 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

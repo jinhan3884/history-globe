@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:esselen",
+  "entity_name": "Esselen",
+  "contexts": [
+    {
+      "context_id": "ctx:esselen:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Esselen: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Esselen constituted the people of the Esselen Nation, who aboriginally occupied the mountainous Central Coast of California, in the territory immediately south of Monterey. The Esselen language, of which the nation was the speaker community, is now extinct. At the observation date of 1492, the spatial extent associated with the Esselen recorded two changes, yet these involved no measurable alteration of territory: no land was added and none was lost, with the total area standing at zero square kilometers and a net change of zero square kilometers [K2]. Beyond this, the available evidence does not establish why these changes were recorded, and the direct cause remains unresolved after research. Similarly, nothing in the evidence attests to events of founding, expansion, or dissolution occurring at or around 1492, and no such event may be inferred; the record simply preserves a dated observation of the nation and its language at that point in time [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

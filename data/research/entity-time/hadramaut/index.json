@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:hadramaut",
+  "entity_name": "Hadramaut",
+  "contexts": [
+    {
+      "context_id": "ctx:hadramaut:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, -323–-300",
+      "narrative_text": "Between -323 and -300, the territory associated with Hadramaut is recorded as undergoing a historical transition, yet the spatial measurements show no change in extent: the area remains constant at 141076 km², with nothing added and nothing lost, yielding a net change of zero [K2]. Two recorded changes are noted for this interval, but their substance is not specified in the available evidence [K2]. The status line identifies Hadhramaut as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, and sometimes, under a more stretched historical definition, the Aden, Abyan and Lahij governorates of Yemen [K2]. Beyond this constant area and the classification as a historical transition, the evidence establishes nothing about the political, social, or economic character of the changes recorded for this period. The direct cause of the recorded changes remains unresolved after research, as no passage or statement evidence is available to explain why the transition was marked despite the unchanged spatial extent [K2].",
+      "data_note": "Data basis for -323–-300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, -300–-200",
+      "narrative_text": "Between -300 and -200, the territory associated with Hadramaut presents a picture of spatial continuity rather than transformation. The recorded extent of the polity stood at 141076 square kilometres at the opening of the interval, and the same measurement of 141076 square kilometres obtains at its close, with no territory added and none lost, yielding a net change of zero [K2]. Taken together, these measurements establish that the bounds of Hadramaut remained stable across the whole period from -300 to -200 [K2].\n\nBeyond this measured stability, the surviving record for the interval is silent. No dated passages or statements bear on the political circumstances of Hadramaut in these centuries, and accordingly the internal developments, rulers, or external relations that may have accompanied this unchanged territorial extent cannot be reconstructed from the evidence at hand. Whether the constant area of 141076 square kilometres reflects deliberately maintained frontiers or merely the absence of any recorded boundary adjustment during -300 to -200 is a question whose direct cause remains unresolved after research [K2].",
+      "data_note": "Data basis for -300–-200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, -200–-100",
+      "narrative_text": "Between 200 and 100 BCE, the territory associated with Hadramaut remained spatially stable, with no measurable gain or loss of area across the interval; the extent recorded at the beginning of the period persisted unchanged at 141076 km² through to its end [K2]. This absence of territorial change stands in contrast to the period's classification as a historical transition, suggesting that the significant developments of these centuries may have lain in domains other than the boundaries of the land itself [K2]. The region corresponds to a geographic area in the southern part of the Arabian Peninsula, encompassing the Hadhramaut, Shabwah and Mahrah governorates of Yemen, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with some more stretched historical definitions extending to the Aden, Abyan and Lahij governorates of Yemen [K2]. What political, social, or economic processes accompanied this apparent continuity of territory cannot be determined from the evidence currently available, and the direct cause of the transition classification remains unresolved after research [K2]. Further investigation into contemporary sources would be needed to explain why this interval was marked as transitional despite the complete stability of the measured area [K2].",
+      "data_note": "Data basis for -200–-100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:-100--1",
+      "from": -100,
+      "to": -1,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, -100–-1",
+      "narrative_text": "During the final two centuries of the first millennium BCE, the territory associated with Hadhramaut underwent a measured contraction in extent, with its area shifting from 141076 km² to 120489 km² [K2]. This was a mixed spatial change, though the measurements record no areas added and none lost, yielding a net change of zero km² [K2], a combination that marks the transition as one of internal restructuring of boundaries rather than simple expansion or loss [K2].\n\nHadhramaut is a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, together with Dhofar in southwestern Oman and Sharurah in the Najran Province of Saudi Arabia, and, under a more stretched historical definition, sometimes the Aden, Abyan and Lahij governorates of Yemen as well. Within this broader definition, the region's capital and largest city is the port of Mukalla [P2].\n\nThe economic character for which the territory became celebrated is documented from the 2nd century CE, when Hadhramaut was known for its frankincense and myrrh trade [P1][P5]. The incense trade route, specifically the southern incense route, passed through the southern part of Hadhramaut, and this route helped the region flourish both economically and culturally [P1][P5].\n\nThe direct cause of the spatial contraction recorded between -100 and -1 remains unresolved after research. The sources describing the frankincense trade and its routes date to later centuries and cannot be causally linked to boundary changes in the earlier interval [P1][P5].",
+      "data_note": "Data basis for -100–-1: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (5 n3Passages, 5 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, -1–100",
+      "narrative_text": "Hadramaut appears in the available evidence as a geographic region of the southern part of the Arabian Peninsula. Its described extent takes in the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, together with Dhofar in southwestern Oman and Sharurah in the Najran Province of Saudi Arabia, while a more stretched historical definition sometimes also includes the Aden, Abyan and Lahij governorates of Yemen. Across the interval from -1 to 100, this territory registered no change of extent whatsoever: its area stood at 120489 km² at the start of the interval and at 120489 km² at its close, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The evidence thus presents a stable territorial footprint across these two centuries, with the region's boundaries holding firm from beginning to end. What the surviving evidence does not supply is any dated event, named actor, or political development for Hadramaut within this period, and no textual record explains why the interval is marked as one of historical transition. That direct cause remains unresolved after research, and no further narrative of the era can be reconstructed from the material at hand.",
+      "data_note": "Data basis for -1–100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 100–200",
+      "narrative_text": "Between 100 and 200, the territory associated with Hadramaut remained stable in extent, with no area added or lost and a net change of zero square kilometres across the interval [K2]. The region's spatial extent is accordingly recorded as unchanged at 120489 square kilometres at both ends of the period [K2].\n\nHadhramaut itself is understood as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with the Aden, Abyan and Lahij governorates of Yemen sometimes included under a more stretched historical definition.\n\nThe classification of this interval as a historical transition rests on the spatial record alone; the evidence available establishes stability in area but does not document any political, social, or economic developments within the polity during these years. The direct cause of the stable spatial extent, and whether it reflects continuity or the absence of recorded change, remains unresolved after research. Further evidence concerning events within Hadramaut during the interval from 100 to 200 is required before any narrative of internal dynamics can be written.",
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 200–300",
+      "narrative_text": "Between 200 and 300, Hadramaut's territory remained unchanged, with an area of 120489 square kilometres recorded at both ends of the interval and no territory added, lost, or exchanged in net terms [K2]. This spatial stability marks the period as a historical transition in classification only, since the measured extent of the polity shows no contraction or expansion during these hundred years [K2]. Hadramaut is understood as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with a more stretched historical definition sometimes also including the Aden, Abyan and Lahij governorates of Yemen [K2]. Beyond this geographic definition and the measured stability of its area, the available evidence does not record the political developments, rulers, or events that affected Hadramaut during the interval from 200 to 300, and the direct cause of the transition classification therefore remains unresolved after research. No passages or statements bearing on the internal history of the region in this period are available, so any account of its governance, population, or relations with neighbouring polities would go beyond what can currently be established. What can be stated is that the territorial footprint of Hadramaut held constant at 120489 square kilometres across the interval, with zero net change in area [K2].",
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 300–400",
+      "narrative_text": "Between 300 and 400, the territory associated with Hadramaut remained spatially stable, with an area of 120489 km² at both ends of the interval and no land added or lost, yielding a net change of 0 km² [K2]. This constancy of extent stands in contrast to the classification of the period as a historical transition, indicating that the transformation of Hadramaut during these years was not expressed through measurable changes in territorial boundaries [K2]. The region is understood as a geographic area in the southern part of the Arabian Peninsula, encompassing the Hadhramaut, Shabwah, and Mahrah governorates of Yemen, Dhofar in southwestern Oman, and Sharurah in Najran Province of Saudi Arabia, with a more stretched historical definition sometimes extending to the Aden, Abyan, and Lahij governorates of Yemen. The status line describing this definition provides the sole descriptive context available for the polity. No passage or statement evidence bears on the political, social, or administrative developments that the transition classification implies. Consequently, the direct cause of the transition remains unresolved after research, and the specific events constituting it cannot be reconstructed from the evidence at hand; what can be affirmed is only that whatever changes occurred did so without any alteration in the recorded territorial extent of 120489 km² [K2].",
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:400-1000",
+      "from": 400,
+      "to": 1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 400–1000",
+      "narrative_text": "Between 400 and 1000, the territory associated with Hadramaut underwent a change in extent, with its measured area rising from 120489 km² to 229810 km², a mixed change in which nothing was added or lost in terms of net extent, recorded as 0 km² net change [K2]. The region itself is understood as a geographic area in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with the Aden, Abyan and Lahij governorates of Yemen sometimes included under a more stretched historical definition.\n\nBecause no passage or statement evidence is available for this interval, the specific historical actors, events, and processes behind this transition cannot be identified from the material at hand. Whether the growth in measured extent reflects an expansion of the polity's effective control, a redefinition of the region's boundaries, or a shift between stricter and more stretched historical definitions of Hadramaut remains unresolved after research. Likewise, the direct cause of the mixed change, in which the total area nearly doubled while no territory was added or lost in net terms, cannot be established from the available evidence and remains unresolved after research. Further investigation into the political history of the region during 400 to 1000 would be needed to explain this transition.",
+      "data_note": "Data basis for 400–1000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1000–1100",
+      "narrative_text": "Between 1000 and 1100, the territory associated with Hadramaut exhibited no measurable change. The spatial extent remained stable at 229810 km², with no area added and no area lost, yielding a net change of zero km² [K2]. This stability indicates that the boundaries of the polity during this interval were continuous, at least as far as the recorded measurements show [K2].\n\nThe historical status of Hadhramaut is that of a geographic region in the southern part of the Arabian Peninsula. It encompasses the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia; at a more stretched historical definition, it sometimes includes the Aden, Abyan and Lahij governorates of Yemen as well. This classification as a geographic region, rather than a polity with defined governing institutions, frames the interpretation of the stable spatial record for this interval.\n\nBecause no passage or statement evidence is available for the period 1000 to 1100, the specific political or social developments within Hadramaut during this century cannot be established from the surviving record. The classification as a historical transition, despite the absence of territorial change, suggests that some form of shift occurred, but the direct cause of this transition remains unresolved after research. Whether the transition reflected changes in governance, regional affiliation, or other factors affecting this stretch of the southern Arabian Peninsula is a question that the available evidence does not answer, and further investigation would be required to resolve it.",
+      "data_note": "Data basis for 1000–1100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1100–1200",
+      "narrative_text": "Between 1100 and 1200, the territory associated with Hadramaut remained geographically unchanged, with its measured extent holding steady at 229810 km² throughout the interval; no area was added or lost, and the net change was zero km² [K2]. Hadhramaut itself is understood as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, and, under a more stretched historical definition, sometimes also the Aden, Abyan and Lahij governorates of Yemen. This stability in the spatial record classifies the period as a historical transition without territorial transformation.\n\nWhat the evidence does not provide is any account of the political events, rulers, or social developments within Hadramaut during these two centuries, nor any explanation of why the boundaries remained fixed. The direct cause of this territorial stability—whether it reflects effective political control, continuity of settlement, or simply the limits of the available record—remains unresolved after research.",
+      "data_note": "Data basis for 1100–1200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1200-1279",
+      "from": 1200,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1200–1279",
+      "narrative_text": "Between 1200 and 1279, the territory associated with Hadramaut underwent an expansion in spatial extent, growing from 229810 km² to 328435 km² [K2]. The available evidence records this change as an expansion with no territory added or lost at the margins, yielding a net change of zero km² alongside the overall increase in area [K2], a combination that reflects how the measurement was recorded rather than any documented redistribution of land.\n\nHadhramaut itself is understood as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with the Aden, Abyan and Lahij governorates of Yemen sometimes included under a more stretched historical definition [K2].\n\nThe evidence establishes the measurable growth of the territory across this interval but does not identify which historical actors brought it about, by what political or military means, or in what sequence of events. No passages or statements are available to attribute the expansion to a specific ruler, dynasty, or campaign, and no dated episodes within 1200 to 1279 can be reconstructed. The classification of this interval as a historical transition is consistent with the recorded change in extent [K2], but the direct cause of the expansion remains unresolved after research. Further evidence would be required to explain how and why the region's territory grew during this period.",
+      "data_note": "Data basis for 1200–1279: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1279–1300",
+      "narrative_text": "Between 1279 and 1300, Hadramaut is designated as passing through a historical transition, yet the measurable extent of its territory did not change at all across those years. At the start of the interval the territory covered 328435 square kilometres, and at its end it covered the same 328435 square kilometres [K2]. Not a single unit of land was added and none was taken away; the net change was 0 km² [K2]. The spatial change is therefore typed as stable [K2].\n\nBeyond these figures, however, the evidence falls silent. No passages or statements describe the rulers, peoples, conflicts, or administrative life of Hadramaut during these years, and so no account of political events is possible on what survives. Whether the transition consisted of dynastic change, social reorganization, or external pressure cannot be determined, and its direct cause remains unresolved after research. What can be stated with confidence is territorial: from 1279 to 1300 Hadramaut neither expanded nor contracted, holding a steady area of 328435 km² throughout [K2]. Any fuller explanation of why these years were marked as transitional must await evidence that this interval does not supply.",
+      "data_note": "Data basis for 1279–1300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1300–1400",
+      "narrative_text": "Between 1300 and 1400, Hadramaut underwent a historical transition, yet the spatial record shows complete stability: the territory measured 328435 km² at both ends of the interval, with no land added or lost and a net change of 0 km² [K2].\n\nThe entity is described as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, and sometimes, at a more stretched historical definition, the Aden, Abyan and Lahij governorates of Yemen.\n\nThe evidence establishes the stability of the territorial extent across this century but provides no passages or statements explaining the political, social, or economic character of the transition. What caused this classification as a historical transition, and what specific events or processes unfolded within Hadramaut between 1300 and 1400, remain unresolved after research. No direct causal link between any actor or event and the observed boundaries can be established from the available evidence, since none of the recorded spatial change accompanies documented historical developments. Further evidence would be required to explain why the period is marked as transitional despite the unchanged territorial measure.",
+      "data_note": "Data basis for 1300–1400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1400–1492",
+      "narrative_text": "Between 1400 and 1492, the territory recorded for Hadramaut underwent a transition classified as mixed in character. The measured area rose from 328435 to 357707 square kilometres across this interval [K2]. The same record shows no territory added and none lost, with the net change amounting to zero square kilometres [K2]. Taken together, these figures describe a measured extent that grew by some 29272 square kilometres while no territorial exchange with any neighbouring polity was registered [K2]. This combination is consistent with a redefinition of the territory's boundaries that redistributed space internally rather than acquiring or surrendering land, although the measurements do not themselves identify the mechanism at work [K2]. What brought the change about between 1400 and 1492 cannot be established from the surviving evidence; the direct cause remains unresolved after research. No source names the rulers, conflicts, treaties, or administrative acts, if any, connected with this shift, and no account of political events in Hadramaut during these years can be reconstructed. The transition is therefore documented only in its measurable outcome [K2].",
+      "data_note": "Data basis for 1400–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1492–1500",
+      "narrative_text": "Between 1492 and 1500, Hadramaut exhibited complete territorial stability. Spatial measurements show an area of 357707 km² at the start of the interval and 357707 km² at its end, with 0 km² added, 0 km² lost, and a net change of 0 km², indicating no territorial gains or losses during this period [K2]. The interval is classified as a historical transition, yet the spatial evidence records no boundary movement across these years [K2].\n\nHadhramaut is a geographic region in the southern part of the Arabian Peninsula. Its extent includes the Yemeni governorates of Hadhramaut, Shabwah and Mahrah; Dhofar in southwestern Oman; and Sharurah in the Najran Province of Saudi Arabia. Under a more stretched historical definition, it sometimes also encompasses the Aden, Abyan and Lahij governorates of Yemen.\n\nThe evidence available does not record any specific political events, rulers, or administrative changes affecting Hadramaut during 1492–1500, and no passages or statements bearing on this period were available. Consequently, the direct cause of the transition classification remains unresolved after research, as does any explanation of political developments within the territory during these years. What can be stated with confidence is that, spatially, Hadramaut remained unchanged throughout the interval, its measured extent holding constant at 357707 km² from beginning to end [K2].",
+      "data_note": "Data basis for 1492–1500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1500–1530",
+      "narrative_text": "Between 1500 and 1530, Hadramaut underwent a significant territorial contraction, its extent diminishing from 357707 to 127006 square kilometres [K2]. The evidence points to political fragmentation within the region during this period. The Kathiris, led by Badr Abu Towairaq, had invaded Hadramaut from the High Yemen in 1488, establishing their state first in Tarim and then in Seiyun [P2]. Subsequently, the Yafa'is usurped western Hadhramaut and established a separate state based at Al-Qatn [P3]. This usurpation of western Hadhramaut by the Yafa'is corresponds chronologically with the contraction recorded for this interval, though the evidence does not explicitly link this specific territorial loss to the Yafa'i takeover, and the direct cause of the contraction therefore remains unresolved after research [P3][K2].\n\nThe sixteenth century also saw external powers arrive: the Portuguese reached Hadramaut and established several settlements along the southern coast [P3]. However, their influence proved short-lived, as the Yemeni Imams drove them out by the seventeenth century, after which the region came under Ottoman influence, maintained until the early twentieth century [P4]. These developments fall largely after the 1530 endpoint of the interval considered here. The earlier Islamic history of the region—its conversion from c. 630 onward, when Muhammad sent Wael bin Hajar as a da'i, and the tribes' initial resistance apart from Tarim [P1]—and the establishment of the Qasimi dynasty, which ruled for several centuries [P2], predate this period of transition.",
+      "data_note": "Data basis for 1500–1530: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 n3Passages, 4 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the territory associated with Hadramaut remained spatially stable, with no change in area recorded across the interval [K2]. The region retained an extent of 127006 km², with nothing added and nothing lost over the course of the period, yielding a net change of 0 km² [K2]. Hadhramaut itself is understood as a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with the Aden, Abyan and Lahij governorates of Yemen sometimes included under a more stretched historical definition [K2].\n\nThe evidence establishes the constancy of the territory's measured extent during the period, but no passage or statement evidence is available to explain the political circumstances of Hadramaut between 1530 and 1600. As a result, the underlying historical dynamics of this classification as a transition — including any events, actors, or causes associated with it — remain unresolved after research [K2].",
+      "data_note": "Data basis for 1530–1600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territorial extent associated with Hadramaut remained unchanged, measuring 127006 square kilometres at both the start and the end of the interval, with no area added or lost [K2]. This stability indicates that the polity's spatial footprint did not expand or contract during this fifty-year period [K2]. Hadramaut corresponds to a geographic region in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, and, under a more stretched historical definition, sometimes the Aden, Abyan and Lahij governorates of Yemen as well [K2]. No evidence is available to explain the political or historical circumstances of this period, and the reasons why the territory remained stable throughout the interval remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hadramaut:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hadramaut: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with Hadramaut underwent a classified transition, yet the spatial record shows no measurable change in extent: two changes were recorded, with the area remaining constant at 127006 km², nothing added and nothing lost, for a net change of zero km² [K2]. The region itself is understood as a geographic area in the southern part of the Arabian Peninsula, encompassing the Yemeni governorates of Hadhramaut, Shabwah, and Mahrah, Dhofar in southwestern Oman, and Sharurah in the Najran Province of Saudi Arabia, with the Aden, Abyan, and Lahij governorates of Yemen sometimes included under a more stretched historical definition. However, because no passage or statement evidence is available for this interval, the nature of the two recorded changes cannot be explained, and the direct cause of the transition remains unresolved after research. No further historical events, actors, or developments during 1650–1700 can be established from the surviving evidence.",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:semites",
+  "entity_name": "Semites",
+  "contexts": [
+    {
+      "context_id": "ctx:semites:-4000--3000",
+      "from": -4000,
+      "to": -3000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Semites: historical territory and polity, -4000–-3000",
+      "narrative_text": "The entity known as the Semites, described in the historical record as an obsolete term for an ethnic, cultural, or racial group formerly used in connection with ancient and modern peoples of the Middle East — including Akkadians, Arabs, Ammonites, Arameans, Canaanites, Edomites, Israelites, Jews, Judahites, Moabites, Phoenicians, and Samaritans — was tracked for the interval from -4000 to -3000 [K2]. During this thousand-year span, the spatial measurements record two changes, yet the territory associated with the group remained entirely stable: its area held at 3368507 km² throughout, with nothing added, nothing lost, and a net change of zero km² [K2]. The classification of this interval as a historical transition therefore rests not on any territorial expansion or contraction but on the recorded changes themselves, the nature of which is not further specified [K2]. Because no passage or statement evidence is available, the reasons underlying the two recorded changes, and whether they represent definitional, administrative, or other adjustments, remain unresolved after research [K2]. Similarly, the broader historical developments involving the peoples grouped under this designation during the fourth and third millennia BCE cannot be described here without evidence beyond the spatial record [K2]. What can be stated is only that the defined territory endured unchanged in extent across the entire interval while two changes were nonetheless registered [K2].",
+      "data_note": "Data basis for -4000–-3000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:semites:-3000--2000",
+      "from": -3000,
+      "to": -2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Semites: historical territory and polity, -3000–-2000",
+      "narrative_text": "Between 3000 BCE and 2000 BCE, the territory associated with the Semites underwent measurable change. The spatial record shows two recorded changes across this interval, during which the extent of the area contracted from 3368507 square kilometers to 3273131 square kilometers [K2]. Notably, the record indicates that no territory was added and none was lost, yielding a net change of zero square kilometers [K2]. This suggests that the reduction in overall extent arose from internal adjustment of the boundaries rather than from territorial gain or loss at the margins, although the evidence does not identify what form those adjustments took, and the direct cause of the contraction remains unresolved after research [K2].\n\nThe peoples described under the term Semites are recorded as an ethnic, cultural, or racial grouping formerly applied in connection with ancient and modern peoples of the Middle East. The listed groups include Akkadians, Arabs, Ammonites, Arameans, Canaanites, Edomites, Israelites, Jews, Judahites, Moabites, Phoenicians, and Samaritans, among others. The term itself is characterized as obsolete. The evidence provides this classification without dated events, and no statements or passages are available to explain political developments within the interval. Consequently, while the contraction of the measured area between 3000 BCE and 2000 BCE is documented [K2], the historical processes behind the two recorded changes, and the relationship between this classification and the territorial measurements, cannot be established from the evidence at hand and remain open questions for further research.",
+      "data_note": "Data basis for -3000–-2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

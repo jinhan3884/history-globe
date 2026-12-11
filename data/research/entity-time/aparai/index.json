@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:aparai",
+  "entity_name": "Aparai",
+  "contexts": [
+    {
+      "context_id": "ctx:aparai:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Aparai: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Aparai appear in the historical record as an identified polity, with the available spatial measurements indicating a territory recorded at zero area in both measured states and no net change in land, whether added or lost, across the two recorded changes [K2]. The interval under examination is confined to the year 1492 itself, and no passage or statement evidence survives to elaborate on the political organization, population, or activities of the Aparai at that time. What can be stated is limited to the spatial accounting: the polity's measured extent stood at 0 km², with 0 km² added and 0 km² lost, yielding a net change of 0 km² over two recorded changes [K2].\n\nBecause this record represents a first or last available dated observation, 1492 should be understood as a point at which the Aparai are observable in the evidentiary record, not as a founding or a dissolution event; no such event can be established from the surviving evidence [K2]. The reasons for the zero measured area, and whether this reflects the actual territorial situation of the Aparai or limitations in what could be measured at that date, remain unresolved after research [K2]. Similarly, any account of the Aparai's internal structure, their relations with neighboring groups, or their position within the wider region cannot be reconstructed from the material at hand, and the direct causes underlying the recorded spatial figures remain unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

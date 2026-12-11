@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikidata",
+  "generatedAt": "2026-12-11T03:22:47.237Z",
+  "updatedAt": "2026-12-11T03:22:48.283Z",
+  "entries": [
+    {
+      "entityId": "src:wd:search:신증동국여지승람",
+      "source": "wikidata",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:48.283Z",
+      "completedAt": "2026-12-11T03:22:48.283Z",
+      "sourceRevision": null,
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awd%3Asearch%3A%EC%8B%A0%EC%A6%9D%EB%8F%99%EA%B5%AD%EC%97%AC%EC%A7%80%EC%8A%B9%EB%9E%8C\\Q5371659.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ciguayo",
+  "entity_name": "Ciguayo",
+  "contexts": [
+    {
+      "context_id": "ctx:ciguayo:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Ciguayo: historical territory and polity, 1492–1492",
+      "narrative_text": "At the time of the Spanish Conquest, the Samaná Peninsula of the island of Hispaniola was home to the language known as Ciguayo (Siwayo). This linguistic association between the language and the peninsula is recorded as of 1492, the date of the available observation. The spatial record for this year shows two recorded changes, yet no measurable alteration of territory: the area remained 0 km², with 0 km² added and 0 km² lost, yielding a net change of 0 km² [K2]. The interval covered is limited to 1492 alone, and no evidence establishes whether this corresponded to a founding or a dissolution of the polity; the record instead documents the state of affairs at that single dated moment. Given the absence of passage or statement evidence, the direct cause of any territorial or political developments affecting Ciguayo remains unresolved after research. What can be stated with confidence is that in 1492 Ciguayo was identified as the language of the Samaná Peninsula at the time of the Spanish Conquest, and that the recorded spatial measurements for that year register no net change in area [K2]. Beyond this, no further claims can be made on the available evidence.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

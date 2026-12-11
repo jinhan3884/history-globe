@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:england",
+  "entity_name": "England",
+  "contexts": [
+    {
+      "context_id": "ctx:england:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England, 1000–1100",
+      "narrative_text": "The interval covers the late Anglo-Saxon and Danish kingdoms. Wessex under Alfred the Great was left as the only surviving English kingdom, and under his successors, it steadily expanded at the expense of the kingdoms of the Danelaw; this brought about the political unification of England, first accomplished under Æthelstan in 927 and definitively established [P6]. His solution was to pay off the Danes: for almost 20 years he paid increasingly large sums to the Danish nobles to keep them from English coasts; these payments, known as Danegelds, crippled the English economy; Æthelred then made an alliance with Normandy in 1001 through marriage to the Duke's daug [P66]. Æthelred ruled a long reign but ultimately lost his kingdom to Sweyn of Denmark, though he recovered it following the latter's death; however, Æthelred's son Edmund II Ironside died shortly afterwards, allowing Cnut, Sweyn's son, to become king of England; under his rule the kingdom became the centr [P71]. Cnut was succeeded by his sons, but in 1042 the native dynasty was restored with the accession of Edward the Confessor; Edward's failure to produce an heir caused a furious conflict over the succession on his death in 1066; his struggles for power against Godwin, Earl of Wessex, the claims of Cnut's [P94].\r\n\r\nTwo recorded changes left the measured extent recorded as 184,538 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the kingdom [S60], with English recorded in registry form [S68].\r\n\r\nTwo recorded changes left the measured extent recorded as 184,538 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1000–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (111 England:outOfScopeParagraphs, 55 England:inScopeParagraphs, 103 History of England:outOfScopeParagraphs, 85 History of England:inScopeParagraphs, 109 passages); WIKIDATA: USED (74 outOfScopeStatements, 148 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:england:1100-1492",
+      "from": 1100,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England, 1100–1492",
+      "narrative_text": "The interval covers the Plantagenet era, the Hundred Years' War, and the Wars of the Roses. During the 14th century, the Plantagenets and the House of Valois claimed to be legitimate claimants to the House of Capet and of France; the two powers clashed in the Hundred Years' War; the Black Death epidemic hit England; starting in 1348, it eventually killed up to half of England's i [P8]. The Treaty also provided that he would marry Charles VI's daughter, Catherine of Valois; they married in 1421; Henry died of dysentery in 1422, leaving a number of unfulfilled plans, including his plan to take over as King of France and to lead a crusade to retake Jerusalem from the Muslim [P75]. Hostilities with France resumed in 1449; when England lost the Hundred Years' War in August 1453, Henry fell into mental breakdown until Christmas 1454; Henry could not control the feuding nobles, and a series of civil wars known as the Wars of the Roses began, lasting from 1455 to 1485 [P78]. The royal court and Parliament moved to Coventry, in the Lancastrian heartlands, which thus became the capital of England until 1461; Henry's cousin Edward, Duke of York, deposed Henry in 1461 to become Edward IV following a Lancastrian defeat at the Battle of Mortimer's Cross [P79].\r\n\r\nThe measured extent is recorded as 184,538 km² before and 373,821 km² after, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this recorded mixed change remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the kingdom [S60], with English recorded in registry form [S68].\r\n\r\nThe measured extent is recorded as 184,538 km² before and 373,821 km² after, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this recorded mixed change remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1100–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (120 England:outOfScopeParagraphs, 46 England:inScopeParagraphs, 126 History of England:outOfScopeParagraphs, 70 History of England:inScopeParagraphs, 97 passages); WIKIDATA: USED (74 outOfScopeStatements, 148 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:england:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "England, 1492–1500",
+      "narrative_text": "The interval fell within the reign of the first Tudor king. In summer 1485 Henry Tudor, the last Lancastrian male, had returned from exile in France and landed in Wales, defeating and killing Richard III at Bosworth Field on 22 August and being crowned Henry VII [P62]. The dynastic struggle behind this — the Wars of the Roses, fought between the Yorkists and Lancastrians from 1455 to 1485 amid a general breakdown in the power of the Crown — had just ended [P59][P7]. During the Tudor period England began to develop a standing navy, and exploration intensified in the Age of Discovery [P8].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S60], in Europe [S55], with English recorded as its official language [S68] and the capital recorded at London [S47].\r\n\r\nNo dated events of the interval itself survive in the documented evidence, so the direct causes of change for 1492 to 1500 remain unresolved after research. Two recorded changes left the measured extent of 373,821 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (128 England:outOfScopeParagraphs, 38 England:inScopeParagraphs, 137 History of England:outOfScopeParagraphs, 55 History of England:inScopeParagraphs, 78 passages); WIKIDATA: USED (74 outOfScopeStatements, 148 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

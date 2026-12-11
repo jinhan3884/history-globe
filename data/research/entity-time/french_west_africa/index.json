@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:french_west_africa",
+  "entity_name": "French West Africa",
+  "contexts": [
+    {
+      "context_id": "ctx:french_west_africa:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French West Africa, 1914–1920",
+      "narrative_text": "The federation's recorded extent contracted across the interval: two recorded changes left the measured area falling from 6,658,236 km² to 4,847,982 km², with no area added, no area lost, and a net change of 0 km² [K2]. Within this structure, the electoral politics of the Four Communes of Senegal produced a milestone: in 1914, the first African, Blaise Diagne, was elected as the deputy for Senegal in the French Parliament — anyone born in these towns being legally French and entitled to vote in parliamentary elections previously dominated by white and mixed-race residents [P2][P22].\r\n\r\nThe federation's governance rested on the existing structure: two representatives from each colony — usually the Lieutenant Governor and a representative of the French population — sat on a council with only consultative powers over the office of the Governor General, its functioning resting upon the Indigénat legal code of 1885 [P18].\r\n\r\nThe territory's recorded position lay at the coordinates given for the federation [S32], with French recorded as its official language [S35].",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 6 patterns); WIKIPEDIA: USED (4 French West Africa:outOfScopeParagraphs, 20 French West Africa:inScopeParagraphs, 4 History of French West Africa:outOfScopeParagraphs, 20 History of French West Africa:inScopeParagraphs, 40 passages); WIKIDATA: USED (0 outOfScopeStatements, 45 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_west_africa:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French West Africa, 1920–1930",
+      "narrative_text": "The federation's institutions carried over into the interval. The Four Communes of Senegal — where anyone born in the towns was legally French and could vote in parliamentary elections — had elected Blaise Diagne as the first African deputy for Senegal in the French Parliament in 1914, and their entitlement to parliamentary representation ran across the periods 1848–1852, 1871–1876, and 1879–1940 [P2][P22]. Governance rested on the standing structure: two representatives from each colony — usually the Lieutenant Governor and a representative of the French population — sat on a consultative council over the office of the Governor General, functioning upon the Indigénat legal code of 1885 [P18].\r\n\r\nThe territory's recorded position lay at the coordinates given for the federation [S32], with French recorded as its official language [S35]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 6 patterns); WIKIPEDIA: USED (4 French West Africa:outOfScopeParagraphs, 20 French West Africa:inScopeParagraphs, 4 History of French West Africa:outOfScopeParagraphs, 20 History of French West Africa:inScopeParagraphs, 40 passages); WIKIDATA: USED (0 outOfScopeStatements, 45 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_west_africa:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French West Africa, 1930–1938",
+      "narrative_text": "The interval's recorded development concerned the Mandate territories: between 1934 and 1937, the League of Nations Mandate territory of French Togoland was subsumed into Dahomey, and between its seizure from Germany in World War I and independence it was administered through the AOF [P16][P35]. Earlier, in 1904, both Mauritania and Niger had been classed \"Military Territories\", ruled by the AOF in conjunction with officers of the French Colonial Forces [P16][P35].\r\n\r\nThe territory's recorded position lay at the coordinates given for the federation [S32], with French recorded as its official language [S35]. Two recorded changes left the measured extent of 4,847,982 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 6 patterns); WIKIPEDIA: USED (5 French West Africa:outOfScopeParagraphs, 19 French West Africa:inScopeParagraphs, 5 History of French West Africa:outOfScopeParagraphs, 19 History of French West Africa:inScopeParagraphs, 38 passages); WIKIDATA: USED (0 outOfScopeStatements, 45 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

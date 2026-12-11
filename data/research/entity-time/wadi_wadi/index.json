@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wadi_wadi",
+  "entity_name": "Wadi Wadi",
+  "contexts": [
+    {
+      "context_id": "ctx:wadi_wadi:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wadi Wadi: historical territory and polity, 1600–1650",
+      "narrative_text": "During the interval from 1600 to 1650, the Wadi Wadi's territory was marked as undergoing a historical transition, yet the available measurements show notable continuity. Two recorded changes in the territory's extent fall within these decades, and in both instances the overall area stood at 6261 km², with no land added and none lost, producing a net change of 0 km² [K2]. Whatever lay behind these two recorded changes, they did not alter the measured size of the territory; across the half-century, the total remained intact [K2].\n\nWhy the interval nonetheless constitutes a transition cannot be established from these figures alone. No dated events, named actors, or contemporary accounts are available for this period, and the direct cause of the recorded changes remains unresolved after research. It is likewise impossible to determine whether the changes reflected movement of the Wadi Wadi themselves, shifts in relations with neighbouring groups, or something else entirely, since the evidence records only the count of changes and the unaltered area [K2]. What can be stated with confidence is that between 1600 and 1650 the territory measured 6261 km² at both the start and the end of the interval, and that the two recorded changes left this total unchanged [K2]. Any explanation of the transition's character, timing, or motivation must await dated sources bearing directly on the Wadi Wadi during these decades.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wadi_wadi:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wadi Wadi: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Wadi Wadi remained spatially unchanged, measuring 6261 km² at the start of the interval and 6261 km² at its end, with no area added, no area lost, and a net change of zero km² [K2]. This stability in extent is the only measurable transition evidence available for the polity during this period [K2]. The status line records that Wadi-Wadi is an extinct Indigenous Australian language once spoken in Victoria and New South Wales; however, because no passage or statement evidence is available, no dated events, actors, or causal explanations for the language's extinction can be established here. The direct cause of the language's extinction, and of any social or political processes affecting the Wadi Wadi during 1650 to 1700, remains unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wadi_wadi:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wadi Wadi: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Wadi Wadi remained unchanged in its measured extent. The spatial record for this interval records a stable configuration, with the area holding at six thousand two hundred sixty-one square kilometres across the entire period, no territory added, none lost, and a net change of zero square kilometres [K2]. This continuity indicates that, within the bounds of what can be measured for this interval, the Wadi Wadi experienced no detectable contraction or expansion of territory during these years [K2].\n\nBeyond this territorial stability, the evidence available for the interval is limited. The historical record identifies Wadi-Wadi as an extinct Indigenous Australian language once spoken in Victoria and New South Wales, but it does not date when the language was spoken, when it ceased to be spoken, or how its speakers related to the polity's territorial extent during the early eighteenth century. No passage or statement evidence accompanies this interval, and consequently no names of actors, no events, and no internal political developments can be established for 1700 to 1715.\n\nThe classification of this interval as a historical transition rests on the recorded stability of the spatial extent rather than on documented events [K2]. Why the polity is treated as undergoing a transition despite an unchanged measured area remains unresolved after research. Likewise, the causes of the language's extinction, and whether any territorial change occurred outside the measurable record, remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wadi_wadi:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wadi Wadi: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Wadi Wadi remained unchanged in extent, measuring 6261 km² at both the beginning and the end of the interval, with no area added, lost, or altered in net terms [K2]. This spatial stability indicates that the geographic footprint associated with the polity showed no measurable change across this period [K2].\n\nThe Wadi Wadi are associated with an extinct Indigenous Australian language once spoken in areas of Victoria and New South Wales [K2]. Beyond this linguistic affiliation and the stability of the measured territory, the available evidence provides no record of events, actors, or processes occurring within the interval.\n\nBecause no passage or statement evidence is available, several matters remain unresolved after research. The direct cause of the territorial stability observed between 1715 and 1783 cannot be determined from the evidence [K2]. Likewise, the internal political organization of the Wadi Wadi, their activities during this period, and the circumstances and timing of the extinction of their language lie outside what the evidence establishes. The relationship, if any, between the later documented extinction of the Wadi Wadi language and the boundaries recorded for this interval also remains unresolved. What can be stated with confidence is only that the territory measured 6261 km² throughout, with zero net change, and that the language was historically spoken in Victoria and New South Wales [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wadi_wadi:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wadi Wadi: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with Wadi Wadi underwent a recorded transition classified as historical in character. The spatial measurements indicate two recorded changes during this interval, yet the total area remained constant at 6261 km², with no land added and none lost, yielding a net change of zero km² [K2]. This pattern suggests a reorganisation or redrawing of boundaries rather than any gain or loss of territory, though the precise nature of these changes cannot be determined from the available evidence [K2].\n\nThe status line identifies Wadi-Wadi as an extinct Indigenous Australian language once spoken in Victoria and New South Wales, situating the polity within Aboriginal Australia [K2]. The interval 1783 to 1800 itself corresponds to the classification of a historical transition [K2], but the evidence provides no passages or statements explaining the specific events, actors, or processes driving the recorded changes.\n\nWhat remains unresolved after research is substantial. The direct cause of the two recorded changes cannot be established from the evidence, nor can the identity of the historical actors involved. The mechanism by which boundaries were reconfigured while the overall area remained unchanged is not documented. Similarly, the evidence does not indicate when or why the Wadi-Wadi language became extinct, nor does it describe the social or political circumstances of the community during the interval under study [K2]. Any narrative linking these spatial changes to specific colonial or Indigenous events would go beyond the available evidence and must await further research.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

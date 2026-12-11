@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:goa",
+  "entity_name": "Goa",
+  "contexts": [
+    {
+      "context_id": "ctx:goa:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Goa, 1783–1800",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Goa's earlier history and registry data.\r\n\r\nTwo recorded changes left the measured extent recorded as 1,588 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nTwo recorded changes left the measured extent recorded as 1,588 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Goa, Camarines Sur:outOfScopeParagraphs, 4 Goa, Camarines Sur:inScopeParagraphs, 233 History of Goa:outOfScopeParagraphs, 128 History of Goa:inScopeParagraphs, 120 passages); WIKIDATA: USED (106 outOfScopeStatements, 25 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:goa:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Goa, 1800–1815",
+      "narrative_text": "The interval covers the Napoleonic era. It was known as the Conspiracy of the Pintos; Goa was peacefully occupied by the British between 1812 and 1815 in line with the Anglo-Portuguese Alliance during the Napoleonic Wars; the viceroy transferred his residence from the vicinity of Goa city to New Goa (in Portuguese Nova Goa), today's Panaj [P72].\r\n\r\nTwo recorded changes left the measured extent recorded as 1,588 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the territory [S4].\r\n\r\nTwo recorded changes left the measured extent recorded as 1,588 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Goa, Camarines Sur:outOfScopeParagraphs, 4 Goa, Camarines Sur:inScopeParagraphs, 239 History of Goa:outOfScopeParagraphs, 122 History of Goa:inScopeParagraphs, 114 passages); WIKIDATA: USED (106 outOfScopeStatements, 25 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

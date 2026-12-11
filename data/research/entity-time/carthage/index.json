@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:carthage",
+  "entity_name": "Carthage",
+  "contexts": [
+    {
+      "context_id": "ctx:carthage:-200--200",
+      "from": -200,
+      "to": -200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Carthage, -200–-200",
+      "narrative_text": "In 200 BC Carthage stood as an ancient city in northern Africa, situated on the eastern side of the Lake of Tunis in what is now Tunisia. The city lay in Tunisia [S5] and beside the Mediterranean Sea [S45], and its position is recorded at latitude 36.852558, longitude 10.323461 [S7], with a second recorded position at latitude 36.847009, longitude 10.312944 [S8]. The name of the city was written in the Punic language as 𐤒𐤓𐤕𐤇𐤃𐤔𐤕 [S40], a trace of the Phoenician heritage of the place that tradition connected with the legendary queen Dido. For this dated observation no change in the city's territorial extent is recorded: the area stands at 0 km², with 0 km² added, 0 km² lost, and a net of 0 km² [K2]. Beyond this documented state and situation of the city, the direct causes and course of events at this date remain unresolved after research, since no further readable narrative evidence survives for the interval.",
+      "data_note": "Data basis for -200–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (8 Carthage:outOfScopeParagraphs, 12 History of Carthage:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (8 outOfScopeStatements, 48 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:multan",
+  "entity_name": "Multan",
+  "contexts": [
+    {
+      "context_id": "ctx:multan:900-1783",
+      "from": 900,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Multan: historical territory and polity, 900–1783",
+      "narrative_text": "Between 900 and 1783, the territory associated with Multan underwent a long sequence of political transitions, with its spatial extent recorded as changing from 126908 to 257976 km² [K2]. From 861 until 1010, the city lay within the Multan Emirate, and again from 1030 to 1178 after an intervening period under the Ghaznavid Empire (1010–1030) [P1]. The Ghurid Empire then held the region from 1178 to 1206, followed by the Multan State (1206–1228) and the Delhi Sultanate (1228–1245) [P1]. The mid-thirteenth century saw rapid alternation between the Delhi Sultanate, the Mongol Empire (1245–1246 and 1257), and the Qarlughid Kingdom (1249), before the Delhi Sultanate held sway from 1257 to 1398 [P1]. The Timurid Empire controlled the city from 1398 to 1414, after which the Delhi Sultanate returned (1414–1445), followed by the Langah Sultanate (1445–1528) [P1].\n\nThe Mughal Emperor Akbar's army, under the command of Bairam Khan, attacked and captured Multan in 1557, thereby re-establishing Mughal rule after brief Sur Empire control (1543–1555), with an earlier Mughal period beginning in 1528 [P1][P2]. Mughal dominion continued, apart from an Afsharid interlude in 1739, until 1752 [P1]. In 1752 Ahmad Shah Durrani captured Multan, the city of his birth; his governor Ali Mohammad Khakwani rebuilt the city walls in 1756 and built the Ali Muhammad Khan Mosque in 1757 [P3]. Maratha forces under Raghunathrao briefly seized the city in 1758, appointing Adina Beg Khan as Nawab of Punjab, who left it in the hands of Salih Muhammad Khan, before Durrani recaptured it in 1760 [P1][P3]. In 1772 Timur Shah lost Multan to Sikh forces under the Bhangi Misl, who appointed Diwan Singh Chachowalia [P1][P4]. The Durranis recaptured the city in 1780 under the suzerainty of Nawab Muzaffar Khan [P1][P5].\n\nThe direct causes of the territorial growth recorded between the measured endpoints remain unresolved after research; the evidence attributes repeated political change to invasions following the collapse of the Mughal Empire, which reduced Multan from one of the world's most important early-modern commercial centres to a regional trading city, prompting many of its merchants to migrate to Shikarpur in Sindh [P4][P9].",
+      "data_note": "Data basis for 900–1783: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (11 n3Passages, 11 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

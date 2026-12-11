@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T04:44:08.771Z",
+  "updatedAt": "2026-12-11T04:44:11.409Z",
+  "entries": [
+    {
+      "entityId": "src:kowiki-history-of-joseon-war",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T04:44:11.409Z",
+      "completedAt": "2026-12-11T04:44:11.409Z",
+      "sourceRevision": "42160828",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Akowiki-history-of-joseon-war\\______.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

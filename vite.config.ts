@@ -57,6 +57,34 @@ export default defineConfig({
           dest: 'data/knowledge',
           rename: { stripBase: DATA_STRIP_BASE },
         },
+        {
+          src: 'data/ui-index/*.json',
+          dest: 'data/ui-index',
+          rename: { stripBase: 4 },
+        },
+        {
+          src: 'data/change-cause/ui-bundle.json',
+          dest: 'data/change-cause',
+          rename: { stripBase: 3 },
+        },
+        {
+          src: 'data/change-cause/narratives/*.json',
+          dest: 'data/change-cause/narratives',
+          rename: { stripBase: 4 },
+        },
+        {
+          src: 'data/research/entity-time/*/index.json',
+          dest: 'data/research/entity-time',
+          rename: { stripBase: 3 },
+        },
+        {
+          // WO Korea-1500: the pilot panel payload (published rows only).
+          // stripBase 2 keeps the `pilot-korea-1500/` segment, so the file
+          // lands at /data/research/pilot-korea-1500/payload.json.
+          src: 'data/research/pilot-korea-1500/payload.json',
+          dest: 'data/research',
+          rename: { stripBase: 2 },
+        },
       ],
     }),
   ],

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:niue",
+  "entity_name": "Niue",
+  "contexts": [
+    {
+      "context_id": "ctx:niue:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1880–1900",
+      "narrative_text": "The interval covers Niue's approach to British protection. After expressing anxiety lest some other nation should take possession of the island, a letter continued: \"We leave it with you to do as seems best to you. If you send the flag of Britain that is well; or if you send a Commissioner to reside among us, that will be well\"; the British did not initially take up the offer; in 1900 a petition by the Cook Islanders asking for annexation included Niue \"if possible\" [P5][P18]. In a document dated 19 October 1900, the King and Chiefs of Niue consented to \"Queen Victoria taking possession of this island\"; a despatch to the Secretary of State for the Colonies from the Governor of New Zealand referred to the views expressed by the Chiefs in favour of \"annexation\" and to this document as \"the deed of cession\" [P18]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nTwo recorded changes left the measured extent of 269 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (21 Niue:outOfScopeParagraphs, 19 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 21 passages); WIKIDATA: USED (10 outOfScopeStatements, 104 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1900–1914",
+      "narrative_text": "The interval covers Niue's annexation to New Zealand. After expressing anxiety lest some other nation should take possession of the island, a letter had continued: \"We leave it with you to do as seems best to you. If you send the flag of Britain that is well; or if you send a Commissioner to reside among us, that will be well\"; in 1900 a petition by the Cook Islanders asking for annexation included Niue \"if possible\" [P5][P14]. In a document dated 19 October 1900, the King and Chiefs of Niue consented to \"Queen Victoria taking possession of this island\"; a despatch to the Secretary of State for the Colonies from the Governor of New Zealand referred to the views expressed by the Chiefs in favour of \"annexation\" and to this document as \"the deed of cession\" [P6]. A British Protectorate was declared, but it remained short-lived; Niue was brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands; the Order limited the islands to which it related by reference to an area in the Pacific described by co-ordinates, and Niue, at 19.02 S, 169.55 W, lies within that area [P15][P6]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1900–1914: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (25 Niue:outOfScopeParagraphs, 15 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 17 passages); WIKIDATA: USED (10 outOfScopeStatements, 104 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no dated narrative events; the evidence describes Niue's annexation era and registry data. Niue had been brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands [P15]. The record includes a bibliographic reference to Niue Island involvement in the great war, 1914-1918 [P17]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (25 Niue:outOfScopeParagraphs, 15 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 17 passages); WIKIDATA: USED (10 outOfScopeStatements, 104 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Niue's broader history and registry data. Niue had been brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands, the Order limiting the islands by reference to an area in the Pacific described by co-ordinates, with Niue, at 19.02 S, 169.55 W, lying within that area [P15]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (27 Niue:outOfScopeParagraphs, 20 Niue:inScopeParagraphs, 1 History of Niue:outOfScopeParagraphs, 3 History of Niue:inScopeParagraphs, 23 passages); WIKIDATA: USED (10 outOfScopeStatements, 104 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Niue's broader history and registry data. Niue had been brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands, the Order limiting the islands by reference to an area in the Pacific described by co-ordinates, with Niue, at 19.02 S, 169.55 W, lying within that area [P15]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (23 Niue:outOfScopeParagraphs, 24 Niue:inScopeParagraphs, 1 History of Niue:outOfScopeParagraphs, 3 History of Niue:inScopeParagraphs, 25 passages); WIKIDATA: USED (9 outOfScopeStatements, 105 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1938–1945",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Niue's broader history and registry data. Niue had been brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands, the Order limiting the islands by reference to an area in the Pacific described by co-ordinates, with Niue, at 19.02 S, 169.55 W, lying within that area [P15]. The island's recorded position lay at the coordinates given for the territory [S19], with Niuean recorded among its languages in registry form [S27].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (21 Niue:outOfScopeParagraphs, 26 Niue:inScopeParagraphs, 1 History of Niue:outOfScopeParagraphs, 3 History of Niue:inScopeParagraphs, 27 passages); WIKIDATA: USED (9 outOfScopeStatements, 105 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1945–1960",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Niue's broader history and registry data. Niue had been brought within the boundaries of New Zealand on 11 June 1901 by the same Order and Proclamation as the Cook Islands, the Order limiting the islands by reference to an area in the Pacific described by co-ordinates, with Niue, at 19.02 S, 169.55 W, lying within that area [P15]. The island's recorded position lay at the coordinates given for the territory [S21], with Niuean recorded among its languages in registry form [S29].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (36 Niue:outOfScopeParagraphs, 19 Niue:inScopeParagraphs, 1 History of Niue:outOfScopeParagraphs, 3 History of Niue:inScopeParagraphs, 20 passages); WIKIDATA: USED (7 outOfScopeStatements, 107 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1960–1994",
+      "narrative_text": "The interval covers Niue's modern period and self-government. The Order of 1901 had limited the islands by reference to an area in the Pacific described by co-ordinates, with Niue, at 19.02 S, 169.55 W, lying within that area [P2]. Niue International Airport was established in 1970 and opened to commercial flight passengers in November 1971; the New Zealand Parliament restored self-government in Niue with the 1974 Niue Constitution Act, following the 1974 Niuean constitutional referendum in which Niueans had three options: independence, self-government, or continuation as a New Zealand territory [P27][P2]. The Census of Households and Population in 1986 was the first to be processed using a personal computer, with the assistance of David Marshall, FAO adviser on agricultural statistics, advising UNFPA demographer Lawrence Lewis and Niue government statistician Bill Vakaafi Motufoou to switch from manual tabulation cards [P30]. The island's recorded position lay at the coordinates given for the territory [S22], with Niuean recorded among its languages in registry form [S30].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (12 Niue:outOfScopeParagraphs, 43 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 40 passages); WIKIDATA: USED (0 outOfScopeStatements, 114 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes Niue's later history and registry data. The record includes a 1998-dated Britannica reference [P4]. The later record notes that in January 2004 Niue was struck by the devastating Cyclone Heta, which left 200 of the islands' 1,600 inhabitants homeless [P39]. The island's recorded position lay at the coordinates given for the territory [S22], with Niuean recorded among its languages in registry form [S30].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 269 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (13 Niue:outOfScopeParagraphs, 42 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 39 passages); WIKIDATA: USED (0 outOfScopeStatements, 114 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:niue:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Niue, 2000–2010",
+      "narrative_text": "The interval covers the Cyclone Heta era. In January 2004, Niue was struck by a devastating cyclone (Cyclone Heta) which left 200 of the islands' 1,600 inhabitants homeless; as a number of local residents chose afterwards not to rebuild, New Zealand's Foreign Affairs Minister Phil Goff speculated that Niue's status as a self-governing nation in free association with New Zealand might come into question if too many residents departed the island to maintain basic services; soon afterwards, Niue Premier Young Vivian categorically rejected any weakening of the island's status [P39]. The record includes a 2008-dated reference and the 1914-1918 great-war bibliographic entry [P6][P38]. The island's recorded position lay at the coordinates given for the territory [S22], with Niuean recorded among its languages in registry form [S30].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 269 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (13 Niue:outOfScopeParagraphs, 42 Niue:inScopeParagraphs, 2 History of Niue:outOfScopeParagraphs, 2 History of Niue:inScopeParagraphs, 39 passages); WIKIDATA: USED (0 outOfScopeStatements, 114 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

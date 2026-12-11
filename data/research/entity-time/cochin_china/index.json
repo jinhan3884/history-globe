@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:cochin_china",
+  "entity_name": "Cochin China",
+  "contexts": [
+    {
+      "context_id": "ctx:cochin_china:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1783–1800",
+      "narrative_text": "Cochin China is described in the available evidence as French Cochinchina, a colony of French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital in Saigon [S1], [S2]. The founding date of the polity is recorded as 1862 [S1], and its dissolution as 1949 [S2].\n\nThe interval under examination, 1783 to 1800, precedes the recorded establishment of the colony in 1862 [S1], and the evidence provides no passages describing the territory, its rulers, or any political events within that earlier span. Consequently, no narrative of activity during 1783–1800 can be constructed from the evidence supplied.\n\nRegarding territorial extent, two spatial changes were recorded, yet the area remained 39796 km² before and after, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The nature of the two recorded changes is not explained by any provided statement, so what these changes represent remains unresolved after research. Similarly, statement [S3] identifies a succeeding entity without references, and its significance cannot be elaborated. The direct cause of any transition within the 1783–1800 interval also remains unresolved after research, as no evidence addressing that period was supplied.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: USED (3 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cochin_china:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the territory associated with Cochin China showed no measurable change in extent. Spatial measurements across this interval record a stable area of 39796 km², with no land added, no land lost, and a net change of zero km² [K2]. On the basis of this evidence, the territorial boundaries of Cochin China can be described as unchanged throughout the period from 1800 to 1815.\n\nThe available evidence is limited to these spatial measurements. It establishes continuity of extent but does not describe the political events, rulers, or administrative arrangements that may have shaped Cochin China during these years. No documentation is available concerning governance, warfare, diplomacy, succession, or internal reorganization in the interval, and therefore no account of such matters can be given here.\n\nThe historical status line associated with this entity refers to French Cochinchina as a colony of French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital in Saigon. This description falls entirely outside the 1800 to 1815 interval and does not provide evidence about conditions during the period in question.\n\nWhat remains unresolved after research is the political character of Cochin China between 1800 and 1815, the causes of its territorial stability, and any connection between the entity of this interval and the later French colonial formation. The direct causes of the observed stability, as well as the nature of the polity itself, cannot be determined from the evidence at hand; only the unchanging territorial extent of 39796 km² across the interval is established [K2].",
+      "data_note": "Data basis for 1800–1815: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cochin_china:1815-1920",
+      "from": 1815,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1815–1920",
+      "narrative_text": "Between 1815 and 1920, the territory associated with Cochin China underwent a marked expansion in measured extent, with the recorded area growing from 39796 square kilometres to 79471 square kilometres [K2]. This change is classified as an expansion, yet the accompanying measurements show that no area was added and none was lost, with a net change recorded as zero [K2]. The doubling of the stated area alongside zero net gain or loss indicates a reconfiguration or reattribution of the measured extent rather than a documented territorial acquisition within the evidence available; the precise mechanism of this discrepancy remains unresolved after research [K2].\n\nWithin the same period, the historical status of the region is described as French Cochinchina, a colony within French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital at Saigon [K2]. The interval under consideration overlaps the first decades of this colonial arrangement, from 1862 through 1920 [K2]. Whether the measured territorial expansion of the polity directly resulted from the establishment of the colonial administration from 1862 cannot be confirmed from the evidence; the direct cause of the transition in measured extent remains unresolved after research [K2]. No additional passage or statement evidence is available to clarify the internal chronology of the expansion between 1815 and 1920 [K2].",
+      "data_note": "Data basis for 1815–1920: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cochin_china:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1920–1930",
+      "narrative_text": "During the interval from 1920 to 1930, the territorial extent of Cochin China, as recorded, showed a mixed change in its spatial measurement while its total area remained constant at 79471 km², with no land added and no land lost, yielding a net change of zero [K2]. This indicates that although the territory was classified as undergoing a transition during this decade, the overall measured surface of the polity did not expand or contract over the period [K2].\n\nThe historical status of the polity situates it as a colony of French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital in Saigon. Within the decade under consideration, this colonial framework therefore applied to the territory throughout the interval.\n\nThe nature of the mixed change, given the identical area figures at both endpoints and the absence of any added or lost territory, cannot be characterized further on the basis of the available evidence. No documentation of specific boundary adjustments, administrative reorganizations, or other events during the 1920 to 1930 interval is provided, and the direct cause of the recorded mixed change classification remains unresolved after research. What can be stated is that the territory, centered on the Mekong Delta provinces with its capital at Saigon, maintained a stable measured extent of 79471 km² across the decade while remaining within the colonial structure of French Indochina [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cochin_china:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1930–1938",
+      "narrative_text": "Between 1930 and 1938, the territory associated with Cochin China exhibited no measurable spatial change. The recorded extent stood at 79471 square kilometres at the start of the interval and remained at 79471 square kilometres by its end, with no area added and no area lost, yielding a net change of zero [K2]. This mixed-type measurement therefore indicates stability in the territory's spatial footprint across the period in question [K2].\n\nThe historical status of the polity places French Cochinchina as a colony of French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital in Saigon. This framing is consistent with the absence of territorial change during 1930 to 1938, as the interval falls wholly within the colonial period, but the evidence does not establish what specific political or administrative events, if any, occurred within Cochin China during these years.\n\nBecause no passage or statement evidence is available for this interval, the direct cause of the observed stability remains unresolved after research. It cannot be determined from the available evidence whether the unchanged extent reflected deliberate administrative policy, the absence of border negotiations, or simply the lack of relevant events; the record simply confirms that between 1930 and 1938 the territory measured 79471 square kilometres without addition or loss [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cochin_china:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cochin China: historical territory and polity, 1938–1945",
+      "narrative_text": "Between 1938 and 1945, the territory of Cochin China underwent a recorded reduction in its measured extent, from 79471 square kilometres to 64311 square kilometres [K2]. Two distinct changes were recorded over this interval, yet the figures show that no area was added and no area was lost in net terms, with a net change of zero square kilometres [K2]. This pattern indicates that the recorded modifications concerned the delineation of the territory's boundaries rather than the outright acquisition or cession of land, though the evidence does not identify the specific nature of either change [K2].\n\nThe status line identifies this polity as French Cochinchina, a colony within French Indochina from 1862 to 1949, encompassing the Mekong Delta and adjacent provinces in what is now the southern region of Vietnam, with its administrative capital at Saigon. The interval under consideration falls within this colonial period, and the classification of the transition as a historical transition is consistent with boundary redrawing during the final years of colonial administration.\n\nWhat remains unresolved after research is the direct cause of the two recorded boundary changes and of the reduction in recorded area, since no passage or statement evidence is available to explain who instigated the changes, when within the 1938 to 1945 interval they occurred, or by what administrative or political process. Further evidence would be required to establish these causes.",
+      "data_note": "Data basis for 1938–1945: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

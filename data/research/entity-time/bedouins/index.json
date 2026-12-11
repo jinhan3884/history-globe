@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bedouins",
+  "entity_name": "Bedouins",
+  "contexts": [
+    {
+      "context_id": "ctx:bedouins:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 900–900: no indexed territorial change in this interval; KG: USED (1 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

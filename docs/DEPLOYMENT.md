@@ -74,3 +74,34 @@ defaults — no override needed.
 - [ ] Attach `historyatlas.net` + `www` and verify HTTPS.
 - [ ] Decide on analytics (flag `VITE_ANALYTICS_ID` exists, provider not
       wired).
+
+## Current production state (2026-12-11)
+
+- Pages project: **`history-atlas`** → `history-atlas-7x8.pages.dev`, custom domains
+  `historyatlas.net` and `www.historyatlas.net`.
+- The project is wired to **Git integration, production branch `main`**: pushing to
+  `origin/main` (jinhan3884/history-globe) triggers a Pages build of that commit.
+- The Korea-1500 pilot + unnamed-overlay fallback (D-072) were published with a **direct
+  upload of the working-tree build**, because the app work was uncommitted:
+
+```bash
+npm run build
+npx wrangler pages deploy dist --project-name=history-atlas --branch=main --commit-dirty=true
+```
+
+  - deployment `230bd534-5a72-402f-a139-373fba541871`, environment Production, branch `main`,
+    recorded source `cdd74d3` (dirty), 5,943 files uploaded, live assets
+    `assets/index-D2I37CPU.js` + `assets/index-Ce39j5dO.css` (byte-identical to the local build).
+  - The upload therefore contains the whole uncommitted working tree, not only the pilot
+    (≈1,111 changed lines across `src/app.ts`, `src/ui/knowledgePanel.ts`, `src/styles/main.css`,
+    `src/ui/yearSelector.ts`, `vite.config.ts`, plus data under `data/` copied into `dist/`).
+
+> [!WARNING]
+> Because Git integration is still pointed at `main`, the **next push to `main` rebuilds the site
+> from that commit and replaces this direct-upload deployment** — the pilot, the knowledge panel
+> and the fallback would disappear until the working tree is committed. Commit the current work
+> (or switch the project to direct-upload-only) before pushing.
+
+Rollback: `npx wrangler pages deployment list --project-name=history-atlas`, then roll back to an
+earlier Production deployment in the Cloudflare dashboard (Pages → history-atlas → Deployments).
+

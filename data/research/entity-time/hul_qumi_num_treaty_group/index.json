@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:hul_qumi_num_treaty_group",
+  "entity_name": "Hul'qumi'num Treaty Group",
+  "contexts": [
+    {
+      "context_id": "ctx:hul_qumi_num_treaty_group:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Hul'qumi'num Treaty Group: historical territory and polity, 1492–1492",
+      "narrative_text": "The available evidence for this territory in 1492 is limited to spatial measurements, which record two changes with no net alteration: the area registered as 0 km², with nothing added and nothing lost, yielding a net change of 0 km² [K2]. What these measurements indicate about the historical state of the territory at that date is therefore minimal: the recorded extent was zero both before and after the interval covered by the two recorded changes [K2].\n\nThe historical status line associates the entity with the Hulʼqumiʼnum Treaty Group, founded in 1993 to negotiate a treaty with the Province of British Columbia and the Government of Canada. That founding lies far outside the 1492 observation date, and the evidence provides no passage or statement material to describe conditions in the territory at that earlier date. No actor, event, or territorial extent can be attributed to 1492 beyond what the measurements show [K2]. Why the record presents zero area at this date, and what relationship, if any, existed between the land and the later treaty organization, cannot be determined from the evidence; the direct cause remains unresolved after research. Any fuller account of the territory's state in 1492 would require evidence not presently available [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

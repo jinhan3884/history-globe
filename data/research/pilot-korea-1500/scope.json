@@ -1,0 +1,579 @@
+{
+  "pilot": "korea-1500",
+  "generatedAt": "2026-12-11T03:36:11.559Z",
+  "queryWindows": {
+    "year": {
+      "label": "1500",
+      "from": 1500,
+      "toExclusive": 1501
+    },
+    "century": {
+      "label": "1500–1599",
+      "from": 1500,
+      "toExclusive": 1600
+    }
+  },
+  "probe": {
+    "label": "Hanyang (Seoul)",
+    "point": [
+      126.9779,
+      37.5663
+    ],
+    "note": "Modern Seoul city centre, used as the click coordinate proxy."
+  },
+  "slice": {
+    "year": 1500,
+    "file": "data/world_1500.geojson",
+    "boundsSourceYear": 1500,
+    "featureCount": 227,
+    "sliceSha256": "b14b8c12c24abd4ba1f00bd620260bae7d9c96e4c3ca708ad1a706e9f7d16fe3",
+    "label": "1,500 CE"
+  },
+  "clickPath": [
+    "Cesium pick (LEFT_CLICK) → picked.id.name  [src/cesium/interaction.ts]",
+    "entity.name comes from the feature NAME property  [src/cesium/renderGeoJson.ts]",
+    "knowledgePanel.openForName(name)  [src/ui/knowledgePanel.ts]",
+    "resolveFeatureToEntity(registry, name) by nameKey  [src/knowledge/adapters/knowledgeUi.ts]"
+  ],
+  "clickedFeatureName": "Korea",
+  "hits": [
+    {
+      "featureIndex": 66,
+      "name": "Korea",
+      "abbreviation": "Korea",
+      "subjecto": "Korea",
+      "plainName": null,
+      "borderPrecision": 1,
+      "partOf": "Korea",
+      "bounds": {
+        "minLon": 124.69365981539843,
+        "minLat": 34.26900442691211,
+        "maxLon": 129.6412611337578,
+        "maxLat": 41.65584906192188
+      },
+      "ringCount": 1,
+      "vertexCount": 85,
+      "geometrySha256": "bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50"
+    },
+    {
+      "featureIndex": 190,
+      "name": null,
+      "abbreviation": null,
+      "subjecto": null,
+      "plainName": null,
+      "borderPrecision": 1,
+      "partOf": null,
+      "bounds": {
+        "minLon": 124.609711,
+        "minLat": 33.190269,
+        "maxLon": 130.924133,
+        "maxLat": 38.625244
+      },
+      "ringCount": 19,
+      "vertexCount": 1178,
+      "geometrySha256": "30d4381f9b0f3866efac8db02fce04468b7736851c39ee25db2143701cfa0931"
+    }
+  ],
+  "clickHazard": {
+    "topmostFeatureIndex": 190,
+    "topmostName": null,
+    "pickedLabel": "Unknown / Unrecorded territory (UNNAMED_LABEL)",
+    "consequence": "A click exactly at this coordinate resolves to the unnamed feature and the panel shows its neutral unmatched state.",
+    "unnamedOverlay": {
+      "featureIndex": 190,
+      "name": null,
+      "abbreviation": null,
+      "subjecto": null,
+      "plainName": null,
+      "borderPrecision": 1,
+      "partOf": null,
+      "bounds": {
+        "minLon": 124.609711,
+        "minLat": 33.190269,
+        "maxLon": 130.924133,
+        "maxLat": 38.625244
+      },
+      "ringCount": 19,
+      "vertexCount": 1178,
+      "geometrySha256": "30d4381f9b0f3866efac8db02fce04468b7736851c39ee25db2143701cfa0931"
+    }
+  },
+  "demoClickPoints": [
+    {
+      "lon": 126.6937,
+      "lat": 37.269,
+      "distanceDeg": 0.4112869193154568
+    },
+    {
+      "lon": 126.6937,
+      "lat": 38.019,
+      "distanceDeg": 0.5345156031398889
+    },
+    {
+      "lon": 126.4437,
+      "lat": 37.519,
+      "distanceDeg": 0.5362899682074972
+    },
+    {
+      "lon": 126.4437,
+      "lat": 38.019,
+      "distanceDeg": 0.7002192013933911
+    },
+    {
+      "lon": 126.9437,
+      "lat": 38.269,
+      "distanceDeg": 0.7035317547914949
+    },
+    {
+      "lon": 126.6937,
+      "lat": 38.269,
+      "distanceDeg": 0.7579953363972626
+    },
+    {
+      "lon": 126.1937,
+      "lat": 37.769,
+      "distanceDeg": 0.8099734131439115
+    },
+    {
+      "lon": 126.4437,
+      "lat": 38.269,
+      "distanceDeg": 0.8826986631914645
+    }
+  ],
+  "resolution": {
+    "entityId": "ha:polity:korea",
+    "entity": {
+      "entityId": "ha:polity:korea",
+      "type": "polity",
+      "name": "Korea",
+      "aliases": [],
+      "wikidataId": "Q28179",
+      "matchStatus": "probable",
+      "matchConfidence": 0.95,
+      "matchMethod": "name+alias+type+temporal",
+      "matchedLabel": "Joseon",
+      "candidates": [
+        {
+          "qid": "Q28179",
+          "label": "Joseon",
+          "description": "Korean dynasty / kingdom (1392–1897)",
+          "score": 0.95
+        },
+        {
+          "qid": "Q18097",
+          "label": "Korea",
+          "description": "region in East Asia",
+          "score": 0.875
+        },
+        {
+          "qid": "Q17985",
+          "label": "Korean Wikipedia",
+          "description": "Korean-language edition of Wikipedia",
+          "score": 0.65
+        }
+      ],
+      "sourceFeatureNames": [
+        "Korea"
+      ],
+      "firstYear": 1000,
+      "lastYear": 1900,
+      "featureCount": 14
+    },
+    "knowledge": {
+      "entityId": "ha:polity:korea",
+      "wikidataId": "Q28179",
+      "label": "Joseon",
+      "description": "Korean dynasty / kingdom (1392–1897)",
+      "inception": "1392 CE",
+      "dissolution": "1897 CE",
+      "capitals": [
+        {
+          "label": "Hanseongbu",
+          "wikidataId": "Q624467"
+        }
+      ],
+      "predecessors": [
+        {
+          "label": "Goryeo",
+          "wikidataId": "Q28208"
+        }
+      ],
+      "successors": [
+        {
+          "label": "Korean Empire",
+          "wikidataId": "Q28233"
+        }
+      ],
+      "wikipedia": {
+        "language": "en",
+        "title": "Joseon",
+        "summary": "Joseon, officially Great Joseon State, was a dynastic kingdom of Korea that existed for 505 years. It was founded by Taejo of Joseon in 1392 and replaced by the Korean Empire in 1897. The kingdom was founded after the overthrow of Goryeo in what is today the city of Kaesong. In 1393, Korea was retitled and the capital was moved to modern-day Seoul. The kingdom's northernmost borders were expanded to the natural boundaries at the rivers of Amnok and Tuman through the subjugation of the Jurchens.",
+        "url": "https://en.wikipedia.org/wiki/Joseon",
+        "thumbnailUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Korea_%281882%E2%80%931910%29.svg/330px-Flag_of_Korea_%281882%E2%80%931910%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      },
+      "provenance": {
+        "wikidataFetchedAt": "2026-09-01T08:38:49.333Z",
+        "wikipediaFetchedAt": "2026-09-01T08:38:49.333Z"
+      }
+    },
+    "matchedPolityName": "Joseon",
+    "wikidataId": "Q28179",
+    "wikipediaTitle": "Joseon"
+  },
+  "neighbours": [
+    {
+      "year": 1400,
+      "file": "data/world_1400.geojson",
+      "sliceSha256": "f55b1c2204a3dd472472a4d9d2c55ae08a32c377a016266124ed67942aa37e20",
+      "featureCount": 193,
+      "containsProbe": true,
+      "hits": [
+        {
+          "featureIndex": 170,
+          "name": "Great Khanate",
+          "abbreviation": "Great Khanat",
+          "subjecto": "Mongol Empire",
+          "plainName": null,
+          "borderPrecision": 1,
+          "partOf": "Mongol Empire",
+          "bounds": {
+            "minLon": 81.25281768294633,
+            "minLat": 19.661170456991734,
+            "maxLon": 141.2570600838497,
+            "maxLat": 57.59886405724852
+          },
+          "ringCount": 18,
+          "vertexCount": 1517,
+          "geometrySha256": "a5c561fa31119b2b0c19da36a7ecbba4a93681168d82fdc8bdb15dd63fda51e0"
+        }
+      ]
+    },
+    {
+      "year": 1492,
+      "file": "data/world_1492.geojson",
+      "sliceSha256": "63b70af9a3df984e33f072ff744664f0aff7929950655a79386fe008365deaa5",
+      "featureCount": 1903,
+      "containsProbe": true,
+      "hits": [
+        {
+          "featureIndex": 1901,
+          "name": "Korea",
+          "abbreviation": "Korea",
+          "subjecto": "Korea",
+          "plainName": null,
+          "borderPrecision": 3,
+          "partOf": "Korea",
+          "bounds": {
+            "minLon": 124.609711,
+            "minLat": 33.190269,
+            "maxLon": 130.924133,
+            "maxLat": 41.65584906192188
+          },
+          "ringCount": 19,
+          "vertexCount": 1146,
+          "geometrySha256": "5413fe2e3aa23560cc93727bbe80859851547a693bf31e1ef12578446b46f38d"
+        }
+      ]
+    },
+    {
+      "year": 1530,
+      "file": "data/world_1530.geojson",
+      "sliceSha256": "78e0b340cffb77ff170d60e3ee9140d1c496cbc76ed9df7d72991ef567303007",
+      "featureCount": 486,
+      "containsProbe": true,
+      "hits": [
+        {
+          "featureIndex": 427,
+          "name": null,
+          "abbreviation": null,
+          "subjecto": null,
+          "plainName": null,
+          "borderPrecision": 1,
+          "partOf": null,
+          "bounds": {
+            "minLon": 124.609711,
+            "minLat": 33.190269,
+            "maxLon": 130.924133,
+            "maxLat": 38.625244
+          },
+          "ringCount": 19,
+          "vertexCount": 1180,
+          "geometrySha256": "d272e20ec6752c14caaee0b12dc4830549b6ebc31a1f7a5797da779a4defab70"
+        }
+      ]
+    },
+    {
+      "year": 1600,
+      "file": "data/world_1600.geojson",
+      "sliceSha256": "135f74f6bc6e48cca20d3ef350787e866a0fa8aa85764120d5164ab5fa76bc99",
+      "featureCount": 858,
+      "containsProbe": true,
+      "hits": [
+        {
+          "featureIndex": 12,
+          "name": "Korea",
+          "abbreviation": "Korea",
+          "subjecto": "Korea",
+          "plainName": null,
+          "borderPrecision": 1,
+          "partOf": "Korea",
+          "bounds": {
+            "minLon": 124.13388350924609,
+            "minLat": 34.26900442691211,
+            "maxLon": 130.43509963473437,
+            "maxLat": 42.957393251375
+          },
+          "ringCount": 1,
+          "vertexCount": 123,
+          "geometrySha256": "39ebca03cbed4699b54025abebb2f050cef8c683fc12899ac742f090798f961e"
+        },
+        {
+          "featureIndex": 810,
+          "name": null,
+          "abbreviation": null,
+          "subjecto": null,
+          "plainName": null,
+          "borderPrecision": 1,
+          "partOf": null,
+          "bounds": {
+            "minLon": 124.609711,
+            "minLat": 33.190269,
+            "maxLon": 130.924133,
+            "maxLat": 38.625244
+          },
+          "ringCount": 19,
+          "vertexCount": 1178,
+          "geometrySha256": "30d4381f9b0f3866efac8db02fce04468b7736851c39ee25db2143701cfa0931"
+        }
+      ]
+    }
+  ],
+  "controlPoints": [
+    {
+      "label": "Busan",
+      "expect": "inside",
+      "point": [
+        129.0756,
+        35.1796
+      ],
+      "hitNames": [
+        null
+      ]
+    },
+    {
+      "label": "Pyongyang",
+      "expect": "inside",
+      "point": [
+        125.7382,
+        39.0192
+      ],
+      "hitNames": [
+        "Korea"
+      ]
+    },
+    {
+      "label": "Yellow Sea (west of Korea)",
+      "expect": "outside",
+      "point": [
+        124,
+        36
+      ],
+      "hitNames": []
+    },
+    {
+      "label": "Beijing",
+      "expect": "outside",
+      "point": [
+        116.4074,
+        39.9042
+      ],
+      "hitNames": [
+        "Ming Chinese Empire"
+      ]
+    },
+    {
+      "label": "Tokyo",
+      "expect": "outside",
+      "point": [
+        139.6917,
+        35.6895
+      ],
+      "hitNames": [
+        "Japan"
+      ]
+    }
+  ],
+  "identityCheck": [
+    {
+      "entityId": "ha:polity:coree",
+      "name": "Coree",
+      "wikidataId": "Q28179",
+      "matchStatus": "probable",
+      "matchedLabel": "Joseon",
+      "sourceFeatureNames": [
+        "Coree"
+      ],
+      "firstYear": 1492,
+      "lastYear": 1492,
+      "featureCount": 1,
+      "knowledgeLabel": "Joseon",
+      "knowledgeDescription": "Korean dynasty / kingdom (1392–1897)",
+      "inception": "1392 CE",
+      "dissolution": "1897 CE",
+      "wikipediaTitle": "Joseon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseon"
+    },
+    {
+      "entityId": "ha:polity:gojoseon",
+      "name": "Gojoseon",
+      "wikidataId": "Q28405",
+      "matchStatus": "confirmed",
+      "matchedLabel": "Gojoseon",
+      "sourceFeatureNames": [
+        "Gojoseon"
+      ],
+      "firstYear": -400,
+      "lastYear": -400,
+      "featureCount": 1,
+      "knowledgeLabel": "Gojoseon",
+      "knowledgeDescription": "ancient state, based in northern Korean peninsula and Manchuria",
+      "inception": "2333 BC",
+      "dissolution": "108 BC",
+      "wikipediaTitle": "Old Chosŏn",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Chos%C5%8Fn"
+    },
+    {
+      "entityId": "ha:polity:korea",
+      "name": "Korea",
+      "wikidataId": "Q28179",
+      "matchStatus": "probable",
+      "matchedLabel": "Joseon",
+      "sourceFeatureNames": [
+        "Korea"
+      ],
+      "firstYear": 1000,
+      "lastYear": 1900,
+      "featureCount": 14,
+      "knowledgeLabel": "Joseon",
+      "knowledgeDescription": "Korean dynasty / kingdom (1392–1897)",
+      "inception": "1392 CE",
+      "dissolution": "1897 CE",
+      "wikipediaTitle": "Joseon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseon"
+    },
+    {
+      "entityId": "ha:polity:korea_democratic_people_s_republic_of",
+      "name": "Korea, Democratic People's Republic of",
+      "wikidataId": null,
+      "matchStatus": "unmatched",
+      "matchedLabel": null,
+      "sourceFeatureNames": [
+        "Korea, Democratic People's Republic of"
+      ],
+      "firstYear": 1960,
+      "lastYear": 2010,
+      "featureCount": 4,
+      "knowledgeLabel": null,
+      "knowledgeDescription": null,
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": null,
+      "wikipediaUrl": null
+    },
+    {
+      "entityId": "ha:polity:korea_republic_of",
+      "name": "Korea, Republic of",
+      "wikidataId": null,
+      "matchStatus": "unmatched",
+      "matchedLabel": null,
+      "sourceFeatureNames": [
+        "Korea, Republic of"
+      ],
+      "firstYear": 1960,
+      "lastYear": 2010,
+      "featureCount": 4,
+      "knowledgeLabel": null,
+      "knowledgeDescription": null,
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": null,
+      "wikipediaUrl": null
+    },
+    {
+      "entityId": "ha:polity:korea_usa",
+      "name": "Korea (USA)",
+      "wikidataId": null,
+      "matchStatus": "unmatched",
+      "matchedLabel": null,
+      "sourceFeatureNames": [
+        "Korea (USA)"
+      ],
+      "firstYear": 1945,
+      "lastYear": 1945,
+      "featureCount": 1,
+      "knowledgeLabel": null,
+      "knowledgeDescription": null,
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": null,
+      "wikipediaUrl": null
+    },
+    {
+      "entityId": "ha:polity:korea_ussr",
+      "name": "Korea (USSR)",
+      "wikidataId": null,
+      "matchStatus": "unmatched",
+      "matchedLabel": null,
+      "sourceFeatureNames": [
+        "Korea (USSR)"
+      ],
+      "firstYear": 1945,
+      "lastYear": 1945,
+      "featureCount": 1,
+      "knowledgeLabel": null,
+      "knowledgeDescription": null,
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": null,
+      "wikipediaUrl": null
+    },
+    {
+      "entityId": "ha:polity:koreans",
+      "name": "Koreans",
+      "wikidataId": "Q484464",
+      "matchStatus": "probable",
+      "matchedLabel": "Koreans",
+      "sourceFeatureNames": [
+        "Koreans"
+      ],
+      "firstYear": -2000,
+      "lastYear": -2000,
+      "featureCount": 1,
+      "knowledgeLabel": "Koreans",
+      "knowledgeDescription": "people based in the Korean Peninsula and Manchuria",
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": "Koreans",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koreans"
+    },
+    {
+      "entityId": "ha:polity:paleo_koreans",
+      "name": "Paleo-Koreans",
+      "wikidataId": null,
+      "matchStatus": "unmatched",
+      "matchedLabel": null,
+      "sourceFeatureNames": [
+        "Paleo-Koreans"
+      ],
+      "firstYear": -1500,
+      "lastYear": -700,
+      "featureCount": 3,
+      "knowledgeLabel": null,
+      "knowledgeDescription": null,
+      "inception": null,
+      "dissolution": null,
+      "wikipediaTitle": null,
+      "wikipediaUrl": null
+    }
+  ]
+}

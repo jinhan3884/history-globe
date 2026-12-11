@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:french_somaliland",
+  "entity_name": "French Somaliland",
+  "contexts": [
+    {
+      "context_id": "ctx:french_somaliland:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Somaliland, 1920–1930",
+      "narrative_text": "French Somaliland had been formally established in 1896, when the ruler and elders of the Issa clan signed treaties with the French; treaties of 25 and 26 March 1885 with the Gadabuursi and the Issa had made both a protectorate of France — no money changed hands, and the Somalis did not sign away any of their land rights, the agreements being meant to protect their land from outsiders [P1]. After French sailors of the Le Pingouin vessel were mysteriously killed at Ambado in 1886, the French blamed first the British, then the Somalis, using the incident to lay claim to the entire southern territory [P2]. The construction of the Imperial Ethiopian Railway west into Ethiopia turned the port of Djibouti into a boomtown of 15,000 — at a time when only Harar had a greater population in Ethiopia — although the city's population fell after the completion of the line to Dire Dawa and the bankruptcy of the company [P2].\r\n\r\nWithin the interval the record notes Djama Ali Moussa, a former sailor, pursuing his political aspirations and becoming the first Somali democratically elected head of state in French Somaliland [P3].\r\n\r\nThe territory's recorded position lay at the coordinates given for the protectorate [S13], with French recorded as its official language [S14] in Africa [S17]. Two recorded changes left the measured extent of 22,015 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (1 French Somaliland:outOfScopeParagraphs, 10 French Somaliland:inScopeParagraphs, 74 History of French Somaliland:outOfScopeParagraphs, 42 History of French Somaliland:inScopeParagraphs, 51 passages); WIKIDATA: USED (0 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_somaliland:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Somaliland, 1930–1938",
+      "narrative_text": "The interval's recorded development was territorial: the new borders of French Somaliland followed the cession of territory to Italian Eritrea in 1935 [P2]. The Haud region — corresponding to the northern part of today's Somali Region in Ethiopia — came under Italian control in 1935, and clan leaders later petitioned against the transfer of the Somali-inhabited Haud to Ethiopia [P29].\r\n\r\nThe territory's recorded position lay at the coordinates given for the protectorate [S13], with French recorded as its official language [S14] in Africa [S17]. Two recorded changes left the measured extent of 22,015 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (1 French Somaliland:outOfScopeParagraphs, 10 French Somaliland:inScopeParagraphs, 70 History of French Somaliland:outOfScopeParagraphs, 46 History of French Somaliland:inScopeParagraphs, 55 passages); WIKIDATA: USED (0 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

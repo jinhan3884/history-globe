@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sissipahaw",
+  "entity_name": "Sissipahaw",
+  "contexts": [
+    {
+      "context_id": "ctx:sissipahaw:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sissipahaw: historical territory and polity, 1492–1492",
+      "narrative_text": "The Sissipahaw, also known as the Haw, were a Native American tribe located in North Carolina. As of 1492, the available dated observation records the polity with an area of 0 km², with no territory added, lost, or changed in net terms; two recorded changes of a specific type are noted for this interval [K2]. Because no additional passage or statement evidence is available for this entity, the circumstances behind these recorded measurements cannot be further explained, and the direct cause remains unresolved after research. What can be stated is limited to the tribe's identification as the Sissipahaw or Haw of North Carolina and the spatial measurements recorded at this observation point, which show no net territorial change of area [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

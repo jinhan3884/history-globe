@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pskov",
+  "entity_name": "Pskov",
+  "contexts": [
+    {
+      "context_id": "ctx:pskov:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pskov, 1492–1500",
+      "narrative_text": "The interval falls in the era of the Pskov Republic's final decades. By the 14th century, the town had functioned as the capital of a de facto sovereign republic, its most powerful force being the merchants who traded with the Hanseatic League [P6]. The Pskov Krom (or Kremlin) withstood twenty-six sieges in the 15th century alone; at one point, five stone walls ringed it, making the city practically impregnable; a local school of icon-painting flourished, and the local masons were considered the [P2]. Several years earlier, the veche had promulgated a law code (the Pskov Charter), one of the principal sources of the all-Russian law code issued in 1497 [P1]. Already in the 13th century German merchants were present in the Zapskovye area of Pskov [P1]. The city's recorded position lay at the coordinates given for the territory [S18].\r\n\r\nThree recorded changes left the measured extent rising from 25,453 km² to 58,067 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1492–1500: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (40 Pskov:outOfScopeParagraphs, 8 Pskov:inScopeParagraphs, 6 passages); WIKIDATA: USED (36 outOfScopeStatements, 68 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

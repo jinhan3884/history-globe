@@ -45,7 +45,6 @@ const BATCH_DELAY_MS = 250;
 const WIKI_DELAY_MS = 150;
 const BATCH_SIZE = 50;
 /** Claims fetched per entity: inception, dissolution, capital, predecessor, successor. */
-const FACT_PROPS = ['P571', 'P576', 'P36', 'P155', 'P1366'];
 
 const fetcher: typeof fetch = globalThis.fetch;
 

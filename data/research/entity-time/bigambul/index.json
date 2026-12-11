@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bigambul",
+  "entity_name": "Bigambul",
+  "contexts": [
+    {
+      "context_id": "ctx:bigambul:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bigambul: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Bigambul, an Aboriginal Australian people of the Northern Tablelands and Border Rivers regions of New South Wales and Queensland, underwent no measurable change in extent. The recorded measurements show an area of 38350 square kilometres at the beginning of the interval and the same area of 38350 square kilometres at its end, with no land added and none lost, yielding a net change of zero square kilometres [K2]. Two changes of territory were recorded for this period, yet these did not alter the overall area, suggesting adjustments that did not affect the total extent as measured [K2].\n\nBecause no passage or statement evidence accompanies these measurements, the underlying character of the two recorded changes cannot be described, and the direct cause of the territorial stability observed across this fifty-year span remains unresolved after research. It is likewise not possible from the available evidence to connect the unchanged extent to any particular social, political, or environmental circumstance affecting the Bigambul during 1600 to 1650.\n\nWhat can be stated with confidence is factual: throughout this interval the Bigambul's territorial footprint, at 38350 square kilometres, remained constant, with a net change of zero, and the two recorded changes produced no gain or loss of area [K2]. Any interpretation of why this stability persisted, or of what the two recorded changes represented, must await further evidence.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bigambul:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bigambul: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the Bigambul, an Aboriginal Australian people of the Northern Tablelands and Border Rivers regions of New South Wales and Queensland, experienced a period in which the extent of the territory they occupied remained unchanged. The spatial record for this interval shows a stable configuration, with an area of 38350 km² at the beginning of the period and the same area of 38350 km² at its end, with no territory added and none lost, yielding a net change of zero km² [K2]. This stability indicates that whatever processes shaped the Bigambul's presence in these regions during these decades, they did not register as any measurable expansion or contraction of their territorial extent [K2].\n\nBeyond this continuity in area, the evidence available for this interval is limited. No passage or statement sources describe events, movements, leadership, conflicts, alliances, or other developments among the Bigambul during 1650 to 1700, so no account of such matters can be given, and any direct causes behind the observed territorial stability remain unresolved after research [K2]. What can be affirmed is the people's identification with the Northern Tablelands and Border Rivers regions and the persistence of a territory measuring 38350 km² throughout the interval, without gain or loss [K2]. Further research with additional sources would be needed to explain the social, political, or environmental circumstances underlying this unchanged territorial extent.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bigambul:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bigambul: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Bigambul showed no measured change. The spatial measurements record a stable extent of 38350 square kilometres at both the start and the end of the interval, with no land added, no land lost, and a net change of zero square kilometres [K2].\n\nThe historical status line identifies the Bigambul as an Aboriginal Australian people of the Northern Tablelands and Border Rivers regions of New South Wales and Queensland, situating them across that border country. No passage or statement evidence is available for this interval, however, so the historical events, social developments, or population movements that may have occurred among the Bigambul during these years cannot be described from the surviving record. The classification of this interval as a historical transition rests on the territorial measurement alone, which indicates continuity rather than contraction or expansion [K2].\n\nBecause no documentary statements accompany the measurements, the direct cause of the stability observed between 1700 and 1715 remains unresolved after research. It cannot be determined from the available evidence whether the unchanged extent reflected active factors sustaining the territory or simply the absence of recorded pressures. Further evidence would be required to explain why the Bigambul territory measured 38350 square kilometres throughout this period and whether any unrecorded changes occurred within or around it [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bigambul:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bigambul: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory of the Bigambul remained entirely stable, with no land added or lost and a net change of zero square kilometres across the interval; the area measured 38350 square kilometres at both the beginning and the end of the period [K2]. This continuity suggests that, within the limits of the available evidence, the spatial extent associated with the Bigambul did not contract or expand during these decades [K2].\n\nThe Bigambul are an Aboriginal Australian people of the Northern Tablelands and Border Rivers regions of New South Wales and Queensland. Beyond this general identification and the measured stability of the territory, however, the surviving evidence for this interval is limited. No documented events, actors, or political developments for the Bigambul during 1715 to 1783 are available in the material consulted, and the classification of this period as a historical transition cannot be explained through specific recorded occurrences. The direct cause of the transition designation therefore remains unresolved after research. What can be stated with confidence is that the Bigambul's territory persisted unchanged in size throughout the interval [K2], and that their association with the Northern Tablelands and Border Rivers regions forms the sole descriptive context available for their situation during these years. Any account of internal social, political, or demographic developments among the Bigambul in this period must await further evidence.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bigambul:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bigambul: historical territory and polity, 1783–1800",
+      "narrative_text": "The Bigambul are an Aboriginal Australian people of the Northern Tablelands and Border Rivers regions of New South Wales and Queensland. Between 1783 and 1800, the territory associated with them measured 38350 square kilometres at the start of the interval and 38350 square kilometres at its end, with no area added, none lost, and a net change of zero [K2]. Two spatial changes were recorded for this period, yet both left the overall extent unchanged [K2]. The classification of this interval as a historical transition thus rests on recorded changes that did not alter the total area held.\n\nThe evidence establishes only the stability of the territory's size during these years. It does not identify the nature of the two recorded changes, the circumstances surrounding them, or any events that may have affected the Bigambul during the interval, and no such causes can be inferred from the available measurements [K2]. The direct cause of the transition classification therefore remains unresolved after research. Similarly, while the status line locates the people geographically across the New South Wales–Queensland border regions, the evidence offers no further detail on internal social, political, or demographic developments within the 1783–1800 period, and no additional events can be attributed to the Bigambul without further evidence.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

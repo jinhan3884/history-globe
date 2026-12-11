@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:xhosa",
+  "entity_name": "Xhosa",
+  "contexts": [
+    {
+      "context_id": "ctx:xhosa:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xhosa: historical territory and polity, 1783–1800",
+      "narrative_text": "The Xhosa endured the period from 1783 to 1800 without any recorded change in the extent of their territory, which measured 67470 km² at both the beginning and the end of the interval, with no area added or lost [K2]. This stability in spatial extent stands as the principal documented feature of the interval, classified as a historical transition [K2].\n\nThe name Xhosa itself appears in the evidence in two forms: the entity is identified as Xhosa, while the status line records that \"Xosa\" is a former spelling and that isiXhosa is the local name [P1]. The evidence further identifies isiXhosa as a Bantu language indigenous to Southern Africa and one of the official languages of South Africa and Zimbabwe [P1].\n\nWritten documentation of the Xhosa language emerged later than the interval under consideration. John Bennie, a Scottish Presbyterian missionary and early Xhosa linguist, together with John Ross, another missionary, established a printing press in the Tyhume Valley; the first printed works in Xhosa appeared in 1823 from the Lovedale Press in the Alice region of the Eastern Cape [P1]. Because these events postdate 1800, they cannot explain the territorial stability recorded between 1783 and 1800.\n\nWhat caused the boundary configuration of 1783, why the territory remained unchanged at 67470 km² through 1800, and what events transpired within Xhosa lands during those years remain unresolved after research; the evidence provided establishes the measured stability but not its causes [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:xhosa:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xhosa: historical territory and polity, 1800–1815",
+      "narrative_text": "The territory associated with the Xhosa during the interval from 1800 to 1815 presents a notably stable spatial profile. Across this period, two recorded changes in the territorial extent were documented, yet the measured area remained constant at 67470 square kilometres, with no land added and no land lost, yielding a net change of zero square kilometres [K2]. In other words, despite the registration of two changes in the record, the overall footprint of the polity was preserved without expansion or contraction between 1800 and 1815 [K2].\n\nBecause the changes were recorded even as the measured area remained identical, the nature of these two changes—whether they involved boundary adjustments, internal reorganisations, or corrections that cancelled one another out—cannot be determined from the spatial measurements alone [K2]. The direct cause of each recorded change, and what they represented historically, remains unresolved after research [K2].\n\nIt should also be noted that no textual passage or statement evidence is available for this entity and interval. Consequently, the political, social, or military circumstances of the Xhosa during 1800 to 1815, the reasons behind the two recorded changes, and the actors involved cannot be established from the evidence at hand [K2]. What can be stated with confidence is only the quantitative picture: a stable territorial extent of 67470 square kilometres throughout the interval, two recorded changes of zero net effect, and the classification of this interval as a historical transition [K2]. All further interpretation remains beyond the available evidence.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

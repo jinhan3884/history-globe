@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:great_moravia",
+  "entity_name": "Great Moravia",
+  "contexts": [
+    {
+      "context_id": "ctx:great_moravia:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Great Moravia, 900–900",
+      "narrative_text": "At the recorded boundary date of 900, the documented record describes Great Moravia's cultural and diplomatic life. For instance, he translated \"all the Scriptures in full, save Maccabees\", according to his Life; however, Frankish priests in Moravia opposed the Slavic liturgy and even accused Methodius of heresy; although the Holy See never denied Methodius's orthodoxy, in [P21]. Map of Europe in 900, showing Great Moravia and its neighbors; a letter of Theotmar of Salzburg and his suffragans evidences that around 900 the Moravians and the Bavarians accused each other of having formed alliances, even by taking oaths \"by the means of a d [P32]. Frankish priests in Moravia opposed the Slavic liturgy and even accused Methodius of heresy; although the Holy See never denied Methodius's orthodoxy, in 880 the Pope appointed his main opponent, Wiching, as bishop of Nitra upon the request of Svatopl [P53]. The state's recorded position lay at the coordinates given for the principality [S19].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. Slavic is recorded in registry form [S16].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (35 Great Moravia:outOfScopeParagraphs, 88 Great Moravia:inScopeParagraphs, 79 passages); WIKIDATA: USED (2 outOfScopeStatements, 22 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

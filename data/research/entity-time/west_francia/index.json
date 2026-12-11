@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:west_francia",
+  "entity_name": "West Francia",
+  "contexts": [
+    {
+      "context_id": "ctx:west_francia:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "West Francia, 900–900",
+      "narrative_text": "In 900 CE, West Francia was a historical country [S4] in Europe [S6], a hereditary monarchy [S17] named after the Franks [S7], ruled by a king holding the title King of West Francia [S18]. Its capital was Paris [S9]. The kingdom had three official languages: Latin [S10], Old French [S11], and Breton [S12], with Gallo-Romance as the broader language of communication [S19]. Its currencies included the solidus [S13], the triens [S14], the denarius [S15], and the pfennig [S16]. West Francia shared borders with the Kingdom of Brittany [S20] and the Emirate of Córdoba [S21]. It had succeeded the earlier Frankish realm of Francia [S2] and would later be succeeded by the Kingdom of France [S3].\n\nArchbishop Hincmar of Reims composed liturgical ordines describing appropriate liturgies for a royal consecration [P1]. By the Synod of Quierzy in 858, Hincmar was claiming that Charles was anointed to the entire West Frankish kingdom [P1]. Under the Treaty of Meerssen in 870, the western part of Lotharingia was added to West Francia [P1]. In 875, Charles the Bald was crowned Emperor of Rome [P1].\n\nThe last entry of the Annales Bertiniani dates to 882, and for the following eighteen years through 900 the only contemporary narrative source for West Francia was the Annales Vedastini [P2]. The next known set of original annals from the West Frankish kingdom would not appear until Flodoard began his account with the year 919 [P2].",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (3 West Francia:outOfScopeParagraphs, 2 West Francia:inScopeParagraphs, 2 passages); WIKIDATA: USED (5 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:southern_xiongnu",
+  "entity_name": "Southern Xiongnu",
+  "contexts": [
+    {
+      "context_id": "ctx:southern_xiongnu:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Southern Xiongnu: historical territory and polity, 100–200",
+      "narrative_text": "Between 100 and 200, the Southern Xiongnu underwent a transition classified as historical in character. The available spatial measurements record three changes to the territory during this interval, yet the overall extent remained constant: the area stood at 246482 km² both at the beginning and at the end of the period, with nothing added and nothing lost, yielding a net change of 0 km² [K2].\n\nThis combination—a documented sequence of recorded changes alongside a perfectly stable total area—indicates that whatever territorial shifts occurred within the interval ultimately balanced out, producing no measurable gain or loss of land by 200 [K2]. The nature of the internal rearrangements that produced these three recorded changes cannot be determined from the measurements alone, and the specific actors, events, or decisions behind them are not documented in the available evidence [K2].\n\nIt remains unresolved after research what caused the transition, what the three recorded changes consisted of, and why their net territorial effect was zero. No passages or statements bearing on the political, military, or social circumstances of the Southern Xiongnu during these years are available, so any account of leadership, conflict, migration, or relations with neighboring powers would go beyond what the evidence supports. What can be stated with confidence is confined to the spatial record: a polity whose boundaries shifted enough to generate three recorded changes, yet whose total territory of 246482 km² remained unchanged from 100 to 200 [K2].",
+      "data_note": "Data basis for 100–200: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

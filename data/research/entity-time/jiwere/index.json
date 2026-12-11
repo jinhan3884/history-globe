@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:jiwere",
+  "entity_name": "Jiwere",
+  "contexts": [
+    {
+      "context_id": "ctx:jiwere:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Jiwere: historical territory and polity, 1492–1492",
+      "narrative_text": "Around 1492, the people known as the Jiwere are attested as a polity occupying territory for which no measurable spatial extent is recorded; the available measurements register an area of 0 km², with no land added, lost, or exchanged net of zero across the recorded interval [K2]. The historical status of the Jiwere is associated with the Otoe, a Native American people of the Midwestern United States [K2].\n\nFor the deeper historical context at this date, the surviving record preserves only a later account: around the 16th century, successive groups split off and migrated west and south, and these became distinct tribes, the Otoe, the Missouria, and the Ioway; the Otoe settled in the lower Nemaha River valley [P1]. Because this passage describes events beginning in the 16th century, it cannot be used to establish the specific circumstances of the Jiwere in 1492, and the relationship between the polity's 1492 state and those later migrations cannot be fixed to a direct cause; the direct cause remains unresolved after research [P1].\n\nWhat can be said of 1492 is therefore limited: the Jiwere existed as an identified polity, their area measurements show no recorded spatial change [K2], and their identification with the Otoe places them within the population later described as separating into the Otoe, Missouria, and Ioway and settling the lower Nemaha River valley [P1]. Any more detailed account of their territorial condition at that date is not supported by the surviving evidence.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

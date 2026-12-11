@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:cappadocia",
+  "entity_name": "Cappadocia",
+  "contexts": [
+    {
+      "context_id": "ctx:cappadocia:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cappadocia: historical territory and polity, -323–-300",
+      "narrative_text": "Cappadocia emerged as a Hellenistic-era Iranian kingdom centered in the historical region of Cappadocia in Asia Minor. [S1] dates the polity's inception to -320, falling within the interval under consideration, while [S2] records its end in 17 CE, well beyond this period. The kingdom followed a predecessor entity [S4] and was itself succeeded by another [S3], indicating a dynastic or political transition at its founding.\n\nThe territory underwent spatial changes during this interval, its area shifting from 268106 to 259664 km², with no land added or lost according to the recorded measurements [K2]; the precise mechanisms behind this recorded change remain unresolved after research.\n\nCappadocian resistance to Macedonian expansion predated the founding of the kingdom: the Cappadocians had shown opposition to the invading Macedonians \"from the beginning,\" and after the defense of Halicarnassus they fought at the Battle of Gaugamela in 331 BCE against Alexander, rising up in his rear even after the battle [P1]. Whether this tradition of resistance directly produced the establishment of the Iranian kingdom around -320 cannot be determined from the available evidence, and the direct cause of the polity's founding remains unresolved after research.",
+      "data_note": "Data basis for -323–-300: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: USED (4 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

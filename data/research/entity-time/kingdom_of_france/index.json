@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kingdom_of_france",
+  "entity_name": "Kingdom of France",
+  "contexts": [
+    {
+      "context_id": "ctx:kingdom_of_france:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of France, 1000–1100",
+      "narrative_text": "The interval fell in the High Middle Ages of the Capetian kingdom. The Carolingians had shared the fate of their predecessors, and after an intermittent power struggle the old order left the new Capetian dynasty in immediate control of little beyond the middle Seine and adjacent territories, while powerful territorial lords — such as the 10th- and 11th-century counts of Blois — accumulated large domains through marriage and private arrangements with lesser nobles for protection and support [P1][P2]. The area around the lower Seine became a source of particular concern when Duke William of Normandy took possession of it [P2].\r\n\r\nThe state's recorded position lay at the coordinates given for the kingdom [S76]. Two recorded changes left the measured extent of 714,406 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1000–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 7 patterns); WIKIPEDIA: USED (83 Kingdom of France:outOfScopeParagraphs, 15 Kingdom of France:inScopeParagraphs, 15 passages); WIKIDATA: USED (14 outOfScopeStatements, 76 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kingdom_of_france:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of France, 1100–1200",
+      "narrative_text": "The interval continued the Capetian kings' slow expansion from their small base: the old order had left the new dynasty in immediate control of little beyond the middle Seine and adjacent territories [P1]. Henry II inherited the Duchy of Normandy and the County of Anjou, and married France's newly single ex-queen, Eleanor of Aquitaine, who ruled much of southwest France, in 1152 — in effect ruling the western half of France as a greater power than the French throne; however, disputes among Henry's descendants and John's lengthy quarrel with Philip II allowed Philip to recover influence over most of this territory [P7].\r\n\r\nThe state's recorded position lay at the coordinates given for the kingdom [S72]. Two recorded changes left the measured extent falling from 714,406 km² to 344,322 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1100–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 7 patterns); WIKIPEDIA: USED (84 Kingdom of France:outOfScopeParagraphs, 14 Kingdom of France:inScopeParagraphs, 14 passages); WIKIDATA: USED (18 outOfScopeStatements, 72 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

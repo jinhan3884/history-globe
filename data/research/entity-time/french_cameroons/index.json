@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:french_cameroons",
+  "entity_name": "French Cameroons",
+  "contexts": [
+    {
+      "context_id": "ctx:french_cameroons:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Cameroons, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry statements for the French Cameroons: the territory was established in 1919, with its predecessor and successor entities recorded in the registry, its dissolution entered for 1960, its capital recorded in registry form, and the French flag recorded [S6][S3][S4][S5][S7][S8][S2][S1].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 466,786 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (2 French Cameroon:outOfScopeParagraphs, 38 French Cameroon:inScopeParagraphs, 2 History of French Cameroons:outOfScopeParagraphs, 38 History of French Cameroons:inScopeParagraphs, 68 passages); WIKIDATA: USED (0 outOfScopeStatements, 38 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_cameroons:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Cameroons, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry statements for the French Cameroons: the territory was established in 1919, with its predecessor and successor entities recorded in the registry, its dissolution entered for 1960, its capital recorded in registry form, and the French flag recorded [S6][S3][S4][S5][S7][S8][S2][S1].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 466,786 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (2 French Cameroon:outOfScopeParagraphs, 38 French Cameroon:inScopeParagraphs, 2 History of French Cameroons:outOfScopeParagraphs, 38 History of French Cameroons:inScopeParagraphs, 68 passages); WIKIDATA: USED (0 outOfScopeStatements, 38 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

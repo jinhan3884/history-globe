@@ -7,6 +7,13 @@ dist/
 coverage/
 *.log
 
+# Local secret material: keys, tokens and credential dumps never belong in Git.
+*API key*
+*api key*
+*.pem
+*.key
+credentials*.json
+
 # Tool bookkeeping, not project content.
 .wrangler/
 __omp_worker_js_eval_process*

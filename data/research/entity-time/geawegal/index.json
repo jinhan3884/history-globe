@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:geawegal",
+  "entity_name": "Geawegal",
+  "contexts": [
+    {
+      "context_id": "ctx:geawegal:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Geawegal: historical territory and polity, 1600–1650",
+      "narrative_text": "During the interval from 1600 to 1650, the Geawegal, an Australian Aboriginal people recorded as inhabiting an area of the Hunter Valley in eastern New South Wales, north of Sydney, are associated with a territory that remained unchanged in extent. The spatial measurements record two changes of type 2, yet the area stayed constant at 15434 km², with nothing added, nothing lost, and a net change of 0 km² [K2]. This stability indicates that, across the measured interval, the boundaries of the territory attributed to the Geawegal did not expand or contract.\n\nThe classification of this interval as a historical transition reflects the recorded changes of type 2, but the available evidence does not identify any underlying event, actor, or process that produced these records, and the direct cause remains unresolved after research [K2]. Likewise, while the status line identifies the Geawegal as the people inhabiting the Hunter Valley area north of Sydney, no passage or statement evidence is available to explain why the territory held steady or what the two recorded changes signify in cultural, political, or demographic terms.\n\nIn summary, the evidence establishes only that the Geawegal were an Aboriginal people of the Hunter Valley, north of Sydney, and that their associated territory measured 15434 km² at both endpoints of the interval, with a net change of zero across two recorded changes [K2]. Any explanation of the causes or meaning of these changes must await further evidence, and remains unresolved.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:geawegal:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Geawegal: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the Geawegal, an Australian Aboriginal people recorded as inhabiting an area of the Hunter Valley in eastern New South Wales, north of Sydney, experienced a period in which their territorial extent remained unchanged. The spatial record shows a stable territory of 15434 square kilometres at both the beginning and the end of this interval, with no land added, no land lost, and a net change of zero square kilometres [K2].\n\nBecause the territory is classified as stable across the interval, the evidence indicates continuity of the area associated with the Geawegal people throughout these decades [K2]. The historical record identifies the Geawegal by name as an Aboriginal people of the Hunter Valley region, but the available evidence provides no further detail on events, movements, leadership, or interactions during this period.\n\nWhat remains unresolved after research is the direct cause of the territorial stability: the evidence establishes that the area measured 15434 square kilometres throughout the interval without addition or loss [K2], but it does not explain why no change occurred, nor does it document any specific events affecting the Geawegal people between 1650 and 1700. Any account of social, political, or environmental developments among the Geawegal during these years therefore goes beyond what the surviving evidence can support, and the reasons for the unchanged territorial extent must be left open pending further research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:geawegal:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Geawegal: historical territory and polity, 1700–1715",
+      "narrative_text": "The Geawegal are known as an Australian Aboriginal people who were recorded as inhabiting an area of the Hunter Valley in eastern New South Wales, north of Sydney. For the interval from 1700 to 1715, the extent of the territory associated with them remained stable. The area stood at 15434 square kilometres at the start of the interval and at the same 15434 square kilometres at its close, with no land added and none lost, a net change of zero kilometres [K2].\n\nThis continuity of extent means that, in territorial terms, nothing distinguishes the years from 1700 to 1715 from the periods before or after them. What the Geawegal themselves experienced during these years cannot be reconstructed from the evidence available, and no direct cause for any change in their circumstances during this time can be identified; that question remains unresolved after research. What can be stated with confidence is the geographical setting: a Hunter Valley homeland in eastern New South Wales, lying north of Sydney, whose extent of 15434 square kilometres held constant across the interval from 1700 to 1715 [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:geawegal:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Geawegal: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the Geawegal are recorded as an Australian Aboriginal people inhabiting an area of the Hunter Valley in eastern New South Wales, north of Sydney. Across this interval, the territory attributed to them remained stable, measuring 15434 km² at both endpoints, with no land added, lost, or changed in net area [K2].\n\nBecause no passage or statement evidence is available for this entity, the specific historical events, social developments, and interactions experienced by the Geawegal during this period remain unresolved after research. The available evidence establishes only the continuity of their territorial extent and their recorded identity as the inhabitants of that part of the Hunter Valley [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:geawegal:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Geawegal: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Geawegal underwent no measurable change in extent, as recorded spatial measurements show an area of 15434 square kilometres at the beginning of the interval and the same area of 15434 square kilometres at its end, with no land added, no land lost, and a net change of zero square kilometres across two recorded changes [K2]. The Geawegal are the name for an Australian Aboriginal people who were recorded as inhabiting an area of the Hunter Valley in eastern New South Wales, north of Sydney [K2]. The classification of this interval as a historical transition, set against an unchanged territorial area, indicates that the period's significance for the Geawegal lay in developments other than shifts in the boundaries of the land they inhabited [K2]. The direct cause of the transition designation remains unresolved after research, since the available evidence records the stability of the territory's measured extent and the people's association with the Hunter Valley, but does not document the specific events or processes that made 1783 to 1800 a period of transition for the Geawegal [K2]. What can be stated with confidence is that throughout this interval the Geawegal continued to be identified with the same expanse of the Hunter Valley north of Sydney, and that their territorial extent as measured neither expanded nor contracted during these years [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

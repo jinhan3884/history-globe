@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:united_states_virgin_islands",
+  "entity_name": "United States Virgin Islands",
+  "contexts": [
+    {
+      "context_id": "ctx:united_states_virgin_islands:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1880–1900",
+      "narrative_text": "The islands remained under Danish rule as the Danish West Indian Islands during the late nineteenth century, with the territory's area stable at 376 km² and no spatial change recorded [K2][S3]. Following the 1878 St. Croix labor riot, plantations became no longer profitable and Danish settlers began to abandon their estates, causing a significant drop in population and the overall economy [P3][P26]. The 1867 hurricane, earthquake and tsunami had further impacted the economy in preceding decades [P3][P26]. For the remainder of the period of Danish rule, the islands were not economically viable and significant transfers had to be made from the Danish state budget to the authorities on the islands [P3][P27]. A number of reforms aimed at reviving the islands' economy were attempted, but none had great success [P4][P27]. The United States had begun to take an interest in the islands, and in 1867 a treaty to sell St. Thomas and St. John to the United States had been agreed but was never effected [P4][P27].",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (76 United States Virgin Islands:outOfScopeParagraphs, 45 United States Virgin Islands:inScopeParagraphs, 38 passages); WIKIDATA: USED (48 outOfScopeStatements, 101 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1900–1914",
+      "narrative_text": "In the early twentieth century, the Danish West Indian Islands remained under Danish rule with the territory's area stable at 376 km² and no spatial change recorded [K2][S3]. A second draft treaty to sell the islands to the United States was negotiated in 1902 but was defeated in the upper house of the Danish parliament in a tie vote, reportedly because the opposition carried a 97-year-old life member into the chamber to cast the deciding vote [P4][P26]. Reforms aimed at reviving the islands' struggling economy continued to be attempted, but none had great success [P3][P26]. The islands were not economically viable and significant transfers had to be made from the Danish state budget to the authorities on the islands [P2]. The onset of World War I brought the reform period to a close and again left the islands isolated [P4][P26].",
+      "data_note": "Data basis for 1900–1914: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (77 United States Virgin Islands:outOfScopeParagraphs, 44 United States Virgin Islands:inScopeParagraphs, 36 passages); WIKIDATA: USED (47 outOfScopeStatements, 102 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1914–1920",
+      "narrative_text": "World War I brought the reform period in the Danish West Indies to a close and again left the islands isolated [P2][P23]. During the submarine warfare phases of the war, the United States, fearing that the islands might be seized by Germany as a submarine base, again approached Denmark about purchasing them [P2][P23]. After a few months of negotiations, a selling price of $25 million in United States gold coin was agreed, along with a reciprocal agreement by the United States that it ceded political and economic interest in the island of Greenland to Denmark [P3][P24]. The economics of continued possession weighed heavily on Danish decision makers, and a consensus in favor of selling emerged in the Danish parliament [P3][P24]. The Treaty of the Danish West Indies was signed on August 4, 1916, with a referendum on the sale held in Denmark in December 1916 in which voters approved the decision to sell [P3][P24]. The deal was finalized on January 17, 1917, when the United States and Denmark exchanged their respective treaty ratifications [P3][P25]. The United States took possession of the islands on March 31, 1917, and the territory was renamed the Virgin Islands of the United States [P4][P6]. The population of the islands at the time was about 26,000 [P4][P6]. Rear Admiral James H. Oliver served as the first American governor of the islands [P4][P6][P5]. The territory's area remained stable at 376 km² with no spatial change [K2].",
+      "data_note": "Data basis for 1914–1920: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (80 United States Virgin Islands:outOfScopeParagraphs, 41 United States Virgin Islands:inScopeParagraphs, 33 passages); WIKIDATA: USED (47 outOfScopeStatements, 102 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1920–1930",
+      "narrative_text": "In the 1920s, the Virgin Islands of the United States remained under American administration following their transfer from Denmark in 1917, with the territory's area stable at 376 km² and no spatial change recorded [K2][S2]. Rear Admiral James H. Oliver served as the first American governor of the islands during the early part of the decade [P4]. In 1927, United States citizenship was granted to many inhabitants of the islands [P4][P8]. The territory remained under naval administration throughout most of the decade; the first civilian governor, Paul Martin Pearson, was appointed by President Herbert Hoover and inaugurated on March 18, 1931 [P5][P8].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (76 United States Virgin Islands:outOfScopeParagraphs, 45 United States Virgin Islands:inScopeParagraphs, 35 passages); WIKIDATA: USED (46 outOfScopeStatements, 103 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1930–1938",
+      "narrative_text": "During the period from 1930 to 1938, the United States Virgin Islands continued as an unincorporated territory of the United States, having been acquired from Denmark in 1917 [P3][K2][S2][S21][S64]. The territory's boundaries remained stable, with an area of approximately 376 km² and no spatial change recorded [K2].\n\nPaul Martin Pearson, the first civilian governor of the islands, was appointed by President Herbert Hoover and inaugurated on March 18, 1931, succeeding the initial period of naval administration under Rear Admiral James H. Oliver [P3][P4]. U.S. citizenship, which had first been granted to many inhabitants of the islands in 1927, was extended further in 1932 [P4]. The currency of the islands was changed in 1934, when the Danish West Indian daler was replaced by the U.S. dollar, and from 1935 to 1939 the islands were included within the United States customs area [P4].\n\nThe 1936 Organic Act established a local government for the territory, providing a formal framework for its administration [P5][K2]. Charlotte Amalie on St. Thomas served as the capital, and English was the official language [S4][S10]. The territory lay in the Atlantic time zone (UTC−04:00) [S33].\n\nNo territorial expansion or contraction occurred during this interval, and the direct causes of the administrative developments lay in the islands' status as a U.S. territory rather than any independent political impetus [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (74 United States Virgin Islands:outOfScopeParagraphs, 47 United States Virgin Islands:inScopeParagraphs, 37 passages); WIKIDATA: USED (46 outOfScopeStatements, 103 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1938–1945",
+      "narrative_text": "During the period from 1938 to 1945, the United States Virgin Islands remained an unincorporated territory of the United States, having been acquired from Denmark in 1917 [P3][K2][S2][S21][S64]. The territory's boundaries were stable, with no spatial change recorded and an area of approximately 376 km² [K2].\n\nThe islands were part of the United States customs area until 1939 [P4]. English served as the official language, and Charlotte Amalie on St. Thomas remained the capital [S4][S10]. The territory operated on Atlantic Standard Time (UTC−04:00) [S33].\n\nWorld War II dominated the period, and although the specific wartime impact on the islands is not detailed in the available evidence, the development of tourism began to take shape following the war [P5]. No territorial expansion or contraction occurred during this interval, and the islands continued under the administrative framework established after the 1936 Organic Act while the postwar transition was yet to unfold [K2].",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (74 United States Virgin Islands:outOfScopeParagraphs, 47 United States Virgin Islands:inScopeParagraphs, 37 passages); WIKIDATA: USED (45 outOfScopeStatements, 104 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1945-1994",
+      "from": 1945,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1945–1994",
+      "narrative_text": "During the period from 1945 to 1994, the United States Virgin Islands continued as an unincorporated territory of the United States, having been acquired from Denmark in 1917 [P2][K2][S2][S22][S90]. The territory's boundaries remained stable with an area of approximately 376 km² and no spatial change recorded [K2].\n\nThe post-World War II era saw the beginning of tourism development, which over time became the most important sector of the islands' economy [P4]. In 1954, the Revised Organic Act established the local government, building on the original 1936 Organic Act framework [P4]. The Virgin Islands National Park was established in 1956 on the island of St. John [P4]. Following the United States embargo on travel to Cuba in 1959, the Virgin Islands became a popular tourist destination [P4][P5].\n\nIn 1966, Hess Oil began construction of an oil refinery on the islands, marking a significant industrial development [P6]. In 1970, Virgin Islanders elected their first governor, Melvin H. Evans, and from 1976 the islands began work on creating their own constitution [P5].\n\nThe territory was struck by Hurricane Hugo in 1989, which caused catastrophic physical and economic damage, particularly on the island of St. Croix [P9][P10]. Charlotte Amalie on St. Thomas served as the capital, English was the official language, and the territory operated on Atlantic Standard Time (UTC−04:00) [S4][S10][S33].\n\nNo territorial expansion or contraction occurred during this period, and no direct spatial change was recorded [K2].",
+      "data_note": "Data basis for 1945–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (22 United States Virgin Islands:outOfScopeParagraphs, 99 United States Virgin Islands:inScopeParagraphs, 71 passages); WIKIDATA: USED (1 outOfScopeStatements, 148 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 1994–2000",
+      "narrative_text": "During the period from 1994 to 2000, the United States Virgin Islands continued as an unincorporated territory of the United States, with stable boundaries and an area of approximately 376 km² [P3][K2][S3][S20].\n\nA significant territorial development occurred in 1996, when 50 acres (20 ha) of Water Island, a small island to the south of St. Thomas previously administered by the U.S. federal government, was transferred to the territorial government, bringing the island partially under Virgin Islands jurisdiction [P4].\n\nThe territory continued to be affected by Atlantic hurricanes. Hurricane Marilyn struck in 1995, killing eight people and causing more than $2 billion in damage across the islands [P8]. The territory was further struck by Hurricanes Bertha in 1996 and Georges in 1998, and by Hurricane Lenny in 1999, though the damage from these storms was less severe [P8].\n\nCharlotte Amalie on St. Thomas remained the capital, and English was the official language [S4][S10]. The islands operated on Atlantic Standard Time (UTC−04:00) [S32]. Tourism had developed into the most important sector of the economy following decades of growth since the post-World War II period [P2][P3].\n\nThe territory's boundaries remained unchanged, with no spatial gain or loss recorded during this interval [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (32 United States Virgin Islands:outOfScopeParagraphs, 89 United States Virgin Islands:inScopeParagraphs, 64 passages); WIKIDATA: USED (7 outOfScopeStatements, 143 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:united_states_virgin_islands:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "United States Virgin Islands, 2000–2010",
+      "narrative_text": "During the period from 2000 to 2010, the United States Virgin Islands continued as an unincorporated territory of the United States, with a net stable area of approximately 376 km² despite two recorded spatial adjustments [K2][S3][S20]. The islands remained a Caribbean territory with Charlotte Amalie on St. Thomas as the capital and English as the official language, operating on Atlantic Standard Time (UTC−04:00) [S4][S10][S32].\n\nA significant territorial development was completed in May 2005, when the remaining 200 acres (81 ha) of Water Island — a small island to the south of St. Thomas that had been administered by the U.S. federal government separately from the rest of the territory — was acquired from the United States Department of the Interior for $10, a transaction that marked the official change in jurisdiction [P3].\n\nThe Hovensa oil refinery on St. Croix remained one of the world's largest petroleum refineries during this period, refining up to 494,000 barrels per day and contributing approximately 20% of the territory's GDP [P4]. The tourism sector, which had become the most important part of the islands' economy in preceding decades, continued to drive economic activity [P2][P4].\n\nThe territory was affected by Hurricane Omar in 2008, though the damage was less severe than that caused by earlier hurricanes [P7].\n\nThe boundaries remained largely stable overall, with two recorded changes offsetting each other and resulting in no net territorial gain or loss [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (34 United States Virgin Islands:outOfScopeParagraphs, 87 United States Virgin Islands:inScopeParagraphs, 63 passages); WIKIDATA: USED (8 outOfScopeStatements, 142 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

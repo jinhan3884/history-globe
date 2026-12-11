@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wessex",
+  "entity_name": "Wessex",
+  "contexts": [
+    {
+      "context_id": "ctx:wessex:800-900",
+      "from": 800,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wessex: historical territory and polity, 800–900",
+      "narrative_text": "Wessex, the Kingdom of the West Saxons, was an Anglo-Saxon kingdom in the south of Great Britain, traditionally dated from around 519 to around 927, with the founding date recorded as approximate [S1][S2]. In 802 the fortunes of Wessex were transformed by the accession of Egbert, who came from a cadet branch of the ruling dynasty claiming descent from Ine's brother Ingild; with his accession the throne became firmly established in the hands of a single lineage [P2][P3]. Egbert campaigned against the \"West Welsh\" in 813 and again at Gafulford in 825, conquering the western Britons still in Devon and reducing those beyond the River Tamar to vassal status [P3][P4]. In 825 or 826 he defeated King Beornwulf of Mercia at Ellendun, seizing Surrey, Sussex, Kent and Essex, while East Anglia broke away from Mercian control [P4]. In 829 he conquered Mercia and received acknowledgement from Northumbria, becoming Bretwalda, though Wiglaf restored Mercian independence in 830; the expansion across south-eastern England proved permanent [P5][P6]. Danish raids occurred frequently from 835 onwards, and in 851 Æthelwulf crushed a Danish army at the Battle of Aclea [P6][P7]. From 871 the Great Heathen Army, reinforced by the Great Summer Army, invaded Wessex; Alfred paid the Danes to leave in 871, faced their return in 876, and after being overrun at the start of 878 defeated them at Edington, bringing about their final withdrawal [P10][P11][P12]. Throughout this period the kingdom's recorded territorial extent remained unchanged, with no area added or lost [K2]. The direct cause of this territorial stability amid repeated Danish invasions remains unresolved after research.",
+      "data_note": "Data basis for 800–900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (26 n3Passages, 26 passages); WIKIDATA: USED (6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

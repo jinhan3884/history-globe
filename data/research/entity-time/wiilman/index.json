@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wiilman",
+  "entity_name": "Wiilman",
+  "contexts": [
+    {
+      "context_id": "ctx:wiilman:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1600–1650",
+      "narrative_text": "The Wiilman are an Aboriginal Australian people of the Noongar group, whose country lies in the Wheatbelt, Great Southern and South West regions of Western Australia. Within the interval from 1600 to 1650, the recorded spatial extent of their territory remained stable: two changes were recorded, yet the area measured 24136 km² at the start and 24136 km² at the end, with nothing added, nothing lost, and a net change of 0 km² [K2]. This indicates a period of territorial continuity in terms of sheer extent, with the two recorded changes producing no measurable alteration in area [K2].\n\nBeyond this stability of extent, the evidence available for this period is limited. The nature of the two recorded changes cannot be described in further detail from the evidence at hand [K2], and no documentary source material illuminates events, social organization, or interactions affecting the Wiilman during these decades. How the classification of this interval as a historical transition relates to the unchanged measured area remains unresolved after research. The reasons why the two changes occurred, and what they consisted of, likewise remain unresolved after research. What can be stated with confidence is that the territory the Wiilman held between 1600 and 1650 encompassed a consistent 24136 km² across the Wheatbelt, Great Southern and South West regions [K2], and that the Wiilman were part of the Noongar grouping of peoples of Western Australia.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wiilman:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Wiilman remained unchanged in extent. The spatial measurement records a stable area of 24136 square kilometres at both the beginning and the end of the interval, with no land added, no land lost, and a net change of zero square kilometres [K2]. This stability indicates that, within the bounds of the measured territory, no reduction or expansion is recorded for this period [K2].\n\nThe Wiilman are an Aboriginal Australian people of the Noongar group, from the Wheatbelt, Great Southern and South West regions of Western Australia [K2]. Their territory thus falls within these regions, and the people belong to the broader Noongar grouping [K2].\n\nBecause no passage or statement evidence is available for this interval, the processes underlying this territorial stability cannot be described further, and the direct cause of the unchanged boundaries remains unresolved after research. Nothing in the available measurements points to any event of addition or loss during 1650 to 1700; only the persistence of the same 24136 square kilometres can be affirmed [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wiilman:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Wiilman showed no measurable change in extent. The spatial measurements record an area of 24136 square kilometres at the start of the interval and the same figure of 24136 square kilometres at its close, with no land added and none lost, yielding a net change of zero kilometres [K2]. On this evidence, the polity is classified as undergoing a historical transition, yet its territorial boundaries remained stable throughout the period [K2].\n\nThe Wiilman are an Aboriginal Australian people belonging to the Noongar group, whose country lies in the Wheatbelt, Great Southern and South West regions of Western Australia [K2]. This regional setting is the only descriptive information available, and it is consistent with the stability observed in the measured territory across the interval [K2].\n\nNo passage or statement evidence has been recovered for this period, and as a result, no events, actors, or causes can be attributed to the interval beyond the stability of the territory itself. What drove the maintenance of the boundaries between 1700 and 1715, or whether any social or political developments occurred among the Wiilman during these years, remains unresolved after research. Further documentary or archaeological evidence would be needed to explain the transition and to confirm whether the unchanged area reflects continuity of occupation, or simply the limits of the surviving record [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wiilman:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Wiilman remained stable, covering 24136 square kilometres at both the start and end of this interval, with no land added, lost, or exchanged in net terms [K2]. The Wiilman are an Aboriginal Australian people of the Noongar group, whose country lies in the Wheatbelt, Great Southern and South West regions of Western Australia [K2]. Over the sixty-eight years in question, the extent of their territory neither expanded nor contracted, indicating a period of spatial continuity rather than transition in area [K2].\n\nThe evidence available for this interval is limited to these spatial measurements and this general identification of the people and their regions. It does not record any events within the period 1715 to 1783, nor does it establish the reasons why the territory remained unchanged. Whether any social, environmental, or political factors maintained this stability cannot be determined from the material at hand, and the direct cause of the unchanged territorial extent remains unresolved after research [K2]. Similarly, the evidence provides no details about internal organisation, leadership, or interactions during these decades. What can be stated with confidence is that the Wiilman, a Noongar-group people of the Wheatbelt, Great Southern and South West regions, held a territory of 24136 square kilometres that persisted unchanged across the entire interval from 1715 to 1783 [K2]. Any further explanation of this continuity awaits additional evidence.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wiilman:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Wiilman remained entirely unchanged, measuring 24136 square kilometres at both the beginning and the end of this interval, with no land added, no land lost, and a net change of zero square kilometres [K2]. This stability is classified as a historical transition of a stable type, indicating continuity of the spatial extent across the period [K2].\n\nThe Wiilman are an Aboriginal Australian people of the Noongar group, whose country lies in the Wheatbelt, Great Southern and South West regions of Western Australia [K2]. That this extent remained fixed throughout the interval is the only substantive finding available; the measurements record identical areas for 1783 and 1800, confirming that no spatial contraction or expansion occurred during those years [K2].\n\nBeyond this demonstrated stability, the available evidence is limited. No passages or statements document events, actors, or processes affecting the Wiilman during 1783 to 1800, and consequently the direct causes of the observed stability remain unresolved after research. Whether the unchanged extent reflects continuity of occupation, the absence of recorded external pressures, or simply the lack of documentation for this period cannot be determined from the evidence at hand. Further research would be required to explain why the territory of the Wiilman showed no measurable change across these years, though the fact of that stability itself is firmly established by the spatial measurements [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wiilman:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wiilman: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815 the Wiilman, an Aboriginal Australian people of the Noongar group from the Wheatbelt, Great Southern and South West regions of Western Australia, are recorded as undergoing a historical transition. The territory associated with them measured 24136 km² at the start of the interval and 24136 km² at its end, with no land added, no land lost, and a net change of zero km² [K2]. The changes recorded for this interval are classified as type 2 [K2], yet they produced no measurable alteration in extent, so that the area of the territory remained continuous across the whole span [K2]. No passage or statement evidence concerning the Wiilman during these years is available. As a result, the specific events of the period, the actors involved, and the direct cause of the recorded transition, despite its classification as a historical transition, remain unresolved after research; what can be established is only the stability of the territory's extent at 24136 km² from beginning to end of the interval [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

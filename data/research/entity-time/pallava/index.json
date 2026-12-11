@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pallava",
+  "entity_name": "Pallava",
+  "contexts": [
+    {
+      "context_id": "ctx:pallava:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Pallava, 900–900",
+      "narrative_text": "At the recorded boundary date of 900, the documented record contains no dated narrative events; the evidence describes the Pallava script's legacy: during the rule of the Pallavas, the script accompanied priests, monks, scholars, and traders into Southeast Asia [P1]; the Pallava script was the first significant development of Brahmi in India, combining rounded and rectangular strokes [P2]; the Chozha-Pallava script resembled the glyph developments of its counterpart Grantha script [P3].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (3 Pallava script:outOfScopeParagraphs, 5 Pallava script:inScopeParagraphs, 5 passages); WIKIDATA: USED (2 outOfScopeStatements, 24 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

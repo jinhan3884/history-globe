@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:25.453Z",
+  "updatedAt": "2026-12-11T03:22:27.397Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:ko:중종반정",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:27.396Z",
+      "completedAt": "2026-12-11T03:22:27.397Z",
+      "sourceRevision": "39038427",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Ako%3A%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95\\____.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bosporan_kingdom",
+  "entity_name": "Bosporan Kingdom",
+  "contexts": [
+    {
+      "context_id": "ctx:bosporan_kingdom:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bosporan Kingdom, -323–-300",
+      "narrative_text": "The Bosporan Kingdom, also known as the Kingdom of the Cimmerian Bosporus, is documented for the years between 323 and 300 BCE as an ancient Greco-Scythian state located in eastern Crimea and the Taman Peninsula, on the shores of the Cimmerian Bosporus and centered in the present-day Strait of Kerch. It is recorded as a monarchy [S22], situated in Europe [S17], within the present-day territories of Ukraine [S9] and Russia [S10]; it held a recorded seat of government [S6] and a recorded state religion [S5], and recorded official languages are listed for it [S20][S21]. The record places the kingdom after a recorded predecessor state [S25] and before a recorded successor state [S26].\n\nAcross the interval its recorded area stands at 120358 square kilometres, with nothing added, nothing lost, and no net change [K2]. Beyond this settled description, the years from 323 to 300 BCE are sparsely documented: no dated events and no boundary movements are established by the surviving evidence for these years, the recorded descriptions are carried unchanged across them, and the direct causes of whatever developments the kingdom experienced in this period remain unresolved after research.",
+      "data_note": "Data basis for -323–-300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Bosporan Kingdom:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 26 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bosporan_kingdom:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bosporan Kingdom, -300–-200",
+      "narrative_text": "The Bosporan Kingdom, also known as the Kingdom of the Cimmerian Bosporus, is documented for the years between 300 and 200 BCE as an ancient Greco-Scythian state located in eastern Crimea and the Taman Peninsula, on the shores of the Cimmerian Bosporus and centered in the present-day Strait of Kerch. It is recorded as a monarchy [S22], situated in Europe [S17], within the present-day territories of Ukraine [S9] and Russia [S10]; it held a recorded seat of government [S6] and a recorded state religion [S5], and recorded official languages are listed for it [S20][S21]. The record places the kingdom after a recorded predecessor state [S25] and before a recorded successor state [S26].\n\nNo territorial change is recorded for the interval: its area stands at 120358 square kilometres, with nothing added, nothing lost, and no net change [K2]. Beyond this settled description, the years from 300 to 200 BCE are sparsely documented: no dated events and no boundary movements are established by the surviving evidence for these years, the recorded descriptions are carried unchanged across them, and the direct causes of whatever developments the kingdom experienced in this period remain unresolved after research.",
+      "data_note": "Data basis for -300–-200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Bosporan Kingdom:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 26 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bosporan_kingdom:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bosporan Kingdom, -200–-100",
+      "narrative_text": "The Bosporan Kingdom, also known as the Kingdom of the Cimmerian Bosporus, is documented for the years between 200 and 100 BCE as an ancient Greco-Scythian state located in eastern Crimea and the Taman Peninsula, on the shores of the Cimmerian Bosporus and centered in the present-day Strait of Kerch. It is recorded as a monarchy [S22], situated in Europe [S17], within the present-day territories of Ukraine [S9] and Russia [S10]; it held a recorded seat of government [S6] and a recorded state religion [S5], and recorded official languages are listed for it [S20][S21]. The record places the kingdom after a recorded predecessor state [S25] and before a recorded successor state [S26].\n\nAcross the interval its recorded area stands at 120358 square kilometres, with nothing added, nothing lost, and no net change [K2]. Beyond this settled description, the years from 200 to 100 BCE are sparsely documented: no dated events and no boundary movements are established by the surviving evidence for these years, the recorded descriptions are carried unchanged across them, and the direct causes of whatever developments the kingdom experienced in this period remain unresolved after research.",
+      "data_note": "Data basis for -200–-100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Bosporan Kingdom:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 26 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

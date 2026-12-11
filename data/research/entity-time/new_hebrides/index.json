@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:new_hebrides",
+  "entity_name": "New Hebrides",
+  "contexts": [
+    {
+      "context_id": "ctx:new_hebrides:1938-1938",
+      "from": 1938,
+      "to": 1938,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "New Hebrides, 1938–1938",
+      "narrative_text": "At the recorded boundary date of 1938, the documented record contains no dated narrative events; the evidence describes the New Hebrides' earlier colonial history and registry data. Franceville as a commune was reported by June 1890 to have been \"practically broken up\", with the Naval Commission resuming control [P1]; at its peak, Annandale had over 50 residents, making it one of the largest European settlements in the islands, but the settlement population dropped to 20 residents by 1904 [P2]. The territory is recorded in registry form with English among its official languages [S17]. The state's recorded position lay at the coordinates given for the territory [S1].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1938–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 New Hebrides:outOfScopeParagraphs, 6 New Hebrides:inScopeParagraphs, 6 passages); WIKIDATA: USED (2 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "results": [
+    {
+      "script": "06a",
+      "inputFile": "data/sources/wikidata/Q142.json",
+      "haEntityId": "ha:polity:france",
+      "sourceIdentity": "QID:Q142",
+      "recordCount": 1208,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P2924",
+          "value": "4721849",
+          "temporal": "NO",
+          "linkedEntities": 0
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P2924",
+          "value": "5613451",
+          "temporal": "NO",
+          "linkedEntities": 0
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P409",
+          "value": "35098056",
+          "temporal": "NO",
+          "linkedEntities": 0
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "437 raw claims → 1208 normalized facts"
+    },
+    {
+      "script": "06a",
+      "inputFile": "data/sources/wikidata/Q83891.json",
+      "haEntityId": "ha:polity:persia",
+      "sourceIdentity": "QID:Q83891",
+      "recordCount": 102,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_STATE",
+          "property": "P576",
+          "value": "+0651-01-01T00:00:00Z",
+          "temporal": "NO",
+          "linkedEntities": 0
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P373",
+          "value": "Sassanid Empire",
+          "temporal": "NO",
+          "linkedEntities": 0
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P910",
+          "value": "Q6154095",
+          "temporal": "NO",
+          "linkedEntities": 1
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "61 raw claims → 102 normalized facts"
+    },
+    {
+      "script": "06a",
+      "inputFile": "data/sources/wikidata/Q1030.json",
+      "haEntityId": "ha:polity:namibia",
+      "sourceIdentity": "QID:Q1030",
+      "recordCount": 595,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P138",
+          "value": "Q131377",
+          "temporal": "NO",
+          "linkedEntities": 1
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P1036",
+          "value": "2--6881",
+          "temporal": "NO",
+          "linkedEntities": 0
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "P37",
+          "value": "Q1860",
+          "temporal": "NO",
+          "linkedEntities": 1
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "262 raw claims → 595 normalized facts"
+    },
+    {
+      "script": "06b",
+      "inputFile": "data/sources/ohm/wd_Q142.json",
+      "haEntityId": "ha:polity:france",
+      "sourceIdentity": "QID:142",
+      "recordCount": 2,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "ohm_feature",
+          "value": "France",
+          "temporal": "NONE",
+          "sovereign": false
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "wikidata_id",
+          "value": "Q142",
+          "temporal": "NONE",
+          "sovereign": false
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "1 feature(s) → 2 normalized facts"
+    },
+    {
+      "script": "06b",
+      "inputFile": "data/sources/ohm/wd_Q83891.json",
+      "haEntityId": "ha:polity:persia",
+      "sourceIdentity": "QID:83891",
+      "recordCount": 2,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "ohm_feature",
+          "value": "Persia",
+          "temporal": "NONE",
+          "sovereign": false
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "wikidata_id",
+          "value": "Q83891",
+          "temporal": "NONE",
+          "sovereign": false
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "1 feature(s) → 2 normalized facts"
+    },
+    {
+      "script": "06b",
+      "inputFile": "COMPLETE_NO_DATA (no cache file)",
+      "haEntityId": "ha:polity:rajputana",
+      "sourceIdentity": "name:Rajputana (name, no-data)",
+      "recordCount": 0,
+      "sampleRecords": [],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "COMPLETE_NO_DATA — valid query, zero OHM features. No facts generated."
+    },
+    {
+      "script": "06b",
+      "inputFile": "COMPLETE_NO_DATA (no cache file)",
+      "haEntityId": "ha:polity:ainu",
+      "sourceIdentity": "name:Ainu (name, no-data)",
+      "recordCount": 0,
+      "sampleRecords": [],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "COMPLETE_NO_DATA — valid query, zero OHM features. No facts generated."
+    },
+    {
+      "script": "06c",
+      "inputFile": "data/sources/wikipedia/South_Korea.json",
+      "haEntityId": "ha:polity:korea",
+      "sourceIdentity": "Wikipedia:South Korea",
+      "recordCount": 32,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "Etymology",
+          "temporalHint": "11–1945",
+          "evidenceLocator": "wikipedia:South Korea#Etymology"
+        },
+        {
+          "factType": "HISTORICAL_PROCESS",
+          "property": "section_content",
+          "sectionTitle": "Geography",
+          "temporalHint": "0–950",
+          "evidenceLocator": "wikipedia:South Korea#Geography"
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "Climate",
+          "temporalHint": "1–470",
+          "evidenceLocator": "wikipedia:South Korea#Climate"
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": true,
+      "parseFailures": 0,
+      "notes": "12 sections, 4 lead paras, 1 yearless history sections"
+    },
+    {
+      "script": "06c",
+      "inputFile": "data/sources/wikipedia/Francia.json",
+      "haEntityId": "ha:polity:francia",
+      "sourceIdentity": "Wikipedia:Francia",
+      "recordCount": 3,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "The Franks before Clovis",
+          "temporalHint": "7–451",
+          "evidenceLocator": "wikipedia:Francia#The_Franks_before_Clovis"
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "Birth of the Frankish kingdom with Clovis",
+          "temporalHint": "10–486",
+          "evidenceLocator": "wikipedia:Francia#Birth_of_the_Frankish_kingdom_with_Clovis"
+        },
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "Unity of the Frankish kingdom despite partitions",
+          "temporalHint": "11–17",
+          "evidenceLocator": "wikipedia:Francia#Unity_of_the_Frankish_kingdom_despite_partitions"
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": true,
+      "parseFailures": 0,
+      "notes": "12 sections, 5 lead paras, 0 yearless history sections"
+    },
+    {
+      "script": "06c",
+      "inputFile": "data/sources/wikipedia/Byzantine_Empire.json",
+      "haEntityId": "ha:polity:byzantine_empire",
+      "sourceIdentity": "Wikipedia:Byzantine_Empire",
+      "recordCount": 2,
+      "sampleRecords": [
+        {
+          "factType": "HISTORICAL_FACT",
+          "property": "section_content",
+          "sectionTitle": "Nomenclature",
+          "temporalHint": "6–800",
+          "evidenceLocator": "wikipedia:Byzantine Empire#Nomenclature"
+        },
+        {
+          "factType": "HISTORICAL_PROCESS",
+          "property": "section_content",
+          "sectionTitle": "Economy",
+          "temporalHint": "0–1204",
+          "evidenceLocator": "wikipedia:Byzantine Empire#Economy"
+        }
+      ],
+      "provenancePreserved": true,
+      "temporalFields": true,
+      "parseFailures": 0,
+      "notes": "13 sections, 4 lead paras, 1 yearless history sections"
+    },
+    {
+      "script": "06c",
+      "inputFile": "data/sources/wikipedia/Zulu.json",
+      "haEntityId": "ha:polity:zulu",
+      "sourceIdentity": "Wikipedia:Zulu",
+      "recordCount": 0,
+      "sampleRecords": [],
+      "provenancePreserved": true,
+      "temporalFields": false,
+      "parseFailures": 0,
+      "notes": "8 sections, 1 lead paras, 0 yearless history sections"
+    }
+  ],
+  "summary": {
+    "06a": {
+      "pass": 3,
+      "total": 3
+    },
+    "06b": {
+      "pass": 4,
+      "total": 4
+    },
+    "06c": {
+      "pass": 4,
+      "total": 4
+    }
+  },
+  "totalSamples": 11
+}

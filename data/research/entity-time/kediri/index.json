@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kediri",
+  "entity_name": "Kediri",
+  "contexts": [
+    {
+      "context_id": "ctx:kediri:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kediri, 1279–1300",
+      "narrative_text": "After the death of Airlangga, his kingdom was divided into two parts: the kingdom of Panjalu in the west and the kingdom of Janggala in the east; Daha became the capital of Panjalu and later the capital of the Kediri kingdom; over the centuries, control of the city passed to the Singhasari and Majapah [P1]. The documented record for Kediri in the interval from 1279 to 1300 contains no events dated within it; the evidence consists solely of registry statements for the later city: its location within Indonesia, its classification as a city, its recorded area, and its locator map [S1] [S5] [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 188,634 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Kediri (city):outOfScopeParagraphs, 1 Kediri (city):inScopeParagraphs, 1 passages); WIKIDATA: USED (6 outOfScopeStatements, 30 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kediri:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kediri, 1300–1400",
+      "narrative_text": "After the death of Airlangga, his kingdom was divided into two parts: the kingdom of Panjalu in the west and the kingdom of Janggala in the east; Daha became the capital of Panjalu and later the capital of the Kediri kingdom; over the centuries, control of the city passed to the Singhasari and Majapah [P1]. The documented record for Kediri in the interval from 1300 to 1400 contains no events dated within it; the evidence consists solely of registry statements for the later city: its location within Indonesia, its classification as a city, its recorded area, and its locator map [S1] [S5] [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 188,634 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1300–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Kediri (city):outOfScopeParagraphs, 1 Kediri (city):inScopeParagraphs, 1 passages); WIKIDATA: USED (6 outOfScopeStatements, 30 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

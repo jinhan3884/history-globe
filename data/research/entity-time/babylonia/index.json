@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:babylonia",
+  "entity_name": "Babylonia",
+  "contexts": [
+    {
+      "context_id": "ctx:babylonia:-1500--1000",
+      "from": -1500,
+      "to": -1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Babylonia, -1500–-1000",
+      "narrative_text": "Between 1500 and 1000 BCE, Babylonia appears in the surviving evidence chiefly through its enduring character rather than through dated events. It was an ancient Akkadian-speaking state and cultural area based on the city of Babylon in central-southern Mesopotamia. Its demonym is recorded as Babylonian [S33], and its name stands carried as a native label in the Akkadian language, written in cuneiform signs [S35]. Geographically, the polity is placed in Asia [S26], within the lands of present-day Iraq [S10] and present-day Iran [S11].\n\nNo territorial change is indexed for the interval: its extent stands recorded as unchanged, holding at 153891 square kilometres, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the interval itself is sparsely documented. Which rulers held Babylon between 1500 and 1000 BCE, what wars or settlements shaped the land, and how its institutions developed over these five centuries are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for -1500–-1000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Babylonia:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (4 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:babylonia:-1000--700",
+      "from": -1000,
+      "to": -700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Babylonia, -1000–-700",
+      "narrative_text": "Between 1000 and 700 BCE, the state and cultural area known as Babylonia is documented in the surviving evidence through its fixed attributes rather than through a dated narrative. It was an ancient Akkadian-speaking state and cultural area based on the city of Babylon in central-southern Mesopotamia. Its people bore the recorded demonym Babylonian [S33], and the polity's name is preserved as a native label in the Akkadian language in cuneiform signs [S35]. The territory is situated in Asia [S26], within present-day Iraq [S10] and present-day Iran [S11].\n\nThe extent of the polity stands recorded as unchanged across the interval, holding at 153891 square kilometres, with nothing added, nothing lost, and a net change of zero [K2]. Beyond this settled description, the three centuries from 1000 to 700 BCE are sparsely documented. Which powers ruled Babylon in this period, what conflicts or arrangements bound the land to its neighbours, and how its society changed are not established by the surviving evidence, and the direct causes of any such developments remain unresolved after research.",
+      "data_note": "Data basis for -1000–-700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (16 Babylonia:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (4 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

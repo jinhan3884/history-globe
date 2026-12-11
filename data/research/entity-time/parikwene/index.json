@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:parikwene",
+  "entity_name": "Parikwene",
+  "contexts": [
+    {
+      "context_id": "ctx:parikwene:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Parikwene: historical territory and polity, 1492–1492",
+      "narrative_text": "The Palikur are an Indigenous people located in the riverine areas of the Brazilian state of Amapá and in French Guiana, particularly in the south-eastern border region, on the north bank of the Oyapock River [P1]. Their position near the mouths of the Amazon made them one of the first Amazonian tribes ever encountered by Europeans [P1]. As early as 1507 their name was recorded by the Spanish explorer Vicente Yañez Pinzón [P1].\n\nFor the year 1492, the recorded spatial extent of the territory shows no measurable area and no recorded additions or losses, with a net change of 0 km² [K2]. No dated observation earlier than the 1507 record is available in the evidence, so the historical state at 1492 can be described only through the status line identifying the Palikur's riverine location in Amapá and French Guiana [P1] together with the null spatial measurement [K2]. The first or last available dated observation remains the 1507 record of their name by Vicente Yañez Pinzón, and no founding or dissolution event can be established from the available evidence [P1]. Any direct cause underlying the recorded zero spatial change remains unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

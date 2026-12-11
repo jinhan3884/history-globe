@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mon_khmer",
+  "entity_name": "Mon-Khmer",
+  "contexts": [
+    {
+      "context_id": "ctx:mon_khmer:-200--200",
+      "from": -200,
+      "to": -200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mon-Khmer: historical territory and polity, -200–-200",
+      "narrative_text": "At 200 BCE, the Mon-Khmer record offers only a limited view of the historical situation. The available spatial measurements record changes of type 2, yet the associated figures show an area of 0 km² with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, the observation captures a moment at which no measurable territorial extent can be attached to the entity, even though the recording system registered that changes of a given type occurred [K2].\n\nThe accompanying historical status line provides the sole substantive context: the Austroasiatic languages are a large language family spoken throughout Mainland Southeast Asia, South Asia, and East Asia. No passage or statement evidence accompanies this observation, so nothing further can be said about the political organization, population, or activities of the Mon-Khmer at this date beyond the linguistic identification given above.\n\nBecause the recorded area and net change both equal zero, the measurements do not permit any assessment of territorial growth or contraction for 200 BCE; the discrepancy between the recorded change type and the null spatial figures is not explained by the available material [K2]. Whether this reflects an initial appearance in the record or some other circumstance remains unresolved after research. Researchers should therefore treat 200 BCE as a dated observation of a linguistically defined entity across Mainland Southeast Asia, South Asia, and East Asia, with no quantifiable territory attached [K2].",
+      "data_note": "Data basis for -200–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

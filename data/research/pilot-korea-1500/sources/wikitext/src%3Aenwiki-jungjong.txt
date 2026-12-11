@@ -1,0 +1,225 @@
+{{Short description|King of Joseon from 1506 to 1544}}
+{{distinguish|Jeongjong of Joseon}}
+{{More citations needed|date=March 2024}}
+{{Use dmy dates|date=July 2022}}
+{{Infobox royalty
+| name              = Jungjong
+| succession        = [[List of kings of Joseon|King of Joseon]]
+| dynasty           = [[House of Yi|Yi]]
+| spouses           = {{plainlist|
+* {{marriage|[[Queen Dangyeong]]|1499|1506|end={{Abbr|dep.|deposed}}}}
+* {{marriage|[[Queen Janggyeong (Joseon)|Queen Janggyeong]]|1507|1515|end=died}}
+* {{marriage|[[Queen Munjeong]]|1517}}
+}}
+| issue             = {{plainlist|
+* [[Injong of Joseon]]
+* [[Deokheung Daewongun|Prince Deokheung]]
+* [[Myeongjong of Joseon]]
+}}
+| issue_link        = #Family
+| full_name         = Yi Yeok ({{Korean|hangul=이역|hanja=李懌|labels=no}})
+| era_dates         = ''Adopted the [[Korean era name|era name]] of the [[Ming dynasty]]''{{efn|Jeongdeok ([[Zhengde]]) ({{korean|hangul=정덕|hanja=正德|labels=no}}): 1506–1521<br>Gajeong ([[Jiajing]]) ({{korean|hangul=가정|hanja=嘉靖|labels=no}}): 1522–1544}}
+| posthumous_name   = {{plainlist|
+* [[Joseon]]: Great King Gonghui Hwimun Somu Heumin Seonghyo ({{Korean|hangul=공희휘문소무흠인성효대왕|hanja=恭僖徽文昭武欽仁誠孝大王|labels=no}})
+* [[Ming dynasty]]: Gonghui ({{Korean|hangul=공희|hanja=恭僖|labels=no}})
+}}
+| temple_name       = Jungjong ({{Korean|hangul=중종|hanja=中宗|labels=no}})
+| house             = [[Jeonju Yi clan|Jeonju Yi]]
+| house_type        = Clan
+| father            = [[Seongjong of Joseon|King Seongjong]]
+| mother            = [[Queen Jeonghyeon]]
+| reign             = 28 September 1506 – 9 December 1544
+| coronation        = [[Geunjeongjeon]], [[Gyeongbokgung]]
+| cor_type          = Enthronement
+| predecessor       = [[Yeonsangun of Joseon|Yeonsangun]]
+| successor         = [[Injong of Joseon|Injong]]
+| birth_date        = 25 April 1488
+| birth_place       = Gyotaejeon, [[Gyeongbokgung]], [[Seoul|Hanseong]], [[Joseon]]
+| death_date        = {{death date and age|1544|12|9|1488|4|25|df=yes}}
+| death_place       = Hwangyeongjeon, [[Changgyeonggung]], Hanseong, Joseon
+| burial_place      = [[Seonjeongneung|Jeongneung]], [[Seoul]], South Korea
+| religion          = [[Korean Confucianism|Confucianism]] {{smaller|([[Neo-Confucianism]])}}
+| module            = {{Infobox Korean name/auto
+|hangul=^중종
+|hanja=中宗
+|lk="Restoring Ancestor"
+|hangulja=%_낙천
+|hanjaja=樂天
+|hangulrt=^진성_대군
+|hanjart=晉城大君
+|child=yes
+}}
+}}
+{{Joseon monarchs}}
+'''Jungjong''' ({{Korean|hangul=중종|hanja=中宗}}; 25 April 1488 – 9 December 1544),{{Efn|In the [[Korean calendar]] ([[Lunisolar calendar|lunisolar]]), he was born on the 5th day of the third lunar month and died on the 15th day of the 11th lunar month.}} personal name '''Yi Yeok''', was the 11th monarch of [[Joseon]]. The eighth surviving son of [[Seongjong of Joseon|King Seongjong]], he acceded to the throne upon the deposition of his eldest half-brother, the tyrannical [[Yeonsangun of Joseon|Yeonsangun]].<ref>{{cite news |title=Jo Gwang-jo, Joseon reformist |url=https://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=history&id=&board_seq=60410&page=24&board_code= |access-date=16 January 2024 |agency=[[KBS World]] |date=October 27, 2011}}</ref>
+
+== Biography ==
+=== Rise to power ===
+{{See also|Jungjong coup}}
+In September 1506, on the day [[Yeonsangun of Joseon|Yeonsangun]] was deposed, soldiers belonging to the coup's leaders surrounded the house of Grand Prince Jinseong. He was about to commit suicide, thinking that his older half-brother was finally going to kill him, but after being dissuaded by his wife, Lady Shin (later known as [[Queen Dangyeong]]), Grand Prince Jinseong found himself becoming the eleventh king of [[Joseon]], after the tenth king of [[Joseon]], [[Yeonsangun of Joseon]].
+
+=== Cho Kwangjo's reforms ===
+Jungjong worked hard to wipe out the remnants of [[Yeonsangun of Joseon|Yeonsangun]]'s era by reopening [[Sungkyunkwan]] (the royal university) and the [[Three offices of Joseon#Office of Censors|Office of Censors]] (which criticizes inappropriate actions of the king). However, during the early days of his reign, the new king could not exert the royal power freely as those who put him on the throne held immense control over the country. When three of the main leaders of coup died of old age or natural causes in the next eight years, Jungjong began to assert his authority and carried out large-scale reforms with the help of [[Cho Kwangjo]] and other [[Sarim]] scholars, despite much opposition from conservative nobles who had participated in the 1506 rebellion.
+
+Cho Kwangjo strengthened local autonomy by establishing a self-governing system called ''[[Hyangyak]]'', promoted [[Confucianism|Confucian]] writings by translating them into [[hangul]] (Korean native script) and distributing them widely, pursued a land reform that would distribute land more equally between the rich and poor, and introduced a supplementary system to recruit talents for the government. He believed that any talented people, including [[Nobi|slaves]], should be appointed as officials regardless of social status. The [[Veritable Records of the Joseon Dynasty]] state that during his time as Inspector General (''taesahŏn''; 대사헌), he enforced the laws strictly so that no official dared to receive a bribe or exploit the local populace.<ref>[Jungjong Sillok, year 16].</ref>
+
+While Jungjong and Cho Kwangjo shared a common passion for the reformist agenda, the former was chiefly interested in solidifying royal authority whereas the latter was more concerned with [[Neo-Confucianism|neo-Confucian]] ideology, according to which those who rule must be a virtuous example to the rest.<ref>{{cite journal |last1=Kim |first1=Sung-moon |title=Between Confucian Ideology and the State: A New Approach to Understanding the Literati Purge of 1519 |journal=The Review of Korean Studies |date=2002 |volume=5 |issue=2 |page=233 |url=https://accesson.kr/rks/assets/pdf/7467/journal-5-2-233.pdf |access-date=16 January 2024}}</ref> Jo's uncompromising character and frequent remonstrations also began to irritate the king.
+
+In late 1519, the conservative officials came up with a plan to further weaken Cho Kwangjo's influence; they used honey to write ''Chu Ch'o Wi Wang'' ("Chu ch'o will be King"; 주초위왕, 走肖爲王) on mulberry leaves so that caterpillars would leave behind the same words as if in supernatural manifestation. When the [[hanja]] characters 走 (''chu'') and 肖 (''ch'o'') are put together, they form the character 趙 (''cho''), and the expression's meaning changes to "Cho [Gwang-jo] will be King". The incident was reminiscent of another occurrence that took place before the fall of the [[Goryeo|Goryeo dynasty]], when the phrase ''Mok Cha Tŭk Kuk'' ("Son of wood will gain the country"; 목자득국, 木子得國) became popular. In this case, the combined characters 木 ("wood") and 子 ("son") form the character  李 ("yi"), which was the surname of General Yi Sŏnggye (later known as [[Taejo of Joseon|King Taejo]], the founder of Joseon).
+
+The only living leader of the 1506 coup, Hong Kyŏngju ({{Korean|hangul=홍경주|hanja=洪景舟|labels=no}}), used this event to heighten Jungjong's suspicions and fears. Finally, in January 1520, Cho Kwangjo was executed on charges of factionalism and many of his followers were exiled, while his radical reform programs were abruptly abandoned. The incident became known as the [[Korean literati purges#Third literati purge of 1519|Third Literati Purge]] (''Gimyo Sahwa''; 기묘사화; 己卯士禍).<ref>{{cite journal |last1=Kim |first1=Sung-moon |title=Between Confucian Ideology and the State: A New Approach to Understanding the Literati Purge of 1519 |journal=The Review of Korean Studies |date=2002 |volume=5 |issue=2 |page=236 |url=https://accesson.kr/rks/assets/pdf/7467/journal-5-2-233.pdf |access-date=16 January 2024}}</ref>
+
+=== Rule of in-laws ===
+After Cho Kwangjo's elimination, Jungjong never had the chance to rule on his own again. His reign was marked by tumultuous struggle among various conservative factions, each of them backed by one of the king's wives or concubines.
+
+In 1524, [[Nam Kon]] and Sim Chŏng ousted the corrupt official [[Kim Allo]], but he managed to return to power and took revenge by accusing Royal Noble Consort Gyeong (one of the king's concubines) of plotting against the crown prince, which led to her execution along with her only son, Prince Bokseong. Following this case, Kim Allo started using the protection of the crown prince as an excuse to begin a reign of terror against his enemies, and even attempted to depose Jungjong's third wife, [[Queen Munjeong]], after she gave birth to a son (the future [[Myeongjong of Joseon|King Myeongjong]]). He eventually met his downfall at the hands of the queen's brothers, {{ill|Yun Wŏllo|ko|윤원로}} and [[Yun Wŏnhyŏng]]. Despite these events, [[Yun Im]], older brother of the late [[Queen Janggyeong (Joseon)|Queen Janggyeong]] and an ally of Kim Allo, was able to maintain his standing and preserve his [[Injong of Joseon|nephew]]'s position as heir to the throne.
+
+The scholars and officials now gathered around two new centers of power and each group developed into separate political factions. Yun Im's party became known as "Greater Yun" and the Yun brothers' party as  "Lesser Yun". Their conflict caused the [[Korean literati purges#Fourth literati purge of 1545 (Eulsa Sahwa, 을사사화, 乙巳士禍)|Fourth Literati Purge]] (''Ŭlsa Sahwa''; 을사사화, 乙巳士禍) after Jungjong's death.
+
+As the royal court was weakened by the continual internal conflict, foreign powers driven away by earlier monarchs returned with much greater effect. [[Wokou|Japanese pirates]] often plundered the southern coastal regions, while the [[Jurchen people|Jurchens]] attacked the northern frontier numerous times, bleeding the army dry.
+
+=== Death ===
+The king died on 9 December 1544 and was originally buried in [[Goyang]], [[Gyeonggi Province]].<ref>Annals of King Jungjong [https://sillok.history.go.kr/search/inspectionMonthList.do?id=kka "The Annals of King Jungjong"], National History Compilation Committee of the Republic of Korea</ref> He was later moved to the [[Seonjeongneung|Seonjeongneung Cluster]], in [[Seoul]], the burial ground of his parents, [[Seongjong of Joseon|King Seongjong]] and [[Queen Jeonghyeon]]. The tomb is called ''Jeongneung'' ({{Korean|hangul=정릉|labels=no}}).
+
+The throne passed to his eldest legitimate son, Crown Prince Yi Ho (posthumously honored as [[Injong of Joseon|King Injong]]), who died without issue less than a year later and was succeeded by his younger half-brother, Grand Prince Gyeongwon (today known as [[Myeongjong of Joseon|King Myeongjong]]).
+
+== Family ==
+{{Unreferenced section|date=March 2024}}
+* Father: [[Seongjong of Joseon|King Seongjong]] ({{Korean|hangul=성종대왕|labels=no}}; 28 August 1457 – 29 January 1494)
+** Biological grandfather: [[Crown Prince Ŭigyŏng|King Deokjong]] ({{Korean|hangul=덕종대왕|labels=no}}; 12 October 1438 – 29 September 1457)
+** Adoptive grandfather: [[Yejong of Joseon|King Yejong]] ({{Korean|hangul=예종대왕|labels=no}}; 23 January 1450 – 9 January 1470)
+** Biological grandmother: [[Queen Insu|Queen Sohye]] ({{Korean|hangul=소혜왕후|labels=no}}), of the [[Cheongju Han clan]] ({{Korean|hangul=청주 한씨|labels=no}}; 16 October 1437 – 21 May 1504)
+** Adoptive grandmother: [[Queen Ansun]] ({{korean|hangul=안순왕후|labels=no}}), of the [[Cheongju Han clan]] ({{Korean|hangul=청주 한씨|labels=no}}; 27 April 1445 – 12 February 1499)
+* Mother: [[Queen Jeonghyeon]] ({{Korean|hangul=정현왕후|labels=no}}), of the Papyeong Yun clan ({{Korean|hangul=파평 윤씨|labels=no}}; 30 July 1462 – 23 September 1530)
+** Grandfather: Yun Ho ({{Korean|hangul=윤호|labels=no}}), Internal Prince Yeongwon ({{Korean|hangul=영원부원군|labels=no}}; 1424–1496)
+** Grandmother: Internal Princess Consort Yeonan ({{Korean|hangul=연안부부인|labels=no}}), of the Damyang Jeon clan ({{Korean|hangul=담양 전씨|labels=no}}; 1421–1500)
+;Consort(s) and their respective issue
+* [[Queen Dangyeong]] ({{Korean|hangul=단경왕후|labels=no}}), of the [[Geochang Shin clan]] ({{Korean|hangul=거창 신씨|labels=no}}; 16 February 1487 – 6 January 1558)
+* [[Queen Janggyeong (Joseon)|Queen Janggyeong]] ({{Korean|hangul=장경왕후|labels=no}}), of the Papyeong Yun clan ({{Korean|hangul=파평 윤씨|labels=no}}; 19 August 1491 – 26 March 1515)
+** [[Princess Hyohye]] ({{Korean|hangul=효혜공주|labels=no}}; 23 June 1511 – 16 May 1531), given name Ok-ha ({{Korean|hangul=옥하|labels=no}}), first daughter
+** Yi Ho ({{Korean|hangul=이호|labels=no}}), [[Injong of Joseon|King Injong]] ({{Korean|hangul=인종대왕|labels=no}}; 20 March 1515 – 17 August 1545), fourth son
+* [[Queen Munjeong]] ({{Korean|hangul=문정왕후|labels=no}}), of the Papyeong Yun clan ({{Korean|hangul=파평 윤씨|labels=no}}; 12 December 1501 – 15 May 1565)
+** Princess Uihye ({{Korean|hangul=의혜공주|labels=no}}; 12 May 1521 – 1564), given name Ok-hye ({{Korean|hangul=옥혜|labels=no}}), sixth daughter
+** Princess Hyosun ({{Korean|hangul=효순공주|labels=no}}; 1522–1538), given name Ok-ryeon ({{Korean|hangul=옥련|labels=no}}), seventh daughter
+** ''Unnamed child'' (1528–?){{Efn|Uncertain gender; most likely female.}}
+** Princess Gyeonghyeon ({{Korean|hangul=경현공주|labels=no}}; 14 September 1530 – 16 September 1584), given name Ok-hyeon ({{Korean|hangul=옥현|labels=no}}), 10th daughter
+** Yi Hwan ({{Korean|hangul=이환|labels=no}}), [[Myeongjong of Joseon|King Myeongjong]] ({{Korean|hangul=명종대왕|labels=no}}; 13 July 1534 – 12 August 1567), ninth son
+** [[Princess Insun]] ({{Korean|hangul=인순공주|labels=no}}; 1542–1545), 11th daughter
+* Concubine Gyeong ({{Korean|hangul=경빈|labels=no}}), of the [[Miryang Park clan]] ({{Korean|hangul=밀양 박씨|labels=no}}; 1492 – 25 June 1533)
+** Yi Mi ({{Korean|hangul=이미|labels=no}}), Prince Bokseong ({{Korean|hangul=복성군|labels=no}}; 7 November 1509 – 28 June 1533), first son
+** Princess Hyesun ({{Korean|hangul=혜순옹주|labels=no}}; 22 February 1512 – 16 January 1584), given name Cheol-hwan ({{Korean|hangul=철환|labels=no}}), second daughter
+** Princess Hyejeong ({{Korean|hangul=혜정공주|labels=no}}; 6 November 1514 – 12 June 1580), given name Seok-hwan ({{Korean|hangul=석환|labels=no}}), third daughter
+* [[Huibin Hong|Concubine Hui]] ({{Korean|hangul=희빈|labels=no}}), of the [[Namyang Hong clan]] ({{Korean|hangul=남양 홍씨|labels=no}}; 27 May 1494 – 11 December 1581)
+** Yi Yeong ({{Korean|hangul=이영|labels=no}}), Prince Geumwon ({{Korean|hangul=금원군|labels=no}}; 21 July 1513 – 19 May 1562), third son
+** Yi Wan ({{Korean|hangul=이완|labels=no}}), Prince Bongseong ({{Korean|hangul=봉성군|labels=no}}; 7 May 1528 – 17 November 1547), seventh son
+** ''Unnamed son''
+** ''Unnamed son''
+** ''Unnamed son''
+* Concubine Chang ({{Korean|hangul=창빈|labels=no}}), of the Ansan An clan ({{Korean|hangul=안산 안씨|labels=no}}; 11 September 1499 – 17 November 1549)
+** Yi Geo ({{Korean|hangul=이거|labels=no}}), [[Prince Yeongyang]] ({{Korean|hangul=영양군|labels=no}}; 8 June 1521 – 16 September 1561), fifth son
+** Princess Jeongsin ({{Korean|hangul=정신옹주|labels=no}}; 19 November 1526 – 19 May 1552), given name Seon-hwan ({{Korean|hangul=선환|labels=no}}), ninth daughter
+** ''Unnamed son''{{Efn|His [[Chinese name#Milk name|childhood name]] was I-su (이수).}}
+** Yi Cho ({{Korean|hangul=이초|labels=no}}), [[Deokheung Daewongun|Prince Deokheung]] ({{Korean|hangul=덕흥군|labels=no}}; 2 April 1530 – 14 June 1559), eighth son
+* ''Gwiin'' ({{Korean|hangul=귀인|labels=no}}), of the [[Cheongju Han clan]] ({{Korean|hangul=청주 한씨|labels=no}}; 1500–1575)
+** ''Unnamed son'' (1528)
+* ''Sugui'' ({{Korean|hangul=숙의|labels=no}}), of the [[Naju Na clan]] ({{Korean|hangul=나주 나씨|labels=no}}; 1489 – 1 November 1514)
+* ''Sugui'' ({{Korean|hangul=숙의|labels=no}}), of the Gyeongju Yi clan ({{Korean|hangul=경주 이씨|labels=no}}; ? – 5 November 1524)
+** Yi Gi ({{Korean|hangul=이기|labels=no}}), Prince Deokyang ({{Korean|hangul=덕양군|labels=no}}; 31 October 1524 – 22 July 1581), sixth son
+* ''Sugui'' ({{Korean|hangul=숙의|labels=no}}), of the [[Namyang Hong clan]] ({{Korean|hangul=남양 홍씨|labels=no}})
+** Yi Hui ({{Korean|hangul=이희|labels=no}}), [[Prince Haean]] ({{Korean|hangul=해안군|labels=no}}; 19 July 1511 – 9 August 1573), second son
+* ''Sugui'' ({{Korean|hangul=숙의|labels=no}}), of the Kim clan ({{Korean|hangul=김씨|labels=no}})
+** Princess Sukjeong ({{Korean|hangul=숙정옹주|labels=no}}; 1525–1564), given name Su-hwan ({{Korean|hangul=수환|labels=no}}), eighth daughter
+* ''Sugwon'' ({{Korean|hangul=숙원|labels=no}}), of the Daewon Yi clan ({{Korean|hangul=대원 이씨|labels=no}}; ?–1520)
+** Princess Jeongsun ({{Korean|hangul=정순옹주|labels=no}}; 27 January 1518 – 2 October 1581), given name Jeong-hwan ({{Korean|hangul=정환|labels=no}}), fourth daughter
+** Princess Hyojeong ({{Korean|hangul=효정옹주|labels=no}}; 18 December 1520 – 22 March 1544), given name Sun-hwan ({{Korean|hangul=순환|labels=no}}), fifth daughter
+* Unknown
+** ''Unnamed daughter'' (1516–?)
+
+== Ancestry ==
+{{unsourced section|date=November 2026}}
+{{ahnentafel
+|collapsed=yes |align=center
+|boxstyle_1=background-color: #fcc;
+|boxstyle_2=background-color: #fb9;
+|boxstyle_3=background-color: #ffc;
+|boxstyle_4=background-color: #bfc;
+|boxstyle_5=background-color: #9fe;
+|1= '''King Jungjong'''
+|2= [[Seongjong of Joseon|King Seongjong]]<br>({{Korean|hangul=성종대왕|labels=no}})
+|3= [[Queen Jeonghyeon]], of the Papyeong Yun clan<br>({{Korean|hangul=정현왕후 파평 윤씨|labels=no}})
+|4= [[Crown Prince Ŭigyŏng|King Deokjong]]<br>({{Korean|hangul=덕종대왕|labels=no}})
+|5= [[Queen Insu|Queen Sohye]], of the [[Cheongju Han clan]]<br>({{Korean|hangul=소혜왕후 청주 한씨|labels=no}})
+|6= Yun Ho, Internal Prince Yeongwon<br>({{Korean|hangul=영원부원군 윤호|labels=no}})
+|7= Internal Princess Consort Yeonan, of the Damyang Jeon clan<br>({{Korean|hangul=연안부부인 담양 전씨|labels=no}})
+|8= [[Sejo of Joseon|King Sejo]]<br>({{Korean|hangul=세조대왕|labels=no}})
+|9= [[Queen Jeonghui]], of the Papyeong Yun clan<br>({{Korean|hangul=정희왕후 파평 윤씨|labels=no}})
+|10= [[Han Hwak]], Internal Prince Seowon<br>({{Korean|hangul=서원부원군 한확|labels=no}})
+|11= Internal Princess Consort Namyang, of the [[Namyang Hong clan]]<br>({{Korean|hangul=남양부부인 남양 홍씨|labels=no}})
+|12= Yun Sam-san<br>({{Korean|hangul=윤삼산|labels=no}})
+|13= Lady, of the [[Goseong Yi clan]]<br>({{Korean|hangul=고성 이씨|labels=no}})
+|14= Jeon Jwa-myeong<br>({{Korean|hangul=전좌명|labels=no}})
+|15= Lady, of the [[Jeonju Yi clan]]<br>({{Korean|hangul=전주 이씨|labels=no}})
+|16= [[Sejong the Great|King Sejong]]<br>({{Korean|hangul=세종대왕|labels=no}})
+|17= [[Queen Sohŏn|Queen Soheon]], of the Cheongsong Shim clan<br>({{Korean|hangul=소헌왕후 청송 심씨|labels=no}})
+|18= Yun Beon, Internal Prince Papyeong<br>({{Korean|hangul=파평부원군 윤번|labels=no}})
+|19= Internal Princess Consort Heungnyeong, of the [[Incheon Yi clan]]<br>({{Korean|hangul=흥녕부부인 인천 이씨|labels=no}})
+|20= Han Yeong-jeong<br>({{Korean|hangul=한영정|labels=no}})
+|21= Lady, of the Uiseong Kim clan<br>({{Korean|hangul=의성 김씨|labels=no}})
+|22= Hong Yeo-bang, Duke Munyang<br>({{Korean|hangul=문양공 홍여방|labels=no}})
+|23= Lady, of the Dongnae Jeong clan<br>({{Korean|hangul=동래 정씨|labels=no}})
+|24= Yun Gon<br>({{Korean|hangul=윤곤|labels=no}})
+|25= Lady, of the [[Cheongju Han clan]]<br>({{Korean|hangul=청주 한씨|labels=no}})
+|26= Yi Won<br>({{Korean|hangul=이원|labels=no}})
+|27= Lady, of the Jeonju Choe clan<br>({{Korean|hangul=전주 최씨|labels=no}})
+|28= Jeon Man-yong<br>({{Korean|hangul=전만용|labels=no}})
+|29= Lady, of the Andong Gwon clan<br>({{Korean|hangul=안동 권씨|labels=no}})
+|30= Yi Bang<br>({{Korean|hangul=이방|labels=no}})
+}}
+
+== In popular culture ==
+* Portrayed by Lee Gyung-yung in the 1988 film ''[[Diary of King Yeonsan (film)|Diary of King Yeonsan]]''.
+* Portrayed by [[Choi Jong-hwan]] in the 2001–2002 [[SBS TV|SBS]] TV series ''Ladies of the Palace'' and in the 2017 SBS TV series ''[[Saimdang, Memoir of Colors]]''.
+* Portrayed by [[Im Ho]] in the 2003–2004 [[MBC TV|MBC]] TV series ''[[Jewel in the Palace]]''.
+* Portrayed by Park Chan-hwan in the 2006 [[KBS2]] TV series ''[[Hwang Jini (TV series)|Hwang Jini]]''.
+* Portrayed by [[Noh Young-hak]] in the 2007–2008 SBS TV series ''[[The King and I (TV series)|The King and I]]''.
+* Portrayed by [[Choi Il-hwa]] in the 2013 KBS2 TV series ''[[The Fugitive of Joseon]]''.
+* Portrayed by [[Ko Kyung-pyo]] in the 2015 film ''[[The Treacherous]]''.
+* Portrayed by Kim Beop-rae in the 2016 MBC TV series ''[[Flowers of the Prison|The Flower in Prison]]''.
+* Portrayed by [[Baek Su-ho|Baek Seung-hwan]] and [[Yeon Woo-jin]] in the 2017 KBS2 TV series ''[[Queen for Seven Days]]''.
+* Portrayed by [[Park Hee-soon]] in the 2018 film ''[[Monstrum (film)|Monstrum]]''.
+
+== See also ==
+* [[History of Korea]]
+* [[List of monarchs of Korea]]
+* [[Styles and titles in Joseon]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+* {{cite web|url=http://www.doopedia.co.kr/doopedia/master/master.do?_method=view&MAS_IDX=101013000859855|script-title=ko:중종|publisher=[[Doosan Encyclopedia]]|language=Korean}}
+
+{{s-start}}
+{{s-hou|[[House of Yi]]|25 April|1488|9 December|1544}}
+{{s-roy}}
+{{s-bef| before = [[Yeonsangun of Joseon|Yeonsangun]]
+}}
+{{s-ttl| title = [[List of kings of Joseon|King of Joseon]]
+| years = 28 September 1506 – 8 December 1544
+}}
+{{s-aft| after = [[Injong of Joseon|Injong]]
+}}
+{{s-end}}
+
+{{House of Yi}}
+{{Grand princes of Joseon}}{{Authority control}}
+
+[[Category:1488 births]]
+[[Category:1544 deaths]]
+[[Category:16th-century Korean monarchs]]
+[[Category:Leaders who took power by coup]]
+[[Category:People from Jongno District]]
+[[Category:Politicians from Seoul]]

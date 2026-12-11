@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:muniche",
+  "entity_name": "Muniche",
+  "contexts": [
+    {
+      "context_id": "ctx:muniche:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Muniche: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the historical record offers only a terminal or initial dated observation concerning the Muniche linguistic community. Muniche was an extinct language, spoken in the village of Munichis, situated about 10 miles (16 km) west of Yurimaguas in the Loreto Region of Peru. At the observed date, the recorded spatial extent measured zero square kilometres, with no area added or lost and no net change registered across two recorded changes [K2]. The circumstances by which the language came to be extinct, and any direct cause, remain unresolved after research; no passage or statement evidence bears on events at this date [K2]. The population and polity associated with Muniche therefore appear in the record solely through this linguistic and locational description [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

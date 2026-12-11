@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:gundungurra",
+  "entity_name": "Gundungurra",
+  "contexts": [
+    {
+      "context_id": "ctx:gundungurra:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gundungurra: historical territory and polity, 1600–1650",
+      "narrative_text": "During the interval from 1600 to 1650, the Gundungurra territory underwent a transition classified as a historical transition, yet the spatial record shows remarkable stability. The recorded measurements indicate two changes, while the territory's area remained constant at 16841 km², with nothing added and nothing lost, yielding a net change of zero km² [K2].\n\nThis pattern suggests that whatever internal or external processes the Gundungurra experienced across these decades did not translate into any measurable gain or loss of territory. The two recorded changes may reflect reclassifications or refinements in how the territory was delineated rather than an expansion or contraction of the land held [K2].\n\nOn the basis of the available evidence, the direct causes of these recorded changes remain unresolved after research. No specific events, actors, or interactions during the period 1600 to 1650 can be identified from the evidence, and no claims about the social, political, or environmental circumstances of the Gundungurra during this interval can be made beyond what the spatial measurements alone attest [K2]. What can be stated is that between 1600 and 1650 the extent of Gundungurra territory, as measured, was unchanged, holding at 16841 km² throughout [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gundungurra:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gundungurra: historical territory and polity, 1650–1700",
+      "narrative_text": "The Gundungurra territory, as measured for the interval 1650 to 1700, presents a picture of territorial continuity rather than transformation. The spatial record classifies the entity's classification outcome for this period as a historical transition, yet the underlying measurements show no change in extent whatsoever: the territory measured 16841 km² at the start of the interval and 16841 km² at its close, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The transition is therefore classified as spatially stable, meaning that whatever processes defined this period for the Gundungurra, they did not register as an alteration in the bounded extent of the territory [K2].\n\nThis stability invites, but cannot answer, questions about the character of the polity and its population during these decades. No passage or statement evidence is available for the interval, so the social, political, or environmental circumstances accompanying this measured continuity cannot be described, and the direct cause of the classification as a historical transition remains unresolved after research [K2]. Likewise, whether the unchanged area reflects genuine continuity of occupation, limits in the available sources, or other factors cannot be determined from the current evidence [K2]. What can be affirmed is only that, across the half-century from 1650 to 1700, the Gundungurra territory exhibited a perfectly stable extent of 16841 km² [K2]. Any fuller account of this period must await additional evidence.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gundungurra:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gundungurra: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Gundungurra shows no measurable change in extent, remaining at 16841 square kilometres throughout the interval, with no land added and none lost, yielding a net change of zero [K2]. This stability is recorded as a spatial transition of the stable type, indicating continuity in the geographic footprint of the polity across this period [K2].\n\nBecause no passage or statement evidence is available for this entity and interval, the historical context of this stability cannot be described from documentary sources. The recorded classification of the interval as a historical transition stands alongside the unchanged spatial measurements, but the reasons for that designation cannot be explained from the available evidence [K2].\n\nAccordingly, several matters remain unresolved after research. What events, if any, occurred within or around the Gundungurra territory during 1700 to 1715 cannot be established; the direct cause of the territory's stability cannot be determined; and whether the classification as a historical transition reflects social, political, or other developments unconnected to territorial extent remains an open question. The only substantiated finding for this interval is the continuity of the territory at 16841 square kilometres, with zero net change between 1700 and 1715 [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gundungurra:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gundungurra: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Gundungurra remained unchanged in its measured extent. At the start of the interval it stood at 16841 km², and at the end it stood at the same 16841 km², with no area added, no area lost, and a net change of zero [K2]. This interval is classified as a historical transition, yet the measurements for the period show complete stability in the territory's extent from one endpoint to the other [K2].\n\nThe evidence available does not identify any event, actor, or process that altered the territory during these years, and no such event can be affirmed [K2]. Nor does the evidence explain why the period carries a transition classification while its measured extent remained constant; the basis for that classification therefore remains unresolved after research [K2]. What can be stated is only that, from 1715 to 1783, the Gundungurra territory measured 16841 km² at both endpoints, undergoing no measured growth and no measured loss across the interval [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gundungurra:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gundungurra: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Gundungurra showed no measurable alteration in extent. Spatial records for this interval record two changes, yet the area remained constant at 16841 km², with nothing added and nothing lost, yielding a net change of zero km² [K2]. Taken together, these figures indicate a period of territorial stability: whatever processes were at work during these years, they did not produce any gain or loss of land at the level captured by the spatial measurements [K2].\n\nBecause no passage or statement evidence is available for this interval, the historical context of these two recorded changes cannot be described, and the nature of the changes themselves remains undefined beyond their numerical footprint [K2]. It is not possible to identify the actors involved, the events that may have occurred, or any direct causes behind the recorded changes; the direct cause therefore remains unresolved after research [K2]. What can be stated with confidence is that the Gundungurra territory's total extent neither expanded nor contracted across the 1783 to 1800 interval, holding steady at 16841 km² throughout [K2]. Further documentary evidence would be required to explain why changes were recorded despite the unchanged area, and any such explanation must await additional research [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

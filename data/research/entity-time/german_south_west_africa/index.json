@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:german_south_west_africa",
+  "entity_name": "German South-West Africa",
+  "contexts": [
+    {
+      "context_id": "ctx:german_south_west_africa:1914-1914",
+      "from": 1914,
+      "to": 1914,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "German South-West Africa, 1914–1914",
+      "narrative_text": "At the recorded boundary date of 1914, the documented record contains the opening of the South West Africa campaign: the news about the start of World War I reached German South West Africa on 2 August 1914 via radio telegraphy, transmitted from the Nauen transmitter station via a relay station in Kamina and Lomé in Togoland [P10]. The colony is recorded in registry form as a historical country in Africa, established in 1884, with its dissolution entered for 1915, its capital Windhoek, and its native name Deutsch-Südwestafrika [S9][S13][S6][S7][S12][S19]. The state's recorded position lay at the coordinates given for the territory [S5].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1914–1914: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 German South West Africa:outOfScopeParagraphs, 11 German South West Africa:inScopeParagraphs, 11 passages); WIKIDATA: USED (0 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

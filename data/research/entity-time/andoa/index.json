@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:andoa",
+  "entity_name": "Andoa",
+  "contexts": [
+    {
+      "context_id": "ctx:andoa:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Andoa, 1492–1492",
+      "narrative_text": "In 1492, Andoa stands in the surviving accounts as an extinct Zaparoan language of Ecuador and Peru, with a speaker population recorded at zero [S5]. The language is recorded for Peru [S6] and for Ecuador [S7], and its classification entries place it as a subclass within the Zaparoan family grouping of languages [S4]. No addition to or loss of territory is recorded across the interval: the measured area holds at 0 km², with 0 added, 0 lost, and a net change of 0 km² [K2]. Beyond this recorded state — a language of the Ecuadorian and Peruvian lands that is no longer in active use — the course of Andoa at 1492 itself, and the circumstances behind the zero recorded speaker population, remain unresolved on the evidence available.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

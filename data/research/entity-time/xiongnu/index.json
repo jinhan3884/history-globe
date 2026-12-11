@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:xiongnu",
+  "entity_name": "Xiongnu",
+  "contexts": [
+    {
+      "context_id": "ctx:xiongnu:-400--200",
+      "from": -400,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xiongnu, -400–-200",
+      "narrative_text": "The Xiongnu tribal confederation first emerged around 300 BCE [S17]. Between 400 BCE and 200 BCE, the Xiongnu were a tribal confederation of nomadic peoples inhabiting the eastern Eurasian Steppe [S1][S2][S3]. They were located in Asia [S16] with their area centered approximately at latitude 48°N, longitude 105°E [S27], and their native name in Chinese was 匈奴 [S29]. The confederation had a form of tribal chiefdom government [S26], and its official languages included several attested tongues [S22][S23][S28]. The Xiongnu practiced official religions [S24][S25]. Their capital during this period was at Q28409755 [S15], and the confederation initially covered an area of roughly 5,567,340 km², which contracted to about 4,656,255 km² by the end of the interval, though the direct causes of this contraction remain unresolved from the available evidence [K2].",
+      "data_note": "Data basis for -400–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 2 events, 2 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (28 Xiongnu:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 29 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:xiongnu:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xiongnu, -200–-100",
+      "narrative_text": "Between 200 BCE and 100 BCE, the Xiongnu were a tribal confederation of nomadic peoples inhabiting the eastern Eurasian Steppe [S1][S2][S3]. They were located in Asia [S16] with their area centered approximately at latitude 48°N, longitude 105°E [S26], and their native name in Chinese was 匈奴 [S28]. The confederation had a form of tribal chiefdom government [S25], and its official languages included several attested tongues [S21][S22][S27]. The Xiongnu practiced official religions [S23][S24]. Their capital during this period was at Q28409755 [S15], and the confederation covered an area of roughly 4,656,255 km², which contracted slightly to about 4,654,155 km² by the end of the interval, though the direct causes of this contraction remain unresolved from the available evidence [K2].",
+      "data_note": "Data basis for -200–-100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (28 Xiongnu:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:xiongnu:-100--1",
+      "from": -100,
+      "to": -1,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xiongnu, -100–-1",
+      "narrative_text": "Between 100 BCE and 1 BCE, the Xiongnu were a tribal confederation of nomadic peoples inhabiting the eastern Eurasian Steppe [S1][S2][S3]. They were located in Asia [S16] with their area centered approximately at latitude 48°N, longitude 105°E [S26], and their native name in Chinese was 匈奴 [S28]. The confederation had a form of tribal chiefdom government [S25], and its official languages included several attested tongues [S21][S22][S27]. The Xiongnu practiced official religions [S23][S24]. Their capital during this period was at Q28409755 [S15], and the confederation covered an area of roughly 4,654,155 km², which expanded to about 5,308,836 km² by the end of the interval, though the direct causes of this territorial change remain unresolved from the available evidence [K2].",
+      "data_note": "Data basis for -100–-1: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (28 Xiongnu:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

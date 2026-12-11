@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bithynia",
+  "entity_name": "Bithynia",
+  "contexts": [
+    {
+      "context_id": "ctx:bithynia:-300--300",
+      "from": -300,
+      "to": -300,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Bithynia, -300–-300",
+      "narrative_text": "Bithynia was constituted as a historical country [S7], a geographical region of northwestern Asia Minor adjoining the Sea of Marmara, the Bosporus, and the Black Sea, situated within present-day Turkey [S2] and recorded at 40.5, 31 [S5]. The region's records carry start dates of 322 BC [S22] and 297 BC [S23]; how these two foundation dates relate to each other, and which political formation each marks, remains unresolved after research. Across the interval's edge years the measured area stood unchanged at 0 km², with nothing added or lost and a net change of 0 km² across the two recorded changes [K2]. No dated narrative events for these centuries are preserved in the evidence, and the course of Bithynian affairs in the period therefore remains unresolved after research.",
+      "data_note": "Data basis for -300–-300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (5 Bithynia:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 25 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kingdom_of_ireland",
+  "entity_name": "Kingdom of Ireland",
+  "contexts": [
+    {
+      "context_id": "ctx:kingdom_of_ireland:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of Ireland, 1715–1783",
+      "narrative_text": "The interval covers the Patriot era of the Kingdom of Ireland, after the rise of the loyalist Irish Catholic Confederation and the 1660 restoration of Charles II [P3]. Poynings' Law was repealed in 1782 in what came to be known as the Constitution of 1782, granting Ireland legislative independence; the Parliament of the period came to be known as Grattan's Parliament, after Henry Grattan, though executive administration remained under the control of the executive of the Kingdom of Great Britain [P8][P4]. In 1788–1789 a Regency crisis arose when King George III became ill; Grattan wanted to appoint the Prince of Wales as Regent of Ireland, but the king recovered before this could be enacted [P4][P9].\r\n\r\nThe country's recorded position lay at the coordinates given for the kingdom [S3], with English recorded as its official language [S17]. Two recorded changes left the measured extent of 139,552 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (23 Kingdom of Ireland:outOfScopeParagraphs, 11 Kingdom of Ireland:inScopeParagraphs, 11 passages); WIKIDATA: USED (8 outOfScopeStatements, 42 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kingdom_of_ireland:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kingdom of Ireland, 1783–1800",
+      "narrative_text": "The interval covers Grattan's Parliament and the kingdom's end. Parliament in this period was known as Grattan's Parliament, after Henry Grattan; although Ireland had legislative independence — Poynings' Law having been repealed in 1782 in what came to be known as the Constitution of 1782 — executive administration remained under the control of the executive of the Kingdom of Great Britain [P3][P6]. During the 1788–1789 Regency crisis, Grattan wanted to appoint the Prince of Wales, later George IV, as Regent of Ireland, but the king recovered before this could be enacted [P7]. The Irish Rebellion of 1798, and the rebels' alliance with Great Britain's longtime enemy the French, led to a push to bring Ireland formally into the British Union: by the Acts of Union 1800, voted for by both Irish and British Parliaments, the Kingdom of Ireland merged on 1 January 1801 with the Kingdom of Great Britain to form the United Kingdom of Great Britain and Ireland, and the Irish Parliament ceased to exist [P4][P9].\r\n\r\nThe country's recorded position lay at the coordinates given for the kingdom [S3], with English recorded as its official language [S17]. Two recorded changes left the measured extent of 139,552 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (25 Kingdom of Ireland:outOfScopeParagraphs, 9 Kingdom of Ireland:inScopeParagraphs, 9 passages); WIKIDATA: USED (14 outOfScopeStatements, 36 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

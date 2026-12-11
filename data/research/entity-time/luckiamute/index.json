@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:luckiamute",
+  "entity_name": "Luckiamute",
+  "contexts": [
+    {
+      "context_id": "ctx:luckiamute:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Luckiamute: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the historical record offers only a limited but meaningful picture of the Luckiamute. The name Luckiamute refers, in the available sources, to two related things: the Luckiamute band of the Kalapuya people, and the Luckiamute River, which is named for that band [K2]. The Kalapuya people lived in what is now the U.S. state of Oregon, and the band bearing this name belonged to that broader people [K2].\n\nFor the year 1492 itself, the territory attributed to the Luckiamute in the spatial record measures zero square kilometers, with no area added and none lost, and a net change of zero square kilometers across the two recorded changes of type recorded for this interval [K2]. In practical terms, the dated observation for 1492 registers no measured territorial extent for the Luckiamute, even though the polity itself—the band of the Kalapuya—is identifiable and named in the historical sources [K2]. The river that shares their name stands as a lasting geographic trace of the band, its designation derived directly from the people it commemorates [K2].\n\nThe relationship between the band and its river, and the reasons the spatial record records no area in 1492, cannot be established further from the available material; the direct cause remains unresolved after research [K2]. What can be stated is simply that the Luckiamute existed as a named Kalapuya band in Oregon, with a river bearing their name, at this earliest dated point [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

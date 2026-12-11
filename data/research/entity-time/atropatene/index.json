@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:atropatene",
+  "entity_name": "Atropatene",
+  "contexts": [
+    {
+      "context_id": "ctx:atropatene:-323--300",
+      "from": -323,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Atropatene, -323–-300",
+      "narrative_text": "Atropatene, also known as Atropatia or Atropatian Media, was an ancient Iranian kingdom, classified as a historical country [S1], whose government took the recorded form of a monarchy [S16]; its recorded inception is placed at 323 BC [S14], and the surviving description credits its establishment in about that year to the Persian satrap Atropates.\n\nFor the years from 323 to 300 BC the evidence documents no dated internal event: no succession, campaign, treaty or change of government is recorded within the interval, so the direct causes of whatever changes the kingdom underwent in these years remain unresolved after research. Its language of government and daily life likewise stands recorded only by registry reference, leaving the linguistic character of the state in these decades to be resolved by further research [S17].\n\nThe state's extent for the interval is fixed by three recorded changes of extent, with the measured area standing at 242545 square kilometres at both ends of the period, nothing added and nothing lost, a net change of 0 km² [K2]. What the interval contains in substance is therefore a stable, monarchical kingdom [S1][S16] carrying its measured extent of 242545 square kilometres unchanged from 323 BC to 300 BC [K2].",
+      "data_note": "Data basis for -323–-300: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (2 Atropatene:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 17 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

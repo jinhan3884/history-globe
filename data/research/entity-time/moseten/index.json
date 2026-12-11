@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:moseten",
+  "entity_name": "Mosetén",
+  "contexts": [
+    {
+      "context_id": "ctx:moseten:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Mosetén: historical territory and polity, 1492–1492",
+      "narrative_text": "For the year 1492, the recorded observations concerning the Mosetén indicate a state of continuity in territorial extent. The measurement record for this interval registers two recorded changes, which together amounted to no alteration in the territory's overall size [K2]. The area at the beginning of the interval is given as 0 km², and the area at the end is likewise given as 0 km² [K2]. Within these two recorded changes, no territory was added, no territory was lost, and the net change across the interval was therefore 0 km² [K2].\n\nTaken together, these figures indicate that although the record documents two distinct changes for 1492, neither change translated into any measurable expansion or contraction of the territory, since the added extent and the lost extent both stand at zero and the net difference between the starting and ending areas is likewise zero [K2]. The interval 1492 to 1492 thus represents a dated observation point at which the available record shows a net territorial state of zero square kilometers, unchanged from the start of the interval to the end [K2]. On the basis of the available evidence, any historical circumstances that might account for the two recorded changes, or for why they produced no net territorial difference, remain unresolved after research [K2]. No evidence available here establishes the historical context of this polity at that date beyond these measurements [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

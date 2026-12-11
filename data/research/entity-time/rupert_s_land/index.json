@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:rupert_s_land",
+  "entity_name": "Rupert's Land",
+  "contexts": [
+    {
+      "context_id": "ctx:rupert_s_land:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Rupert's Land, 1715–1783",
+      "narrative_text": "Rupert's Land, or Prince Rupert's Land, was a territory in British America based on the Hudson Bay drainage basin. The royal charter applied to all lands within the drainage basin of Hudson's Bay [P1]. The territory spanned an area of about 3,861,400 square kilometres (1,490,900 square miles), more than a third of all of today's Canada [P1][P2]. The charter made the Governor and Company of the Hudson's Bay Company \"the true and absolute Lords and Proprietors\" of the territory and granted them authority to erect and build castles, fortifications, forts, garrisons, colonies, plantations, towns, or villages within those limits as they saw fit [P1][P2]. Rupert's Land was essentially a private continental estate covering 3.9 million square kilometres in the heart of North America, stretching from the Atlantic to the Rocky Mountains and from the prairies to the Arctic Circle [P3]. The territory was located at approximately 57°N, 92.3°W [S6]. Over the period from 1715 to 1783, its recorded spatial extent expanded from approximately 1,611,995 km² to 14,993,329 km² across two documented changes [K2].",
+      "data_note": "Data basis for 1715–1783: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (24 Rupert's Land:outOfScopeParagraphs, 3 Rupert's Land:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 24 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:rupert_s_land:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Rupert's Land, 1783–1800",
+      "narrative_text": "Rupert's Land, or Prince Rupert's Land, was a territory in British America based on the Hudson Bay drainage basin. The royal charter applied to all lands within the drainage basin of Hudson's Bay [P1]. The territory spanned an area of about 3,861,400 square kilometres (1,490,900 square miles), more than a third of all of today's Canada [P1][P2]. The charter made the Governor and Company of the Hudson's Bay Company \"the true and absolute Lords and Proprietors\" of the territory and granted them authority to erect and build castles, fortifications, forts, garrisons, colonies, plantations, towns, or villages within those limits as they saw fit [P1][P2]. Rupert's Land was essentially a private continental estate covering 3.9 million square kilometres in the heart of North America, stretching from the Atlantic to the Rocky Mountains and from the prairies to the Arctic Circle [P3]. The territory was located at approximately 57°N, 92.3°W [S6]. Over the interval from 1783 to 1800, the recorded spatial extent remained stable at approximately 14,993,329 km² [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (24 Rupert's Land:outOfScopeParagraphs, 3 Rupert's Land:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 24 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

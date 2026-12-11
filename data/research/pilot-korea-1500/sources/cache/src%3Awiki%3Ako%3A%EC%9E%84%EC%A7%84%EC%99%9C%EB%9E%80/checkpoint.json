@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T03:22:30.334Z",
+  "updatedAt": "2026-12-11T03:22:33.883Z",
+  "entries": [
+    {
+      "entityId": "src:wiki:ko:임진왜란",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:33.883Z",
+      "completedAt": "2026-12-11T03:22:33.883Z",
+      "sourceRevision": "42914489",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awiki%3Ako%3A%EC%9E%84%EC%A7%84%EC%99%9C%EB%9E%80\\____.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

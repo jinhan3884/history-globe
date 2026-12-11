@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nguni",
+  "entity_name": "Nguni",
+  "contexts": [
+    {
+      "context_id": "ctx:nguni:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nguni: historical territory and polity, 1880–1900",
+      "narrative_text": "The Nguni during the interval 1880 to 1900 are represented in the record by an unchanged territorial extent. The recorded measurements show a territory of 35541 square kilometres at the start of the period and the same 35541 square kilometres at its end, with no area added and none lost, yielding a net change of zero across three recorded changes [K2]. These measurements establish that whatever reclassifications or boundary adjustments occurred within the period, they did not alter the overall size of the territory [K2]. The historical status line identifies the Nguni languages as a group of Bantu languages spoken in southern Africa by the Nguni people; this description is not tied by the evidence to any specific event or date within the interval.\n\nBecause no passage or statement evidence is available for this entity, the reasons for the recorded changes, the actors involved, and the circumstances of the classification as a historical transition remain unresolved after research. No direct cause of the territorial configuration or its maintenance across 1880 to 1900 can be established from the evidence provided.",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

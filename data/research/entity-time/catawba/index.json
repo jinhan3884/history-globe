@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:catawba",
+  "entity_name": "Catawba",
+  "contexts": [
+    {
+      "context_id": "ctx:catawba:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Catawba, 1492–1530",
+      "narrative_text": "The place recorded under the name Catawba, a name documented in English [S11], lies in the United States [S1], at latitude 40, longitude -83.6222 [S2], described in the surviving record as a village in Clark County, Ohio. For the interval from 1492 to 1530, however, no dated event, development, or condition specific to these years is documented in the readable evidence that has survived: no account records who lived at or near this place in those years, what they did, or how their circumstances changed. No territorial change is recorded for the place across the interval, with nothing added and nothing lost [K2]. The direct course of events here between 1492 and 1530 therefore remains unresolved after research, and the deeper drivers of change in this period cannot be established from the documented evidence.",
+      "data_note": "Data basis for 1492–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (17 Catawba, Ohio:outOfScopeParagraphs, 3 Catawba, Ohio:inScopeParagraphs, 3 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:catawba:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Catawba, 1530–1600",
+      "narrative_text": "Catawba, whose name is documented in English [S11], is recorded as lying in the United States [S1], at latitude 40, longitude -83.6222 [S2], a village in Clark County, Ohio. Across the interval from 1530 to 1600, the readable evidence that has survived documents no dated event, development, or condition belonging to these years: nothing records the inhabitants of this place or its surroundings in the sixteenth century, their activities, or any change in their circumstances. No territorial change is recorded for the place over the interval, with nothing added and nothing lost [K2]. How the place and its people fared between 1530 and 1600 therefore remains unresolved after research, and the drivers of any change in these years cannot be established from the documented evidence.",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (17 Catawba, Ohio:outOfScopeParagraphs, 3 Catawba, Ohio:inScopeParagraphs, 3 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:catawba:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Catawba, 1600–1650",
+      "narrative_text": "The name Catawba is documented in English [S11], and the place it names lies in the United States [S1] at latitude 40, longitude -83.6222 [S2], described as a village in Clark County, Ohio. For the years from 1600 to 1650, the surviving readable evidence documents no dated event, development, or condition: nothing records the people who lived at or around this place in the first half of the seventeenth century, what befell them, or how their circumstances changed. No territorial change is recorded for the place during the interval, with nothing added and nothing lost [K2]. The history of this place and its inhabitants between 1600 and 1650 therefore remains unresolved after research, and no deeper drivers of change in these years can be established from the documented evidence.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (17 Catawba, Ohio:outOfScopeParagraphs, 3 Catawba, Ohio:inScopeParagraphs, 3 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:catawba:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Catawba, 1650–1700",
+      "narrative_text": "Catawba, documented by name in English [S11], lies in the United States [S1] at latitude 40, longitude -83.6222 [S2], and is described in the surviving record as a village in Clark County, Ohio. Between 1650 and 1700, the readable evidence that has survived contains no dated event, development, or condition for this place: nothing documents who dwelt at or near it in the latter half of the seventeenth century, what happened to them, or whether their circumstances altered. No territorial change is recorded for the place across the interval, with nothing added and nothing lost [K2]. What befell this place and its people between 1650 and 1700 thus remains unresolved after research, and no drivers of change in these years can be established from the documented evidence.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (17 Catawba, Ohio:outOfScopeParagraphs, 3 Catawba, Ohio:inScopeParagraphs, 3 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

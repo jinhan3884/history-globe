@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wakabunga",
+  "entity_name": "Wakabunga",
+  "contexts": [
+    {
+      "context_id": "ctx:wakabunga:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wakabunga: historical territory and polity, 1600–1650",
+      "narrative_text": "Wakabunga appears in the historical record between 1600 and 1650 as a territorial entity whose extent remained unchanged throughout this interval. The spatial record for this period indicates that the entity underwent recorded changes of type two, yet these changes produced no measurable difference in territory: its area stood at 30949 square kilometres at the beginning of the interval and remained 30949 square kilometres at its end, with no land added, none lost, and a net change of zero square kilometres [K2].\n\nIn terms of classification, this interval is treated as a historical transition rather than a period of territorial consolidation or contraction. The designation of a transition, combined with the absence of any net territorial gain or loss, suggests a phase in which the polity's boundaries held steady even as its status changed in some respect; however, the specific nature of that transition cannot be determined from the evidence available [K2].\n\nThe historical status line identifies Wakabunga, alternatively recorded as Wurgabunga, as an extinct and probably unattested Australian Aboriginal language of Queensland. This raises the possibility that the entity corresponded to a language-associated group whose territory in the region was later associated with a language no longer spoken and perhaps never documented in written form.\n\nWhat remains unresolved after research is considerable. The direct cause of the transition designation cannot be established, as no passage or statement evidence accompanies the spatial record [K2]. Similarly, the internal character of the polity, the identity of its people, and the events occurring within its boundaries between 1600 and 1650 all remain unknown. Only the persistence of its territorial extent is securely attested [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wakabunga:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wakabunga: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with Wakabunga remained unchanged in extent, measuring 30949 square kilometres throughout the interval, with no land added or lost [K2]. This stability suggests continuity of the territorial configuration across the period, though the evidence provides no information about the population, political organization, or activities within this area during these years [K2].\n\nThe name Wakabunga is recorded alongside the variant Wurgabunga, and is identified as an Australian Aboriginal language of Queensland that is extinct and probably unattested [HISTORICAL STATUS LINE]. Because the language is probably unattested, direct documentary evidence of its speakers is lacking, and the circumstances of its extinction remain unresolved after research. Similarly, the relationship between the language and the political or social structures of the people occupying the territory in the interval 1650 to 1700 cannot be established from the available evidence [K2].\n\nWhat can be stated with confidence is territorial: the boundaries held firm at 30949 square kilometres across the entire interval, with zero net change [K2]. Why this stability obtained, and what events may have occurred within the territory, remain unresolved after research, given the absence of attested records.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wakabunga:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wakabunga: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715 the territory associated with Wakabunga registered no measurable change of any kind. Its extent stood at 30949 km² in 1700 and again at 30949 km² in 1715, with no land added, no land lost, and a net change of zero km² across the interval [K2]. On the available evidence, the bounds of the polity therefore remained stable throughout this fifteen-year span [K2].\n\nBeyond this spatial constancy, the surviving record for the interval is silent. No dated events, no named actors, and no documented political, military, or economic developments touching the territory between 1700 and 1715 can be established from the material consulted, and the direct reasons for the territory's unchanged extent accordingly remain unresolved after research. It should be stressed that the absence of any recorded shift in area does not itself demonstrate that life within the polity was uneventful; it shows only that no territorial gain or loss took place during these years [K2]. Any fuller account of Wakabunga's society, leadership, or external relations across 1700 to 1715 must await documentation that has either not survived or not yet come to light, since nothing further can presently be affirmed.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wakabunga:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wakabunga: historical territory and polity, 1715–1783",
+      "narrative_text": "Wakabunga is identified in the historical record as an extinct and probably unattested Australian Aboriginal language of Queensland. For the interval from 1715 to 1783, the territory associated with Wakabunga remained unchanged: its area measured 30949 square kilometres at the beginning of the period and 30949 square kilometres at the end, with no land added, none lost, and a net change of zero [K2]. This stability indicates that, across the roughly seven decades in question, the spatial extent of the polity did not expand or contract in any measurable way [K2]. The classification of this interval as a historical transition, combined with the language's status as extinct and probably unattested, means that no written attestation of the language survives to illuminate events within this period. Because no passage or statement evidence is available, the causes of the eventual extinction of the language, the social and political organization of its speakers, and any events occurring within the territory between 1715 and 1783 remain unresolved after research. What can be stated with confidence is only the stability of the territorial extent throughout the interval [K2] and the language's documented classification and probable lack of attestation. Further research into contemporary records would be required to establish anything beyond these basic observations.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wakabunga:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wakabunga: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with Wakabunga, an Australian Aboriginal language of Queensland also recorded under the form Wurgabunga, remained stable in extent even as the language itself is held to be extinct and probably unattested. Across this interval, two spatial changes were recorded, yet the measured extent stood at 30949 square kilometres at both the start and the end of the period, with no territory added, none lost, and a net change of zero [K2]. The identity of the opening and closing figures shows that, whatever the nature of those two recorded changes, they did not alter the overall size of the territory between 1783 and 1800 [K2].\n\nBecause no passage or statement evidence survives for this interval, the specific character of the two recorded changes cannot be established from the available record, and the direct cause of the language's extinction, like the reasons it is regarded as probably unattested, remains unresolved after research. The period is thus best described as one of territorial continuity accompanied by an unresolved linguistic transition.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

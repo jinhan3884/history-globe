@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:hokuzan",
+  "entity_name": "Hokuzan",
+  "contexts": [
+    {
+      "context_id": "ctx:hokuzan:1400-1400",
+      "from": 1400,
+      "to": 1400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Hokuzan, 1400–1400",
+      "narrative_text": "At the recorded observation for 1400, Hokuzan — the northern kingdom of Okinawa Island in the Sanzan period — stood with much of its land wild and its few farming or fishing villages more primitive than those of the other two kingdoms; Nakijin Castle stood on an outcropping of the Motobu Peninsula, with steep drops on every side [P1]. A small junk trade used the inlet below the castle's promontory as a dock, and later Unten harbour; the northern kingdom engaged in its share of trade with other states of the region, including Java, Sumatra, and the Ayutthaya Kingdom [P2]. Hokuzan did not send students to China as Chūzan did; roughly twenty years earlier, in the 1390s, the kings of all three kingdoms had died within a few years, and succession disputes erupted across the island [P3].\r\n\r\nThe state is recorded as a historical country [S3], its recorded position at latitude 26.6833, longitude 127.967 [S2], with its recorded dissolution entered in the registry for 1416 [S1]. No territorial change is recorded for this date, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1400–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (5 Hokuzan:outOfScopeParagraphs, 9 Hokuzan:inScopeParagraphs, 5 passages); WIKIDATA: USED (1 outOfScopeStatements, 14 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

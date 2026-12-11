@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:maan",
+  "entity_name": "Maan",
+  "contexts": [
+    {
+      "context_id": "ctx:maan:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Maan: historical territory and polity, -200–-100",
+      "narrative_text": "Maan underwent a transition between -200 and -100 during which its spatial extent recorded three changes [K2]. Despite these recorded changes, its measured area remained identical throughout, at 236712 km², with no territory added or lost, yielding a net change of 0 km² [K2].\n\nThe classification of this period as a historical transition is therefore supported only by the fact that changes of a qualifying type were recorded; the nature of these changes cannot be characterized further from the available evidence [K2]. What the three recorded changes consisted of—whether shifts of boundaries internal to the same overall extent, reorganizations of control, or other phenomena—remains unresolved after research, as no passage or statement evidence is available to explain them [K2]. Likewise, the direct cause of the transition, and of the stability of the territory's area across the interval, cannot be determined from the evidence at hand [K2].\n\nWhat can be stated with confidence is that Maan persisted as an entity across the two centuries in question without any measurable gain or loss of territory [K2]. The paradox of multiple recorded changes coexisting with a perfectly stable area of 236712 km² stands as the central finding of this interval, and its explanation remains unresolved after research [K2].",
+      "data_note": "Data basis for -200–-100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

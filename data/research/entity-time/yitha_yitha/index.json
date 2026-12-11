@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:yitha_yitha",
+  "entity_name": "Yitha Yitha",
+  "contexts": [
+    {
+      "context_id": "ctx:yitha_yitha:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yitha Yitha: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Yitha Yitha people of southern New South Wales underwent a transition that left its extent unchanged. The area is recorded as 14712 km² and again as 14712 km² across this interval, with nothing added and nothing lost, yielding a net change of 0 km² [K2]. Two changes were nonetheless recorded during this period [K2]. Because the area remained identical and no land was added or lost, these changes did not alter the overall size of the territory; their specific character, however, cannot be determined from the evidence available.\n\nThe Yitha Yitha people are identified as speakers of Yitha-Yitha, a language of southern New South Wales that is moribund. What led the two recorded changes to occur, and precisely what they consisted of beyond this net territorial stability, remain unresolved after research. Likewise, the circumstances behind the moribund state of the Yitha-Yitha language fall outside the interval under study and cannot be explained from the evidence at hand for 1600 to 1650.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yitha_yitha:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yitha Yitha: historical territory and polity, 1650–1700",
+      "narrative_text": "During the interval from 1650 to 1700, the territory associated with the Yitha Yitha remained unchanged in extent. The area measured 14712 square kilometres at both the beginning and the end of the period, with no land added, no land lost, and a net change of zero square kilometres [K2]. This stability indicates that whatever processes shaped the region during these decades, they did not alter the spatial extent recorded for the polity. The Yitha Yitha are an Aboriginal people of southern New South Wales, and Yitha-Yitha is their language, now moribund. Beyond the measured stability of the territory and this description of the people and their language, the available evidence offers no further detail about events, actors, or causes during 1650 to 1700. The direct cause of the territorial stability remains unresolved after research, and no specific events within the interval can be established from the evidence at hand.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yitha_yitha:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yitha Yitha: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Yitha Yitha remained spatially stable, measuring 14712 km² at both the beginning and end of the interval, with no area added, lost, or changed in net terms [K2]. This absence of territorial change indicates that the extent of land associated with the polity did not expand or contract during this period [K2].\n\nThe Yitha Yitha are identified as a people of southern New South Wales, and Yitha-Yitha is described as a moribund language spoken by them. No evidence is available, however, to date when the language became moribund or to explain the processes behind that status, and the direct cause remains unresolved after research. Similarly, while the territorial extent is documented as unchanged across the interval, the reasons for this stability—whether resulting from continuity of occupancy, external circumstances, or other factors—are not established by the available evidence and remain unresolved. No political, social, or demographic events affecting the Yitha Yitha during 1700 to 1715 are documented in the evidence consulted.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yitha_yitha:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yitha Yitha: historical territory and polity, 1715–1783",
+      "narrative_text": "The Yitha Yitha territory corresponds to the lands of the Yitha Yitha people, whose language is a moribund language of southern New South Wales spoken by the Yitha Yitha people. Across the interval from 1715 to 1783, the spatial extent of this territory remained stable, measuring 14712 square kilometres at both the beginning and the end of the period, with no area added, none lost, and a net change of zero square kilometres [K2]. This stability means that no territorial expansion or contraction can be attributed to the polity during these years on the basis of the available evidence.\n\nThe classification of this interval as a historical transition reflects the period under examination, but the evidence available does not record any specific events, actors, or processes within it. In particular, the direct cause of the language's moribund status remains unresolved after research, as no evidence documents when, how, or why the language declined [K2]. Similarly, although the status line identifies the Yitha Yitha people as speakers of the language in southern New South Wales, the evidence does not establish changes in population, settlement, or political organization during the 1715 to 1783 interval [K2].\n\nIn summary, the only firm finding for this period is territorial continuity: the boundaries and area of the Yitha Yitha territory were unchanged between 1715 and 1783 [K2]. Any explanation of the social, linguistic, or political developments affecting the Yitha Yitha people during these decades, including the circumstances that led to the language becoming moribund, awaits further evidence.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:yitha_yitha:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Yitha Yitha: historical territory and polity, 1783–1800",
+      "narrative_text": "Yitha Yitha is identified as a moribund language of southern New South Wales, spoken by the Yitha Yitha people. Between 1783 and 1800, the territory associated with this entity underwent recorded changes classified as a historical transition. The spatial measurements for this interval show an area of 14712 km² at the outset and 14712 km² at the close, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The record thus documents two recorded changes within the interval, yet the overall extent of the territory remained stable across the period [K2].\n\nWhat can be stated from the available evidence is therefore limited: the entity corresponds to a language community in southern New South Wales, and the territorial extent associated with it did not expand or contract between 1783 and 1800 [K2]. The nature of the two recorded changes, the reasons they were recorded despite the unchanged area, and any relationship between these changes and the status of the Yitha Yitha language or its speakers cannot be determined from the evidence at hand. The direct cause of the transition classification, as well as any events affecting the Yitha Yitha people during this interval, remains unresolved after research. No further claims about the community, its language, or its territory can be made without additional evidence.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

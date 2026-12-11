@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:mayi_kulan",
+  "entity_name": "Mayi-Kulan",
+  "contexts": [
+    {
+      "context_id": "ctx:mayi_kulan:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mayi-Kulan: historical territory and polity, 1600–1650",
+      "narrative_text": "Mayi-Kulan is recorded as an extinct Mayi language formerly spoken on the Cape York Peninsula of Queensland, Australia. The historical status line establishes its classification as a Mayi language and its former geographic association with the Cape York Peninsula, while noting that the language no longer has speakers [K2]. For the interval from 1600 to 1650, the territory associated with Mayi-Kulan shows two recorded changes, yet its measured extent remained constant at 24628 km², with no area added, no area lost, and a net change of 0 km² [K2]. This indicates that whatever shifts were recorded during this period did not alter the overall territorial measurement. The classification of this interval as a historical transition is consistent with the change records, though the nature of the changes themselves is not described in the available evidence [K2]. The extinction of the language, as noted in the status line, cannot be dated precisely from the evidence available, and no documentation connects the territorial records of 1600 to 1650 to the language's decline; the direct cause of the transition remains unresolved after research [K2]. No further details about the speakers, their society, or specific events during this interval are established by the evidence, and these aspects likewise remain unresolved after research [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mayi_kulan:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mayi-Kulan: historical territory and polity, 1650–1700",
+      "narrative_text": "The Mayi-Kulan were associated with an extinct Mayi language spoken on the Cape York Peninsula of Queensland, Australia. During the interval from 1650 to 1700, the territory occupied by Mayi-Kulan remained unchanged in spatial extent, with a stable area of 24628 square kilometres and no land added or lost [K2]. This stability indicates that throughout the second half of the seventeenth century, the territorial footprint of Mayi-Kulan did not contract or expand.\n\nThe classification of this period as a historical transition reflects the broader status of Mayi-Kulan as an extinct language, indicating that the language ceased to be spoken at some point. The evidence does not specify when the language became extinct, nor does it identify the actors or processes responsible for its decline; the direct cause of this linguistic extinction therefore remains unresolved after research. Similarly, the evidence provides no information about events, populations, or political changes affecting Mayi-Kulan during the interval itself, and no such developments can be inferred from the spatial measurements alone.\n\nWhat can be stated with confidence is that the territory attributed to Mayi-Kulan measured 24628 square kilometres both at the start and at the end of the interval, with a net change of zero square kilometres [K2], while the language itself is known only as an extinct Mayi language of the Cape York Peninsula of Queensland, Australia. All questions regarding the timing and causes of its extinction remain open.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mayi_kulan:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mayi-Kulan: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Mayi-Kulan remained entirely stable, measuring 24628 square kilometres at the start of the interval and 24628 square kilometres at its end, with no land added or lost and a net change of zero square kilometres [K2]. This constancy of extent is the only measurable dimension of the period available to research. The Mayi-Kulan are identified as an extinct Mayi language formerly spoken on the Cape York Peninsula of Queensland, Australia, though the evidence does not date when the language ceased to be spoken [K2]. Whether the events of 1700 to 1715 bore any relationship to the later extinction of the language, or what direct causes produced either the linguistic transition or the stability of the territory, remains unresolved after research [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mayi_kulan:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mayi-Kulan: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Mayi-Kulan remained spatially stable, measuring 24628 square kilometres at both the start and the end of the interval, with no land added or lost and a net change of zero square kilometres [K2]. This continuity indicates that the extent of the area associated with the polity did not change across this period [K2]. Mayi-Kulan is an extinct Mayi language formerly spoken on the Cape York Peninsula of Queensland, Australia. Beyond this stability, the evidence does not explain the linguistic or political circumstances of the polity during these years, and the direct cause of the language's extinction remains unresolved after research.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:mayi_kulan:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Mayi-Kulan: historical territory and polity, 1783–1800",
+      "narrative_text": "Mayi-Kulan is recorded as an extinct Mayi language formerly spoken on the Cape York Peninsula of Queensland, Australia. The spatial record for the interval 1783 to 1800 documents two recorded changes, yet the measured area remained identical across the period, at 24628 km², with no territory added, none lost, and a net change of 0 km² [K2]. This indicates that, whatever internal shifts were registered, the overall extent of the territory associated with Mayi-Kulan was stable across the interval [K2].\n\nThe classification of this period as a historical transition stands alongside the language's extinction, but the available evidence does not explain the circumstances or timing of the language's disappearance beyond the designation that it is extinct and was formerly spoken on the Cape York Peninsula [K2]. No passage or statement evidence is available to clarify who the speakers were in detail, when precisely the language ceased to be spoken, or what events may have led to its extinction. The direct cause of the language's decline and extinction therefore remains unresolved after research. Similarly, the nature of the two recorded changes within an unchanged total area cannot be interpreted further from the evidence at hand [K2]. What can be stated is that a language of the Mayi group, tied to a territory of 24628 km² on Cape York Peninsula, underwent a transition during 1783 to 1800 while its recorded territorial extent remained unchanged [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

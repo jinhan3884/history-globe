@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:oman",
+  "entity_name": "Oman",
+  "contexts": [
+    {
+      "context_id": "ctx:oman:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1530–1600",
+      "narrative_text": "The interval covers the Portuguese-Ottoman contest for Oman. Several more Omani cities were colonised in the early 16th century by the Portuguese, to control the entrances of the Persian Gulf and trade in the region as part of a web of fortresses from Basra to Hormuz Island; the Ottomans contested the Persian Gulf and Oman from the Portuguese during the sixteenth century [P23]. In 1552 an Ottoman fleet briefly captured the fort in Muscat, during their fight for control of the Persian Gulf and the Indian Ocean, but soon departed after destroying the surroundings of the fortress; at the Battle of the Gulf of Oman, the Portuguese decisively routed an Ottoman fleet [P11][P23]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (281 Oman:outOfScopeParagraphs, 31 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 27 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1600–1650",
+      "narrative_text": "The interval covers the Yaruba rise and the expulsion of the Portuguese. During the 17th century, the Omanis were reunited by the Yaruba Imams; Nasir bin Murshid became the first Yaarubah Imam in 1624, when he was elected in Rustaq [P21]. Imam Nasir and his successor succeeded in the 1650s in expelling the Portuguese from their coastal domains in Oman; the Omanis over time established a maritime empire that pursued the Portuguese and expelled them from all their possessions in East Africa, which were then incorporated into the Omani domains; to capture Zanzibar, Saif bin Sultan, the Imam of Oman, pressed down the Swahili Coast, a major obstacle to his progress being Fort Jesus [P12][P21]. Following the expulsion of the Portuguese Empire, Oman became one of the powers in the western Indian Ocean from 1698 onwards [P21]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (284 Oman:outOfScopeParagraphs, 28 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 24 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1650–1700",
+      "narrative_text": "The interval covers the Yaruba zenith. Imam Nasir and his successor succeeded in the 1650s in expelling the Portuguese from their coastal domains in Oman; the Omanis over time established a maritime empire that pursued the Portuguese and expelled them from all their possessions in East Africa, which were then incorporated into the Omani domains; to capture Zanzibar, Saif bin Sultan, the Imam of Oman, pressed down the Swahili Coast, a major obstacle being Fort Jesus [P12][P22]. Following the expulsion of the Portuguese Empire, Oman became one of the powers in the western Indian Ocean from 1698 onwards; during the 17th century the Omanis were reunited by the Yaruba Imams; Nasir bin Murshid had become the first Yaarubah Imam in 1624, elected in Rustaq; the result of the battle over Fort Jesus was a draw, but it resulted in the loss of Portuguese influence in the Gulf [P22][P11]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (281 Oman:outOfScopeParagraphs, 32 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 28 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Yaruba era's broader arc and registry data. After a two-year siege, the fort (Fort Jesus) fell to Imam Saif bin Sultan in 1698; Saif bin Sultan occupied Bahrain in 1700 [P12]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (278 Oman:outOfScopeParagraphs, 35 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 31 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1715–1783",
+      "narrative_text": "The interval covers the Omani civil war and the Al Bu Said rise. Following the death of Imam Sultan bin Saif II, the Omani Empire was plunged into civil war in 1718, which weakened the dynasty as rival claimants competed for the imamate; with the power of the Yaruba Dynasty dwindling, Imam Saif eventually asked for help against his rivals from Nader Shah of Persia, whose forces occupied parts of the country on two occasions between 1737 and 1744 [P28][P12]. The civil war ultimately ended with the election of Ahmad bin Said Al Busaidi as imam in 1744, marking the collapse of the Ya'aruba dynasty and the establishment of the Al Bu Said dynasty, which has ruled Oman ever since [P13]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (270 Oman:outOfScopeParagraphs, 43 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 34 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1783–1800",
+      "narrative_text": "The interval covers the early Al Bu Said succession. Said's son, Hamed bin Said, overthrew the governor of Muscat and soon obtained possession of most of the fortresses in the region, giving himself the title of \"Seyyid\"; afterwards, Seyyid Sultan bin Ahmed, the uncle of Seyyid Hamed, took over power; Sultan's son, Seyyid Said bin Sultan, succeeded him [P14]. During the entire 19th century, in addition to Imam Said bin Ahmed, who retained the title until he died in 1803, Azzan bin Qais was the only elected Imam of Oman [P14]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (269 Oman:outOfScopeParagraphs, 44 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 33 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Al Bu Said succession and registry data. Hamed bin Said had overthrown the governor of Muscat and given himself the title of \"Seyyid\"; Seyyid Sultan bin Ahmed then took over power, with Seyyid Said bin Sultan succeeding him; Imam Said bin Ahmed retained his title until he died in 1803 [P14]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (276 Oman:outOfScopeParagraphs, 37 Oman:inScopeParagraphs, 12 History of Oman:outOfScopeParagraphs, 2 History of Oman:inScopeParagraphs, 26 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1815–1880",
+      "narrative_text": "The interval covers British ascendancy. Between 1862 and 1892, the Political Residents, Lewis Pelly and Edward Ross, played an instrumental role in securing British supremacy over the Persian Gulf and Muscat by a system of indirect governance; by the end of the 19th century, with the loss of its African dominions and their revenues, British influence increased to the point that the sultans became heavily dependent on British loans and signed declarations [P16]. Imam Azzan's rule started in 1868; the British refused to accept him as a ruler, viewing him as inimical to their interests; this view played an instrumental role in supporting his deposition in 1871 by his cousin, Sayyid Turki, a son of the late Sayyid Said bin Sultan and brother of Sultan Barghash of Zanzibar, whom Britain deemed more acceptable [P13]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (237 Oman:outOfScopeParagraphs, 76 Oman:inScopeParagraphs, 11 History of Oman:outOfScopeParagraphs, 3 History of Oman:inScopeParagraphs, 60 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1880–1900",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the broader arc of British ascendancy. Between 1862 and 1892, the Political Residents, Lewis Pelly and Edward Ross, played an instrumental role in securing British supremacy over the Persian Gulf and Muscat by a system of indirect governance; by the end of the 19th century, with the loss of its African dominions and their revenues, British influence increased to the point that the sultans became heavily dependent on British loans and signed declarations [P16]. Imam Azzan's rule had started in 1868; the British refused to accept him, and he was deposed in 1871 by his cousin, Sayyid Turki [P13]. The country's recorded position lay at the coordinates given for the territory [S14], with Arabic recorded among its official languages [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (233 Oman:outOfScopeParagraphs, 80 Oman:inScopeParagraphs, 10 History of Oman:outOfScopeParagraphs, 4 History of Oman:inScopeParagraphs, 66 passages); WIKIDATA: USED (211 outOfScopeStatements, 173 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1900-1945",
+      "from": 1900,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1900–1945",
+      "narrative_text": "In 1913, Imam Salim Alkharusi instigated an anti-Muscat rebellion that lasted until 1920, when the Sultanate established peace with the Imamate by signing the Treaty of Seeb; the treaty was brokered by Britain, which had no economic interest in the interior of Oman at that point of time, and it granted autonomous rule to the Imamate in the interior of Oman while recognising the sovereignty of the coast of Oman, the Sultanate of Muscat [P14]. In 1920, Imam Salim Alkharusi died and Muhammad Alkhalili was elected [P14].\n\nOn 10 January 1923, an agreement between the Sultanate and the British government was signed in which the Sultanate had to consult with the British political agent residing in Muscat and obtain the approval of the High Government of India to extract oil in the Sultanate [P15]. On 31 July 1928, the Red Line Agreement was signed between Anglo-Persian Company (later renamed British Petroleum), Royal Dutch/Shell, Compagnie Française des Pétroles (later renamed Total), Near East Development Corporation (later renamed ExxonMobil) and Calouste Gulbenkian, an Armenian businessman, to collectively produce oil in the post-Ottoman Empire region, which included the Arabian peninsula, with each of the four major companies holding 23.75 percent of the shares [P15].\n\nOn 13 November 1931, Sultan Taimur bin Faisal abdicated, and Said bin Taimur became the sultan of Muscat officially on 10 February 1932 [P16]. The rule of Sultan Said, a very complex character, was backed by the British government and has been characterised as being feudal, reactionary and isolationist; the British government maintained vast administrative control over the Sultanate, as the defence secretary and chief of intelligence, the chief adviser to the sultan, and all ministers except for two were British [P16]. In 1937, an agreement between the sultan and Iraq Petroleum Company (IPC), a consortium of oil companies that was 23.75% British owned, was signed to grant oil concessions to IPC; after failing to discover oil in the Sultanate, IPC was intensely interested in some promising geological formations near Fahud, an area located within the Imamate, and offered financial support to the sultan to raise an armed force against any potential resistance by the Imamate [P17]. Upon the outbreak of World War II, the sultan of Oman declared war on Germany on September 10, 1939 [P17].\n\nDuring the war, Oman had a strategic role in the defence of the United Kingdom's trade routes, though Oman was never attacked [P18]. In 1943, the Royal Air Force established stations on Masirah Island (RAF Masirah) and at Ras al Hadd, and air-sea rescue units were also stationed in Oman [P18]. No. 244 Squadron RAF flew Bristol Blenheim V light bombers and Vickers Wellington XIIIs out of RAF Masirah on anti-submarine duties in the Gulf of Oman and the northern Arabian Sea, while No. 209 Squadron RAF, No. 265 Squadron RAF, and No. 321 Squadron RAF flew Consolidated PBY Catalinas out of Umm Ruşayş on Masirah Island [P19]. On October 16, 1943, the German U-Boat U-533 was sunk in the Gulf of Oman after being struck by depth charges dropped by a Bristol Blenheim from No. 244 Squadron RAF; the wreck settled at a depth of 108 meters (354 feet) approximately 25 nautical miles (46 kilometres) off the Fujairah coast, 52 crew members died, and the sole survivor, Matrosengefreiter Günther Schmidt, was taken aboard HMIS Hiravati near Khor Fakkan and made a prisoner of war [P19].\n\n",
+      "data_note": "Data basis for 1900–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (170 Oman:outOfScopeParagraphs, 143 Oman:inScopeParagraphs, 9 History of Oman:outOfScopeParagraphs, 5 History of Oman:inScopeParagraphs, 122 passages); WIKIDATA: USED (167 outOfScopeStatements, 217 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1945–1960",
+      "narrative_text": "In 1946, the British government offered arms and ammunition, auxiliary supplies and officers to prepare the sultan to attack the interior of Oman; Sultan Said bin Taimur had expressed his interest in occupying the Imamate right after the death of Imam Alkhalili, taking advantage of any potential instability that might occur within the Imamate when elections were due [P21]. In May 1954, Imam Alkhalili died and Ghalib Alhinai was elected Imam, and relations between Sultan Said bin Taimur and Imam Ghalib Alhinai frayed over their dispute about oil concessions [P21][P22].\n\nIn December 1955, Sultan Said bin Taimur sent troops of the Muscat and Oman Field Force to occupy the main centres in Oman, including Nizwa, the capital of the Imamate of Oman, and Ibri; the Omanis in the interior, led by Imam Ghalib Alhinai, Talib Alhinai — the brother of the Imam and the Wali (governor) of Rustaq — and Suleiman bin Hamyar, the Wali (governor) of Jebel Akhdar, defended the Imamate in the Jebel Akhdar War against British-backed attacks by the Sultanate [P22]. In July 1957, the Sultan's forces were withdrawing but were repeatedly ambushed, sustaining heavy casualties; Sultan Said, however, with the intervention of British infantry — two companies of the Cameronians — armoured car detachments from the British Army and RAF aircraft, was able to suppress the rebellion, and the Imamate's forces retreated to the inaccessible Jebel Akhdar [P22][P23]. Colonel David Smiley, who had been seconded to organise the Sultan's Armed Forces, managed to isolate the mountain in autumn 1958 and found a route to the plateau from Wadi Bani Kharus; on 4 August 1957, the British Foreign Secretary gave the approval to carry out air strikes without prior warning to the locals residing in the interior of Oman [P23]. Between July and December 1958, the British RAF made 1,635 raids, dropping 1,094 tons and firing 900 rockets at the interior of Oman, targeting insurgents, mountain top villages, water channels and crops [P24]. On 27 January 1959, the Sultanate's forces occupied the mountain in a surprise operation; Imam Ghalib, his brother Talib and Sulaiman managed to escape to Saudi Arabia, where the Imamate's cause was promoted, and the exiled partisans of the now abolished Imamate of Oman presented the case of Oman to the Arab League and the United Nations [P24].\n\nThe December 1951 Treaty of Friendship, Commerce and Navigation — covering commerce, oil reserves and navigation — between Oman and the United Kingdom recognised the Sultanate of Muscat and Oman as a fully independent state [P20]. In 1955, the exclave coastal Makran strip acceded to Pakistan and was made a district of its Balochistan province, while Gwadar remained in Oman; on 8 September 1958, Pakistan purchased the Gwadar enclave from Oman for US$3 million, and Gwadar then became a tehsil in the Makran district [P20].\n\n",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (173 Oman:outOfScopeParagraphs, 140 Oman:inScopeParagraphs, 9 History of Oman:outOfScopeParagraphs, 5 History of Oman:inScopeParagraphs, 123 passages); WIKIDATA: USED (139 outOfScopeStatements, 245 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1960–1994",
+      "narrative_text": "On 11 December 1963, the UN General Assembly decided to establish an Ad-Hoc Committee on Oman to study the 'Question of Oman' and report back to the General Assembly; the UN General Assembly adopted the 'Question of Oman' resolution in 1965, 1966 and again in 1967, which called upon the British government to cease all repressive action against the locals, end British control over Oman and reaffirmed the inalienable right of the Omani people to self-determination and independence [P24]. In the Dhofar War, which began in 1963, pro-Soviet forces were pitted against government troops; as the rebellion threatened the Sultan's control of Dhofar, Sultan Said bin Taimur was deposed in a bloodless coup in 1970 by his son Qaboos bin Said with British support [P24].\n\nQaboos expanded the Sultan of Oman's Armed Forces, modernised the state's administration and introduced social reforms, and the uprising was finally put down in 1976 with the help of forces from Jordan, Saudi Arabia, Iran, Pakistan and Britain [P25]. After deposing his father in 1970, Sultan Qaboos opened up the country, removed \"Muscat and\" from the country's name, embarked on economic reforms, and followed a policy of modernisation marked by increased spending on health, education and welfare, marking the beginning of the Omani Renaissance; his reign saw a rise in living standards and development, the abolition of slavery, the end of the Dhofar Rebellion, and the promulgation of Oman's constitution [P25]. Saudi Arabia invested in the development of the Omani education system, sending Saudi teachers at its own expense, and slavery — once a cornerstone of the country's trade and development — was outlawed in 1970 [P26]. In 1971, Oman joined the United Nations, along with Bahrain, Qatar and the United Arab Emirates, and in 1981 it became a founding member of the six-nation Gulf Cooperation Council [P26]. Oman became a sovereign state in 1970 [S3]; it joined the Arab League in 1971 [S33], the Universal Postal Union in 1971 [S53], the International Development Association in 1973 [S37], the International Civil Defence Organisation in 1985 [S61] and the Multilateral Investment Guarantee Agency in 1989 [S39], and established diplomatic relations with North Korea in 1992 [S185].\n\nOman joined the United Nations in 1971 [S32], the International Bank for Reconstruction and Development in 1971 [S36], Interpol in 1972 [S56], UNESCO in 1972 [S58], and the International Finance Corporation in 1973 [S38].",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (55 Oman:outOfScopeParagraphs, 258 Oman:inScopeParagraphs, 4 History of Oman:outOfScopeParagraphs, 10 History of Oman:inScopeParagraphs, 240 passages); WIKIDATA: USED (0 outOfScopeStatements, 381 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 1994–2000",
+      "narrative_text": "Political reforms were eventually introduced: the country adopted its present national flag in 1995, resembling the previous flag but with a thicker stripe [P22]. In 1997, a royal decree was issued granting women the right to vote and to stand for election to the Majlis al-Shura, the Consultative Assembly of Oman, and two women were duly elected to the body [P22].\n\nOman joined the International Centre for Settlement of Investment Disputes in 1995 [S40], the Organisation for the Prohibition of Chemical Weapons in 1997 [S52], and the World Customs Organization in 2000 [S54]; in 2000 it also joined the World Trade Organization [S34].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (69 Oman:outOfScopeParagraphs, 244 Oman:inScopeParagraphs, 5 History of Oman:outOfScopeParagraphs, 7 History of Oman:inScopeParagraphs, 225 passages); WIKIDATA: USED (0 outOfScopeStatements, 381 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:oman:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Oman, 2000–2010",
+      "narrative_text": "In 2002, voting rights were extended to all citizens over the age of 21, and the first elections to the Consultative Assembly under the new rules were held in 2003; in 2004, the Sultan appointed Oman's first female minister with portfolio, Sheikha Aisha bint Khalfan bin Jameel al-Sayabiyah, to the post of National Authority for Industrial Craftsmanship [P18]. Despite these changes, there was little change to the actual political makeup of the government, and the Sultan continued to rule by decree [P18].\n\nNearly 100 suspected Islamists were arrested in 2005, and 31 people were convicted of trying to overthrow the government; they were ultimately pardoned in June of the same year [P19]. Before the Beijing Olympics, Oman became the stop of the Middle East's torch relay on 14 April 2008, covering 20 kilometres [P19].\n\nOman joined the World Trade Organization in 2000 [S34] and the World Customs Organization in 2000 [S54].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (83 Oman:outOfScopeParagraphs, 230 Oman:inScopeParagraphs, 5 History of Oman:outOfScopeParagraphs, 7 History of Oman:inScopeParagraphs, 215 passages); WIKIDATA: USED (0 outOfScopeStatements, 381 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

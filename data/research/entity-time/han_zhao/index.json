@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:han_zhao",
+  "entity_name": "Han Zhao",
+  "contexts": [
+    {
+      "context_id": "ctx:han_zhao:300-300",
+      "from": 300,
+      "to": 300,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Han Zhao, 300–300",
+      "narrative_text": "At the recorded observation for 300, the polity that would become Han-Zhao had not yet been proclaimed. The record finds the Southern Xiongnu — resettled in the northern border commanderies after the break-up of the Xiongnu Empire in the 1st century — in a subordinate position under Jin rule [P1]. The Five Divisions nobility sent their children as hostages to the capital, Luoyang, among them Liu Bao's son Liu Yuan; sinicization was evident among the elites, and Liu Yuan became proficient in the Confucianist classics [P2]. Discontent with Jin rule and with their subordinate position prompted elites such as Liu Xuan to seek an independent or self-governing entity [P3]. The territory is recorded as lying in Asia [S6].\r\n\r\nNo narrative record of dated events in 300 itself survives in the documented evidence; no founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. No territorial change is recorded for the date, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 300–300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (10 Han-Zhao:outOfScopeParagraphs, 37 Han-Zhao:inScopeParagraphs, 34 passages); WIKIDATA: USED (0 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

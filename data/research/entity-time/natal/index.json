@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:natal",
+  "entity_name": "Natal",
+  "contexts": [
+    {
+      "context_id": "ctx:natal:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Natal, 1880–1900",
+      "narrative_text": "The interval covers late-imperial and early-republican Natal. On 4 August 1878, the telegraph service was inaugurated; on 28 September 1881, the Ribeira Railway Station was opened — the oldest train station in Rio Grande do Norte, currently operated by the Brazilian Urban Train Company [P14]. In 1888, the Natal City Council renamed Matriz Square as André de Albuquerque Square, which marks the city's zero milestone, surrounded by important historical buildings; on 15 November 1889, with the fall of the monarchy and the Proclamation of the Republic, Rio Grande do Norte became a state, with Natal remaining its capital; the second half of the 19th century was marked by the city's growth, driven by the cotton cycle [P2][P14]. The city is recorded in registry form as located in Brazil, with a recorded population of 20,392 [S6][S27]. The state's recorded position lay at the coordinates given for the city [S9].\r\n\r\nThree recorded changes left the measured extent of 63,026 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (132 Natal, Rio Grande do Norte:outOfScopeParagraphs, 22 Natal, Rio Grande do Norte:inScopeParagraphs, 22 passages); WIKIDATA: USED (30 outOfScopeStatements, 55 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

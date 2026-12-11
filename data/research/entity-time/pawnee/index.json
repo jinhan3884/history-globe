@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pawnee",
+  "entity_name": "Pawnee",
+  "contexts": [
+    {
+      "context_id": "ctx:pawnee:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pawnee, 1530–1600",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of modern census data and registry data for the later people. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (11 Pawnee, Illinois:outOfScopeParagraphs, 1 Pawnee, Illinois:inScopeParagraphs, 1 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:pawnee:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pawnee, 1600–1650",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of modern census data and registry data for the later people. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (11 Pawnee, Illinois:outOfScopeParagraphs, 1 Pawnee, Illinois:inScopeParagraphs, 1 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:pawnee:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pawnee, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of modern census data and registry data for the later people. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (10 Pawnee, Illinois:outOfScopeParagraphs, 2 Pawnee, Illinois:inScopeParagraphs, 2 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:pawnee:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pawnee, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of modern census data and registry data for the later people. The state's recorded position lay at the coordinates given for the territory [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (10 Pawnee, Illinois:outOfScopeParagraphs, 2 Pawnee, Illinois:inScopeParagraphs, 2 passages); WIKIDATA: USED (7 outOfScopeStatements, 11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

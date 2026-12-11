@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chochenyo",
+  "entity_name": "Chochenyo",
+  "contexts": [
+    {
+      "context_id": "ctx:chochenyo:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Chochenyo, 1492–1492",
+      "narrative_text": "At the dated observation of 1492, Chochenyo is attested as the spoken language of the Chochenyo people [S1]. The language is classified as a language [S1] and stands within the broader language grouping recorded for it [S4]. Chochenyo is recorded as indigenous to the groupings documented for the native peoples of the region [S2] [S3], and the language is recorded as located in the United States [S6]. No territorial area is recorded for the entity across the interval: two recorded changes were registered with an area of 0 km² before and after, with 0 added, 0 lost, and a net change of 0 km² [K2]. The evidence available for this date establishes the linguistic classification and situation of Chochenyo but records no events of 1492 itself; how the Chochenyo came to occupy this position by 1492 remains unresolved after research.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 Chochenyo dialect:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

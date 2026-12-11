@@ -186,6 +186,7 @@ Exit criteria:
 - Public URL works.
 - No token or secret appears in built assets.
 - Rollback instructions exist.
+
 ---
 
 ## Milestone 7 — Knowledge Layer (Wikidata + Wikipedia)
@@ -209,6 +210,132 @@ Exit criteria:
 - Attribution to Wikidata/Wikipedia visible with a "Read more" link.
 
 ---
+
+## Milestone 8 — Source Data Validation & Quality Gate v0.1
+
+Target: 1 day
+
+Work order: `Project_Alexandria_OMP_Source_Data_Validation_Quality_Gate_v0.1_Work_Order.md`.
+Supersedes (pauses) Knowledge Graph v0.1 until the gate passes.
+
+- [x] Repository audit; KG v0.1 changes classified KEEP / PAUSE / REMOVE-CANDIDATE (none removed — KG was never in the production bundle).
+- [x] Offline validation pipeline `npm run validate:sources` → `data/validation/*.json` (9 artifacts).
+- [x] Validators: Wikidata (QID/label/type-signal/temporal/claims), Wikipedia (summary/URL/sitelink/disambiguation), polygons (structure, ranges, ring closure, slivers, jumps, duplicates, bounded self-intersection detection), temporal (slices, span vs lifespan ±150 y), cross-source (name/title/sitelink consistency).
+- [x] Status model + confidence + derivation-eligibility gate + confidence propagation (`src/validation/types.ts`).
+- [x] Manual review queue (4,371 items) + deterministic sampling QA lists.
+- [x] Docs: `SOURCE_DATA_VALIDATION_V0_1.md`, `SOURCE_QA_POLICY_V0_1.md`, `MANUAL_REVIEW_GUIDE_V0_1.md`.
+
+Exit criteria:
+
+- Original source data untouched; globe + Knowledge Panel regression pass; production build passes; validation artifacts reproducible via one command.
+
+---
+
+
+## Milestone 9 — WO-C1 Change–Cause DB + Narrative Panel v0.1
+
+Work order: `2026-09-06() Project_Alexandria_OMP_WO-C1_Change-Cause_DB_Narrative_Panel_v0.1.md`
+
+- [x] Relational Observation/Change/Cause tables (`data/change-cause/`, deterministic JSON + FK integrity tests).
+- [x] 200-change PoC sample (stratified, seeded, method recorded).
+- [x] Wikidata claims enrichment with evidence capture (160 UNKNOWN causes, 18 manual-review evidence rows — honest coverage).
+- [x] Narrative records (160/160 in 70–150 words, generated only from linked records).
+- [x] Left panel: continuous Narrative → Data → Sources + sticky anchors + change selector.
+- [x] Internal Wikipedia/Wikidata source viewer (no page navigation).
+- [x] Tests (326 PASS), typecheck, lint 0, build, 6-viewport visual QA.
+- [x] Reports: `reports/wo-c1/*`; logs updated.
+- [ ] Full-scale cause enrichment (deferred — requires event-level/manual research; see `reports/wo-c1/implementation-summary.md` §15).
+- [x] HF1: placeholder narratives eliminated — 100% coverage (11,670/11,670), modes (CAUSE_SUPPORTED/CHANGE_ONLY/DISPUTED_CAUSE), research status in DATA only (`reports/wo-c1/hf1-narrative-enrichment.md`).
+- [x] N1: real Cause/Driver research on the 200-change PoC (SPARQL+extract pipeline, QA demotion gates), Narrative v2 (120–220 words), DRIVER data group (`reports/wo-c1/n1-cause-driver-report.md`); scaling beyond PoC gated on review.
+- [x] N2: historical-researcher voice (meta-narrator CI linter, 0 hits), HISTORICAL_TRANSITION/DATASET_BOUNDARY classification, Data Note group (`reports/wo-c1/n2-report.md`).
+- [x] N3: four-stream research workspace (Wikidata statements + Wikipedia History sections genuinely consumed), bounded LLM authoring with claim-level verification, honest 200-case dispositions (160 verified / 40 withheld) (`reports/wo-n3/08-implementation-summary.md`); runtime wiring gated on manual review.
+- [x] N4: Entity+Year primary narrative (union of Wikidata/Wikipedia/HA-KG), 653 contexts / 185 entities authored+verified, runtime integration with fallback tiers (`reports/wo-n4/08-implementation-summary.md`); full-dataset rollout gated on review.
+
+
+## Milestone 10 — WO-N5 Complete Union Historical Narrative
+
+Work order: `2026-09-07() Project_Alexandria_OMP_WO-N5_Complete_Union_Historical_Narrative_v1.0.md`
+
+- [x] Phase 0 audit: handover figures reconciled against disk; restrictions and placeholders located (`reports/wo-n5/00-current-state-and-root-cause.md`).
+- [x] Word limits, top-k pruning, Wikidata PID whitelist and passage caps removed (union contract enforced).
+- [x] N5 entity-source corpus retrieval (Wikipedia + History-of articles, full sections; all Wikidata claims; QID labels resolved).
+- [x] Full Entity–Time inventory: 3,004 entities / 8,467 contexts (v2 coverage ledgers, sentence-group temporal scoping, fingerprint carry-over).
+- [x] Chunked composition authoring + §9.2 coverage audit tooling (0 unexplained gaps on sealed cases).
+- [x] Acceptance cases authored, sealed and browser-verified: France 1945, Spain 1938, Hungary (1700–1800 inside 1300–1920), Namibia 1945, Ottoman 1700, no-K2-change cases. Runtime 646 approved narratives.
+- [x] Deep links (?entity&year) functional; year/entity load race fixed; honest out-of-span state.
+- [x] Tests 388/388, typecheck, build, browser smoke (`reports/wo-n5/`).
+- [ ] Full-dataset external-source retrieval + authoring for the remaining contexts (retrieval running as detached supervised process `n5-retrieval`, ~415+/3,004 corpora at R1 checkpoint; authoring completes after retrieval per fingerprint sequencing — see `reports/wo-n5-resume/`).
+Exit criteria (M9):
+
+- MVP pipeline reproducible via `npm run build:wo-c1`; panel preserves left/globe/right layout; no unsupported causal claims (test-enforced).
+
+Exit criteria (M10):
+
+- All eligible Entity–Time contexts have a ledgered three-stream attempt and either an approved union account or an honest incomplete state; coverage audit shows 0 unexplained gaps on sealed cases; runtime serves approved accounts for every authored context.
+
+## Milestone 7 — Temporal normalization (Step 07)
+
+Target: 1 day
+
+- [x] Inspect Step 06 outputs and schema
+- [x] Create Python deterministic temporal parser
+- [x] Create Local Qwen fallback client
+- [x] Process all 178,934 Step 06 facts
+- [x] Output normalized temporal data
+- [x] Final validation (0 issues)
+
+Exit criteria:
+
+- 52,217 facts deterministically normalized (29.2%)
+- 126,717 unresolved (documented, no fabricated data)
+- Step 06 files unchanged
+- Deterministic parser handles: year ranges, BCE/BC/CE/AD, centuries, decades, circa, before/after
+- Local Qwen available but results validated before acceptance
+- Output compatible with existing TemporalNormalization schema
+
+## Milestone 8 — Historical Timeline (Step 08)
+
+Target: 1 day
+
+- [x] Inspect Step 07 schema
+- [x] Create Python timeline builder script
+- [x] Build entity-level timelines (1,573 entities)
+- [x] Full run on all 178,934 facts
+- [x] Final validation (0 issues)
+
+Exit criteria:
+
+- 52,217 timeline items across 1,573 entities
+- Temporal type classification: POINT 45,854 / RANGE 5,673 / APPROXIMATE 674
+- Overlap (204,016) and conflict (35,774) information preserved
+- Unresolved facts counted per entity, NOT placed on timeline
+- Provenance preserved (factId, source, method trackable)
+- Step 06/07 files unchanged
+- Step 09 not started
+
+## Milestone 11 — Korea 1500 CE regional-history pilot
+
+Work order: `2026-12-11() OMP_HistoryAtlas_Korea_1500CE.md` (one region, two
+windows: the year 1500 and the century 1500–1599).
+
+- [x] Spatial scope resolved through the real click path: 1500 slice feature `NAME="Korea"` containing Hanyang → `ha:polity:korea` → Joseon (`Q28179`); geometry bbox + sha256 + neighbour slices recorded (`reports/pilot-korea-1500/01-spatial-scope.md`).
+- [x] Wikipedia/Wikidata baseline with revision ids (8 wiki sources, 6 wikidata snapshots, 5 wikitext pins).
+- [x] Independent web discovery (1500 and 1500–1599) with a 62-entry search log and per-hit adopt/reject reasons.
+- [x] Per-event enrichment from 실록 / 한국민족문화대백과사전 / 국사편찬위원회 pages (39 pinned snapshots).
+- [x] Merge into one ledger: 85 unique records from 102 raw research rows, 14 merged clusters, every evidence excerpt verified against a pinned snapshot (0 FAIL).
+- [x] Pure query-window filter (`src/history/window.ts`): occurrence vs ongoing state, precision preserved, open ends kept open.
+- [x] Fixed comparison table regression: 1500 → 2 cases, 1500–1599 → 5 cases, 1636–1637 excluded (audit + vitest).
+- [x] Panel section with the 1500 / 1500–1599 toggle, evidence-linked narrative sentences, and per-row source buttons.
+- [x] Tests, typecheck of touched files, `vite build`, browser smoke of the panel and window switch.
+- [x] Click path caveat resolved by the unnamed-overlay fallback (D-072): when the topmost picked object cannot be named, the highest named object under the pointer wins (measured: 75 of 30,023 interior samples across 53 slices; verified in the browser at the Seoul pixels — 143 fallback resolutions in one sweep). Pixels covered only by nameless polygons keep the neutral unmatched state; a dataset merge is still a separate, reviewable repair.
+
+Exit criteria:
+
+- Region + windows resolve deterministically and reproducibly (`resolve-scope.ts`).
+- Published rows: 78 of 85 (every published row is adopted, evidence-backed and inside a window).
+- Narrative sentences: 16 of 16 carry at least one resolvable evidence link.
+- No inferred dates: 64 of the 100 years carry no dated event and are reported as gaps.
+- Not in scope (follow-up decisions): global rollout, dataset-level polygon merge, drill-pick fallback for unnamed overlays.
 
 ## Post-launch backlog
 

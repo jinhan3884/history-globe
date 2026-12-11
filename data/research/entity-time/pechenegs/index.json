@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pechenegs",
+  "entity_name": "Pechenegs",
+  "contexts": [
+    {
+      "context_id": "ctx:pechenegs:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Pechenegs, 900–900",
+      "narrative_text": "At the recorded boundary date of 900, the documented record describes the Pechenegs' standing position in the steppe. Originally, the Pechenegs had their dwelling on the river Atil (Volga), and likewise on the river Geïch [P5]. Driven further west by the Khazars and Cumans by 889, the Pechenegs in turn drove the Magyars west of the Dnieper River [P7]. By the 9th and 10th centuries, Pechenegs controlled much of the steppes of southeast Europe and the Crimean Peninsula; although an important factor in the region, like most nomadic tribes their concept of statecraft failed to go beyond random attacks on neighbours and spells as mercenaries for other powers; in the 9th century, the Pechenegs began a period of wars against Kievan Rus', launching raids into the lands of Rus' for more than two centuries, sometimes escalating into full-scale wars (like the 920 war on the Pechenegs by Igor of Kiev) [P13]. Ibn Khordadbeh (c. 820-912 CE), Mahmud al-Kashgari (11th century), and Muhammad al-Idrisi (1100-1165) were among the Muslim geographers who recorded them [P2]. The Pechenegs are recorded in registry form with their inception entered for 860 [S3][S1].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (39 Pechenegs:outOfScopeParagraphs, 18 Pechenegs:inScopeParagraphs, 14 passages); WIKIDATA: USED (2 outOfScopeStatements, 14 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

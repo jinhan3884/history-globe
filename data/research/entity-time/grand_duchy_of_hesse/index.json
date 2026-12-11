@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:grand_duchy_of_hesse",
+  "entity_name": "Grand Duchy of Hesse",
+  "contexts": [
+    {
+      "context_id": "ctx:grand_duchy_of_hesse:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Grand Duchy of Hesse, 1815–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the Grand Duchy's earlier history and registry data.\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. The state's recorded position lay at the coordinates given for the grand duchy [S4], with German recorded in registry form [S18].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (108 Grand Duchy of Hesse:outOfScopeParagraphs, 136 Grand Duchy of Hesse:inScopeParagraphs, 117 passages); WIKIDATA: USED (6 outOfScopeStatements, 30 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

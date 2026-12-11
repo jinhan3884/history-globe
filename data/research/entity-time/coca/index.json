@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:coca",
+  "entity_name": "Coca",
+  "contexts": [
+    {
+      "context_id": "ctx:coca:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Coca: historical territory and polity, 1492–1492",
+      "narrative_text": "The territory associated with Coca in the year 1492 is recorded through spatial measurement as maintaining an extent of zero square kilometres, with no area added or lost, yielding a net change of zero [K2]. Two changes were recorded for this observation, though the total area remained unchanged at zero before and after [K2]. No expansion of territory and no contraction occurred, as the added and lost measurements both stand at zero kilometres squared [K2]. The historical state of Coca at this date is therefore characterised by stability in measured extent, with no growth or reduction in the figures available [K2].\n\nBecause the only evidence available concerns these spatial measurements, the political, social, or economic conditions of Coca in 1492 cannot be described from the material at hand. The reasons for the recorded changes, despite the unaltered total area, are not explained by the evidence, and the direct cause remains unresolved after research [K2]. Likewise, nothing in the evidence establishes whether this observation represents the beginning or the end of the period for which records exist, and no founding or dissolution may be inferred from the figures alone [K2]. The year 1492 thus stands as a dated point at which Coca's measured extent was fixed at zero square kilometres, with the two recorded changes producing no net alteration whatsoever [K2]. Any further characterization of Coca at this moment would exceed what the surviving measurements support [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

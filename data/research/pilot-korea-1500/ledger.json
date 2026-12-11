@@ -1,0 +1,4545 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T04:46:17.076Z",
+  "region": {
+    "pilot": "korea-1500",
+    "entityId": "ha:polity:korea",
+    "clickedFeatureName": "Korea",
+    "polityLabel": "Joseon",
+    "wikidataId": "Q28179",
+    "sourceBoundaryYear": 1500,
+    "geometrySha256": "bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50",
+    "bounds": {
+      "minLon": 124.69365981539843,
+      "minLat": 34.26900442691211,
+      "maxLon": 129.6412611337578,
+      "maxLat": 41.65584906192188
+    },
+    "windows": [
+      {
+        "label": "1500",
+        "from": 1500,
+        "toExclusive": 1501
+      },
+      {
+        "label": "1500–1599",
+        "from": 1500,
+        "toExclusive": 1600
+      }
+    ],
+    "notes": "research polygon = 1500 slice feature NAME \"Korea\" containing Hanyang (Seoul) (126.9779, 37.5663)"
+  },
+  "records": [
+    {
+      "recordId": "kv:evt:joseon-in-force-1500",
+      "caseId": "kv:evt:joseon-in-force-1500",
+      "label": "조선 왕조(1500년에 존속)",
+      "labelEn": "Joseon polity in force during 1500",
+      "type": "state",
+      "agent": "Joseon (dynasty/kingdom)",
+      "kind": "ONGOING_STATE",
+      "startYear": 1392,
+      "endYear": 1897,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "1392–1897",
+      "placeName": "Hanseong (Seoul); Korean Peninsula",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:cache-wikidata-q28179",
+        "src:enwiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1392|1897|조선왕조",
+      "notes": "Polity-level state asserted for the 1500 slice; inception/dissolution from Wikidata (lunar-calendar inception +1392-08-05)."
+    },
+    {
+      "recordId": "kv:fix:yeonsangun-reign-1494-1506",
+      "caseId": "kv:fix:yeonsangun-reign-1494-1506",
+      "label": "연산군 재위",
+      "labelEn": "Reign of Yeonsangun",
+      "type": "REIGN",
+      "agent": "연산군",
+      "kind": "ONGOING_STATE",
+      "startYear": 1494,
+      "endYear": 1506,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "재위: 1494~1506",
+      "placeName": "한양",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0036803",
+        "src:enwiki-yeonsangun-reign",
+        "src:enwiki-joseon",
+        "src:encykorea-yeonsangun"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION",
+        "WIKI_BASELINE",
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:yeonsangun-reign-1500",
+        "kv:evt:yeonsangun-reign"
+      ],
+      "clusterKey": "ONGOING_STATE|1494|1506|연산군재위",
+      "notes": "Reign span as the encyclopedia states it; no day-level dates are claimed."
+    },
+    {
+      "recordId": "kv:evt:hongzhi-eraname-1500",
+      "caseId": "kv:evt:hongzhi-eraname-1500",
+      "label": "명 홍치 연호 사용(1500년)",
+      "labelEn": "Ming Hongzhi era name used in Joseon during 1500",
+      "type": "diplomacy",
+      "agent": "Joseon / Ming dynasty",
+      "kind": "ONGOING_STATE",
+      "startYear": 1495,
+      "endYear": 1505,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "Hongchi (Hongzhi) (홍치/弘治): 1495–1505",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:enwiki-yeonsangun-reign"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1495|1505|명홍치연호사용",
+      "notes": "Calendar/diplomatic usage in force during 1500 (Joseon adopted Ming era names)."
+    },
+    {
+      "recordId": "kv:evt:literati-purges-ongoing-1500",
+      "caseId": "kv:evt:literati-purges-ongoing-1500",
+      "label": "사화(1500년 당시 진행 중)",
+      "labelEn": "Korean literati purges in progress (1498–1506)",
+      "type": "purge",
+      "agent": "Yeonsangun's court / Hungu faction",
+      "kind": "ONGOING_STATE",
+      "startYear": 1498,
+      "endYear": 1506,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "between 1498 and 1506",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-joseon",
+        "src:enwiki-history-of-joseon-lit"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1498|1506|사화",
+      "notes": "State in force during 1500 (start 1498 predates the window). Individual purges of 1504/1519/1545 are separate events."
+    },
+    {
+      "recordId": "kv:evt:changnyeong-born-1500",
+      "caseId": "kv:evt:changnyeong-born-1500",
+      "label": "창녕대군 이성 출생",
+      "labelEn": "Birth of Grand Prince Changnyeong (Yi Seong), third son of Yeonsangun",
+      "type": "succession",
+      "agent": "Yeonsangun's court / Grand Prince Changnyeong",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "18 June 1500",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-yeonsangun"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|창녕대군이성출생",
+      "notes": "Only explicitly 1500-dated occurrence found; the page gives a Gregorian birth date."
+    },
+    {
+      "recordId": "kv:evt:eom-gwiseon-party-inquiry",
+      "caseId": "kv:evt:eom-gwiseon-party-inquiry",
+      "label": "정승들에게 엄귀손이 홍길동의 무리임을 추궁하다",
+      "labelEn": "Ministers questioned over Eom Gwiseon as Hong's accomplice",
+      "type": "사법/재판",
+      "agent": "연산군·영의정 한치형·좌의정 성준·우의정 이극균",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 39권, 연산 6년 11월 28일 무인 / 1500년",
+      "placeName": "조선 한성",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:sillok-kja-1500-11-28"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|정승들에게엄귀손이홍길동의무리임을추궁하다",
+      "notes": "홍길동의 초사(招辭)를 근거로 엄귀손을 '바로 같은 무리'로 지목."
+    },
+    {
+      "recordId": "kv:evt:eom-gwiseon-punishment-debated",
+      "caseId": "kv:evt:eom-gwiseon-punishment-debated",
+      "label": "홍길동을 도와준 엄귀손의 처벌을 의논하다",
+      "labelEn": "Punishment of Eom Gwiseon debated",
+      "type": "사법/재판",
+      "agent": "의금부·윤필상·어세겸·한치형·성준·이극균",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 39권, 연산 6년 10월 28일 기유 / 1500년",
+      "placeName": "조선 한성",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:sillok-kja-1500-10-28"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|홍길동을도와준엄귀손의처벌을의논하다",
+      "notes": "의금부의 杖一百·流三千里 의견에 대해 정승들이 각각 의견을 진술, 한치형의 의논을 따름."
+    },
+    {
+      "recordId": "kv:evt:eonyang-eupseong-stone-rebuilt",
+      "caseId": "kv:evt:eonyang-eupseong-stone-rebuilt",
+      "label": "울주 언양읍성을 석성으로 개축하다",
+      "labelEn": "Eonyang eupseong rebuilt in stone",
+      "type": "군사/축성",
+      "agent": "언양현감 이담룡(李聃龍)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년(연산군 6)",
+      "placeName": "울주(울산) 언양",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-eonyang-eupseong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|울주언양읍성을석성으로개축하다",
+      "notes": "이전의 토성(1390년 축조, 『경상도속찬지리지』)을 석성으로 개축, 둘레 3,064척·높이 13척."
+    },
+    {
+      "recordId": "kv:evt:gim-geukseong-ming-envoy",
+      "caseId": "kv:evt:gim-geukseong-ming-envoy",
+      "label": "김극성이 서장관으로 명에 다녀오다",
+      "labelEn": "Kim Geukseong returns from a mission to Ming as seojanggwan",
+      "type": "외교",
+      "agent": "서장관 김극성(金克成)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년",
+      "placeName": "조선 → 명(북경)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:encykorea-gim-geukseong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|김극성이서장관으로명에다녀오다",
+      "notes": "명에 다녀온 뒤 북평사가 되었다고만 기록, 출발·귀환 월일은 미상."
+    },
+    {
+      "recordId": "kv:evt:gim-yeongjeong-ming-envoy",
+      "caseId": "kv:evt:gim-yeongjeong-ming-envoy",
+      "label": "김영정이 정조사로 명에 다녀오다",
+      "labelEn": "Kim Yeongjeong returns from a mission to Ming",
+      "type": "외교",
+      "agent": "정조사 김영정(金永貞)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 37권, 연산 6년 3월 14일",
+      "placeName": "조선 → 명(북경)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|김영정이정조사로명에다녀오다",
+      "notes": "백과 항목이 인용한 실록 기사 \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\"(1500-03-14)."
+    },
+    {
+      "recordId": "kv:evt:gwon-geon-yeokdae-myeonggam",
+      "caseId": "kv:evt:gwon-geon-yeokdae-myeonggam",
+      "label": "권건 등이 『역대명감』을 편찬하다",
+      "labelEn": "Gwon Geon and others compile 'Yeokdae Myeonggam'",
+      "type": "문화/출판",
+      "agent": "병조참판 권건·성현 등",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년",
+      "placeName": "조선 한성",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-gwon-geon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|권건등이『역대명감』을편찬하다",
+      "notes": "『역대명감(歷代明鑑)』. 12월 29일 실록의 성현 편찬 기사와 대응."
+    },
+    {
+      "recordId": "kv:evt:haeinsa-tripitaka-printed",
+      "caseId": "kv:evt:haeinsa-tripitaka-printed",
+      "label": "해인사에서 대장경을 인출하다",
+      "labelEn": "Tripitaka printed at Haeinsa",
+      "type": "종교/출판",
+      "agent": "등곡(학조) 등",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년 봄 (『인성대장경발』)",
+      "placeName": "경상도 합천 해인사",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-hyeonsu-jeseung-beopsu"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|해인사에서대장경을인출하다",
+      "notes": "왕의 무강과 원자의 보체를 빌기 위해 대장경을 인출했다고 함. 계절(봄)까지만 특정."
+    },
+    {
+      "recordId": "kv:evt:hong-collaborators-exiled",
+      "caseId": "kv:evt:hong-collaborators-exiled",
+      "label": "홍길동의 죄를 알고도 고발하지 않은 권농·이정들을 변방으로 옮기다",
+      "labelEn": "Hong Gildong's un-reported collaborators exiled to the frontier",
+      "type": "사법/행정",
+      "agent": "의금부 위관 한치형·연산군",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 39권, 연산 6년 12월 29일 기유 / 1500년",
+      "placeName": "조선",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:sillok-kja-1500-12-29"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|홍길동의죄를알고도고발하지않은권농이정들을변방으로옮기다",
+      "notes": "권농·이정·유향소 품관을 변방으로 이주시키라는 한치형의 건의를 연산군이 윤허."
+    },
+    {
+      "recordId": "kv:evt:hong-gildong-captured",
+      "caseId": "kv:evt:hong-gildong-captured",
+      "label": "강도 홍길동을 체포하다",
+      "labelEn": "Hong Gildong captured",
+      "type": "치안/도적",
+      "agent": "조선 조정(의금부·영의정 한치형 등 3정승이 연산군에게 보고)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 39권, 연산 6년 10월 22일 계묘 / 1500년 명 홍치(弘治) 13년",
+      "placeName": "조선",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:sillok-kja-1500-10-22"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|강도홍길동을체포하다",
+      "notes": "실록은 3정승이 '강도 홍길동을 잡았다'고 아뢴 일을 10월 22일 기사로 기록. 체포 장소는 이 기사에 없음."
+    },
+    {
+      "recordId": "kv:evt:hwangbangchon-byeolgeup-mungi",
+      "caseId": "kv:evt:hwangbangchon-byeolgeup-mungi",
+      "label": "'황방촌 유물' 별급문기가 작성되다",
+      "labelEn": "Property-deed (byeolgeup-mungi) written in 1500",
+      "type": "경제/문서",
+      "agent": "황정(黃珽)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년(연산군 6)",
+      "placeName": "경상북도 문경",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-hwangbangchon-yumul"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|황방촌유물별급문기가작성되다",
+      "notes": "황희(黃喜)의 증손 황정이 아들에게 논 25두락지와 유물을 별급한 문서."
+    },
+    {
+      "recordId": "kv:evt:hyeonsu-jeseung-beopsu-printed",
+      "caseId": "kv:evt:hyeonsu-jeseung-beopsu-printed",
+      "label": "『현수제승법수』를 봉서사에서 간행하다",
+      "labelEn": "'Hyeonsu Jeseung Beopsu' printed at Bongseosa",
+      "type": "종교/출판",
+      "agent": "해인사 승려 등곡(학조)·계은 등",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "홍치 13년(1500) 7월 자자월",
+      "placeName": "경상도 합천 가야산 봉서사",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-hyeonsu-jeseung-beopsu"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|『현수제승법수』를봉서사에서간행하다",
+      "notes": "발문 \"弘治十三年庚申自恣月海印寺老衲燈谷跋\". 자자월(自恣月)은 음력 7월."
+    },
+    {
+      "recordId": "kv:evt:igukgyun-woouijeong",
+      "caseId": "kv:evt:igukgyun-woouijeong",
+      "label": "이극균이 우의정이 되다",
+      "labelEn": "Yi Geukgyun becomes Right State Councillor",
+      "type": "정치/인사",
+      "agent": "이극균(李克均)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년",
+      "placeName": "조선 한성",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-igukgyun"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|이극균이우의정이되다",
+      "notes": "이듬해 좌의정 성준과 함께 『서북제번기』·『서북지도』 편찬."
+    },
+    {
+      "recordId": "kv:evt:joseon-golden-age-16c",
+      "caseId": "kv:evt:joseon-golden-age-16c",
+      "label": "조선 문화·과학의 융성(16세기)",
+      "labelEn": "Joseon cultural and scientific flourishing in the 15th–16th centuries",
+      "type": "culture",
+      "agent": "Joseon court and scholar-officials",
+      "kind": "ONGOING_STATE",
+      "startYear": 1500,
+      "endYear": 1599,
+      "precision": "CENTURY",
+      "endPrecision": "CENTURY",
+      "sourcePeriodText": "During the 15th and 16th centuries",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:cache-wiki-korea"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1500|1599|조선문화과학의융성",
+      "notes": "Source states a 15th–16th-century span; clipped to the [1500,1600) window for this pilot."
+    },
+    {
+      "recordId": "kv:evt:joseon-ming-tribute-1500-1600",
+      "caseId": "kv:evt:joseon-ming-tribute-1500-1600",
+      "label": "조선–명 사대·조공 관계 (Joseon as nominal tributary of Ming)",
+      "labelEn": null,
+      "type": "diplomacy/institution",
+      "agent": "Joseon & Ming",
+      "kind": "ONGOING_STATE",
+      "startYear": 1500,
+      "endYear": 1600,
+      "precision": "RANGE",
+      "endPrecision": "YEAR",
+      "sourcePeriodText": "Joseon was a nominal tributary state of China but exercised full sovereignty",
+      "placeName": "Joseon / Ming China",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:cache-wikipedia-korea",
+        "src:wikidata-q28179"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1500|1600|조선–명사대조공관계",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:mado-waebyeon",
+      "caseId": "kv:evt:mado-waebyeon",
+      "label": "마도왜변",
+      "labelEn": "Mado waebyeon (Japanese pirate raid)",
+      "type": "전쟁/왜구",
+      "agent": "왜구·조선 조정",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년",
+      "placeName": "전라도 마도(마도포진 일대)",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-jindo-namdo-jinseong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|마도왜변",
+      "notes": "왜구 침입 사건. 연도(1500)만 특정되며 월일은 사료에 없음. 진도 남도진성 축성 시기 추정의 근거."
+    },
+    {
+      "recordId": "kv:evt:namdo-jinseong-built",
+      "caseId": "kv:evt:namdo-jinseong-built",
+      "label": "진도 남도진성을 축성하다",
+      "labelEn": "Namdo jinseong fortress built at Jindo",
+      "type": "군사/축성",
+      "agent": "조선(전라우수영)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": 1501,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "1500∼1501년경",
+      "placeName": "전라도 진도 임회면",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-jindo-namdo-jinseong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|1501|진도남도진성을축성하다",
+      "notes": "마도포진(1499년 논의 후 축성)과 목포진성(1501년) 사이로 미루어 1500~1501년경으로 추정."
+    },
+    {
+      "recordId": "kv:evt:sin-galpa-jin-fortress",
+      "caseId": "kv:evt:sin-galpa-jin-fortress",
+      "label": "신갈파진에 석성을 쌓다",
+      "labelEn": "Stone fortress built at Sin-Galpajin",
+      "type": "군사/축성",
+      "agent": "조선(권관 1인 파견)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년(연산군 6)",
+      "placeName": "함경남도 삼수군 압록강변",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-sin-galpa-jin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|신갈파진에석성을쌓다",
+      "notes": "주위둘레 610척·높이 8척의 석성, 권관 1인 배치."
+    },
+    {
+      "recordId": "kv:evt:woljeongsa-tripitaka-printed",
+      "caseId": "kv:evt:woljeongsa-tripitaka-printed",
+      "label": "월정사에서 팔만대장경을 인출하다",
+      "labelEn": "Tripitaka printed for Woljeongsa",
+      "type": "종교/출판",
+      "agent": "조선 불교계",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년(연산군 6)",
+      "placeName": "오대산 월정사",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-woljeongsa-tripitaka"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|월정사에서팔만대장경을인출하다",
+      "notes": "1393·1458·1500년 등에 걸쳐 인출된 팔만대장경 중 1500년 인출 기록."
+    },
+    {
+      "recordId": "kv:evt:yeokdae-jewang-simun-compiled",
+      "caseId": "kv:evt:yeokdae-jewang-simun-compiled",
+      "label": "대제학 성현이 역대 제왕의 시문과 잡저를 편찬하여 올리다",
+      "labelEn": "Seong Hyeon submits a compilation of past kings' writings",
+      "type": "문화/출판",
+      "agent": "대제학 성현(成俔)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 39권, 연산 6년 12월 29일 기유 / 1500년",
+      "placeName": "조선 한성",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:sillok-kja-1500-12-29"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|대제학성현이역대제왕의시문과잡저를편찬하여올리다",
+      "notes": "『연산군일기』 12월 29일 일별목록 제목. 권건 항목의 『역대명감』 편찬(1500)과 같은 편찬 사업으로 보이나 별도 기사."
+    },
+    {
+      "recordId": "kv:fix:biyungsa-established-1500",
+      "caseId": "kv:fix:biyungsa-established-1500",
+      "label": "비융사 설치",
+      "labelEn": "Establishment of the Biyungsa armoury office",
+      "type": "OFFICE_FOUNDED",
+      "agent": "조선 조정 (한치형 건의)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1500년(연산군 6)",
+      "placeName": null,
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0025215"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|비융사설치",
+      "notes": "No source gives the office's street address, so no point is placed on the globe."
+    },
+    {
+      "recordId": "kv:fix:biyungsa-operating-1500-1504",
+      "caseId": "kv:fix:biyungsa-operating-1500-1504",
+      "label": "비융사 운영",
+      "labelEn": "Biyungsa in operation",
+      "type": "OFFICE_IN_OPERATION",
+      "agent": "조선 조정",
+      "kind": "ONGOING_STATE",
+      "startYear": 1500,
+      "endYear": 1504,
+      "precision": "RANGE",
+      "endPrecision": "YEAR",
+      "sourcePeriodText": "1500년(연산군 6) 창설 … 1504년(연산군 10)에 혁파",
+      "placeName": null,
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0025215"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1500|1504|비융사운영",
+      "notes": "State row for the office; counted separately from the installation row."
+    },
+    {
+      "recordId": "kv:evt:gapja-sahwa-1504",
+      "caseId": "kv:evt:gapja-sahwa-1504",
+      "label": "갑자사화",
+      "labelEn": "Gapja Sahwa (Second literati purge, 1504)",
+      "type": "purge",
+      "agent": "Yeonsangun; Im Sa-hong",
+      "kind": "OCCURRENCE",
+      "startYear": 1504,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1504",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-literati-purges",
+        "src:kowiki-joseon",
+        "src:enwiki-yeonsangun"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "WIKI_BASELINE",
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:gapja-sahwa-1504"
+      ],
+      "clusterKey": "OCCURRENCE|1504|null|갑자사화",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:fix:biyungsa-abolished-1504",
+      "caseId": "kv:fix:biyungsa-abolished-1504",
+      "label": "비융사 혁파",
+      "labelEn": "Abolition of the Biyungsa",
+      "type": "OFFICE_ABOLISHED",
+      "agent": "조선 조정",
+      "kind": "OCCURRENCE",
+      "startYear": 1504,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1504년(연산군 10)",
+      "placeName": null,
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0025215"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1504|null|비융사혁파",
+      "notes": "End row for the same office; only the century window shows it."
+    },
+    {
+      "recordId": "kv:evt:jungjong-reign-1506",
+      "caseId": "kv:evt:jungjong-reign-1506",
+      "label": "중종 치세",
+      "labelEn": "Reign of Jungjong",
+      "type": "state",
+      "agent": "Jungjong of Joseon",
+      "kind": "ONGOING_STATE",
+      "startYear": 1506,
+      "endYear": 1544,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "28 September 1506 – 9 December 1544",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-jungjong"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1506|1544|중종치세",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:yeonsangun-death-1506",
+      "caseId": "kv:evt:yeonsangun-death-1506",
+      "label": "Death of deposed King Yeonsangun",
+      "labelEn": null,
+      "type": "death",
+      "agent": "Yeonsangun (deposed)",
+      "kind": "OCCURRENCE",
+      "startYear": 1506,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "Just two months later, on Nov. 8, 1506, King Yeonsangun died at the age of 31 from an epidemic",
+      "placeName": "Gyodong Island (Ganghwa)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:keaf-banjeong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1506|null|deathofdeposedkingyeonsangun",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:fix:jungjong-coup-1506",
+      "caseId": "kv:fix:jungjong-coup-1506",
+      "label": "중종반정",
+      "labelEn": "Jungjong coup (중종반정)",
+      "type": "COUP",
+      "agent": "성희안·박원종 등 훈구세력",
+      "kind": "OCCURRENCE",
+      "startYear": 1506,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "1506년(연산군 12) / P585 = +1506-09-02",
+      "placeName": "한양",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0053933",
+        "src:wd:search:중종반정",
+        "src:kowiki-jungjong-coup",
+        "src:enwiki-yeonsangun-dethrone",
+        "src:enwiki-jungjong",
+        "src:kowiki-joseon",
+        "src:kowiki-history-of-joseon",
+        "src:enwiki-history-of-joseon-lit",
+        "src:keaf-banjeong",
+        "src:enwiki-literati-purges"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION",
+        "WIKI_BASELINE",
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:jungjong-coup-1506",
+        "kv:evt:jungjong-banjeong-1506"
+      ],
+      "clusterKey": "OCCURRENCE|1506|null|중종반정",
+      "notes": "Deposes the king in power during 1500; must not appear in the 1500 window."
+    },
+    {
+      "recordId": "kv:evt:sampo-waeran-1510",
+      "caseId": "kv:evt:sampo-waeran-1510",
+      "label": "삼포왜란 (Disturbance of the Three Ports)",
+      "labelEn": null,
+      "type": "revolt/war",
+      "agent": "Japanese residents/So clan vs Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1510,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "April 1510",
+      "placeName": "Dongnae, Changwon, Ulsan (southern coast)",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1510|null|삼포왜란",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:imshin-yakjo-1512",
+      "caseId": "kv:evt:imshin-yakjo-1512",
+      "label": "임신약조 (Imshin Treaty reopening limited Japan trade)",
+      "labelEn": null,
+      "type": "treaty/diplomacy",
+      "agent": "Joseon & Tsushima/Muromachi",
+      "kind": "OCCURRENCE",
+      "startYear": 1512,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "in 1512 (Jungjong 7)",
+      "placeName": "South-eastern coast / Tsushima",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1512|null|임신약조",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hyangnyeonggwa-1518-1519",
+      "caseId": "kv:evt:hyangnyeonggwa-1518-1519",
+      "label": "현량과 시행 (Establishment/operation of the Hyangnyeonggwa recommendation examination)",
+      "labelEn": null,
+      "type": "institutional_reform",
+      "agent": "Jungjong court / Sarim",
+      "kind": "OCCURRENCE",
+      "startYear": 1518,
+      "endYear": 1519,
+      "precision": "RANGE",
+      "endPrecision": "YEAR",
+      "sourcePeriodText": "제정 시기 1518(중종 13) … 시행 시기 1519(중종 14)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-hyangnyeonggwa",
+        "src:historynet-gimyo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1518|1519|현량과시행",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:sogyeokseo-abolition-1518",
+      "caseId": "kv:evt:sogyeokseo-abolition-1518",
+      "label": "소격서 혁파 (Abolition of the Sogyeokseo, Daoist office)",
+      "labelEn": null,
+      "type": "institutional_reform",
+      "agent": "Jungjong / Cho Kwangjo's Sarim",
+      "kind": "OCCURRENCE",
+      "startYear": 1518,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1518년(중종 13)에는 ... 소격서(昭格署)의 폐지를 추진하였다",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:historynet-gimyo",
+        "src:encykorea-gimyo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1518|null|소격서혁파",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:gimyo-sahwa-1519",
+      "caseId": "kv:evt:gimyo-sahwa-1519",
+      "label": "기묘사화 (Gimyo Sahwa, Third Literati Purge)",
+      "labelEn": "Gimyo Sahwa (Third literati purge, 1519)",
+      "type": "purge/political",
+      "agent": "Jungjong & Hungu ministers (Nam Kon, Sim Chong, Hong Kyongju)",
+      "kind": "OCCURRENCE",
+      "startYear": 1519,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "1519년(중종 14) 11월",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-gimyo",
+        "src:historynet-gimyo",
+        "src:enwiki-literati-purges",
+        "src:enwiki-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:gimyo-sahwa-1519"
+      ],
+      "clusterKey": "OCCURRENCE|1519|null|기묘사화",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:busanpo-reopen-1521",
+      "caseId": "kv:evt:busanpo-reopen-1521",
+      "label": "부산포 재개 (Busanpo reopened to Japanese trade)",
+      "labelEn": null,
+      "type": "trade/diplomacy",
+      "agent": "Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1521,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "In August of 1521 (16th year of King Jungjong), Busanpo was reopened in addition to Jepo",
+      "placeName": "Busanpo",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1521|null|부산포재개",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:sinmyo-muok-1521",
+      "caseId": "kv:evt:sinmyo-muok-1521",
+      "label": "신사무옥 (Sinmyo muok / 'Xinsi' treason case)",
+      "labelEn": null,
+      "type": "purge/political",
+      "agent": "Sim Chong & Nam Kon faction",
+      "kind": "OCCURRENCE",
+      "startYear": 1521,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1521년(중종 16)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:historynet-gimyo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1521|null|신사무옥",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:three-ports-quota-1523",
+      "caseId": "kv:evt:three-ports-quota-1523",
+      "label": "Increase of Japanese trade ship quota",
+      "labelEn": null,
+      "type": "trade/diplomacy",
+      "agent": "Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1523,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "in the 18th year (1523), five ships were added to the trade quota",
+      "placeName": "South-eastern ports",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1523|null|increaseofjapanesetradeshipquota",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:monks-temples-increase-1530s",
+      "caseId": "kv:evt:monks-temples-increase-1530s",
+      "label": "Rise in the number of monks and temples",
+      "labelEn": null,
+      "type": "religion/demography",
+      "agent": "Joseon Buddhist sangha",
+      "kind": "ONGOING_STATE",
+      "startYear": 1530,
+      "endYear": null,
+      "precision": "APPROX_YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "from the 1530s",
+      "placeName": "Joseon",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kj-hyujeong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1530|null|riseinthenumberofmonksandtemples",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+      "caseId": "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+      "label": "신증동국여지승람 편찬",
+      "labelEn": "Compilation of the Sinjeung Dongguk Yeoji Seungnam",
+      "type": "PUBLICATION",
+      "agent": "조선 조정 (이행 등)",
+      "kind": "OCCURRENCE",
+      "startYear": 1530,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1530년",
+      "placeName": null,
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:ek:E0033401",
+        "src:wd:search:신증동국여지승람"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1530|null|신증동국여지승람편찬",
+      "notes": "Non-political activity: keeps the century account from being war-only."
+    },
+    {
+      "recordId": "kv:evt:kim-alleo-execution-1537",
+      "caseId": "kv:evt:kim-alleo-execution-1537",
+      "label": "김안로 처형 (Fall and execution of Kim Allo)",
+      "labelEn": null,
+      "type": "purge/political",
+      "agent": "Myeongjong's court / opposition to Kim Allo",
+      "kind": "OCCURRENCE",
+      "startYear": 1537,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "resulted in his downfall and execution in 1537",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-literati-purges"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1537|null|김안로처형",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:baegundong-seowon-1543",
+      "caseId": "kv:evt:baegundong-seowon-1543",
+      "label": "백운동서원 창건 (Founding of Baegundong Seowon, later Sosu Seowon)",
+      "labelEn": null,
+      "type": "scholarship/institution",
+      "agent": "Juseobung (Josebung), Punggi magistrate",
+      "kind": "OCCURRENCE",
+      "startYear": 1543,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1543 (중종38년)",
+      "placeName": "Punggi, Gyeongsang",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:heritage-sosu",
+        "src:yeongju-sosu"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1543|null|백운동서원창건",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:jungjong-death-1544",
+      "caseId": "kv:evt:jungjong-death-1544",
+      "label": "Death of King Jungjong",
+      "labelEn": null,
+      "type": "death/accession",
+      "agent": "Jungjong",
+      "kind": "OCCURRENCE",
+      "startYear": 1544,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "When Jungjong died in 1544",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-literati-purges",
+        "src:encykorea-eulsa"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1544|null|deathofkingjungjong",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:saryangjin-waebyeon-1544",
+      "caseId": "kv:evt:saryangjin-waebyeon-1544",
+      "label": "사량진왜변 (Saryangjin Japanese raid)",
+      "labelEn": null,
+      "type": "war/piracy",
+      "agent": "Japanese pirates vs Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1544,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "in April of the 39th year of Jungjong's reign (1544)",
+      "placeName": "Saryangjin, Gyeongsang",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1544|null|사량진왜변",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:eulsa-sahwa-1545",
+      "caseId": "kv:evt:eulsa-sahwa-1545",
+      "label": "을사사화 (Eulsa Sahwa, Fourth Literati Purge)",
+      "labelEn": "Eulsa Sahwa (Fourth literati purge, 1545)",
+      "type": "purge/political",
+      "agent": "Queen Munjeong & Yun Won-hyeong (Lesser Yun)",
+      "kind": "OCCURRENCE",
+      "startYear": 1545,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1545년(명종 즉위년)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-eulsa",
+        "src:enwiki-literati-purges",
+        "src:kowiki-history-of-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:eulsa-sahwa-1545"
+      ],
+      "clusterKey": "OCCURRENCE|1545|null|을사사화",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:injong-death-myeongjong-1545",
+      "caseId": "kv:evt:injong-death-myeongjong-1545",
+      "label": "계유 (Injong dies; child Myeongjong enthroned; Munjeong regency)",
+      "labelEn": null,
+      "type": "accession/regency",
+      "agent": "Injong; Queen Munjeong; Myeongjong",
+      "kind": "OCCURRENCE",
+      "startYear": 1545,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "Injong died eight months later, resulting in the twelve-year-old Myeongjong becoming king",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-literati-purges",
+        "src:encykorea-eulsa"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1545|null|계유",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:munjeong-regent-1545",
+      "caseId": "kv:evt:munjeong-regent-1545",
+      "label": "문정왕후 수렴청정",
+      "labelEn": "Queen Munjeong's regency for Myeongjong",
+      "type": "state",
+      "agent": "Queen Munjeong (문정왕후)",
+      "kind": "ONGOING_STATE",
+      "startYear": 1545,
+      "endYear": 1553,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "1545–1553 (섭정시대는 1553년에 종결)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kowiki-history-of-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1545|1553|문정왕후수렴청정",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:jeongmi-yakjo-1547",
+      "caseId": "kv:evt:jeongmi-yakjo-1547",
+      "label": "정미약조 (Jeongmi Treaty reopening trade; Jepo closed)",
+      "labelEn": null,
+      "type": "treaty/trade",
+      "agent": "Joseon & Tsushima",
+      "kind": "OCCURRENCE",
+      "startYear": 1547,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "in 1547 (2nd year of King Myeongjong) under the Jeongmi Treaty (丁未約條)",
+      "placeName": "Busanpo/Tsushima",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1547|null|정미약조",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:yangjae-byeokseo-1547",
+      "caseId": "kv:evt:yangjae-byeokseo-1547",
+      "label": "양재역 벽서사건 → 정미사화 (Yangjae post-wall placard case)",
+      "labelEn": null,
+      "type": "purge/political",
+      "agent": "Yun Won-hyeong's Lesser Yun",
+      "kind": "OCCURRENCE",
+      "startYear": 1547,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "양재역(良才驛)의 벽서사건(1547)",
+      "placeName": "Yangjae, Gyeonggi",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:encykorea-eulsa"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1547|null|양재역벽서사건→정미사화",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:seon-gyo-orders-1550",
+      "caseId": "kv:evt:seon-gyo-orders-1550",
+      "label": "선교양종 복립 (Restoration of the Seon and Gyo Buddhist orders)",
+      "labelEn": null,
+      "type": "religion/institution",
+      "agent": "Queen Munjeong",
+      "kind": "OCCURRENCE",
+      "startYear": 1550,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "Queen Munjeong ordered the reinstatement of the Meditative Order and the Doctrinal Order in 1550",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kj-munjeong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1550|null|선교양종복립",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:monastic-exam-reinstated-1552",
+      "caseId": "kv:evt:monastic-exam-reinstated-1552",
+      "label": "승과 부활 (Reinstitution of the monastic examination and monk registration)",
+      "labelEn": null,
+      "type": "religion/institution",
+      "agent": "Queen Munjeong / monk Bou",
+      "kind": "OCCURRENCE",
+      "startYear": 1552,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "in 1552 she revived the monastic examination, which had been stopped in 1504, and it survived until 1566",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kj-munjeong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1552|null|승과부활",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:myeongjong-personal-rule-1553",
+      "caseId": "kv:evt:myeongjong-personal-rule-1553",
+      "label": "명종 친정 (Myeongjong begins personal rule)",
+      "labelEn": null,
+      "type": "accession/regency",
+      "agent": "Myeongjong",
+      "kind": "OCCURRENCE",
+      "startYear": 1553,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1553년(명종 8) 친정 이후도 그 폐단은 가시지 아니하였다",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:encykorea-eulsa",
+        "src:kj-munjeong"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1553|null|명종친정",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:eulmyo-waebyeon-1555",
+      "caseId": "kv:evt:eulmyo-waebyeon-1555",
+      "label": "을묘왜변 (Eulmyo Waebyeon, largest Japanese pirate raid)",
+      "labelEn": "Eulmyo Waebyeon (Japanese raid of 1555)",
+      "type": "war/piracy",
+      "agent": "Wang Zhi-led wako/pirates vs Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1555,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1555 (Myeongjong 10)",
+      "placeName": "Dallyangpo (Haenam), Jeju",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports",
+        "src:kowiki-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:eulmyo-waebyeon-1555"
+      ],
+      "clusterKey": "OCCURRENCE|1555|null|을묘왜변",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:jeongsa-yakjo-1557",
+      "caseId": "kv:evt:jeongsa-yakjo-1557",
+      "label": "정사약조 (Jeongsa Treaty increasing Tsushima quota)",
+      "labelEn": null,
+      "type": "treaty/trade",
+      "agent": "Joseon & Tsushima",
+      "kind": "OCCURRENCE",
+      "startYear": 1557,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "In April of the following year (Myeongjong 12), the Jeongsa Treaty (丁巳約條) was concluded",
+      "placeName": "Busanpo/Tsushima",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-three-ports"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1557|null|정사약조",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:im-kkeokjeong-1559",
+      "caseId": "kv:evt:im-kkeokjeong-1559",
+      "label": "임꺽정 출몰",
+      "labelEn": "Emergence of Im Kkeokjeong's band",
+      "type": "rebellion",
+      "agent": "Im Kkeokjeong (임꺽정)",
+      "kind": "OCCURRENCE",
+      "startYear": 1559,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1559",
+      "placeName": "Hwanghae / central Korea",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:kowiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1559|null|임꺽정출몰",
+      "notes": "연표 gives 1559년 출몰 (emergence); full revolt span not dated in our sources (see holds)."
+    },
+    {
+      "recordId": "kv:evt:munjeong-death-1565",
+      "caseId": "kv:evt:munjeong-death-1565",
+      "label": "문정왕후 사망 → 윤원형 몰락 (Death of Queen Munjeong; fall of Yun Won-hyeong)",
+      "labelEn": "Death of Queen Munjeong",
+      "type": "death/political",
+      "agent": "Queen Munjeong; Yun Won-hyeong",
+      "kind": "OCCURRENCE",
+      "startYear": 1565,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "After the death of Queen Munjeong in 1565, King Myeongjong strengthened his power and the Neo-Confucian literati (Sarimpa 士林派) came to the political forefront",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kj-munjeong",
+        "src:encykorea-eulsa",
+        "src:enwiki-literati-purges",
+        "src:kowiki-history-of-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:munjeong-death-1565"
+      ],
+      "clusterKey": "OCCURRENCE|1565|null|문정왕후사망→윤원형몰락",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:jogwangjo-posthumous-1567",
+      "caseId": "kv:evt:jogwangjo-posthumous-1567",
+      "label": "조광조 신원·영의정 추존 (Rehabilitation of Cho Kwangjo)",
+      "labelEn": null,
+      "type": "rehabilitation",
+      "agent": "Myeongjong / Seonjo court",
+      "kind": "OCCURRENCE",
+      "startYear": 1567,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1567년(명종 22)에 영의정에 추존되고 문정공의 시호가 하사되었다",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:historynet-gimyo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1567|null|조광조신원영의정추존",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:seonjo-accession-1567",
+      "caseId": "kv:evt:seonjo-accession-1567",
+      "label": "선조 즉위 (Accession of King Seonjo)",
+      "labelEn": "Accession of King Seonjo",
+      "type": "accession",
+      "agent": "Seonjo (Yi Gyun/Haseong)",
+      "kind": "OCCURRENCE",
+      "startYear": 1567,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "1567년 7월 ... 16세의 나이로 선조가 즉위하였다",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:khs-seonjo",
+        "src:enwiki-seonjo",
+        "src:kowiki-history-of-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:seonjo-accession-1567"
+      ],
+      "clusterKey": "OCCURRENCE|1567|null|선조즉위",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:seonjo-reforms-1567",
+      "caseId": "kv:evt:seonjo-reforms-1567",
+      "label": "선조 초기 유교 진흥·개혁 (Early Seonjo Confucian promotion and reforms)",
+      "labelEn": null,
+      "type": "reform",
+      "agent": "Seonjo",
+      "kind": "ONGOING_STATE",
+      "startYear": 1567,
+      "endYear": null,
+      "precision": "APPROX_YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "At the beginning of his reign, he promoted Confucianism and attempted reforms",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-seonjo",
+        "src:khs-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1567|null|선조초기유교진흥개혁",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:seonjo-reign-1567",
+      "caseId": "kv:evt:seonjo-reign-1567",
+      "label": "선조 치세",
+      "labelEn": "Reign of Seonjo",
+      "type": "state",
+      "agent": "Seonjo of Joseon",
+      "kind": "ONGOING_STATE",
+      "startYear": 1567,
+      "endYear": 1608,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "12 August 1567 – 16 March 1608",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "ONGOING_STATE|1567|1608|선조치세",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:dongseo-bundang-1575",
+      "caseId": "kv:evt:dongseo-bundang-1575",
+      "label": "동서분당 (East-West factional split)",
+      "labelEn": "Split of the Sarim into Easterners and Westerners",
+      "type": "faction/political",
+      "agent": "Sarim (Kim Hyo-won vs Sim Ui-gyeom)",
+      "kind": "OCCURRENCE",
+      "startYear": 1575,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1575년(선조 8)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:historynet-dongin",
+        "src:khs-1575",
+        "src:enwiki-seonjo",
+        "src:enwiki-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:east-west-split-1575"
+      ],
+      "clusterKey": "OCCURRENCE|1575|null|동서분당",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:itanngae-1583",
+      "caseId": "kv:evt:itanngae-1583",
+      "label": "이탕개의 난",
+      "labelEn": "Nitanggae's rebellion (Jurchen)",
+      "type": "rebellion",
+      "agent": "Nitanggae (니탕개) / Jurchen; Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1583,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1583",
+      "placeName": "Northern border (Hamgyong)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:kowiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1583|null|이탕개의난",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:gichuk-oksa-1589",
+      "caseId": "kv:evt:gichuk-oksa-1589",
+      "label": "기축옥사 (Gichuk Oksa, treason case of Jeong Yeo-rip)",
+      "labelEn": "Gichuk Treason Case (Chŏng Yŏrip, 1589)",
+      "type": "purge/political",
+      "agent": "Jeong Yeo-rip; Westerners (Chong Chol) vs Easterners",
+      "kind": "OCCURRENCE",
+      "startYear": 1589,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "1589년(선조 22) 10월",
+      "placeName": "Jeonju/Jinan, Jeolla & Hanseong",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:encykorea-gichuk",
+        "src:historynet-jeongyeorip",
+        "src:enwiki-literati-purges",
+        "src:enwiki-joseon",
+        "src:enwiki-history-of-joseon",
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:jeong-yeolip-1589"
+      ],
+      "clusterKey": "OCCURRENCE|1589|null|기축옥사",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:gichuk-aftermath-1590",
+      "caseId": "kv:evt:gichuk-aftermath-1590",
+      "label": "기축옥사 확대 (Choe Yeong-gyeong implicated and dies)",
+      "labelEn": null,
+      "type": "purge/political",
+      "agent": "Westerners / Gichuk Oksa tribunal",
+      "kind": "OCCURRENCE",
+      "startYear": 1590,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "이듬해인 1590년(선조 23)에는 양천경(梁千頃) 등이 ... 최영경이라고 무고하였다",
+      "placeName": "Jinju & Hanseong",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:historynet-jeongyeorip"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1590|null|기축옥사확대",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:tongsinsa-1590",
+      "caseId": "kv:evt:tongsinsa-1590",
+      "label": "통신사 파견 (Tongsinsa mission to Toyotomi Hideyoshi)",
+      "labelEn": null,
+      "type": "diplomacy",
+      "agent": "Joseon court (Hwang Yun-gil, Kim Song-il, Heo Song)",
+      "kind": "OCCURRENCE",
+      "startYear": 1590,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "조선은 1590년(선조 23) 정사 황윤길(黃允吉), 부사 김성일(金誠一), 종사관 허성(許筬)으로 구성된 통신사를 파견했다",
+      "placeName": "Hanseong -> Kyoto (Japan)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1590|null|통신사파견",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hideyoshi-request-1591",
+      "caseId": "kv:evt:hideyoshi-request-1591",
+      "label": "히데요시의 명 정벌 길 요구 (Hideyoshi demands passage through Korea)",
+      "labelEn": null,
+      "type": "diplomacy",
+      "agent": "Toyotomi Hideyoshi -> Seonjo",
+      "kind": "OCCURRENCE",
+      "startYear": 1591,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "In 1591 ... Toyotomi Hideyoshi sent his own delegates to visit King Seonjo, and asked permission to pass through the Korean Peninsula to invade China",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1591|null|히데요시의명정벌길요구",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:busan-landing-1592",
+      "caseId": "kv:evt:busan-landing-1592",
+      "label": "부산 상륙(임진왜란 개전)",
+      "labelEn": "Japanese landing at Busan (opening of the Imjin War)",
+      "type": "military",
+      "agent": "Konishi Yukinaga (Japan)",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "23 May 1592",
+      "placeName": "Busan",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|null|부산상륙",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:busanjin-fall-1592",
+      "caseId": "kv:evt:busanjin-fall-1592",
+      "label": "부산진·동래 함락 (Fall of Busanjin and Dongnae)",
+      "labelEn": null,
+      "type": "war",
+      "agent": "Konishi Yukinaga's army vs Joseon defenders",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "1592년(선조 25) 4월 13일 ... 일본군이 부산에 상륙했다",
+      "placeName": "Busanjin, Dongnae",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|null|부산진동래함락",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:cultural-destruction-1592-1598",
+      "caseId": "kv:evt:cultural-destruction-1592-1598",
+      "label": "전란 중 문화재 파괴·실록 소실 (Destruction of palaces, temples, and archives)",
+      "labelEn": null,
+      "type": "cultural_loss",
+      "agent": "Japanese armies",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": 1598,
+      "precision": "RANGE",
+      "endPrecision": "YEAR",
+      "sourcePeriodText": "경복궁(景福宮), 종묘(宗廟), 불국사(佛國寺) 등의 건축물을 손상시켰다",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:cache-wikipedia-korea"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|1598|전란중문화재파괴실록소실",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hansando-1592",
+      "caseId": "kv:evt:hansando-1592",
+      "label": "한산도 대첩 (Naval victory at Hansando)",
+      "labelEn": null,
+      "type": "war",
+      "agent": "Yi Sun-sin's Joseon navy",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "이순신(李舜臣)은 수군을 이끌고 5월부터 전투를 개시했고, 모든 전투에서 승리했다",
+      "placeName": "Hansando, Gyeongsang",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|null|한산도대첩",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hanseong-burned-1592",
+      "caseId": "kv:evt:hanseong-burned-1592",
+      "label": "한성 궁궐 소실 (Palaces and public buildings burned as king flees)",
+      "labelEn": null,
+      "type": "war/cultural_loss",
+      "agent": "Joseon populace; Seonjo's flight",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "While the king was absent from the capital, many people who had lost hope in the government plundered the palace and burned many public buildings, including the Gyeongbokgung",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:enwiki-seonjo",
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|null|한성궁궐소실",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hanseong-fall-1592",
+      "caseId": "kv:evt:hanseong-fall-1592",
+      "label": "한성 함락",
+      "labelEn": "Capture of Hanseong by Japanese forces",
+      "type": "military",
+      "agent": "Japanese invasion army; Joseon court",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1592",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1592|null|한성함락",
+      "notes": "en:Joseon states both Hanseong and Pyongyang captured within months (1592)."
+    },
+    {
+      "recordId": "kv:evt:imjin-war-1592",
+      "caseId": "kv:evt:imjin-war-1592",
+      "label": "임진왜란",
+      "labelEn": "Imjin War (Japanese invasions of Korea, 1592–1598)",
+      "type": "military",
+      "agent": "Toyotomi Hideyoshi (Japan); Joseon; Ming China",
+      "kind": "OCCURRENCE",
+      "startYear": 1592,
+      "endYear": 1598,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "1592–1598 (1592년 침략; 1597년 재침)",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-joseon",
+        "src:enwiki-history-of-joseon",
+        "src:enwiki-imjin-war",
+        "src:kowiki-history-of-joseon",
+        "src:kowiki-joseon",
+        "src:cache-wiki-korea",
+        "src:historynet-imjin",
+        "src:enwiki-seonjo",
+        "src:cache-wikipedia-korea",
+        "src:wiki:ko:임진왜란",
+        "src:wd:Q576338"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "WIKI_BASELINE",
+        "INDEPENDENT_SEARCH",
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:imjin-war-1592-1598",
+        "kv:fix:imjin-war-1592-1598"
+      ],
+      "clusterKey": "OCCURRENCE|1592|1598|임진왜란",
+      "notes": "Umbrella event; component landings/battles recorded separately."
+    },
+    {
+      "recordId": "kv:evt:hunryeondogam-1593",
+      "caseId": "kv:evt:hunryeondogam-1593",
+      "label": "훈련도감 설치 (Establishment of the Hunryeondogam military training agency)",
+      "labelEn": "Establishment of the Hunnyeondogam (military training agency)",
+      "type": "reform/military",
+      "agent": "Joseon court (Yu Song-nyong)",
+      "kind": "OCCURRENCE",
+      "startYear": 1593,
+      "endYear": null,
+      "precision": "APPROX_YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "훈련도감(訓鍊都監)을 설치를 통해 수도방위를 위한 정규병력을 확보했고",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:kowiki-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:hunyyeondogam-1594"
+      ],
+      "clusterKey": "OCCURRENCE|1593|null|훈련도감설치",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:ming-intervention-1593",
+      "caseId": "kv:evt:ming-intervention-1593",
+      "label": "명군 참전",
+      "labelEn": "Ming China intervenes on Joseon's side",
+      "type": "military",
+      "agent": "Ming dynasty; Joseon",
+      "kind": "OCCURRENCE",
+      "startYear": 1593,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1593",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:enwiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1593|null|명군참전",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:pyongyang-retaken-1593",
+      "caseId": "kv:evt:pyongyang-retaken-1593",
+      "label": "평양성 탈환 (Ming army retakes Pyongyang)",
+      "labelEn": null,
+      "type": "war",
+      "agent": "Ming army under Li Rusong vs Konishi",
+      "kind": "OCCURRENCE",
+      "startYear": 1593,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "이여송이 이끄는 명의 대군은 고니시 유키나가가 주둔하던 평양성을 공격하여 탈환했다",
+      "placeName": "Pyongyang",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1593|null|평양성탈환",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:ming-investiture-1596",
+      "caseId": "kv:evt:ming-investiture-1596",
+      "label": "명 책봉사 오사카 도착 (Ming investiture envoys reach Osaka)",
+      "labelEn": null,
+      "type": "diplomacy",
+      "agent": "Ming envoys; Joseon envoy Hwang Sin",
+      "kind": "OCCURRENCE",
+      "startYear": 1596,
+      "endYear": null,
+      "precision": "MONTH",
+      "endPrecision": null,
+      "sourcePeriodText": "1596년 9월, 명에서 도요토미 히데요시를 왕으로 책봉하기 위해 파견한 책봉사가 오사카성에 도착했다",
+      "placeName": "Osaka (Japan)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1596|null|명책봉사오사카도착",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:donguibogam-1597",
+      "caseId": "kv:evt:donguibogam-1597",
+      "label": "동의보감 초간",
+      "labelEn": "First publication of Dongui Bogam (Heo Jun)",
+      "type": "culture",
+      "agent": "Heo Jun (허준)",
+      "kind": "OCCURRENCE",
+      "startYear": 1597,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1597 (재간 1608)",
+      "placeName": "Hanseong (Seoul)",
+      "spatialRelation": "POLITY_LEVEL",
+      "evidenceIds": [
+        "src:kowiki-history-of-joseon",
+        "src:enwiki-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1597|null|동의보감초간",
+      "notes": "1608 edition is outside the window (see holds)."
+    },
+    {
+      "recordId": "kv:evt:jeongyu-jeran-1597",
+      "caseId": "kv:evt:jeongyu-jeran-1597",
+      "label": "정유재란",
+      "labelEn": "Chŏngyu War (second Japanese invasion)",
+      "type": "military",
+      "agent": "Toyotomi Hideyoshi (Japan); Joseon; Ming China",
+      "kind": "OCCURRENCE",
+      "startYear": 1597,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1597",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-imjin-war",
+        "src:kowiki-joseon",
+        "src:enwiki-history-of-joseon",
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "WIKI_BASELINE",
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:jeongyu-war-1597"
+      ],
+      "clusterKey": "OCCURRENCE|1597|null|정유재란",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:myeongnyang-1597",
+      "caseId": "kv:evt:myeongnyang-1597",
+      "label": "명량해전 (Battle of Myeongnyang)",
+      "labelEn": null,
+      "type": "war",
+      "agent": "Yi Sun-sin's navy vs Todo Takatora",
+      "kind": "OCCURRENCE",
+      "startYear": 1597,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "the Korean navy under Admiral Yi Sun-sin defeated the Japanese fleet under Todo Takatora in the Battle of Myeongnyang with only 13 ships",
+      "placeName": "Myeongnyang Strait, Jeolla",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:enwiki-seonjo",
+        "src:historynet-imjin"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1597|null|명량해전",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:hideyoshi-death-1598",
+      "caseId": "kv:evt:hideyoshi-death-1598",
+      "label": "도요토미 히데요시 사망 → 일본군 철수 (Death of Hideyoshi; Japanese withdrawal)",
+      "labelEn": null,
+      "type": "death/war",
+      "agent": "Toyotomi Hideyoshi; Tokugawa Ieyasu's council",
+      "kind": "OCCURRENCE",
+      "startYear": 1598,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "1598년(선조 31) 8월 18일 도요토미 히데요시가 사망하면서 상황은 급변하였다",
+      "placeName": "Japan / Korean coast",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:enwiki-seonjo"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1598|null|도요토미히데요시사망→일본군철수",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:japanese-withdrawal-1598",
+      "caseId": "kv:evt:japanese-withdrawal-1598",
+      "label": "일본군 철수",
+      "labelEn": "Japanese withdrawal from Korea",
+      "type": "military",
+      "agent": "Japanese forces; Joseon; Ming China",
+      "kind": "OCCURRENCE",
+      "startYear": 1598,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "1598",
+      "placeName": "Korean Peninsula",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:enwiki-history-of-joseon"
+      ],
+      "discovery": "WIKI_BASELINE",
+      "discoveryAll": [
+        "WIKI_BASELINE"
+      ],
+      "producer": "RWikiBaseline",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1598|null|일본군철수",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:evt:noryang-1598",
+      "caseId": "kv:evt:noryang-1598",
+      "label": "노량해전과 이순신 전사 (Battle of Noryang; death of Yi Sun-sin)",
+      "labelEn": "Battle of Noryang and death of Admiral Yi Sun-sin",
+      "type": "war",
+      "agent": "Yi Sun-sin's navy vs withdrawing Japanese fleet",
+      "kind": "OCCURRENCE",
+      "startYear": 1598,
+      "endYear": null,
+      "precision": "YEAR",
+      "endPrecision": null,
+      "sourcePeriodText": "이순신은 마침내 노량해전(露梁海戰)에서 전사하고 말았다",
+      "placeName": "Noryang Strait",
+      "spatialRelation": "POINT_NAME",
+      "evidenceIds": [
+        "src:historynet-imjin",
+        "src:enwiki-seonjo",
+        "src:enwiki-history-of-joseon"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH",
+        "WIKI_BASELINE"
+      ],
+      "producer": "RSearchCentury",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [
+        "kv:evt:noryang-1598"
+      ],
+      "clusterKey": "OCCURRENCE|1598|null|노량해전과이순신전사",
+      "notes": ""
+    },
+    {
+      "recordId": "kv:fix:manchu-invasion-1636-1637",
+      "caseId": "kv:fix:manchu-invasion-1636-1637",
+      "label": "병자호란",
+      "labelEn": "Second Manchu invasion of Korea",
+      "type": "WAR",
+      "agent": "조선 · 청",
+      "kind": "OCCURRENCE",
+      "startYear": 1636,
+      "endYear": 1637,
+      "precision": "RANGE",
+      "endPrecision": "RANGE",
+      "sourcePeriodText": "1636년 12월 8일(양력 1637년 1월 3일)부터 1637년 1월 30일(양력 2월 24일)까지",
+      "placeName": "한반도",
+      "spatialRelation": "MULTI_SITE",
+      "evidenceIds": [
+        "src:wiki:ko:병자호란",
+        "src:wd:search:병자호란"
+      ],
+      "discovery": "FIXED_SAMPLE_REGRESSION",
+      "discoveryAll": [
+        "FIXED_SAMPLE_REGRESSION"
+      ],
+      "producer": "fixed-sample",
+      "reviewStatus": "ADOPTED",
+      "published": false,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1636|1637|병자호란",
+      "notes": "Out of both windows; present only to prove the window filter excludes it."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src:blutom-yeonsangun-yeombo",
+      "url": "http://blutom.tistory.com/533",
+      "docTitle": "[펌] 연보(年譜)로 보는 연산군의 생애 (수정중)",
+      "publisher": "파란토마토 블로그 (원 출처: 다음 블로그 '언덕에서')",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": null,
+      "notes": "cited by RSearch1500"
+    },
+    {
+      "sourceId": "src:cache-wiki-korea",
+      "url": "data/sources/wikipedia/Korea.json",
+      "docTitle": "Korea (English Wikipedia snapshot)",
+      "publisher": "offline cache",
+      "lang": null,
+      "revisionId": 1360120040,
+      "retrievedAt": "2026-09-16T09:28:52.749Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Acache-wiki-korea.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 143071 chars"
+    },
+    {
+      "sourceId": "src:cache-wikidata-q28179",
+      "url": "data/sources/wikidata/Q28179.json",
+      "docTitle": "Wikidata Q28179 (Joseon)",
+      "publisher": "offline cache",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-09-17T05:59:56.408Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Acache-wikidata-q28179.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 85183 chars"
+    },
+    {
+      "sourceId": "src:cache-wikipedia-korea",
+      "url": "https://en.wikipedia.org/wiki/Korea",
+      "docTitle": "Korea (offline cache)",
+      "publisher": "Wikipedia (English), cached in data/sources/wikipedia/Korea.json",
+      "lang": null,
+      "revisionId": 1360120040,
+      "retrievedAt": "2026-09-16T09:28:52.749Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Acache-wikipedia-korea.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 127687 chars"
+    },
+    {
+      "sourceId": "src:ek:E0025215",
+      "url": "https://encykorea.aks.ac.kr/Article/E0025215",
+      "docTitle": "비융사 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:30:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0025215.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 2131 chars"
+    },
+    {
+      "sourceId": "src:ek:E0033401",
+      "url": "https://encykorea.aks.ac.kr/Article/E0033401",
+      "docTitle": "신증동국여지승람 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:30:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0033401.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 6411 chars"
+    },
+    {
+      "sourceId": "src:ek:E0036803",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036803",
+      "docTitle": "연산군 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:30:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0036803.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 6019 chars"
+    },
+    {
+      "sourceId": "src:ek:E0053933",
+      "url": "https://encykorea.aks.ac.kr/Article/E0053933",
+      "docTitle": "중종반정 - 한국민족문화대백과사전",
+      "publisher": "한국학중앙연구원",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:30:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0053933.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 3833 chars"
+    },
+    {
+      "sourceId": "src:encykorea-eonyang-eupseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036174",
+      "docTitle": "울주 언양읍성 (蔚州 彦陽邑城)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-eonyang-eupseong.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 9679 chars"
+    },
+    {
+      "sourceId": "src:encykorea-eulsa",
+      "url": "https://encykorea.aks.ac.kr/Article/E0042955",
+      "docTitle": "을사사화 (乙巳士禍)",
+      "publisher": "한국민족문화대백과사전 (Academy of Korean Studies)",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0042955.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 5316 chars"
+    },
+    {
+      "sourceId": "src:encykorea-gichuk",
+      "url": "https://encykorea.aks.ac.kr/Article/E0008462",
+      "docTitle": "기축옥사 (己丑獄事)",
+      "publisher": "한국민족문화대백과사전 (Academy of Korean Studies)",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0008462.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 5370 chars"
+    },
+    {
+      "sourceId": "src:encykorea-gim-geukseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0008797",
+      "docTitle": "김극성 (金克成)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-gim-geukseong.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 5704 chars"
+    },
+    {
+      "sourceId": "src:encykorea-gim-yeongjeong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0009876",
+      "docTitle": "김영정 (金永貞)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-gim-yeongjeong.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 4189 chars"
+    },
+    {
+      "sourceId": "src:encykorea-gimyo",
+      "url": "http://encykorea.aks.ac.kr/Article/E0008223",
+      "docTitle": "기묘사화 (己卯士禍)",
+      "publisher": "한국민족문화대백과사전 (Academy of Korean Studies)",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0008223.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 5541 chars"
+    },
+    {
+      "sourceId": "src:encykorea-gwon-geon",
+      "url": "https://encykorea.aks.ac.kr/Article/E0006822",
+      "docTitle": "권건 (權健)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-gwon-geon.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 4340 chars"
+    },
+    {
+      "sourceId": "src:encykorea-hwangbangchon-yumul",
+      "url": "https://encykorea.aks.ac.kr/Article/E0065146",
+      "docTitle": "황방촌 유물 (黃尨村 遺物)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-hwangbangchon-yumul.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 4747 chars"
+    },
+    {
+      "sourceId": "src:encykorea-hyangnyeonggwa",
+      "url": "https://encykorea.aks.ac.kr/Article/E0063316",
+      "docTitle": "현량과 (賢良科)",
+      "publisher": "한국민족문화대백과사전 (Academy of Korean Studies)",
+      "lang": "ko",
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\encykorea\\E0063316.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 5337 chars"
+    },
+    {
+      "sourceId": "src:encykorea-hyeonsu-jeseung-beopsu",
+      "url": "https://encykorea.aks.ac.kr/Article/E0078046",
+      "docTitle": "현수제승법수 (賢首諸乘法數)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-hyeonsu-jeseung-beopsu.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 7620 chars"
+    },
+    {
+      "sourceId": "src:encykorea-igukgyun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0043802",
+      "docTitle": "이극균 (李克均)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-igukgyun.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 4339 chars"
+    },
+    {
+      "sourceId": "src:encykorea-jangjeong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0048787",
+      "docTitle": "장정 (張珽)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": null,
+      "notes": "cited by RSearch1500"
+    },
+    {
+      "sourceId": "src:encykorea-jindo-namdo-jinseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0011867",
+      "docTitle": "진도 남도진성 (珍島 南桃鎭城)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-jindo-namdo-jinseong.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 8145 chars"
+    },
+    {
+      "sourceId": "src:encykorea-sin-galpa-jin",
+      "url": "https://encykorea.aks.ac.kr/Article/E0032608",
+      "docTitle": "신갈파진 (新乫坡鎭)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-sin-galpa-jin.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 3990 chars"
+    },
+    {
+      "sourceId": "src:encykorea-woljeongsa-tripitaka",
+      "url": "https://encykorea.aks.ac.kr/Article/E0041065",
+      "docTitle": "월정사 팔만대장경 (月精寺 八萬大藏經)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-woljeongsa-tripitaka.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 4600 chars"
+    },
+    {
+      "sourceId": "src:encykorea-yeonsangun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036803",
+      "docTitle": "연산군 (燕山君)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aencykorea-yeonsangun.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 8090 chars"
+    },
+    {
+      "sourceId": "src:enwiki-history-of-joseon",
+      "url": "https://en.wikipedia.org/wiki/History_of_Joseon",
+      "docTitle": "History of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1386877530,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-history-of-joseon.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 49378 chars"
+    },
+    {
+      "sourceId": "src:enwiki-history-of-joseon-lit",
+      "url": "https://en.wikipedia.org/wiki/History_of_Joseon",
+      "docTitle": "History of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": null,
+      "revisionId": 1386877530,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Aen%3AHistory_of_Joseon.txt",
+      "notes": "cited by RWikiBaseline"
+    },
+    {
+      "sourceId": "src:enwiki-imjin-war",
+      "url": "https://en.wikipedia.org/wiki/Imjin_War",
+      "docTitle": "Imjin War (redirect from Japanese invasions of Korea (1592–1598))",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389808776,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Aenwiki-imjin-war.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 120045 chars"
+    },
+    {
+      "sourceId": "src:enwiki-joseon",
+      "url": "https://en.wikipedia.org/wiki/Joseon",
+      "docTitle": "Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1390385012,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-joseon.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 159599 chars"
+    },
+    {
+      "sourceId": "src:enwiki-jungjong",
+      "url": "https://en.wikipedia.org/wiki/Jungjong_of_Joseon",
+      "docTitle": "Jungjong of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389303127,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-jungjong.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 10496 chars; pinned snapshot 21366 chars"
+    },
+    {
+      "sourceId": "src:enwiki-literati-purges",
+      "url": "https://en.wikipedia.org/wiki/Korean_literati_purges",
+      "docTitle": "Korean literati purges",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1376813248,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Aenwiki-literati-purges.txt",
+      "notes": "cited by RSearchCentury, RWikiBaseline; pinned snapshot 20563 chars"
+    },
+    {
+      "sourceId": "src:enwiki-seonjo",
+      "url": "https://en.wikipedia.org/wiki/Seonjo_of_Joseon",
+      "docTitle": "Seonjo of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389944227,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-seonjo.txt",
+      "notes": "cited by RSearchCentury, RWikiBaseline; pinned snapshot 15881 chars; pinned snapshot 31820 chars"
+    },
+    {
+      "sourceId": "src:enwiki-three-ports",
+      "url": "https://en.wikipedia.org/wiki/Disturbance_of_the_Three_Ports",
+      "docTitle": "Disturbance of the Three Ports",
+      "publisher": "Wikipedia (English)",
+      "lang": "en",
+      "revisionId": 1370615611,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Aenwiki-three-ports.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 13288 chars"
+    },
+    {
+      "sourceId": "src:enwiki-yeonsangun",
+      "url": "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+      "docTitle": "Yeonsangun of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389944449,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-yeonsangun.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 27321 chars"
+    },
+    {
+      "sourceId": "src:enwiki-yeonsangun-dethrone",
+      "url": "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+      "docTitle": "Yeonsangun of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389944449,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-yeonsangun-dethrone.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 27321 chars"
+    },
+    {
+      "sourceId": "src:enwiki-yeonsangun-reign",
+      "url": "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+      "docTitle": "Yeonsangun of Joseon",
+      "publisher": "English Wikipedia",
+      "lang": "en",
+      "revisionId": 1389944449,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Aenwiki-yeonsangun-reign.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 29347 chars; pinned snapshot 27321 chars"
+    },
+    {
+      "sourceId": "src:handbook-food-population",
+      "url": "https://digital-library.cloudnet.com.kh/storage/media_files/QfrIDBrK4dFUfW2UE6as39MoQQ06n0lhCMRq95WX.pdf",
+      "docTitle": "Food in the Making of Modern Korea: A Handbook",
+      "publisher": "(handbook PDF, via web search)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": null,
+      "notes": "cited by RSearchCentury"
+    },
+    {
+      "sourceId": "src:heritage-sosu",
+      "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1333700550000&ctptUid=13898859673940200689",
+      "docTitle": "영주 소수서원 (Sosu Seowon, Yeongju) — 국가유산 디지털 서비스",
+      "publisher": "국가유산청 (Cultural Heritage Administration)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Aheritage-sosu.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 7408 chars"
+    },
+    {
+      "sourceId": "src:historynet-dongin",
+      "url": "https://contents.history.go.kr/front/tg/view.do?levelId=tg_003_0190",
+      "docTitle": "동인 (東人) — 교과서 용어 해설",
+      "publisher": "국사편찬위원회 우리역사넷",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Ahistorynet-dongin.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 2323 chars"
+    },
+    {
+      "sourceId": "src:historynet-gimyo",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i301600",
+      "docTitle": "기묘사화 — 한국사 연대기",
+      "publisher": "국사편찬위원회 우리역사넷",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Ahistorynet-gimyo.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 9850 chars"
+    },
+    {
+      "sourceId": "src:historynet-imjin",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i305500",
+      "docTitle": "임진왜란 — 한국사 연대기",
+      "publisher": "국사편찬위원회 우리역사넷",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Ahistorynet-imjin.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 7207 chars"
+    },
+    {
+      "sourceId": "src:historynet-jeongyeorip",
+      "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n310800",
+      "docTitle": "정여립 (鄭汝立) — 한국사 연대기",
+      "publisher": "국사편찬위원회 우리역사넷",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Ahistorynet-jeongyeorip.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 8648 chars"
+    },
+    {
+      "sourceId": "src:jbsori-hong-gildong",
+      "url": "https://www.jbsori.com/news/articleView.html?idxno=3540",
+      "docTitle": "'홍길동'의 정체를 아십니까? (백승종의 '역사칼럼')",
+      "publisher": "전북의소리",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": null,
+      "notes": "cited by RSearch1500"
+    },
+    {
+      "sourceId": "src:keaf-banjeong",
+      "url": "https://keaf.org/en/book/EAF_Policy_Debates/Impeachment_During_the_Chosun_Dynasty_and_Its_Contemporary_Significance",
+      "docTitle": "Impeachment During the Chosun Dynasty and Its Contemporary Significance",
+      "publisher": "East Asia Foundation (Byung Ju Shin, 2025-02-26)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akeaf-banjeong.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 18897 chars"
+    },
+    {
+      "sourceId": "src:khs-1575",
+      "url": "http://www.koreanhistory.org/archive/view/3279",
+      "docTitle": "[조선을 움직인 사건과 인물] 1575년 동인과 서인의 분당",
+      "publisher": "한국역사연구회 (신병주, 2007-08-28)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akhs-1575.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 30 chars"
+    },
+    {
+      "sourceId": "src:khs-1583",
+      "url": "https://www.koreanhistory.org/archive/view/3278",
+      "docTitle": "[조선을 움직인 사건과 인물] 1583년 이이의 십만양병설과 그 진실공방",
+      "publisher": "한국역사연구회 (신병주, 2007-10-09)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akhs-1583.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 30 chars"
+    },
+    {
+      "sourceId": "src:khs-seonjo",
+      "url": "https://www.koreanhistory.org/archive/view/3280",
+      "docTitle": "[조선을 움직인 사건과 인물] 선조의 즉위, 독배인가 축복인가?",
+      "publisher": "한국역사연구회 (신병주, 2007-07-29)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akhs-seonjo.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 30 chars"
+    },
+    {
+      "sourceId": "src:kj-hyujeong",
+      "url": "https://accesson.kr/kj/assets/pdf/8415/ART002207358.pdf",
+      "docTitle": "The Seon Monk Hyujeong and Buddhist Ritual in Sixteenth-Century Korea",
+      "publisher": "Korea Journal, vol. 57, no. 1 (Korean National Commission for UNESCO)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akj-hyujeong.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 250 chars"
+    },
+    {
+      "sourceId": "src:kj-munjeong",
+      "url": "https://accesson.kr/kj/assets/pdf/8351/journal-54-2-62.pdf",
+      "docTitle": "Queen Munjeong's (1501-1565) Statecraft and Buddhist View in Confucian Joseon",
+      "publisher": "Korea Journal, vol. 54, no. 2 (Korean National Commission for UNESCO)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Akj-munjeong.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 252 chars"
+    },
+    {
+      "sourceId": "src:kowiki-1500",
+      "url": "https://ko.wikipedia.org/wiki/1500%EB%85%84",
+      "docTitle": "1500년",
+      "publisher": "위키백과 (한국어판)",
+      "lang": "ko",
+      "revisionId": "41882381",
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Akowiki-1500.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 3290 chars; pinned snapshot 1129 chars"
+    },
+    {
+      "sourceId": "src:kowiki-history-of-joseon",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EC%9D%98_%EC%97%AD%EC%82%AC",
+      "docTitle": "조선의 역사",
+      "publisher": "한국어 위키백과",
+      "lang": "ko",
+      "revisionId": 42160828,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Akowiki-history-of-joseon.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 18447 chars"
+    },
+    {
+      "sourceId": "src:kowiki-history-of-joseon-war",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0%EC%9D%98_%EC%97%AD%EC%82%AC",
+      "docTitle": "조선의 역사",
+      "publisher": "한국어 위키백과",
+      "lang": "ko",
+      "revisionId": 42160828,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Akowiki-history-of-joseon-war.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 18447 chars"
+    },
+    {
+      "sourceId": "src:kowiki-joseon",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0",
+      "docTitle": "조선",
+      "publisher": "한국어 위키백과",
+      "lang": "ko",
+      "revisionId": 42944505,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikitext\\src%3Akowiki-joseon.txt",
+      "notes": "cited by RWikiBaseline; pinned snapshot 59852 chars"
+    },
+    {
+      "sourceId": "src:kowiki-joseon-mid",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%84%A0",
+      "docTitle": "조선",
+      "publisher": "한국어 위키백과",
+      "lang": null,
+      "revisionId": 42944505,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Ako%3A%EC%A1%B0%EC%84%A0.txt",
+      "notes": "cited by RWikiBaseline"
+    },
+    {
+      "sourceId": "src:kowiki-jungjong-coup",
+      "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95",
+      "docTitle": "중종반정",
+      "publisher": "한국어 위키백과",
+      "lang": null,
+      "revisionId": 39038427,
+      "retrievedAt": "2026-12-11T03:19:40Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Ako%3A%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95.txt",
+      "notes": "cited by RWikiBaseline"
+    },
+    {
+      "sourceId": "src:sillok-kja-1500-10-22",
+      "url": "https://sillok.history.go.kr/id/kja_10610022_002",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 10월 22일 계묘 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록 (한국고전번역원 국역)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-10-22.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 13208 chars"
+    },
+    {
+      "sourceId": "src:sillok-kja-1500-10-28",
+      "url": "https://sillok.history.go.kr/id/kja_10610028_002",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 10월 28일 기유 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-10-28.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 15656 chars"
+    },
+    {
+      "sourceId": "src:sillok-kja-1500-11-28",
+      "url": "https://sillok.history.go.kr/id/kja_10611028_001",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 11월 28일 무인 1/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-11-28.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 13670 chars"
+    },
+    {
+      "sourceId": "src:sillok-kja-1500-12-29",
+      "url": "https://sillok.history.go.kr/id/kja_10612029_001",
+      "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 12월 29일 기유 1/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:25:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-12-29.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 13684 chars"
+    },
+    {
+      "sourceId": "src:wd:Q576338",
+      "url": "https://www.wikidata.org/wiki/Q576338",
+      "docTitle": "Q576338 — Japanese invasions of Korea",
+      "publisher": "Wikidata",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikidata\\Q576338.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 21149 chars"
+    },
+    {
+      "sourceId": "src:wd:search:병자호란",
+      "url": "https://www.wikidata.org/wiki/Q487757",
+      "docTitle": "Q487757 — Second Manchu invasion of Korea",
+      "publisher": "Wikidata",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikidata\\Q487757.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 8884 chars"
+    },
+    {
+      "sourceId": "src:wd:search:신증동국여지승람",
+      "url": "https://www.wikidata.org/wiki/Q5371659",
+      "docTitle": "Q5371659 — Sinjŭng Tongguk yŏji sŭngnam",
+      "publisher": "Wikidata",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikidata\\Q5371659.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 6233 chars"
+    },
+    {
+      "sourceId": "src:wd:search:중종반정",
+      "url": "https://www.wikidata.org/wiki/Q626301",
+      "docTitle": "Q626301 — Jungjong coup",
+      "publisher": "Wikidata",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikidata\\Q626301.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 5148 chars"
+    },
+    {
+      "sourceId": "src:wiki:ko:병자호란",
+      "url": "https://ko.wikipedia.org/wiki/병자호란",
+      "docTitle": "병자호란 — 위키백과",
+      "publisher": "위키백과 (CC BY-SA)",
+      "lang": "ko",
+      "revisionId": 42464396,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Ako%3A%EB%B3%91%EC%9E%90%ED%98%B8%EB%9E%80.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 16393 chars"
+    },
+    {
+      "sourceId": "src:wiki:ko:임진왜란",
+      "url": "https://ko.wikipedia.org/wiki/임진왜란",
+      "docTitle": "임진왜란 — 위키백과",
+      "publisher": "위키백과 (CC BY-SA)",
+      "lang": "ko",
+      "revisionId": 42914489,
+      "retrievedAt": "2026-12-11T12:21:00.000Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Ako%3A%EC%9E%84%EC%A7%84%EC%99%9C%EB%9E%80.txt",
+      "notes": "cited by fixed-sample; pinned snapshot 13468 chars"
+    },
+    {
+      "sourceId": "src:wikidata-q28179",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28179.json",
+      "docTitle": "Joseon (Q28179)",
+      "publisher": "Wikidata, cached in data/sources/wikidata/Q28179.json",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-09-17T05:59:56.408Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Awikidata-q28179.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 66869 chars"
+    },
+    {
+      "sourceId": "src:yeongju-sosu",
+      "url": "https://www.yeongju.go.kr/open_content/sosuseowon/page.do?mnu_uid=3337",
+      "docTitle": "세계문화유산 소수서원 — 서원의 역사적 의의",
+      "publisher": "영주시 (Yeongju City)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T03:21:39Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Ayeongju-sosu.txt",
+      "notes": "cited by RSearchCentury; pinned snapshot 3613 chars"
+    }
+  ],
+  "holds": [
+    {
+      "holdId": "hold:RSearch1500:진성대군이1500년1월신수근의딸과혼인하여사저로출합",
+      "candidateLabel": "진성대군(뒤의 중종)이 1500년 1월 신수근의 딸과 혼인하여 사저로 출합",
+      "whyHeld": "1500년으로 기록된 자료가 2차 블로그(파란토마토)뿐이며, 그 블로그 자체가 '연대 또한 틀린 점이 많아서 실록에 맞게 수정 중'이라고 밝히고 있음. 실록·백과 등 named source에서 확인되지 않아 채택 보류.",
+      "evidenceIds": [
+        "src:blutom-yeonsangun-yeombo"
+      ],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearch1500:홍길동이1500년6월21일체포됨",
+      "candidateLabel": "홍길동이 1500년 6월 21일 체포됨",
+      "whyHeld": "연보 블로그는 6월 21일로 기술하나, 『연산군일기』는 체포를 10월 22일(계묘) 기사로 기록. 두 연대가 충돌하므로 채택 보류(실록 쪽을 정본으로 채택).",
+      "evidenceIds": [
+        "src:blutom-yeonsangun-yeombo",
+        "src:sillok-kja-1500-10-22"
+      ],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearch1500:홍길동의처형사망",
+      "candidateLabel": "홍길동의 처형/사망 (1500년)",
+      "whyHeld": "처형을 명시한 1차·연대 기록이 없음. 칼럼은 '사형을 당한 것이 틀림없다'고 추정만 하고, 『연산군일기』에 처형 기사가 확인되지 않음.",
+      "evidenceIds": [
+        "src:jbsori-hong-gildong"
+      ],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearch1500:엄귀손이1500년12월옥중에서사망",
+      "candidateLabel": "엄귀손이 1500년 12월 옥중에서 사망",
+      "whyHeld": "칼럼(전북의소리)에만 '그해 12월, 엄귀손은 옥중에서 사망했다'고 기술. 확인한 실록 기사(10-28·11-28)에는 사망 진술이 없어 연대 확정 불가.",
+      "evidenceIds": [
+        "src:jbsori-hong-gildong"
+      ],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearch1500:창성부사장정재임중의창화재",
+      "candidateLabel": "창성부사 장정 재임 중 의창(義倉) 화재",
+      "whyHeld": "백과 항목이 '1500년 창성부사가 되었는데 이 때 의창에 불이 난 일로…'로만 기술하여, 화재 자체의 연월일이 1500년 안에서도 특정되지 않음.",
+      "evidenceIds": [
+        "src:encykorea-jangjeong"
+      ],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearch1500:1500년조선의가뭄흉년기록",
+      "candidateLabel": "1500년 조선의 가뭄·흉년(재해) 기록",
+      "whyHeld": "1500년을 특정한 가뭄·수재·흉년 기록을 찾지 못함. 검색은 16~17세기 소빙기 일반론과 16세기 통계만 반환.",
+      "evidenceIds": [],
+      "producer": "RSearch1500"
+    },
+    {
+      "holdId": "hold:RSearchCentury:신묘삼간",
+      "candidateLabel": "신묘삼간 (Sinmyo samgan: Sim Chong, Yi Hang, Kim Kuk-pil executed)",
+      "whyHeld": "encykorea 을사사화 gives a self-contradictory date: '신묘삼간(辛卯三奸 : 중종 20년 신묘년에 사형된 沈貞·李沆·金克愊)'; 중종 20 = 1525 (을유) but 신묘 = 1531, so the source's cyclical-year label and regnal count conflict. Conflicting dating -> not entered as an event.",
+      "evidenceIds": [
+        "src:encykorea-eulsa"
+      ],
+      "producer": "RSearchCentury"
+    },
+    {
+      "holdId": "hold:RSearchCentury:이이십만양병설",
+      "candidateLabel": "이이 십만양병설 (Yi I's proposal to raise 100,000 troops)",
+      "whyHeld": "Sources conflict on the date: the 한국역사연구회 essay cites 김장생's 행장 for a 경연 statement and 송시열's 율곡연보 placing it 1583년 4월, but says 『선조수정실록』 records it in 1582년(선조 15) 9월 — and it is absent from 『선조실록』. Conflicting dating -> held, not entered as an event.",
+      "evidenceIds": [
+        "src:khs-1583"
+      ],
+      "producer": "RSearchCentury"
+    },
+    {
+      "holdId": "hold:RSearchCentury:joseonpopulationc15001600estimate",
+      "candidateLabel": "Joseon population c.1500/1600 estimate (5.5m -> 11m)",
+      "whyHeld": "Only a modern undated population estimate ('estimated at 5.5 million' at the founding, '11 million immediately after the Imjin War'); no primary dated statement within the century window.",
+      "evidenceIds": [
+        "src:handbook-food-population"
+      ],
+      "producer": "RSearchCentury"
+    },
+    {
+      "holdId": "hold:RSearchCentury:ganibyeogonbangvernacularmedicalmanual",
+      "candidateLabel": "Gani byeogonbang vernacular medical manual (간이벽온방)",
+      "whyHeld": "Dated only by reign ('translated into Hangeul during the reign of King Jungjong', 1506-1544), not to a year or month; too coarse and no single dated statement.",
+      "evidenceIds": [],
+      "producer": "RSearchCentury"
+    },
+    {
+      "holdId": "hold:RSearchCentury:hanseongdailyurbanlifeinthe16thcentury",
+      "candidateLabel": "Hanseong (Seoul) daily/urban life in the 16th century",
+      "whyHeld": "Search '1560-1599 capital city Hanseong Seoul life' returned only museum and encyclopedia overviews (Seoul Museum of History, Britannica) with no dated 16th-century statements.",
+      "evidenceIds": [],
+      "producer": "RSearchCentury"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:무오사화",
+      "candidateLabel": "무오사화 (First Literati Purge, 1498)",
+      "whyHeld": "Dated 1498, before the [1500,1600) window; the purge sequence as an in-force state during 1500 is captured in kv:evt:literati-purges-ongoing-1500.",
+      "evidenceIds": [
+        "src:enwiki-literati-purges",
+        "src:kowiki-joseon"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:yeonsangunsaccession",
+      "candidateLabel": "Yeonsangun's accession (1495)",
+      "whyHeld": "Dated 1495, outside both windows; his reign is recorded as an ongoing state in force during 1500 (kv:evt:yeonsangun-reign-1500).",
+      "evidenceIds": [
+        "src:enwiki-yeonsangun-reign"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:동의보감1608secondedition",
+      "candidateLabel": "동의보감 1608 second edition (Heo Jun)",
+      "whyHeld": "1608 falls outside [1500,1600); only the 1597 first edition is inside the century window.",
+      "evidenceIds": [
+        "src:kowiki-history-of-joseon"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:임꺽정의난fullspan",
+      "candidateLabel": "임꺽정의 난 full span (1559–1562)",
+      "whyHeld": "Sources give only '1559년 출몰' (emergence); the revolt's end date is not stated, so no range can be dated.",
+      "evidenceIds": [
+        "src:kowiki-joseon"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:문정왕후sbuddhistpatronageappointmentofbou",
+      "candidateLabel": "문정왕후's Buddhist patronage / appointment of Bou (보우)",
+      "whyHeld": "Described during the 1545–1565 regency but no precise date given in the pinned sources.",
+      "evidenceIds": [
+        "src:kowiki-history-of-joseon"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:myeongjongsreignspan",
+      "candidateLabel": "Myeongjong's reign span (1545–1567)",
+      "whyHeld": "Accession (1545) and death-related 1567 facts are given, but no source states the full reign range explicitly.",
+      "evidenceIds": [
+        "src:kowiki-history-of-joseon",
+        "src:enwiki-seonjo"
+      ],
+      "producer": "RWikiBaseline"
+    },
+    {
+      "holdId": "hold:RWikiBaseline:sarimrisetodominanceunderseonjo",
+      "candidateLabel": "Sarim rise to dominance under Seonjo",
+      "whyHeld": "Process, not a dated occurrence; the dated anchors (1567 accession, 1575 split, 1589 purge) are recorded as separate events.",
+      "evidenceIds": [
+        "src:enwiki-joseon",
+        "src:kowiki-history-of-joseon"
+      ],
+      "producer": "RWikiBaseline"
+    }
+  ],
+  "searchLog": [
+    {
+      "query": "Joseon 1500 events",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://www.worldhistory.org/Early_Joseon_Period/",
+        "https://www.metmuseum.org/toah/ht/08/eak"
+      ],
+      "decision": "REJECTED",
+      "reason": "연대기·개관 페이지로 1500년 단일 연도에 떨어지는 사건 문장이 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "조선 1500년 사건",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "http://encykorea.aks.ac.kr/Article/E0026916",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i304300",
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0010_0030_0040"
+      ],
+      "decision": "ADOPTED",
+      "reason": "직접 적중은 창밖(1510 삼포왜란 등)이었으나 encykorea·우리역사넷을 유효 코퍼스로 확인.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "연산군 1500년",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0036803",
+        "https://encykorea.aks.ac.kr/Article/E0036174",
+        "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n307100",
+        "http://blutom.tistory.com/533"
+      ],
+      "decision": "ADOPTED",
+      "reason": "『울주 언양읍성』 1500년 개축, 연산군 재위 정보, 연산군 연보 블로그 확보.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "Korea 1500 kingdom Hanseong",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://en.wikipedia.org/wiki/Joseon_Kingdom",
+        "https://encykorea.aks.ac.kr/Article/E0061730",
+        "https://museum.seoul.go.kr/eng/exhibition/permanent/permExhibit/permExhibit1.jsp"
+      ],
+      "decision": "REJECTED",
+      "reason": "수도·왕조 일반 정보만 반환, 1500년 연대 문장 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://ko.wikipedia.org/wiki/1500%EB%85%84",
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0030_0020_0030",
+        "https://www.ganghwa.go.kr/open_content/history/sub/period_joseon.jsp"
+      ],
+      "decision": "ADOPTED",
+      "reason": "ko.wikipedia '1500년' 항목에서 '10월 홍길동 체포' 문장 확보.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "Joseon dynasty 1500 military conflict",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://kccuk.org.uk/en/about-korea/history/joseon",
+        "https://www.worldhistory.org/Early_Joseon_Period/",
+        "https://en.wikipedia.org/wiki/Joseon_Army"
+      ],
+      "decision": "REJECTED",
+      "reason": "임진왜란 등 16세기 후반 위주, 1500년 단일 연도 적중 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 외교 사신",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "http://encykorea.aks.ac.kr/Article/E0025448",
+        "https://contents.history.go.kr/front/kc/main.do?levelId=kc_i305900",
+        "https://encykorea.aks.ac.kr/Article/E0028139"
+      ],
+      "decision": "REJECTED",
+      "reason": "'사대교린'·'통신사' 등 제도 개관만 반환, 1500년 특정 사행 기록 없음(이후 백과 인물항목에서 별도 발견).",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 가뭄 흉년",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://www.codil.or.kr/filebank/original/RK/OTKCRK500134/OTKCRK500134.pdf",
+        "https://www.waterjournal.co.kr/news/articleView.html?idxno=4960",
+        "https://www.joongang.co.kr/article/8552531"
+      ],
+      "decision": "REJECTED",
+      "reason": "조선시대 가뭄 총론만 반환, 1500년 특정 가뭄·흉년 기록 확인 못함 → holds 기록.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 한성부 조선",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://mediahub.seoul.go.kr/archives/2018055",
+        "https://encykorea.aks.ac.kr/Article/E0061730",
+        "https://journal.kci.go.kr/hksh/archive/articlePdf?artiId=ART001355065"
+      ],
+      "decision": "REJECTED",
+      "reason": "한성부 제도·주택정책 총론, 1500년 단일 연도 사건 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 유교 불교",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://www.ggbn.co.kr/news/articleView.html?idxno=55347",
+        "https://contents.history.go.kr/front/km/view.do?levelId=km_024_0020",
+        "https://encykorea.aks.ac.kr/Article/E0033382"
+      ],
+      "decision": "ADOPTED",
+      "reason": "불교 위축 서술의 '1500년대' 표현 확인 → 이후 encykorea 검색으로 1500년 봉서사 간행 건 확보.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "연산군 6년 1500 기사",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://sillok.history.go.kr/id/kja_10610022_002",
+        "https://www.jbsori.com/news/articleView.html?idxno=3540",
+        "https://www.incheontoday.com/news/articleView.html?idxno=257602"
+      ],
+      "decision": "ADOPTED",
+      "reason": "실록 1500-10-22 홍길동 체포 기사 및 1500-12-29 기사 원문 확보(핵심 후보).",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 왜구 조선 변방",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0039200",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_022_0030_0040_0020",
+        "https://www.kihoilbo.co.kr/news/articleView.html?idxno=326349"
+      ],
+      "decision": "REJECTED",
+      "reason": "왜구 총론 위주. 단 '연산군·중종대의 집중 토벌' 정도만 언급, 1500년 특정 왜변 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 축성 성곽 조선",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0036174",
+        "https://encykorea.aks.ac.kr/Article/E0023024",
+        "https://encykorea.aks.ac.kr/Article/E0070819"
+      ],
+      "decision": "ADOPTED",
+      "reason": "언양읍성(1500) 재확인, 별방진(1510)·정주읍성(조선후기)은 창밖으로 배제.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 엄귀손 홍길동 연산군 (후속 질의)",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://sillok.history.go.kr/id/kja_10611028_001",
+        "https://sillok.history.go.kr/id/kja_10610028_002",
+        "https://sillok.history.go.kr/id/kja_10612029_001"
+      ],
+      "decision": "ADOPTED",
+      "reason": "홍길동 사건 관련 실록 3건(10-28·11-28·12-29) 원문 확보.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 인구 호구",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/front/nh/view.do?levelId=nh_033_0020_0010_0010",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_025_0020_0010_0020",
+        "https://encykorea.aks.ac.kr/Article/E0046845"
+      ],
+      "decision": "REJECTED",
+      "reason": "호구 통계는 1519년(중종 14)부터 제시, 1500년 수치 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 일본 무역",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0020_0020_0020",
+        "https://encykorea.aks.ac.kr/Article/E0039199",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_028_0020_0050_0010_0030_0030"
+      ],
+      "decision": "REJECTED",
+      "reason": "왜관무역·사무역 서술이 16세기 전반·1520년대 중심, 1500년 단일 연도 사건 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "마도왜변 1500 (후속 질의)",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "https://encykorea.aks.ac.kr/Article/E0042945"
+      ],
+      "decision": "ADOPTED",
+      "reason": "'진도 남도진성' 항목에서 '1500년 마도왜변' 문장 확보(을묘왜변 1555는 창밖).",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "마도왜변 마도포진 왜구 (후속 질의)",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "http://www.wandonews.com/news/articleView.html?idxno=217373"
+      ],
+      "decision": "DUPLICATE",
+      "reason": "독립 항목 없음, '진도 남도진성' 항목과 동일 진술 반복.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 재해 실록 기사",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/front/nh/view.do?levelId=nh_030_0050_0010_0030_0010",
+        "https://contents.history.go.kr/id/nh_030_0050_0010_0020",
+        "https://www.waterjournal.co.kr/news/articleView.html?idxno=4960"
+      ],
+      "decision": "REJECTED",
+      "reason": "1480~1750년 소빙기 총론과 재해 통계만, 1500년 개별 재해 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "1500년 조선 농사 풍년",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0013156",
+        "https://contents.history.go.kr/mobile/km/view.do?levelId=km_026_0050_0020",
+        "https://encykorea.aks.ac.kr/Article/E0013114"
+      ],
+      "decision": "REJECTED",
+      "reason": "농업·농사직설 총론, 1500년 작황 기록 없음.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "encykorea.aks.ac.kr 검색 '1500년' (직접 URL 열람, 2페이지)",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/Search?query=1500%EB%85%84",
+        "https://encykorea.aks.ac.kr/Article/E0078046",
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "https://encykorea.aks.ac.kr/Article/E0032608",
+        "https://encykorea.aks.ac.kr/Article/E0009876",
+        "https://encykorea.aks.ac.kr/Article/E0008797",
+        "https://encykorea.aks.ac.kr/Article/E0006822",
+        "https://encykorea.aks.ac.kr/Article/E0043802",
+        "https://encykorea.aks.ac.kr/Article/E0065146",
+        "https://encykorea.aks.ac.kr/Article/E0041065",
+        "https://encykorea.aks.ac.kr/Article/E0048787"
+      ],
+      "decision": "ADOPTED",
+      "reason": "'1500년'으로 색인된 백과 항목 다수 확보(간행·축성·인사·문서). 인물항목의 실록 각주도 근거로 채택.",
+      "producer": "RSearch1500"
+    },
+    {
+      "query": "Joseon Korea 1500-1530 court politics Yeonsangun Jungjong",
+      "targetWindow": "1500-1530",
+      "path": "web_search",
+      "resultUrls": [
+        "http://encykorea.aks.ac.kr/Article/E0026117",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i301600",
+        "https://keaf.org/en/book/EAF_Policy_Debates/Impeachment_During_the_Chosun_Dynasty_and_Its_Contemporary_Significance"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Yielded 기묘사화 (1519), Jungjong Banjeong (1506), and 사화 overview; adopted as primary in-window court-politics events.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1500-1530 trade Japanese three ports Sampo Waeran",
+      "targetWindow": "1500-1530",
+      "path": "web_search",
+      "resultUrls": [
+        "https://en.wikipedia.org/wiki/Disturbance_of_the_Three_Ports"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Lead source for 삼포왜란 (1510), 임신약조 (1512), 사량진왜변 (1544), 정미약조 (1547), 을묘왜변 (1555), 정사약조 (1557).",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1500-1530 reform scholar purge Gimyo Sahwa 1519",
+      "targetWindow": "1500-1530",
+      "path": "web_search",
+      "resultUrls": [
+        "http://encykorea.aks.ac.kr/Article/E0008223",
+        "https://encykorea.aks.ac.kr/Article/E0063316",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i301600"
+      ],
+      "decision": "ADOPTED",
+      "reason": "encykorea 기묘사화/현량과 and 우리역사넷 gave dated reform events (소격서 1518, 현량과 1518-19, 기묘사화 1519, 신사무옥 1521).",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1530-1560 court politics Eulsa Sahwa 1545 Myeongjong",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0042955",
+        "https://contents.history.go.kr/id/kc_i304900",
+        "https://en.wikipedia.org/wiki/Korean_literati_purges"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Core 1530-1560 court-politics evidence: 을사사화 1545, 김안로 1537, 정미사화/양재역 벽서 1547, 명종 친정 1553, 문정왕후 사망 1565.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 war Imjin Waeran Hideyoshi invasion",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i305500",
+        "https://en.wikipedia.org/wiki/Japanese_invasion_of_Joseon"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Primary source for the 임진왜란/정유재란 cluster (통신사 1590, 상륙 1592, 평양 1593, 훈련도감, 정유재란 1597, 노량 1598).",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 scholarship Neo-Confucianism scholars books academies",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://resources.metmuseum.org/resources/metpublications/pdf/Art_of_the_Korean_Renaissance_1400_1600.pdf",
+        "https://uw.manifoldapp.org/read/the-power-of-the-brush-ec9fe559-4cfc-4e01-beb3-7178806966ef/section/89319eda-3939-4581-9dee-ef35b97e4195"
+      ],
+      "decision": "REJECTED",
+      "reason": "Returned modern monograph/thematic PDFs without dated in-window statements extractable in budget; scholarship evidence was instead obtained via the 소수서원 follow-up (Q8-summary) and the religion queries.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 diplomacy tribute Ming China envoy",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://accesson.kr/ksq/v.45/3/131/41212",
+        "https://en.wikipedia.org/wiki/Joseon_missions_to_China",
+        "https://pressto.amu.edu.pl/index.php/kr/article/download/8295/8173/16219"
+      ],
+      "decision": "REJECTED",
+      "reason": "Scholarly PDFs/journal abstracts only; the in-window diplomacy evidence (1590 통신사, 1591 Hideyoshi request, 1596 investiture) was already captured from the war query.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 religion Buddhism persecution monks",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://accesson.kr/kj/assets/pdf/8415/ART002207358.pdf",
+        "https://www.mdpi.com/2077-1444/16/3/343"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Korea Journal Hyujeong article supplied the dated-ish religion state ('from the 1530s ... increase in the number of monks and temples') and 16th-century Buddhist publication context.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 agriculture population famine disaster",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://digital-library.cloudnet.com.kh/storage/media_files/QfrIDBrK4dFUfW2UE6as39MoQQ06n0lhCMRq95WX.pdf",
+        "https://ijkh.khistory.org/journal/view.php?number=26"
+      ],
+      "decision": "REJECTED",
+      "reason": "Only modern undated population/agriculture estimates; the population estimate was parked in holds rather than adopted.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1530-1560 trade Japanese envoy diplomacy",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://kotobank.jp/word/%E6%97%A5%E6%9C%9D%E8%B2%BF%E6%98%93-1192866",
+        "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002291074"
+      ],
+      "decision": "REJECTED",
+      "reason": "Returned Japanese/Korean trade overviews and abstracts; no new dated 1530-1560 statements beyond those already in the Three Ports page.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1530-1560 disaster epidemic famine plague",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/front/tz/view.do?levelId=tz_b42",
+        "https://www.cha.go.kr/cop/bbs/selectBoardArticle.do?nttId=77491"
+      ],
+      "decision": "REJECTED",
+      "reason": "No dated 1530-1560 epidemic/famine record found; results were 17th-18th century (경신대기근, Jeongjo-era manuals) and modern narrative. Logged as a genuine dead end for this sub-period/topic.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 capital city Hanseong Seoul life",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://museum.seoul.go.kr/eng/exhibition/permanent/permExhibit/permExhibit1.jsp",
+        "https://www.britannica.com/place/Seoul/History"
+      ],
+      "decision": "REJECTED",
+      "reason": "Only museum/Britannica overviews, no dated 16th-century statements; kept as a hold.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1500-1530 offices institutions government reform",
+      "targetWindow": "1500-1530",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0030_0010_0010",
+        "https://encykorea.aks.ac.kr/Article/E0043379"
+      ],
+      "decision": "REJECTED",
+      "reason": "Institutional pages dated to 1400 or general; no dated 1500-1530 office/institution event extracted.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1530-1560 scholarship books printing publication",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://journal.kci.go.kr/korbiblio/archive/articlePdf?artiId=ART001484578",
+        "http://journal.kci.go.kr/korbiblio/archive/articlePdf?artiId=ART001783486"
+      ],
+      "decision": "REJECTED",
+      "reason": "Korean journal PDFs (16세기 사찰판 불서 간행) not extractable within budget; 1530-1560 scholarship instead evidenced via 소수서원 (1543) and Buddhist publishing.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1560-1599 factional politics Dongin Seoin split 1575",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://contents.history.go.kr/front/tg/view.do?levelId=tg_003_0190",
+        "http://www.koreanhistory.org/archive/view/3279"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Gave 동서분당 (1575) and the 동인/서인 definitions used for the 1560-1599 factional events.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1500-1530 diplomacy tribute Ming envoy mission",
+      "targetWindow": "1500-1530",
+      "path": "web_search",
+      "resultUrls": [
+        "https://chosonhistory.org/SixWang/korean-eunuchs-as-imperial-envoys-relations-with-choson-through-the-zhengde-reign",
+        "https://en.wikipedia.org/wiki/Joseon_missions_to_China"
+      ],
+      "decision": "REJECTED",
+      "reason": "Zhengde-era eunuch-envoy material and mission lists lacked a specific dated 1500-1530 statement extracted within budget; no adoption.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1589 Gichuk Oksa treason case Jeong Yeo-rip",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0008462",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n310800",
+        "https://dh.aks.ac.kr/sillokwiki/index.php/%EA%B8%B0%EC%B6%95%EC%98%A5%EC%82%AC"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Follow-up query naming the candidate 'Gichuk Oksa'; gave encykorea and 우리역사넷 sources for 기축옥사 (1589) and 1590 aftermath.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon Korea 1567 Seonjo accession sarim politics Munjeong",
+      "targetWindow": "1560-1599",
+      "path": "web_search",
+      "resultUrls": [
+        "https://www.koreanhistory.org/archive/view/3280",
+        "https://en.wikipedia.org/wiki/Seonjo_of_Joseon"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Follow-up query naming 'Seonjo accession'; sourced 선조 즉위 (1567) and early-reign reforms.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "소수서원 백운동서원 1543 주세붕 한국민족문화대백과사전",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1333700550000",
+        "https://www.yeongju.go.kr/open_content/sosuseowon/page.do?mnu_uid=3337"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Follow-up query naming '소수서원/백운동서원'; 국가유산청 and 영주시 both date the founding to 1543 (중종 38).",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "Joseon 1550s Buddhism restoration Munjeong 1551 monk exams",
+      "targetWindow": "1530-1560",
+      "path": "web_search",
+      "resultUrls": [
+        "https://accesson.kr/kj/assets/pdf/8351/journal-54-2-62.pdf",
+        "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=18669"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Follow-up query naming '1550s Buddhism restoration'; Korea Journal article dates 선교양종 복립 1550 and 승과 부활 1552.",
+      "producer": "RSearchCentury"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions ids/timestamp for Joseon",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Joseon&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned en:Joseon revid 1390385012 (2026-12-09).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for History of Joseon",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=History%20of%20Joseon&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned en:History of Joseon revid 1386877530 (2026-11-21).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "ko.wikipedia MediaWiki API: revisions for 조선",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://ko.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=조선&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned ko:조선 revid 42944505 (2026-12-06).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "ko.wikipedia MediaWiki API: revisions for 조선의 역사",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://ko.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=조선의 역사&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned ko:조선의 역사 revid 42160828 (2026-07-23); used as nearest equivalent to 'History of Joseon'.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "Joseon 1500 year event Yeonsangun 연산군 1500년",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0036803",
+        "https://en.wikipedia.org/wiki/Yeonsangun_of_Joseon",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n307100"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Led to en:Yeonsangun of Joseon (pinned) which carries the only explicitly 1500-dated occurrence (birth of Grand Prince Changnyeong).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "\"1500\" Joseon Korea event history Yeonsan-gun sixth year",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://www.worldhistory.org/Early_Joseon_Period/",
+        "https://www.metmuseum.org/toah/ht/08/eak.html",
+        "https://intokorea.kr/en/study/unit4.html"
+      ],
+      "decision": "REJECTED",
+      "reason": "No additional 1500-dated event beyond the Yeonsangun genealogy; Met/WorldHistory give only century-level framing.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "offline cache data/sources/wikipedia/Korea.json scan for 1500/16th-century statements",
+      "targetWindow": "1500",
+      "path": "offline_cache",
+      "resultUrls": [
+        "data/sources/wikipedia/Korea.json"
+      ],
+      "decision": "REJECTED",
+      "reason": "No paragraph mentions 1500 or a 1500-dated event; only century-level '15th and 16th centuries' and 1592/1597.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "offline cache data/sources/wikidata/Q28179.json scan for dated claims",
+      "targetWindow": "1500",
+      "path": "offline_cache",
+      "resultUrls": [
+        "data/sources/wikidata/Q28179.json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Only two time-valued claims: P571 inception +1392-08-05 and P576 dissolved +1897-10-12; supports polity-in-force state.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for Yeonsangun of Joseon",
+      "targetWindow": "1500",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Yeonsangun%20of%20Joseon&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned revid 1389944449 (2026-12-06).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for Japanese invasions of Korea (1592–1598)",
+      "targetWindow": "1560-1599",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Japanese%20invasions%20of%20Korea%20(1592–1598)&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Redirects to 'Imjin War'; pinned revid 1389808776 (2026-12-05).",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for Korean literati purges",
+      "targetWindow": "1500-1530",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Korean%20literati%20purges&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned revid 1376813248 (2026-09-26); source for 1504/1519/1545 purges.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for Jungjong of Joseon",
+      "targetWindow": "1500-1530",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Jungjong%20of%20Joseon&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned revid 1389303127 (2026-12-02); reign 1506–1544.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en.wikipedia MediaWiki API: revisions for Seonjo of Joseon",
+      "targetWindow": "1560-1599",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=Seonjo%20of%20Joseon&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned revid 1389944227 (2026-12-06); reign 1567–1608, 1575 split, 1592 landing.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "ko.wikipedia MediaWiki API: revisions for 중종반정",
+      "targetWindow": "1500-1530",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://ko.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp&rvlimit=1&titles=중종반정&format=json"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Pinned revid 39038427 (2025-04-04); gives solar+lunar date of the 1506 coup.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "ko.wikipedia 조선의 역사 16th-century section scan (중기)",
+      "targetWindow": "1530-1560",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://ko.wikipedia.org/wiki/조선의_역사"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Yielded 1545 을사사화, 1545–1553 문정왕후 섭정, 1565 문정왕후 사망, 1567 선조 즉위.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "ko.wikipedia 조선 연표 (timeline table) scan",
+      "targetWindow": "1500-1530",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://ko.wikipedia.org/wiki/조선"
+      ],
+      "decision": "ADOPTED",
+      "reason": "Yielded 1498 무오사화, 1506 중종반정, 1555 을묘왜변, 1559 임꺽정, 1583 이탕개의 난, 1592 임진왜란, 1594 훈련도감, 1597 정유재란.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en:Joseon §Middle period factional struggle (1589 기축옥사)",
+      "targetWindow": "1560-1599",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/wiki/Joseon"
+      ],
+      "decision": "ADOPTED",
+      "reason": "1589 rebellion of Chŏng Yŏrip located.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "en:History of Joseon §Japanese invasions (1592–1598 details)",
+      "targetWindow": "1560-1599",
+      "path": "direct_url",
+      "resultUrls": [
+        "https://en.wikipedia.org/wiki/History_of_Joseon"
+      ],
+      "decision": "ADOPTED",
+      "reason": "1593 Ming intervention, 1598 withdrawal, 16 Dec 1598 Battle of Noryang.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "sillok.history.go.kr 연산군일기 1500년 (연산군 6) articles",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://sillok.history.go.kr/id/kja_10601001_001"
+      ],
+      "decision": "REJECTED",
+      "reason": "Not fetched/pinned: no single-year window claim added beyond wiki sources; kept to pinned-revision sources only.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "1500년 조선 사건 (Korean-language 1500 events)",
+      "targetWindow": "1500",
+      "path": "web_search",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0053933",
+        "https://encykorea.aks.ac.kr/Article/E0036803"
+      ],
+      "decision": "REJECTED",
+      "reason": "Encykorea gives reign-level dates (1494–1506) not a 1500-specific occurrence; treated as ongoing state.",
+      "producer": "RWikiBaseline"
+    },
+    {
+      "query": "(fixed sample — no query executed)",
+      "targetWindow": "1500, 1500-1599",
+      "path": "work_order_fixture",
+      "resultUrls": [
+        "https://encykorea.aks.ac.kr/Article/E0025215",
+        "https://encykorea.aks.ac.kr/Article/E0036803",
+        "https://encykorea.aks.ac.kr/Article/E0033401",
+        "https://en.wikipedia.org/wiki/History_of_Joseon",
+        "https://www.wikidata.org/wiki/Q576338"
+      ],
+      "decision": "FIXED_SAMPLE",
+      "reason": "Rows injected from the work order's comparison table; counted as fixed-sample regression only, never as discovery.",
+      "producer": "fixed-sample"
+    }
+  ],
+  "narratives": [
+    {
+      "narrativeId": "narrative:korea:1500",
+      "window": "1500",
+      "headline": "Joseon in 1500 (연산군 6년)",
+      "sentences": [
+        {
+          "text": "Joseon spent 1500 in the seventh year of King Yeonsangun's reign — the encyclopedia dates that reign to 1494–1506, the English article from 29 January 1495 — and the state stayed in force throughout the year.",
+          "claimIds": [
+            "kv:fix:yeonsangun-reign-1494-1506"
+          ],
+          "evidenceIds": [
+            "src:ek:E0036803",
+            "src:enwiki-yeonsangun-reign"
+          ]
+        },
+        {
+          "text": "The court created the Biyungsa (備戎司), a special office for producing iron armour, on the proposal of chief state councillor Han Chihyŏng; the same article dates its abolition to 1504, so the office was in operation during the year.",
+          "claimIds": [
+            "kv:fix:biyungsa-established-1500",
+            "kv:fix:biyungsa-operating-1500-1504"
+          ],
+          "evidenceIds": [
+            "src:ek:E0025215"
+          ]
+        },
+        {
+          "text": "The best-documented domestic affair of the year is the hunt for the bandit Hong Gildong: the Veritable Records report his capture on the 22nd day of the tenth lunar month, a debate over the punishment of the official accused of protecting him, and in the twelfth month the removal to the frontier of headmen who had known of him and not reported it.",
+          "claimIds": [
+            "kv:evt:hong-gildong-captured",
+            "kv:evt:eom-gwiseon-punishment-debated",
+            "kv:evt:hong-collaborators-exiled"
+          ],
+          "evidenceIds": [
+            "src:sillok-kja-1500-10-22",
+            "src:sillok-kja-1500-10-28",
+            "src:sillok-kja-1500-12-29"
+          ]
+        },
+        {
+          "text": "Provincial building is recorded as well: the Ŭnyang town wall in Ulju was rebuilt in stone, and a stone fortress was raised at Sin'galpajin.",
+          "claimIds": [
+            "kv:evt:eonyang-eupseong-stone-rebuilt",
+            "kv:evt:sin-galpa-jin-fortress"
+          ],
+          "evidenceIds": [
+            "src:encykorea-eonyang-eupseong",
+            "src:encykorea-sin-galpa-jin"
+          ]
+        },
+        {
+          "text": "Court appointments and book production continued: Yi Kŭkkyun became Right State Councillor, chief academician Sŏng Hyŏn submitted a compilation of earlier kings' writings, Kwŏn Kŏn and others compiled the Yŏktae Myŏnggam, and the Hyeonsu Jeseung Beopsu was printed at Pongsŏsa in the seventh month.",
+          "claimIds": [
+            "kv:evt:igukgyun-woouijeong",
+            "kv:evt:yeokdae-jewang-simun-compiled",
+            "kv:evt:gwon-geon-yeokdae-myeonggam",
+            "kv:evt:hyeonsu-jeseung-beopsu-printed"
+          ],
+          "evidenceIds": [
+            "src:encykorea-igukgyun",
+            "src:sillok-kja-1500-12-29",
+            "src:encykorea-gwon-geon",
+            "src:encykorea-hyeonsu-jeseung-beopsu"
+          ]
+        },
+        {
+          "text": "On the southern coast the Mado waebyeon is dated to 1500, and the Namdo fortress on Jindo is placed in about 1500–1501 by the article that records both.",
+          "claimIds": [
+            "kv:evt:mado-waebyeon",
+            "kv:evt:namdo-jinseong-built"
+          ],
+          "evidenceIds": [
+            "src:encykorea-jindo-namdo-jinseong"
+          ]
+        },
+        {
+          "text": "Diplomacy and printing also left dated traces: the Tripitaka was printed for Wŏlchŏngsa, Kim Kŭksŏng returned from a mission to Ming as secretary, and a property deed (byeolgeup mungi) was drawn up in the Hwangbangchon papers.",
+          "claimIds": [
+            "kv:evt:woljeongsa-tripitaka-printed",
+            "kv:evt:gim-geukseong-ming-envoy",
+            "kv:evt:hwangbangchon-byeolgeup-mungi"
+          ],
+          "evidenceIds": [
+            "src:encykorea-woljeongsa-tripitaka",
+            "src:encykorea-gim-geukseong",
+            "src:encykorea-hwangbangchon-yumul"
+          ]
+        },
+        {
+          "text": "Two states of affairs run through the year rather than happening in it: Joseon's tributary relationship with Ming, and the wider cultural and scientific flourishing that the English summary places in the fifteenth and sixteenth centuries.",
+          "claimIds": [
+            "kv:evt:joseon-ming-tribute-1500-1600",
+            "kv:evt:joseon-golden-age-16c"
+          ],
+          "evidenceIds": [
+            "src:cache-wikipedia-korea",
+            "src:cache-wiki-korea"
+          ]
+        }
+      ],
+      "dataNote": "Boundary: the research space is the 1500 slice's polygon whose NAME is \"Korea\" and which contains Hanyang (bbox and geometry hash in scope.json). That slice fixes the query year; it is not evidence that frontiers stayed unchanged afterwards. Rows shown for this window: 17 dated occurrences plus 4 states in force.",
+      "coverageNote": "The year's documentation is uneven. Court records cluster in the tenth to twelfth lunar months (the Hong Gildong affair), while trade volumes, prices, and population are absent from the material collected. Two rows were kept off the panel because their quoted sentence could not be verified against a pinned snapshot: the Haeinsa reading of E0078046 and the Kim Yŏngjŏng embassy.",
+      "producedBy": "Korea-1500 pilot authoring (evidence-linked, no inference)",
+      "verified": true
+    },
+    {
+      "narrativeId": "narrative:korea:1500-1599",
+      "window": "1500–1599",
+      "headline": "Joseon, 1500–1599: purges, pacts, and two invasions",
+      "sentences": [
+        {
+          "text": "The century opens with political violence at court: the gapja purge of 1504, the coup of September 1506 that deposed Yeonsangun in favour of Jungjong, the gimyo purge of 1519, the eulsa purge of 1545, and the gichuk treason case of 1589.",
+          "claimIds": [
+            "kv:evt:gapja-sahwa-1504",
+            "kv:fix:jungjong-coup-1506",
+            "kv:evt:gimyo-sahwa-1519",
+            "kv:evt:eulsa-sahwa-1545",
+            "kv:evt:gichuk-oksa-1589"
+          ],
+          "evidenceIds": [
+            "src:encykorea-gimyo",
+            "src:encykorea-eulsa",
+            "src:encykorea-gichuk",
+            "src:ek:E0053933",
+            "src:enwiki-literati-purges"
+          ]
+        },
+        {
+          "text": "Royal power changed hands repeatedly: Jungjong reigned 1506–1544 and was followed by Injong's brief reign and the accession of the child king Myeongjong under Queen Munjeong's regency (1545–1553), then by Myeongjong's personal rule from 1553, Munjeong's death in 1565, and Seonjo's accession in 1567.",
+          "claimIds": [
+            "kv:evt:jungjong-reign-1506",
+            "kv:evt:jungjong-death-1544",
+            "kv:evt:injong-death-myeongjong-1545",
+            "kv:evt:munjeong-regent-1545",
+            "kv:evt:myeongjong-personal-rule-1553",
+            "kv:evt:munjeong-death-1565",
+            "kv:evt:seonjo-accession-1567",
+            "kv:evt:seonjo-reign-1567"
+          ],
+          "evidenceIds": [
+            "src:enwiki-jungjong",
+            "src:enwiki-seonjo",
+            "src:kowiki-joseon-mid",
+            "src:kj-munjeong"
+          ]
+        },
+        {
+          "text": "Relations with Japan were settled and unsettled by turns: the Sampo disturbance of 1510, the Imsin compact of 1512, the Saryangjin raid of 1544, the Chongmi compact of 1547, the Ulmyo raid of 1555, the Chongsa compact of 1557, a mission to Hideyoshi in 1590, and Hideyoshi's demand for passage through Korea in 1591.",
+          "claimIds": [
+            "kv:evt:sampo-waeran-1510",
+            "kv:evt:imshin-yakjo-1512",
+            "kv:evt:saryangjin-waebyeon-1544",
+            "kv:evt:jeongmi-yakjo-1547",
+            "kv:evt:eulmyo-waebyeon-1555",
+            "kv:evt:jeongsa-yakjo-1557",
+            "kv:evt:tongsinsa-1590",
+            "kv:evt:hideyoshi-request-1591"
+          ],
+          "evidenceIds": [
+            "src:enwiki-three-ports",
+            "src:enwiki-seonjo",
+            "src:historynet-imjin"
+          ]
+        },
+        {
+          "text": "Institutions, learning, and religion moved too: the Sogyeokseo was abolished and the hyangnyeonggwa examination introduced (1518–1519), the Sinjeung Dongguk Yeoji Seungnam was compiled in 1530, Baegundong seowon was founded in 1543, Munjeong restored the Seon and Gyo orders in 1550 and the monastic examination in 1552, and the east–west factional split took shape in 1575.",
+          "claimIds": [
+            "kv:evt:sogyeokseo-abolition-1518",
+            "kv:evt:hyangnyeonggwa-1518-1519",
+            "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+            "kv:evt:baegundong-seowon-1543",
+            "kv:evt:seon-gyo-orders-1550",
+            "kv:evt:monastic-exam-reinstated-1552",
+            "kv:evt:dongseo-bundang-1575"
+          ],
+          "evidenceIds": [
+            "src:encykorea-hyangnyeonggwa",
+            "src:ek:E0033401",
+            "src:heritage-sosu",
+            "src:kj-munjeong",
+            "src:historynet-dongin"
+          ]
+        },
+        {
+          "text": "Political conflict continued away from the throne: Kim Allo was executed in 1537, the Yangjae placard case of 1547 brought a further purge, the Nitanggae rising is dated to 1583, and the gichuk case of 1589 widened into further arrests in 1590.",
+          "claimIds": [
+            "kv:evt:kim-alleo-execution-1537",
+            "kv:evt:yangjae-byeokseo-1547",
+            "kv:evt:itanngae-1583",
+            "kv:evt:gichuk-oksa-1589",
+            "kv:evt:gichuk-aftermath-1590"
+          ],
+          "evidenceIds": [
+            "src:historynet-jeongyeorip",
+            "src:encykorea-gichuk",
+            "src:khs-1583"
+          ]
+        },
+        {
+          "text": "The last decade is dominated by war: Japanese forces landed at Busan on 13 April 1592, Hanseong fell the same year, the Ming army retook Pyongyang in 1593, Yi Sun-sin won at Myeongnyang in 1597, Hideyoshi's death in 1598 ended the invasion, and the fighting destroyed palaces, temples, and archives across the peninsula.",
+          "claimIds": [
+            "kv:evt:imjin-war-1592",
+            "kv:evt:busan-landing-1592",
+            "kv:evt:hanseong-fall-1592",
+            "kv:evt:pyongyang-retaken-1593",
+            "kv:evt:myeongnyang-1597",
+            "kv:evt:hideyoshi-death-1598",
+            "kv:evt:cultural-destruction-1592-1598"
+          ],
+          "evidenceIds": [
+            "src:wiki:ko:임진왜란",
+            "src:wd:Q576338",
+            "src:historynet-imjin",
+            "src:enwiki-imjin-war",
+            "src:enwiki-seonjo"
+          ]
+        },
+        {
+          "text": "The war years also produced lasting institutions and losses: the Hunryeondogam military training agency was established in 1593, the Ming intervened from 1593, and the Japanese withdrawal followed in 1598.",
+          "claimIds": [
+            "kv:evt:hunryeondogam-1593",
+            "kv:evt:ming-intervention-1593",
+            "kv:evt:japanese-withdrawal-1598"
+          ],
+          "evidenceIds": [
+            "src:historynet-imjin",
+            "src:kowiki-history-of-joseon-war"
+          ]
+        },
+        {
+          "text": "Long-running conditions frame the century: Joseon remained Ming's nominal tributary, monk and temple numbers rose in the 1530s, Seonjo's early reign promoted Confucian reform, and the English summary describes the fifteenth and sixteenth centuries as a period of cultural and scientific flourishing.",
+          "claimIds": [
+            "kv:evt:joseon-ming-tribute-1500-1600",
+            "kv:evt:monks-temples-increase-1530s",
+            "kv:evt:seonjo-reforms-1567",
+            "kv:evt:joseon-golden-age-16c"
+          ],
+          "evidenceIds": [
+            "src:cache-wikipedia-korea",
+            "src:kj-hyujeong",
+            "src:cache-wiki-korea"
+          ]
+        }
+      ],
+      "dataNote": "The 1500–1599 window is a query window over the ledger, not a claim that the 1500 polygon held for a century. 78 published rows fall inside it; 31 raw research rows were folded into 14 merged clusters before publishing.",
+      "coverageNote": "Density is uneven: 36 of the 100 years carry a dated occurrence — 1500–1501, 1504, 1506, 1510, 1512, 1518–1519, 1521, 1523, 1530, 1537, 1543–1545, 1547, 1550, 1552–1553, 1555, 1557, 1559, 1565, 1567, 1575, 1583, 1589–1598. The remaining 64 years carry no dated event in the material collected: 1502–1503, 1505, 1507–1509, 1511, 1513–1517, 1520, 1522, 1524–1529, 1531–1536, 1538–1542, 1546, 1548–1549, 1551, 1554, 1556, 1558, 1560–1564, 1566, 1568–1574, 1576–1582, 1584–1588, 1599. Nothing was written to fill them.",
+      "producedBy": "Korea-1500 pilot authoring (evidence-linked, no inference)",
+      "verified": true
+    }
+  ],
+  "mergeReport": [
+    "merged 3 rows into kv:fix:yeonsangun-reign-1494-1506 (key merge:yeonsangun-reign): kv:evt:yeonsangun-reign, kv:evt:yeonsangun-reign-1500, kv:fix:yeonsangun-reign-1494-1506",
+    "interval disagreement on kv:fix:yeonsangun-reign-1494-1506: sources give 1500–1500 (YEAR); 1495–1506 (RANGE); 1494–1506 (RANGE); canonical interval kept, wording preserved in sourcePeriodText",
+    "merged 2 rows into kv:evt:gapja-sahwa-1504 (key OCCURRENCE|1504|null|갑자사화): kv:evt:gapja-sahwa-1504, kv:evt:gapja-sahwa-1504",
+    "merged 3 rows into kv:fix:jungjong-coup-1506 (key merge:jungjong-coup): kv:evt:jungjong-banjeong-1506, kv:evt:jungjong-coup-1506, kv:fix:jungjong-coup-1506",
+    "merged 2 rows into kv:evt:gimyo-sahwa-1519 (key OCCURRENCE|1519|null|기묘사화): kv:evt:gimyo-sahwa-1519, kv:evt:gimyo-sahwa-1519",
+    "interval disagreement on kv:evt:gimyo-sahwa-1519: sources give 1519 (MONTH); 1519 (YEAR); canonical interval kept, wording preserved in sourcePeriodText",
+    "merged 2 rows into kv:evt:eulsa-sahwa-1545 (key OCCURRENCE|1545|null|을사사화): kv:evt:eulsa-sahwa-1545, kv:evt:eulsa-sahwa-1545",
+    "merged 2 rows into kv:evt:eulmyo-waebyeon-1555 (key OCCURRENCE|1555|null|을묘왜변): kv:evt:eulmyo-waebyeon-1555, kv:evt:eulmyo-waebyeon-1555",
+    "merged 2 rows into kv:evt:munjeong-death-1565 (key merge:munjeong-death): kv:evt:munjeong-death-1565, kv:evt:munjeong-death-1565",
+    "merged 2 rows into kv:evt:seonjo-accession-1567 (key OCCURRENCE|1567|null|선조즉위): kv:evt:seonjo-accession-1567, kv:evt:seonjo-accession-1567",
+    "interval disagreement on kv:evt:seonjo-accession-1567: sources give 1567 (MONTH); 1567 (YEAR); canonical interval kept, wording preserved in sourcePeriodText",
+    "merged 2 rows into kv:evt:dongseo-bundang-1575 (key merge:east-west-split): kv:evt:dongseo-bundang-1575, kv:evt:east-west-split-1575",
+    "merged 2 rows into kv:evt:gichuk-oksa-1589 (key OCCURRENCE|1589|null|기축옥사): kv:evt:gichuk-oksa-1589, kv:evt:jeong-yeolip-1589",
+    "interval disagreement on kv:evt:gichuk-oksa-1589: sources give 1589 (MONTH); 1589 (YEAR); canonical interval kept, wording preserved in sourcePeriodText",
+    "merged 3 rows into kv:evt:imjin-war-1592 (key merge:imjin-war): kv:evt:imjin-war-1592-1598, kv:evt:imjin-war-1592, kv:fix:imjin-war-1592-1598",
+    "merged 2 rows into kv:evt:hunryeondogam-1593 (key merge:hunryeondogam): kv:evt:hunryeondogam-1593, kv:evt:hunyyeondogam-1594",
+    "interval disagreement on kv:evt:hunryeondogam-1593: sources give 1593 (APPROX_YEAR); 1594 (YEAR); canonical interval kept, wording preserved in sourcePeriodText",
+    "merged 2 rows into kv:evt:jeongyu-jeran-1597 (key OCCURRENCE|1597|null|정유재란): kv:evt:jeongyu-war-1597, kv:evt:jeongyu-jeran-1597",
+    "merged 2 rows into kv:evt:noryang-1598 (key merge:noryang): kv:evt:noryang-1598, kv:evt:noryang-1598",
+    "interval disagreement on kv:evt:noryang-1598: sources give 1598 (YEAR); 1598 (DAY); canonical interval kept, wording preserved in sourcePeriodText",
+    "evidence dropped from kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot).",
+    "evidence dropped from kv:evt:hong-gildong-captured: src:kowiki-1500 — ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence.",
+    "held off the panel: kv:evt:haeinsa-tripitaka-printed — Only evidence (E0078046) documents the 봉서사 imprint, not a Haeinsa printing; kept off the panel until a Haeinsa-specific source is pinned.",
+    "held off the panel: kv:evt:gim-yeongjeong-ming-envoy — Evidence dropped: the cited article does not contain the quoted sentence; the 실록 entry for the embassy still needs pinning.",
+    "held off the panel: kv:evt:donguibogam-1597 — Wikipedia dates a first printing to 1597 (reprint 1608); standard scholarship places the first printed edition in 1613, so the row stays off the panel until a reference work is pinned."
+  ]
+}

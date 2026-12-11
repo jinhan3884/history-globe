@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "collectorVersion": "03b-v1.0",
+  "revision": null,
+  "fetchedAt": "2026-12-11T03:22:48.276Z",
+  "snapshot": {
+    "qid": "Q5371659",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Sinjŭng Tongguk yŏji sŭngnam"
+      }
+    },
+    "descriptions": {
+      "en": {
+        "language": "en",
+        "value": "Korean geography book, published by the Joseon dynasty in 1530"
+      }
+    },
+    "claims": {
+      "P646": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P646",
+            "hash": "c5f9a5117f1f5a07124aaa21250ddcee3711b1fc",
+            "datavalue": {
+              "value": "/m/0nbfybv",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q5371659$8A2343DB-FC1D-4E05-B249-2C88955EE91B",
+          "rank": "normal"
+        }
+      ],
+      "P9475": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P9475",
+            "hash": "d0cc0c28c788a2d9d859e0ab55329b6adb77b546",
+            "datavalue": {
+              "value": "E0033401",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q5371659$6d55014c-4589-295d-af89-50cc1e022326",
+          "rank": "normal"
+        }
+      ],
+      "P407": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P407",
+            "hash": "63e506e38a7ce991510acc72a27dc1c9587bb2ac",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 37041,
+                "id": "Q37041"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$319268b5-48d7-81f4-a45f-634116c04d38",
+          "rank": "normal"
+        }
+      ],
+      "P1476": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P1476",
+            "hash": "817dc0af2a191617121c5509e2bda66f03d27d0e",
+            "datavalue": {
+              "value": {
+                "text": "新增東國輿地勝覽",
+                "language": "lzh"
+              },
+              "type": "monolingualtext"
+            },
+            "datatype": "monolingualtext"
+          },
+          "type": "statement",
+          "qualifiers": {
+            "P2001": [
+              {
+                "snaktype": "value",
+                "property": "P2001",
+                "hash": "71a1d76899e84efb32ed347a95727c9350cd7847",
+                "datavalue": {
+                  "value": "Sinjeung Donggugyeojiseungnam",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ],
+            "P1942": [
+              {
+                "snaktype": "value",
+                "property": "P1942",
+                "hash": "d2238547d079e6417ca0e8aebdb5de76bc9b1dd8",
+                "datavalue": {
+                  "value": "Sinjŭng Tonggugyŏjisŭngnam",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ]
+          },
+          "qualifiers-order": [
+            "P2001",
+            "P1942"
+          ],
+          "id": "Q5371659$621ffc4e-476d-e37a-2c00-38f1f753cfea",
+          "rank": "normal"
+        }
+      ],
+      "P31": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P31",
+            "hash": "1b36b73fd674e2da27a405b8646e593540102ded",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 17537576,
+                "id": "Q17537576"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$e344f188-4ece-201c-8479-013ec79db899",
+          "rank": "normal"
+        }
+      ],
+      "P136": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P136",
+            "hash": "9f638a3c4ec4989bc6a05c111bebf85883d05773",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 2088593,
+                "id": "Q2088593"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$81c324fb-4dfb-88fd-82d0-ce6719240018",
+          "rank": "normal"
+        }
+      ],
+      "P921": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P921",
+            "hash": "5fa7a120e6c58e42ccfabffb33ba842e11d4f728",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 5535170,
+                "id": "Q5535170"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$5d0ed7ba-47f5-b883-8853-58284714d32a",
+          "rank": "normal"
+        }
+      ],
+      "P8885": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P8885",
+            "hash": "2fef78a75b7d685b7ff46484adebf18b32beda28",
+            "datavalue": {
+              "value": "신증동국여지승람",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q5371659$badb930d-4f3d-aad7-e3bf-c020265d7917",
+          "rank": "normal"
+        }
+      ],
+      "P495": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P495",
+            "hash": "cb502f7a9ae22131f86abea6ef380577752a8100",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 28179,
+                "id": "Q28179"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$455dfa9d-4a45-be2a-1816-d70ef8509bd3",
+          "rank": "normal"
+        }
+      ],
+      "P18": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P18",
+            "hash": "51ef1ea0200eb03479e1de28dc8f4bd98b0831e1",
+            "datavalue": {
+              "value": "八道総図.jpg",
+              "type": "string"
+            },
+            "datatype": "commonsMedia"
+          },
+          "type": "statement",
+          "id": "Q5371659$53d380af-4e45-0330-58f8-7a463aafc0a3",
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P18",
+            "hash": "f0789767f0f2d31107f1a3ce5cb12d70e09de661",
+            "datavalue": {
+              "value": "신증동국여지승람권지일전.jpg",
+              "type": "string"
+            },
+            "datatype": "commonsMedia"
+          },
+          "type": "statement",
+          "id": "Q5371659$5baf60f2-417a-ef72-0b06-39e6d733e7fc",
+          "rank": "normal"
+        }
+      ],
+      "P10565": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P10565",
+            "hash": "d7d51054f7c978d8ddcd9dae21ee94a83b8e631b",
+            "datavalue": {
+              "value": "538627",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "id": "Q5371659$D27A5919-3856-4D35-9EEC-E092606DD175",
+          "rank": "normal"
+        }
+      ],
+      "P577": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P577",
+            "hash": "a4c973fe852c3116117f2df1b951eed26c7cfd16",
+            "datavalue": {
+              "value": {
+                "time": "+1530-00-00T00:00:00Z",
+                "timezone": 0,
+                "before": 0,
+                "after": 0,
+                "precision": 9,
+                "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+              },
+              "type": "time"
+            },
+            "datatype": "time"
+          },
+          "type": "statement",
+          "id": "Q5371659$f2bec353-47cb-e68d-475e-31c40ad42340",
+          "rank": "normal"
+        }
+      ],
+      "P373": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P373",
+            "hash": "14c2cab692c7f59770e5adbe111d04e90ba87a1c",
+            "datavalue": {
+              "value": "新增東國輿地勝覽",
+              "type": "string"
+            },
+            "datatype": "string"
+          },
+          "type": "statement",
+          "id": "Q5371659$ed1700d9-2340-4066-9d2a-775d289f1236",
+          "rank": "normal"
+        }
+      ],
+      "P98": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P98",
+            "hash": "f1986f6cf3217670a1966b275bbff5b0fc244133",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 16262078,
+                "id": "Q16262078"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$A8B20FB8-6C25-47B3-9B6E-48FC007E9AC4",
+          "rank": "normal"
+        }
+      ],
+      "P88": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P88",
+            "hash": "1ad43294f8b26b5e4c26c017a3e91a3219b4ad3a",
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 483008,
+                "id": "Q483008"
+              },
+              "type": "wikibase-entityid"
+            },
+            "datatype": "wikibase-item"
+          },
+          "type": "statement",
+          "id": "Q5371659$3e9b071d-435f-650b-f806-b366f3da0711",
+          "rank": "normal"
+        }
+      ],
+      "P14541": [
+        {
+          "mainsnak": {
+            "snaktype": "value",
+            "property": "P14541",
+            "hash": "81b97267e86262476fba1485f9fa2954b3d84fb4",
+            "datavalue": {
+              "value": "4CYZoj",
+              "type": "string"
+            },
+            "datatype": "external-id"
+          },
+          "type": "statement",
+          "qualifiers": {
+            "P1810": [
+              {
+                "snaktype": "value",
+                "property": "P1810",
+                "hash": "e4bf628f77117af78123b5c7f7b87e2f1f742cdc",
+                "datavalue": {
+                  "value": "《新增东国舆地胜览》",
+                  "type": "string"
+                },
+                "datatype": "string"
+              }
+            ],
+            "P5017": [
+              {
+                "snaktype": "value",
+                "property": "P5017",
+                "hash": "db222836be3e0f411db075ede25483376c7593ff",
+                "datavalue": {
+                  "value": {
+                    "time": "+2024-12-04T00:00:00Z",
+                    "timezone": 0,
+                    "before": 0,
+                    "after": 0,
+                    "precision": 11,
+                    "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                  },
+                  "type": "time"
+                },
+                "datatype": "time"
+              }
+            ]
+          },
+          "qualifiers-order": [
+            "P1810",
+            "P5017"
+          ],
+          "id": "Q5371659$3043118F-39CF-4F74-9619-4B092B27B924",
+          "rank": "normal"
+        }
+      ]
+    },
+    "sitelinks": {
+      "commonswiki": {
+        "site": "commonswiki",
+        "title": "Category:新增東國輿地勝覽",
+        "badges": []
+      },
+      "enwiki": {
+        "site": "enwiki",
+        "title": "Sinjŭng Tongguk yŏji sŭngnam",
+        "badges": []
+      },
+      "jawiki": {
+        "site": "jawiki",
+        "title": "新増東国輿地勝覧",
+        "badges": []
+      },
+      "kowiki": {
+        "site": "kowiki",
+        "title": "신증동국여지승람",
+        "badges": []
+      },
+      "zhwiki": {
+        "site": "zhwiki",
+        "title": "新增東國輿地勝覽",
+        "badges": []
+      },
+      "zhwikisource": {
+        "site": "zhwikisource",
+        "title": "新增東國輿地勝覽",
+        "badges": []
+      }
+    },
+    "retrievedAt": "2026-12-11T03:22:48.276Z"
+  }
+}

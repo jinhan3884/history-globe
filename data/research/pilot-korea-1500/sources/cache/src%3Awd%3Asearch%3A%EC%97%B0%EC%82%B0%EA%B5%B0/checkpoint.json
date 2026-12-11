@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikidata",
+  "generatedAt": "2026-12-11T03:22:42.738Z",
+  "updatedAt": "2026-12-11T03:22:44.308Z",
+  "entries": [
+    {
+      "entityId": "src:wd:search:연산군",
+      "source": "wikidata",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:44.308Z",
+      "completedAt": "2026-12-11T03:22:44.308Z",
+      "sourceRevision": null,
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awd%3Asearch%3A%EC%97%B0%EC%82%B0%EA%B5%B0\\Q470084.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:abnaki",
+  "entity_name": "Abnaki",
+  "contexts": [
+    {
+      "context_id": "ctx:abnaki:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Abnaki: historical territory and polity, 1530–1600",
+      "narrative_text": "The record for Abnaki between 1530 and 1600 shows two recorded spatial changes, at the end of which the measured area stands at 0 km², having begun at an unknown extent [K2]. No area was added and none was lost across these changes, leaving a net change of 0 km², so the disappearance of the measured extent is recorded without any quantified gain or loss of territory [K2]. The historical status line associates the name Abenaki with an endangered Eastern Algonquian language spoken in Quebec and the northern states of New England, which situates the polity's naming context linguistically in that region [K2]. Because no passage or statement evidence is available, the reasons behind the changes and the precise circumstances of the territory's extent at either endpoint cannot be established, and the direct cause of the reduction to 0 km² remains unresolved after research [K2].",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

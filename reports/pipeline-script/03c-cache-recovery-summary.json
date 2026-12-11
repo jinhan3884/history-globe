@@ -1,0 +1,9 @@
+{
+  "totalEntities": 3004,
+  "collisionGroups": 25,
+  "collisionLosses": 25,
+  "recovered": 25,
+  "activeCache": 25,
+  "uniqueCachePaths": 25,
+  "remainingCollisions": 0
+}

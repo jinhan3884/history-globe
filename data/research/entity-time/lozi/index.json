@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:lozi",
+  "entity_name": "Lozi",
+  "contexts": [
+    {
+      "context_id": "ctx:lozi:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lozi: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the Lozi territory registered two recorded changes, yet the measurements show that its extent remained stable throughout: the area stood at 22980 km² at the start of the interval and at 22980 km² at its close, with nothing added and nothing lost, yielding a net change of 0 km² [K2]. This stability in territory coincides with a period classified as a historical transition. The Lozi are associated with the Lozi people, whose language—known variously as Lozi, Silozi, and Rozi—belongs to the Niger–Congo family, within the Sotho–Tswana branch of Zone S (S.30), and is spoken primarily in southwestern Zambia and in Namibia.\n\nWhile the territorial extent is documented as unchanged across the interval, the evidence available does not explain what the two recorded changes consisted of, nor does it identify any political, social, or military developments among the Lozi during these years. No passages or statements bearing on actors, events, or causes for this period were found, and the direct cause of the transition classification therefore remains unresolved after research. What can be stated with confidence is that, whatever internal or external processes marked these decades, they occurred within boundaries whose measured area neither expanded nor contracted between 1783 and 1800 [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lozi:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lozi: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the territory associated with the Lozi underwent a substantial change in measured extent, rising from 22980 km² to 340950 km² [K2]. This change is recorded as a mixed change, in which neither area was added nor lost at the boundaries, with a net change of 0 km² [K2]. The concurrent status of the Lozi identifies them as a Bantu-speaking people whose language, also known as Silozi or Rozi, belongs to the Niger–Congo family within the Sotho–Tswana branch of Zone S (S.30), spoken primarily in southwestern Zambia and in Namibia [K2].\n\nBeyond these measurements and linguistic classification, the available record does not document the specific events, actors, or processes that produced this territorial transformation during the interval from 1800 to 1815. The direct cause of the expansion in measured extent therefore remains unresolved after research. No passages or statements of historical narrative evidence are available to explain who directed this change, by what means it occurred, or how it affected the Lozi people and their neighbors. What can be stated with confidence is the magnitude and character of the spatial change itself—a roughly fourteenfold increase in area recorded as a mixed change with no net boundary additions or losses—and the ethnolinguistic identity of the people associated with that territory during this period [K2]. Further research would be required to account for the underlying historical dynamics of this transition.",
+      "data_note": "Data basis for 1800–1815: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lozi:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lozi: historical territory and polity, 1815–1880",
+      "narrative_text": "Between 1815 and 1880, the territory associated with the Lozi underwent a mixed spatial change, with its measured extent decreasing from 340950 km² to 195572 km² [K2]. This represents a substantial contraction of the area attributed to the Lozi over the period, though the figures record no land added and no land lost in the accounting, yielding a net change of 0 km² [K2]. The combination of a large reduction in measured area with a zero net addition and loss is characterized as a mixed change [K2].\n\nThe interval is classified as a historical transition, indicating a significant transformation in the polity's territorial expression across the nineteenth century [K2]. The Lozi are identified as a Bantu-speaking people; Lozi, also known as Silozi and Rozi, belongs to the Niger–Congo language family within the Sotho–Tswana branch of Zone S (S.30), and is spoken primarily in southwestern Zambia and in Namibia [K2].\n\nWhile the measurements document the scale and direction of the territorial change, the available evidence does not explain why the area declined over this interval. The direct cause of the contraction remains unresolved after research, as no passage or statement evidence bearing on the political, military, or diplomatic circumstances of the Lozi during 1815 to 1880 was available for this analysis [K2].",
+      "data_note": "Data basis for 1815–1880: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:lozi:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lozi: historical territory and polity, 1880–1900",
+      "narrative_text": "Between 1880 and 1900, the territorial extent associated with the Lozi underwent a recorded transition that was, in spatial terms, one of continuity rather than contraction or expansion [K2]. Two changes were recorded for the entity during this interval, yet the measured area remained exactly the same, holding at 195572 square kilometres at both the beginning and the end of the period [K2]. No territory was added and none was lost, producing a net change of zero square kilometres [K2].\n\nThis combination of recorded changes and a stable total area indicates that the modifications in question did not alter the overall magnitude of the territory in any measurable way [K2]. Whatever the two recorded changes consisted of, they balanced out precisely, with gains and losses cancelling each other to leave the extent unchanged at 195572 square kilometres [K2].\n\nBecause no passage or statement evidence accompanies this interval, the specific nature of the two recorded changes cannot be described further, and the reasons why the territory registered changes while its area remained identical remain unresolved after research [K2]. Similarly, no direct cause for the transition can be established from the available evidence, and any account of the political, social, or linguistic circumstances surrounding the Lozi during these decades would go beyond what the evidence supports [K2]. What can be stated firmly is the spatial record: two recorded changes, zero added, zero lost, and a constant area of 195572 square kilometres across the interval from 1880 to 1900 [K2].",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

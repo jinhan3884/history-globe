@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikidata",
+  "generatedAt": "2026-12-11T03:22:45.202Z",
+  "updatedAt": "2026-12-11T03:22:46.232Z",
+  "entries": [
+    {
+      "entityId": "src:wd:search:중종반정",
+      "source": "wikidata",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T03:22:46.232Z",
+      "completedAt": "2026-12-11T03:22:46.232Z",
+      "sourceRevision": null,
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Awd%3Asearch%3A%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95\\Q626301.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kaarta",
+  "entity_name": "Kaarta",
+  "contexts": [
+    {
+      "context_id": "ctx:kaarta:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kaarta, 1783–1800",
+      "narrative_text": "The interval fell within the recorded reign of Faama Desse Koro. He had succeeded Faama Sira Bo (r. 1761–1781), who had led a re-emergence of Kaarta as a regional power, establishing a permanent capital at Diangounté, vassalizing Diarra in 1777 and Khasso, and raiding Beledougou and Bambuk; Desse Koro was defeated in battle by Mansong Diarra [P3][P5]. Earlier, Kaarta had been re-established by Sey Bamana Coulibaly, who fled Segou in 1754, with Deniba Bo ruling from 1758 to 1761 [P2][P5]; by legend, the first capital, Sounsan near Mourdiah, had been founded around 1635 by Sunsana, son of Niangolo, whose son Benefali ruled from 1710 to 1745 [P1][P4].\r\n\r\nThe state is recorded as a historical country in Africa [S1][S4]. Two recorded changes left the measured extent of 301,771 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (14 Kaarta:outOfScopeParagraphs, 6 Kaarta:inScopeParagraphs, 6 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kaarta:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kaarta, 1800–1815",
+      "narrative_text": "The interval spans the recorded transition between rulers. Desse Koro — who had succeeded Faama Sira Bo (r. 1761–1781), the restorer of Kaarta as a regional power with its capital at Diangounté — was defeated in battle by Mansong Diarra [P2][P3]. Bodian Moriba (r.1818–1832) re-asserted the kingdom's power, made peace with Segou, and moved the capital to Diangounté [P4]. Earlier, Kaarta had been re-established by Sey Bamana Coulibaly after fleeing Segou in 1754, with Deniba Bo ruling from 1758 to 1761 [P1][P3].\r\n\r\nThe state is recorded as a historical country in Africa [S2][S4]. Two recorded changes left the measured extent rising from 301,771 km² to 521,849 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (15 Kaarta:outOfScopeParagraphs, 5 Kaarta:inScopeParagraphs, 5 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

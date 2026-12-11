@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bremen",
+  "entity_name": "Bremen",
+  "contexts": [
+    {
+      "context_id": "ctx:bremen:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bremen: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with Bremen is recorded as having undergone two changes, yet its measured extent remained constant at 181 km², with no area added and none lost, yielding a net change of zero square kilometres [K2]. These figures indicate that whatever the two recorded changes entailed, they did not alter the overall territorial area during this interval [K2]. The polity is identified as Bremen, officially the Free Hanseatic City of Bremen, later described as the smallest and least populous of Germany's 16 states [K2].\n\nBecause no passage or statement evidence is available for this period, the specific character of the two recorded changes remains unresolved after research: the events, actors, and circumstances that produced them cannot be determined from the material at hand [K2]. It likewise cannot be established why the area remained unchanged despite the recorded transitions, and the direct cause of this stability remains unresolved after research [K2]. Any account of Bremen's political development, governance, or role between 1715 and 1783 would require evidence beyond what is currently available, and no such claims can be responsibly made here [K2]. The interval is therefore characterized as a historical transition in which the territorial extent of Bremen persisted at 181 km² while the nature of the underlying changes awaits further documentation [K2].",
+      "data_note": "Data basis for 1715–1783: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bremen:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bremen: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with Bremen underwent a period in which its spatial extent remained unchanged. The area measured 181 km² at the outset of this interval and 181 km² at its close, with no land added and none lost, yielding a net change of zero square kilometers [K2]. This stability is recorded as the defining characteristic of the period [K2].\n\nThroughout these years, Bremen was formally known as the Free Hanseatic City of Bremen, a polity described as the smallest and least populous of Germany's 16 states [K2]. The classification of the interval as a historical transition notwithstanding, the evidence records no territorial gains or losses during the period [K2].\n\nBecause no passage or statement evidence is available for this interval, the underlying political, diplomatic, or administrative developments that accompanied this era remain unresolved after research. In particular, the direct causes of the territory's continued stability between 1783 and 1800 cannot be established from the available evidence [K2]. Nor can the relationship between Bremen's formal status as a free Hanseatic city and its boundary configuration during these years be determined with the material at hand [K2]. What can be stated with confidence is that the polity's extent of 181 km² persisted without alteration across the entire interval, and that this constancy, rather than any documented change, marks the period in question [K2].",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bremen:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bremen: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, Bremen underwent a political transition that left its territory unchanged, with area recorded at 181 km² and no land added or lost [K2]. When the Holy Roman Empire was dissolved in 1806, the city, which had been a Free Imperial City since 1646 following earlier privileges of autonomy dating to 1186, was not mediatised [P1]. In 1811, seeking to enforce Napoleon's Berlin Decree embargoing Britain, the First French Empire annexed the city-state [P2]. At the Congress of Vienna in 1815, Bremen's emissary, and later burgomaster, Johann Smidt, lobbied successfully to have the city's independence restored as one of the 39 sovereign states within the new German Confederation [P2]. The direct cause of the territorial stability despite French annexation remains unresolved after research. What followed beyond the interval—the 1827 purchase of land at the mouth of the Weser from the Kingdom of Hanover to build Bremerhaven, with its consequences for emigration and colonial trade—falls outside this period [P3].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (3 n3Passages, 3 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

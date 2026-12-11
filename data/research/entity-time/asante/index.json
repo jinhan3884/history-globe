@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:asante",
+  "entity_name": "Asante",
+  "contexts": [
+    {
+      "context_id": "ctx:asante:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Asante: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with Asante underwent a documented transition in extent. The spatial record indicates that two changes were recorded over this interval, during which the measured area rose from 44473 km² to 153091 km² [K2]. The same record notes that no area was added and none was lost at the boundaries during these changes, yielding a net change of 0 km² alongside the substantial overall increase in measured extent [K2]. How these two figures reconcile—given the recorded growth from the smaller to the larger measurement—cannot be determined from the available evidence, and the specific events underlying either the increase or the boundary accounting remain unresolved after research [K2].\n\nOn the question of identity, the name Asante is recorded as a variety also known as Ashanti, Ashante, or Asante Twi, and is described as one of the principal varieties of the Twi-Fante language. No dated statements or passages are available to situate this linguistic description within the 1715–1783 interval, so any connection between the language and the territorial changes described above cannot be established from the evidence at hand. The direct causes of the two recorded spatial changes, the political processes that produced them, and the relationship between the polity and its language variety all remain open questions pending further evidence [K2].",
+      "data_note": "Data basis for 1715–1783: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:asante:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Asante: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with Asante registered no measured change. The spatial record for this interval is classified as stable: the area stood at 153091 square kilometres at the beginning of the period and remained at 153091 square kilometres at its end, with no territory added, none lost, and a net change of zero square kilometres [K2]. On this measurement alone, the interval presents the appearance of continuity rather than transformation in the extent of the polity's territory.\n\nThe interval is nonetheless classified as a historical transition, which indicates that some change of historical significance is understood to have occurred within these years. The available evidence, however, consists only of the stable spatial measurement [K2]; no passage or statement evidence has been supplied that would identify political, military, linguistic, or social developments taking place between 1783 and 1800. Consequently, the specific character of the transition and the direct cause behind its classification remain unresolved after research.\n\nOne point of continuity can be stated from the record: the name Asante is associated with a principal variety of the Twi-Fante language, known as Asante Twi and also rendered Ashanti, Ashante, or Asante. No dated linguistic events within the interval can be asserted on the evidence provided, and any account of internal developments during these seventeen years must await further documentation.",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:asante:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Asante: historical territory and polity, 1800–1815",
+      "narrative_text": "During the years from 1800 to 1815, the territory of Asante underwent a change classified as mixed in character [K2]. Its extent stood at 153091 km² in 1800 and reached 179969 km² by 1815, an increase of 26878 km² [K2]. Alongside this growth, the change is recorded with no territory added and no territory lost, and a net change of zero [K2]. Taken together, these figures present a tension that the available material does not resolve: the total area rose appreciably even as additions and losses were each registered as zero [K2].\n\nThe evidence does not identify the actors, decisions, or circumstances that produced this outcome. Whether the increase reflects an enlargement of effective control, a redefinition of boundaries around territory already held, or a revised way of measuring the same lands cannot be determined from what survives. The direct cause of the transition therefore remains unresolved after research [K2]. What can be stated with confidence is confined to the measured extent itself: by 1815 the territory of Asante stood at 179969 km², substantially larger than the 153091 km² recorded in 1800 [K2].",
+      "data_note": "Data basis for 1800–1815: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:asante:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Asante: historical territory and polity, 1815–1880",
+      "narrative_text": "Between 1815 and 1880, the Asante polity underwent a transition classified as a historical transition, during which its territorial extent changed in character while showing no measurable addition or loss of area. The spatial record indicates a mixed change, with the total area shifting from 179969 km² to 51898 km², a reduction of roughly 128000 km², even though the recorded figures for added and lost area are both zero and the net change is likewise zero [K2].\n\nThis combination of figures presents a clear interpretive problem. Because no added or lost area is recorded, the mechanism by which the total area declined so substantially cannot be established from the available evidence; the direct cause of this contraction remains unresolved after research [K2]. What can be stated factually is that the territory attributed to Asante in 1880 was considerably smaller than in 1815, and that the change is classified as mixed in type rather than as a simple gain or loss [K2].\n\nThe evidence also records a historical status line identifying Asante Twi, also known as Ashanti, Ashante, or Asante, as one of the principal varieties of the Twi-Fante language. This linguistic identification accompanies the polity during the interval, but the evidence provides no further detail linking language to the territorial transition, and no events, actors, or causes are documented for the period 1815 to 1880 [K2].\n\nIn sum, the transition is documented only in its measurable spatial outcome: a large reduction in area with mixed change type and zero recorded additions or losses. Why these figures coexist, and what political or military developments produced the contraction, remain unresolved after research [K2].",
+      "data_note": "Data basis for 1815–1880: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:asante:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Asante: historical territory and polity, 1880–1900",
+      "narrative_text": "Between 1880 and 1900 the territory associated with the Asante underwent a recorded transition that, in spatial terms, proved remarkably stable. The recorded changes amount to two distinct events affecting the extent of the territory, yet the measured area remained constant at 51898 square kilometres at both the beginning and the end of the interval [K2]. No land was added and none was lost over the period, yielding a net change of zero square kilometres [K2].\n\nThis combination of two recorded changes with an unchanged area suggests that whatever adjustments occurred during these decades did not alter the overall territorial extent as measured [K2]. The nature of these two changes, and whether they represent administrative reorganisation, redrawing of boundaries without net effect, or other developments, cannot be determined from the evidence at hand.\n\nIt should also be noted that the name Asante appears in the historical record in several forms, including Ashanti and Ashante, and that Asante Twi is identified as one of the principal varieties of the Twi-Fante language [historical status line as provided]. Beyond this linguistic identification and the spatial measurements, the available evidence is limited.\n\nConsequently, several matters remain unresolved after research: the direct causes of the two recorded changes cannot be established from the evidence provided, the specific dates of the changes within the 1880 to 1900 interval are not recorded, and no narrative of political events during this transition period can be reconstructed without further evidence. The constancy of the territorial area at 51898 square kilometres stands as the principal verifiable finding for this interval [K2].",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

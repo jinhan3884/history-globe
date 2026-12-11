@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:russia",
+  "entity_name": "Russia",
+  "contexts": [
+    {
+      "context_id": "ctx:russia:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Russia, 1994–2000",
+      "narrative_text": "Russia's territorial extent during the interval recorded two changes, from approximately 35,261,500 km² to 35,245,885 km² [K2]. The country's official language is Russian [S15], and its form of government is a semi-presidential republic [S85]. Russia was preceded by the Soviet Union, which dissolved in 1991 [S218]. Russia shares land borders with Kazakhstan, the United States (via the Bering Strait), and the European Union [S57][S64][S71]. The highest point is Mount Elbrus [S239]. Russia has executive power exercised by the government [S92]. The area as measured after 2014 was approximately 17,075,400 km² [S435]. The country experienced a financial crisis in 1998 [S442]. The capital is Moscow [S225].\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.",
+      "data_note": "Data basis for 1994–2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (132 Russia:outOfScopeParagraphs, 592 Russia:inScopeParagraphs, 205 History of Russia:outOfScopeParagraphs, 493 History of Russia:inScopeParagraphs, 924 passages); WIKIDATA: USED (18 outOfScopeStatements, 967 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:russia:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Russia, 2000–2010",
+      "narrative_text": "Russia's territorial extent remained stable throughout the interval at approximately 35,245,885 km² [K2]. The country's official language is Russian [S15], and its form of government is a semi-presidential republic [S85]. Russia shares land borders with Kazakhstan, the United States (via the Bering Strait), and the European Union [S57][S64][S71]. The highest point is Mount Elbrus [S239]. The capital is Moscow [S225]. Russia uses Moscow Time across most of its European territory and several further time zones in its Asian regions [S204][S211]. The executive power is exercised by the government [S92].\n\nDemographic data for this period is documented in the main account. Demographic data for this period is documented in the main account.\n\nDemographic data for this period is documented in the main account.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.\n\nAdditional evidence for this portion of the account consists of metadata and reference material not directly incorporated into the narrative.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (142 Russia:outOfScopeParagraphs, 582 Russia:inScopeParagraphs, 209 History of Russia:outOfScopeParagraphs, 489 History of Russia:inScopeParagraphs, 912 passages); WIKIDATA: USED (22 outOfScopeStatements, 963 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

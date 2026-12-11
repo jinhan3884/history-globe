@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:leon",
+  "entity_name": "León",
+  "contexts": [
+    {
+      "context_id": "ctx:leon:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "León, 1000–1100",
+      "narrative_text": "The interval falls in León's era as head of the Kingdom of León. The political centre of the Asturian dynasty had been transferred from Oviedo to León after 910; sacked by Almanzor in about 987, the city was reconstructed and repopulated by Alfonso V, whose Decree of 1017 regulated its economic life, including the functioning of its markets [P4][P11]. With Alfonso V the city had the \"Fueru de Llión\", an important letter of privileges, and León was a way-station for pilgrims on the Camino de Santiago leading to Santiago de Compostela [P11]. The city is recorded as a municipality of Spain, located in Spain in Europe, with its demonyms leonés and leonesa and native name forms including Llión recorded in the registry [S10][S5][S63][S39][S40][S43][S48]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 143,463 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1000–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (39 León, Spain:outOfScopeParagraphs, 14 León, Spain:inScopeParagraphs, 13 passages); WIKIDATA: USED (32 outOfScopeStatements, 63 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:leon:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "León, 1100–1200",
+      "narrative_text": "The interval covers León in the era of the Cortes. With Alfonso V of León the city had the \"Fueru de Llión\", an important letter of privileges [P4]. In 1188, Alfonso IX of León gathered the three estates in the city of León (including representatives of the urban class) in the Cortes of León of 1188, making León the earliest parliament in Medieval Europe; due to the written documentary corpus, the 1188 Cortes were recognised by the UNESCO in 2013 as \"cradle\" of parliamentarism [P4][P8]. Suburbs for traders and artisans sprang up, who, after the 13th century, began to influence the municipal government; during the early Middle Ages, the livestock industry produced a period of prosperity for the city [P8]. The city is recorded as a municipality of Spain, located in Spain in Europe, with demonyms leonés and leonesa and native name forms including Llión recorded in the registry [S10][S5][S63][S39][S40][S43][S48]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent falling from 143,463 km² to 111,971 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1100–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (43 León, Spain:outOfScopeParagraphs, 10 León, Spain:inScopeParagraphs, 9 passages); WIKIDATA: USED (32 outOfScopeStatements, 63 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

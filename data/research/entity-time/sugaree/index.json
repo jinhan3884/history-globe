@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sugaree",
+  "entity_name": "Sugaree",
+  "contexts": [
+    {
+      "context_id": "ctx:sugaree:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sugaree: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the dated observation for Sugaree records a state in which no measured territorial extent is present, with the spatial measurements indicating an area of zero square kilometres and no land added, lost, or changed overall, yielding a net change of zero square kilometres [K2]. Two recorded changes appear in the measurements, yet both additions and losses amount to nothing, so the record shows no measurable territorial expansion or contraction at this date [K2]. Because the classification of this record is bound to the recorded measurement rather than to narrative evidence, no historical actors, events, or political developments can be attributed to Sugaree for 1492 on the basis of the available material [K2]. The observation marks either the first or the last available dated point, and it should be read as a snapshot of the entity's recorded state at that moment rather than as evidence of a founding or a dissolution; nothing in the measurements supports the inference that Sugaree was established or ended in that year [K2]. Any question of why the area reads as zero across both recorded changes, or what direct causes might lie behind the absence of measurable territory, remains unresolved after research, since no passage or statement evidence speaks to it [K2]. The historical status ascribed to the name likewise offers no territorial information usable here. Accordingly, the only firmly established fact is the zero-area, zero-net-change state recorded for 1492 [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

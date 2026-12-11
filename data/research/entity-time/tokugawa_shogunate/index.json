@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:tokugawa_shogunate",
+  "entity_name": "Tokugawa Shogunate",
+  "contexts": [
+    {
+      "context_id": "ctx:tokugawa_shogunate:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tokugawa Shogunate, 1650–1700",
+      "narrative_text": "From 1650 to 1700, the Tokugawa shogunate ruled Japan from its capital at Edo under the military administration of the bakufu [S21][S30]. A prolonged period of peace followed the Siege of Osaka in 1615 and lasted until the Keian Uprising in 1651, which fell just at the beginning of this interval [P1]. The bakufu prioritized civil administration, while civil society experienced a surge in trade and industrial activities [P1]. Mining and goods manufacturing under the early Tokugawa created substantial new wealth, resulting in a flow of rural population to urban areas [P1]. The sankin-kotai policy, implemented earlier to constrain rebellion by the daimyō, mandated that the wives and children of the daimyō reside in the capital as hostages — a system that continued throughout this period [P1]. By the Genroku period (1688–1704), Japan entered a time of material prosperity and artistic flourishing, including the early development of ukiyo-e woodblock printing by Moronobu [P2]. Society under the Tokugawa was organized according to a strict class hierarchy originally established by Toyotomi Hideyoshi, with the daimyō at the top, followed by samurai, then farmers, artisans, and merchants [P2]. In some smaller regions, daimyō and samurai were more or less identical, since daimyō might be trained as samurai and samurai might act as local rulers [P3]. The inflexibility of this social stratification system generated disruptive pressures over time: taxes on the peasantry were fixed at amounts that did not adjust for inflation or monetary change, causing samurai landowners' tax revenues to decline steadily [P3]. The shogunate's territory remained at approximately 455,000 km² with no recorded changes during this interval [K2].",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (15 Tokugawa shogunate:outOfScopeParagraphs, 4 Tokugawa shogunate:inScopeParagraphs, 4 passages); WIKIDATA: USED (4 outOfScopeStatements, 38 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tokugawa_shogunate:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tokugawa Shogunate, 1700–1715",
+      "narrative_text": "During the period from 1700 to 1715, the Tokugawa shogunate governed Japan under the military administration of the bakufu from its seat in Edo [S21][S30]. The Genroku period, which had begun in 1688, continued into the early years of this interval, a time marked by material prosperity and the flourishing of the arts, including the early development of ukiyo-e woodblock printing by Moronobu [P1]. Society under the Tokugawa shogunate was organized according to a strict class hierarchy originally established by Toyotomi Hideyoshi, with the daimyō at the top, followed by the samurai warrior caste, then farmers, artisans, and merchants [P1]. In some smaller regions, daimyō and samurai were more or less identical, as daimyō might be trained as samurai and samurai might act as local rulers [P2]. This largely inflexible social stratification system unleashed disruptive forces over time: taxes on the peasantry were set at fixed amounts that did not account for inflation or other changes in monetary value, causing the tax revenues collected by samurai landowners to decline steadily [P2]. The shogunate's territory remained stable at approximately 464,000 km² during this period, with no recorded changes [K2].",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (17 Tokugawa shogunate:outOfScopeParagraphs, 2 Tokugawa shogunate:inScopeParagraphs, 2 passages); WIKIDATA: USED (5 outOfScopeStatements, 37 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

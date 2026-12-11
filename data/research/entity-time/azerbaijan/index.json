@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:azerbaijan",
+  "entity_name": "Azerbaijan",
+  "contexts": [
+    {
+      "context_id": "ctx:azerbaijan:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (188 Azerbaijan:outOfScopeParagraphs, 39 Azerbaijan:inScopeParagraphs, 259 History of Azerbaijan:outOfScopeParagraphs, 92 History of Azerbaijan:inScopeParagraphs, 101 passages); WIKIDATA: USED (266 outOfScopeStatements, 302 statements).",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:azerbaijan:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (188 Azerbaijan:outOfScopeParagraphs, 39 Azerbaijan:inScopeParagraphs, 252 History of Azerbaijan:outOfScopeParagraphs, 99 History of Azerbaijan:inScopeParagraphs, 107 passages); WIKIDATA: USED (256 outOfScopeStatements, 312 statements).",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:azerbaijan:1930-1994",
+      "from": 1930,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1930–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (40 Azerbaijan:outOfScopeParagraphs, 187 Azerbaijan:inScopeParagraphs, 77 History of Azerbaijan:outOfScopeParagraphs, 279 History of Azerbaijan:inScopeParagraphs, 393 passages); WIKIDATA: USED (0 outOfScopeStatements, 556 statements).",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    },
+    {
+      "context_id": "ctx:azerbaijan:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Azerbaijan, 1994–2000",
+      "narrative_text": "\n\n\n\nThe fighting in Nagorno-Karabakh turned in favour of Armenia, which seized about one-fifth of Azerbaijan's territory and created over one million internally displaced persons; a military rebellion led by Surat Huseynov broke out in early June 1993 in Ganja, and the PFA leadership — without political support as a result of the war's setbacks, a deteriorating economy, and opposition from groups led by Aliyev — saw Heydar Aliyev seize power in Baku and quickly consolidate his position, an August vote-of-confidence referendum removing Elchibey from the presidency [P307]. A presidential election held on 3 October 1993 was won overwhelmingly by Heydar Aliyev; Aliyev had some of his opposition, including Surat Huseynov, arrested by March 1994, and in 1995 the military police were accused of plotting a coup and disbanded, the plotters being linked to right-wing Turkish nationalists; the following year former National Assembly speaker Rəsul Quliyev went into exile, and by the end of 1996 Aliyev's position as absolute ruler was unquestionable [P308]. As a result of limited reforms and the signing of the October 1994 contract for the Azeri–Chirag–Gunashli offshore oilfield complex — which led to increased oil exports to Western markets — the economy began improving, but extreme levels of corruption and nepotism in Aliyev's government prevented Azerbaijan from more sustained development, especially in non-oil sectors; in October 1998, Aliyev was re-elected to a second term, and although his weakened opposition accused him of voter fraud, there was no widespread international condemnation of the election [P309]. The sheikhdom's — rather, the republic's — territory remained unchanged at 115,448 km² across the interval, with no area added or lost [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (55 Azerbaijan:outOfScopeParagraphs, 172 Azerbaijan:inScopeParagraphs, 123 History of Azerbaijan:outOfScopeParagraphs, 233 History of Azerbaijan:inScopeParagraphs, 350 passages); WIKIDATA: USED (0 outOfScopeStatements, 556 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:azerbaijan:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Azerbaijan, 2000–2010",
+      "narrative_text": "\n\n\n\nAliyev's second term was characterised by limited reforms, increasing oil production and the dominance of BP as Azerbaijan's main foreign oil company; the Shah Deniz gas field is part of the European Commission's Southern Gas Corridor, and a gas export agreement was signed with Turkey — work on the Baku-Tbilisi-Ceyhan oil pipeline and the South Caucasus gas pipeline began in 2003, the oil pipeline being completed in 2005 and the gas pipeline in 2006; Azerbaijan was also a party to the aborted Nabucco pipeline [P310]. Aliyev's health began to fail: he collapsed during a televised April 2003 speech and made his son Ilham the unopposed presidential candidate in October; after several months in the Cleveland Clinic with heart and kidney problems, he died on 12 December 2003, and in another controversial election Heydar's son Ilham Aliyev was elected president that year [P311]. The election, marred by violence, was criticised by foreign observers; opposition to the Aliyev administration is widespread, with opponents advocating a more democratic government. Aliyev was re-elected in 2008 with 87 percent of the vote as opposition parties boycotted the election, and after a 2009 constitutional referendum, presidential term limits were abolished and freedom of the press was restricted [P312]. Two boundary adjustments were recorded in the period, though the republic ended the interval unchanged at 115,448 km², with no net area added or lost [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (55 Azerbaijan:outOfScopeParagraphs, 172 Azerbaijan:inScopeParagraphs, 123 History of Azerbaijan:outOfScopeParagraphs, 233 History of Azerbaijan:inScopeParagraphs, 350 passages); WIKIDATA: USED (0 outOfScopeStatements, 556 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

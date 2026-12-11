@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:austria_hungary",
+  "entity_name": "Austria Hungary",
+  "contexts": [
+    {
+      "context_id": "ctx:austria_hungary:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (76 Austria-Hungary:outOfScopeParagraphs, 205 Austria-Hungary:inScopeParagraphs, 161 passages); WIKIDATA: USED (1 outOfScopeStatements, 145 statements).",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

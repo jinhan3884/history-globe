@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:white_horde",
+  "entity_name": "White Horde",
+  "contexts": [
+    {
+      "context_id": "ctx:white_horde:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "White Horde, 1400–1492",
+      "narrative_text": "The White Horde was a historical country [S1] organized as a horde — a nomadic tribal confederation [S2] — centered in Central Asia near the Syr-Darya River at approximately 40°N, 65°E [S5]. Following the defeat of Toqtamish in 1395–1396, Tamerlane appointed Kuruichik as head of the White Horde [P4]. From this point, the families of Jochi's sons — Tuqa-Timur, Shiban, and Orda — began to merge with each other, establishing the Uzbeg and Kazakh hordes [P4]. Kuruichik's descendant Baraq (Borog) briefly asserted control over the Golden Horde throne in 1421 [P5]. After Baraq's murder, the White Horde divided into two parts under two khans, Mohammed and Mustafa [P5]. Mustafa eventually reconquered the Horde, but a new threat emerged in Siberia under Abu'l-Khayr Khan, who defeated Mustafa in 1446, ending the existence of Orda's ulus — the left wing of the Golden Horde [P5]. The Horde is recorded as dissolved by 1500 [S4].",
+      "data_note": "Data basis for 1400–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (4 White Horde:outOfScopeParagraphs, 5 White Horde:inScopeParagraphs, 5 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:white_horde:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "White Horde, 1492–1500",
+      "narrative_text": "The White Horde was a historical country [S1] organized as a horde, a nomadic tribal confederation [S2], located at approximately 40°N, 65°E in Central Asia [S5]. During the period from 1492 to 1500 the Horde reached its dissolution; its dissolution date is recorded as 1500 [S4]. The territory formerly under White Horde control decreased in this period from approximately 4,207,235 to 4,084,814 square kilometres [K2]. The direct cause of the dissolution remains unresolved after research.",
+      "data_note": "Data basis for 1492–1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (1 White Horde:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:gadubanud",
+  "entity_name": "Gadubanud",
+  "contexts": [
+    {
+      "context_id": "ctx:gadubanud:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gadubanud: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the Gadubanud (Katubanut), an Aboriginal Australian people of the state of Victoria, occupied a territory whose spatial extent remained stable across the interval. The territory measured 3482 km² at the beginning of the period and 3482 km² at its close, with no area added and no area lost, yielding a net change of 0 km² [K2].\n\nThis unbroken extent indicates that the lands associated with the Gadubanud during this transition were neither expanded nor diminished across the fifty-year span [K2]. The interval is classified as a historical transition, yet the spatial record shows continuity rather than alteration in the territory's boundaries [K2].\n\nBeyond the stability of the measured extent, the evidence does not account for what social, demographic, or environmental circumstances may have attended the Gadubanud during these years. No passage or statement evidence is available for the interval, and therefore the direct cause of the transition classification, as well as any events occurring among the Gadubanud or affecting their territory between 1600 and 1650, remains unresolved after research [K2]. What can be stated with confidence is that the territory's area of 3482 km² persisted without net change throughout the period, and that the Gadubanud were an Aboriginal Australian people of Victoria whose lands remained intact across this half-century [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gadubanud:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gadubanud: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the Gadubanud (Katubanut), also known as the Pallidurgbarran, Yarro waetch, King Parrot people or Cape Otway tribe (Tindale), an Aboriginal Australian people of the state of Victoria, occupied a territory whose extent remained unchanged throughout the interval [K2]. The land they held measured three thousand four hundred eighty-two square kilometres at the beginning of the period and three thousand four hundred eighty-two square kilometres at its end, with no area added and none lost, yielding a net change of zero square kilometres [K2].\n\nThis stability of extent is the clearest measurable feature of the interval, and it is classified here as a historical transition despite the absence of territorial alteration [K2]. What the Gadubanud themselves did, how their society changed, and what events affected them during these decades cannot be stated, because no passage or statement evidence bears on the period. In particular, the direct cause of the transition classification remains unresolved after research: no source explains why the interval was marked as a transition rather than as continuity [K2]. Any account of their social, political, or cultural circumstances in these years would go beyond the available evidence, and is therefore withheld here.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gadubanud:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gadubanud: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Gadubanud (Katubanut), also known as the Pallidurgbarran, Yarro waetch, King Parrot people or Cape Otway tribe, remained stable, measuring three thousand four hundred eighty-two square kilometres at both the beginning and end of the interval, with no land added or lost and a net change of zero square kilometres [K2]. The Gadubanud are an Aboriginal Australian people of the state of Victoria [K2]. This interval is classified as a historical transition, yet the spatial measurements indicate no territorial change over the period [K2]. The direct cause of this classification, and of any social or political developments among the Gadubanud during these years, remains unresolved after research, as no passage or statement evidence is available to explain the transition [K2].",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gadubanud:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gadubanud: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Gadubanud (Katubanut), also known as the Pallidurgbarran, Yarro waetch, King Parrot people, or Cape Otway tribe, an Aboriginal Australian people of the state of Victoria, underwent no measurable change in extent [K2]. Throughout this interval, the land held by the Gadubanud remained stable at three thousand four hundred eighty-two square kilometres, with no territory added and none lost, yielding a net change of zero square kilometres [K2]. This stability marks the period as one of continuity in the spatial extent of the Gadubanud rather than one of expansion or contraction.\n\nThe evidence available for this interval is limited to these spatial measurements. The classification of the interval as a historical transition indicates that some change in the polity's standing was recorded, but the reasons for that classification are not documented in the evidence at hand. No passages or statements describing events, movements, agreements, conflicts, or other developments among the Gadubanud during 1715 to 1783 are available, and therefore the direct cause of the transition classification remains unresolved after research [K2]. What can be stated with confidence is that, whatever the nature of the transition, it did not manifest in any alteration to the three thousand four hundred eighty-two square kilometres of territory the Gadubanud occupied, which persisted unchanged from the beginning to the end of the interval [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:gadubanud:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Gadubanud: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Gadubanud, an Aboriginal Australian people of the state of Victoria also known by the names Katubanut, Pallidurgbarran, Yarro waetch, King Parrot people, or Cape Otway tribe, recorded two spatial changes [K2]. Despite these recorded changes, the measurements show complete continuity in extent: the area stood at 3482 km² at the start of the interval and at 3482 km² at its close, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The territory of the Gadubanud therefore remained stable in size across this period, even as the classification of the interval is marked as a historical transition [K2].\n\nWhat the two recorded changes consisted of, and what events or processes may have prompted them, cannot be determined from the evidence available; no passage or statement evidence bears on this interval, and the direct cause of the transition remains unresolved after research [K2]. Similarly, the evidence establishes the extent and its stability but does not document internal social, political, or demographic developments among the Gadubanud during these years, nor any interactions with other groups; these matters remain unresolved after research [K2]. The principal finding that can be stated with confidence is territorial: between 1783 and 1800 the Gadubanud's landholding, measured at 3482 km², was neither expanded nor reduced [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

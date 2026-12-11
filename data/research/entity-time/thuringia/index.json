@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:thuringia",
+  "entity_name": "Thuringia",
+  "contexts": [
+    {
+      "context_id": "ctx:thuringia:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Thuringia, 1783–1800",
+      "narrative_text": "In the late 18th century, the region that would become the modern German state of Thuringia was divided among a patchwork of small principalities and duchies. The modern German black-red-gold tricolour flag made its first appearance anywhere in a German-ethnicity sovereign state within what today comprises Germany in 1778, when it was adopted as the state flag of the Principality of Reuss-Greiz, a defunct principality within the borders of the modern state of Thuringia [P1][P5]. Beginning in 1795, some reordering of the Thuringian states occurred during the process of German Mediatisation, which continued until 1814, and the territory was subsequently included within the Napoleonic Confederation of the Rhine organized in 1806 [P1][P5]. The area of the historical territory experienced no recorded net change during this period [K2]. The direct cause of the specific configuration of Thuringian states in this period remains unresolved after research, as the evidence describes the mediatisation process but does not provide a single initiating event.",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (19 Thuringia:outOfScopeParagraphs, 5 Thuringia:inScopeParagraphs, 19 History of Thuringia:outOfScopeParagraphs, 5 History of Thuringia:inScopeParagraphs, 8 passages); WIKIDATA: USED (19 outOfScopeStatements, 106 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:thuringia:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Thuringia, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the Thuringian states underwent significant political reordering as part of the broader upheavals of the Napoleonic Wars and German Mediatisation. Some reordering of the Thuringian states occurred during the German Mediatisation process from 1795 to 1814 [P1][P5]. In 1806, the territory was included within the Napoleonic Confederation of the Rhine, which reorganized the German states under French influence [P1][P5]. The area of the territory recorded a substantial change during this period, growing from approximately 1,419 km² to 25,167 km² [K2], reflecting the consolidation of various Thuringian principalities.\n\nThe 1815 Congress of Vienna confirmed these territorial changes and the Thuringian states' inclusion in the German Confederation; the Kingdom of Prussia also acquired some Thuringian territory and administered it within the Province of Saxony [P1][P5]. The Thuringian duchies that later became part of the German Empire in 1871 during the Prussian-led unification were Saxe-Weimar-Eisenach, Saxe-Meiningen, Saxe-Altenburg, Saxe-Coburg-Gotha, Schwarzburg-Sondershausen, Schwarzburg-Rudolstadt, and the two principalities of Reuss Elder Line and Reuss Younger Line [P1][P5]. The modern German black-red-gold tricolour flag had first appeared in 1778 as the state flag of the Principality of Reuss-Greiz, which was among these Thuringian states [P1][P5]. The direct cause of the specific territorial expansion recorded during this period remains unresolved after research, as the evidence describes the outcome of the mediatisation and Congress of Vienna but does not establish a single initiating event.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (19 Thuringia:outOfScopeParagraphs, 5 Thuringia:inScopeParagraphs, 19 History of Thuringia:outOfScopeParagraphs, 5 History of Thuringia:inScopeParagraphs, 8 passages); WIKIDATA: USED (19 outOfScopeStatements, 106 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:malacca",
+  "entity_name": "Malacca",
+  "contexts": [
+    {
+      "context_id": "ctx:malacca:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malacca, 1492–1500",
+      "narrative_text": "The interval falls in the late Sultanate of Malacca. Malacca continued to prosper until the eighth Sultanate of Malacca, Mahmud Shah, with the various races who came to trade becoming associated with particular trade specialties [P7]. The Portuguese, under King Manuel I, sent a representative named Diogo Lopes de Sequeira to establish contact with the Sultanate; at first, Sequeira was well received by Sultan Mahmud Shah [P8]. But the Tamil Muslim community, who already had an established presence in Malacca, convinced the Sultan to eliminate the Portuguese based on their treatment of the Muslims of Goa; reacting to the report, Sultan Mahmud then ordered several men from the Portuguese delegation to be captured and killed, but some of them managed to escape with their ships [P14]. The territory's recorded position lay at the coordinates given for the state [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 180,990 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (64 Malacca City:outOfScopeParagraphs, 22 Malacca City:inScopeParagraphs, 38 History of Malacca:outOfScopeParagraphs, 13 History of Malacca:inScopeParagraphs, 26 passages); WIKIDATA: USED (12 outOfScopeStatements, 46 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malacca:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malacca, 1500–1530",
+      "narrative_text": "The interval covers the Portuguese conquest of Malacca. The Tamil Muslim community, who already had an established presence in Malacca, convinced the Sultan to eliminate the Portuguese based on their treatment of the Muslims of Goa; reacting to the report, Sultan Mahmud then ordered several men from the Portuguese delegation to be captured and killed, but some of them managed to escape with their ships [P15]. In April 1511, Afonso de Albuquerque set sail from Goa to Malacca with a force of some 1,200 men and seventeen or eighteen ships, intending to sever Malacca's Islamic and Venetian trade — he described his intention in his own words: if they were only to take \"Malaca\" out of the hands of the Moors, Cairo and Mecca would be entirely ruined, and Venice would then be able to obtain no spices [P23][P9]. The Portuguese launched their first attack on 25 July 1511, but this was met with failure; Albuquerque then launched another attack on 15 August 1511, which proved successful as Malacca was captured on that day — they conquered the city on 24 August 1511 [P16][P23]. After seizing the city, Afonso de Albuquerque spared the Hindu, Chinese and Burmese inhabitants but had the Muslim inhabitants massacred or sold into slavery; the Portuguese constructed a fortress called A Famosa using rocks and stones taken from Muslim graves, mosques, and other buildings [P29][P16]. It soon became clear that Portuguese control of Malacca did not also mean that they controlled the Asian trade centred there; their rule was severely hampered by administrative and economic difficulties [P29]. The historical-affiliation records in the evidence mark the transition from the Sultanate of Malacca (1396-1511) to the Portuguese Empire (1511-1641) [P1][P20]. A 1502-dated Portuguese ship, the Flor de la Mar, appears in the record [P19]. The territory's recorded position lay at the coordinates given for the state [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 180,990 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1500–1530: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (62 Malacca City:outOfScopeParagraphs, 24 Malacca City:inScopeParagraphs, 36 History of Malacca:outOfScopeParagraphs, 15 History of Malacca:inScopeParagraphs, 30 passages); WIKIDATA: USED (12 outOfScopeStatements, 46 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malacca:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malacca, 1530–1600",
+      "narrative_text": "The interval covers Portuguese Malacca's contested century. By 1564, Aceh had retaken Aru (a territory which Sumatra had previously lost to Johor) [P18]. In 1582 the Portuguese assisted Johor to thwart an attack by Aceh, but the arrangement ended when Johor attacked the Portuguese in 1587; Aceh continued its attacks against the Portuguese, and was later destroyed when a large additional armada from the Portuguese port of Goa came to defend Malacca and destroy the sultanate [P18]. The territory's recorded position lay at the coordinates given for the state [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 180,990 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (62 Malacca City:outOfScopeParagraphs, 24 Malacca City:inScopeParagraphs, 36 History of Malacca:outOfScopeParagraphs, 15 History of Malacca:inScopeParagraphs, 32 passages); WIKIDATA: USED (12 outOfScopeStatements, 46 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

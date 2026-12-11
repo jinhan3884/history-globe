@@ -1,0 +1,98 @@
+[
+ {
+  "pack": "ctx_france_1945-1960",
+  "case_id": "ctx:france:1945-1960",
+  "passagesTotal": 362,
+  "statementsTotal": 615,
+  "citedTotal": 616,
+  "uncitedPassages": 151,
+  "uncitedStatements": 210,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 0,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ },
+ {
+  "pack": "ctx_spain_1938-1945",
+  "case_id": "ctx:spain:1938-1945",
+  "passagesTotal": 203,
+  "statementsTotal": 456,
+  "citedTotal": 469,
+  "uncitedPassages": 69,
+  "uncitedStatements": 121,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 0,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ },
+ {
+  "pack": "ctx_namibia_1945-1960",
+  "case_id": "ctx:namibia:1945-1960",
+  "passagesTotal": 110,
+  "statementsTotal": 287,
+  "citedTotal": 281,
+  "uncitedPassages": 36,
+  "uncitedStatements": 80,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 0,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ },
+ {
+  "pack": "ctx_ottoman_empire_1700-1715",
+  "case_id": "ctx:ottoman_empire:1700-1715",
+  "passagesTotal": 96,
+  "statementsTotal": 126,
+  "citedTotal": 171,
+  "uncitedPassages": 35,
+  "uncitedStatements": 16,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 0,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ },
+ {
+  "pack": "ctx_hungary_1300-1920",
+  "case_id": "ctx:hungary:1300-1920",
+  "passagesTotal": 445,
+  "statementsTotal": 373,
+  "citedTotal": 716,
+  "uncitedPassages": 60,
+  "uncitedStatements": 42,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 2,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ },
+ {
+  "pack": "ctx_france_1994-2000",
+  "case_id": "ctx:france:1994-2000",
+  "passagesTotal": 468,
+  "statementsTotal": 776,
+  "citedTotal": 899,
+  "uncitedPassages": 275,
+  "uncitedStatements": 70,
+  "dispositions": {
+   "RAW_REGISTRY_VALUE": 0,
+   "FILE_OR_MAP_REFERENCE": 0,
+   "BIBLIOGRAPHIC_REFERENCE": 0,
+   "GAP_REQUIRES_REVIEW": 0
+  },
+  "gapDetails": []
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ming_empire",
+  "entity_name": "Ming Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:ming_empire:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Ming Empire: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Ming dynasty—officially the Great Ming—stood as an imperial dynasty of China that had ruled since 1368, following the collapse of the Mongol-led Yuan dynasty, and would continue to rule until 1644 [S1][S2][P1 history status]. The dynasty's foundation in 1368 is independently attested [S1], and it traced its succession from its predecessor, the Yuan [S10][S7].\n\nAt the close of the fifteenth century, Mongols remained deeply embedded in Ming military institutions, constituting one-third of officers serving in capital forces such as the Embroidered Uniform Guard, while Jurchens and other peoples were also prominent [P1][P9]. The Ming authorities of this period faced continuing concern over steppe incursions; the constant threat of Oirat incursions prompted the fortification of the Great Wall from the late fifteenth century into the sixteenth century, with its towers serving as lit beacons and signalling stations rather than purely defensive works [P6]. During the Yongle Emperor's reign, five major offensives had been staged north of the Great Wall against the Mongols and Oirats [P6]. Earlier in the century, Mongol forces within the Ming military structure had proved problematic during the troubled reign of Tianshun (r. 1457–1464) [P5]. The recorded territorial measurements for 1492 show no change in area [K2], but the direct cause of this stasis remains unresolved after research.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (15 n3Passages, 15 passages); WIKIDATA: USED (11 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bokhara_khanate",
+  "entity_name": "Bokhara Khanate",
+  "contexts": [
+    {
+      "context_id": "ctx:bokhara_khanate:1880-1880",
+      "from": 1880,
+      "to": 1880,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Bokhara Khanate: historical territory and polity, 1880–1880",
+      "narrative_text": "The Bokhara Khanate, identified with the Emirate of Bukhara, was an Uzbek absolute monarchy in Central Asia existing from 1785 to 1920, in territory now forming parts of Tajikistan, Uzbekistan, Turkmenistan and Kazakhstan [S1][S2]. At the 1880 observation, the emirate stood as a Russian protectorate, a status imposed in 1873 after the remainder of its territory, following the loss of a war with Imperial Russia in 1868, came under Russian protection; Russia had annexed much of the emirate's land, including the important city of Samarkand [P1][P2]. By that time the emirate was soon surrounded by the Governorate-General of Turkestan [P2]. Under the terms of protection, the Russians had forced the abolition of the Bukhara slave trade in 1873, although slavery itself was not formally abolished until 1885, so the institution persisted at the date in question [P2]. Succession changes in rulership are attested only through uncited property statements referencing predecessor and successor polities [S3][S4]. The emirate as one of the new Uzbek states alongside Khiva and Khoqand is discussed for the period c. 1750–1886 in the Cambridge History of Inner Asia [P4]. No change in territorial extent is recorded for 1880 itself: two changes of type were recorded, with area remaining 0 km², nothing added, nothing lost, and a net change of 0 km² [K2]. The direct cause of this territorial stability remains unresolved after research, as the sources provide no explicit explanation.",
+      "data_note": "Data basis for 1880–1880: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 n3Passages, 6 passages); WIKIDATA: USED (4 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

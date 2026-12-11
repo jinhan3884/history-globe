@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:golden_horde",
+  "entity_name": "Golden Horde",
+  "contexts": [
+    {
+      "context_id": "ctx:golden_horde:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Golden Horde, 1492–1500",
+      "narrative_text": "The interval opened on the Great Horde in its last years. Its recorded position lay at latitude 52, longitude 60 [S37] in Eurasia [S31], and the state was recorded as a monarchy [S14]. During the Lithuanian–Muscovite War of 1500–1503 — begun at the interval's edge — the army of the Crimean Khanate conquered the last remnants of the Great Horde, sacking its capital city of New Sarai in 1502 and destroying it for good; the final blow to the Horde was delivered by Crimeans and Moldavians at the Battle of Samara River [P29]. The Crimean Tatars claimed the legacy of the Golden Horde — overlordship over the Khanate of Kazan as an appanage of the ruling Giray dynasty, and suzerainty over Moscow — and, once the Crimean Khanate had achieved the elimination of the Great Horde, the main reason for its alliance with Muscovy disappeared [P29].\r\n\r\nThree recorded changes left the measured extent falling from 1,917,048 km² to 1,745,328 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1500: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (174 Golden Horde:outOfScopeParagraphs, 30 Golden Horde:inScopeParagraphs, 30 passages); WIKIDATA: USED (4 outOfScopeStatements, 48 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

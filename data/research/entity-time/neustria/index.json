@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:neustria",
+  "entity_name": "Neustria",
+  "contexts": [
+    {
+      "context_id": "ctx:neustria:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Neustria, 600–700",
+      "narrative_text": "The interval covers Neustria's struggle with Austrasia. The struggle for power continued with Queen Fredegund of Neustria, the widow of King Chilperic I (reigned 566-584) and the mother of the new king Clotaire II (reigned 584-628), unleashing a bitter war [P1]. After his mother's death and burial in Saint Denis, Clotaire had Brunhilda put to the rack and stretched for three days, then chained between four horses and eventually ripped limb from limb; Clotaire now ruled a united realm, but only for a short time as he made his son Dagobert I king of Austrasia; Dagobert's accession in Neustria resulted in another temporary unification [P2]. In Austrasia the Pippinid mayor Grimoald the Elder attempted a coup; Grimoald and his son Childebert were arrested by Neustrian forces and executed in Paris; Clovis II, after this execution, again reunited the Austrasian kingdom with Neustria, although temporarily; during or soon after the reign of Clovis's son Chlothar III, the dynasty of Neustria ceded authority to its own mayor of the palace; in 678, Neustria, under Mayor Ebroin, subdued the Austrasians for the last time [P3]. Ebroin was murdered in 680; in 687, Pippin of Herstal, mayor of the palace of the King of Austrasia, defeated the Neustrians at Tertry, guaranteeing the predominance of Austrasia over Neustria; Neustria's mayor Berchar was assassinated shortly afterwards and, following a marriage alliance (c. 690) between Pippin's son Drogo and Berchar's widow Anstrud of Champagne, Pippin secured his position as mayor of the Neustrian palace [P4]. The chief contemporary chronicles written from a Neustrian perspective include the History of the Franks by Gregory of Tours [P6].\r\n\r\nThree recorded changes left the measured extent of 159,843 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 600–700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (3 Neustria:outOfScopeParagraphs, 6 Neustria:inScopeParagraphs, 6 passages); WIKIDATA: USED (4 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

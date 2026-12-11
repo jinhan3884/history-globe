@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:south_russia",
+  "entity_name": "South Russia",
+  "contexts": [
+    {
+      "context_id": "ctx:south_russia:1920-1920",
+      "from": 1920,
+      "to": 1920,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "South Russia, 1920–1920",
+      "narrative_text": "In 1920, South Russia (Юг России) existed as a short-lived military quasi-state that emerged during the Russian Civil War [S1][S24]. It was a historical country with its capital initially at Novocherkassk, and later in Crimea during 1920 [S14][S15]. The state was governed as a military dictatorship [S18]. It was led by Anton Denikin until April 1920 and then by Pyotr Wrangel from April 1920 until its dissolution [S19][S20]. South Russia's official language was Russian, and the predominant religion was Eastern Orthodox Christianity [S16][S17]. It was located in Europe [S22]. The state succeeded the Russian Republic and replaced the Russian Soviet Federative Socialist Republic in the territories it controlled [S9][S11]. South Russia was itself replaced by the Russian Soviet Federative Socialist Republic, the Ukrainian People's Republic, and other successor entities during 1920 [S5][S6]. The area showed no net territorial change during the observation period [K2].",
+      "data_note": "Data basis for 1920–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 4 events, 4 relationships, 2 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (0 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:roman_republic",
+  "entity_name": "Roman Republic",
+  "contexts": [
+    {
+      "context_id": "ctx:roman_republic:-400--300",
+      "from": -400,
+      "to": -300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Roman Republic, -400–-300",
+      "narrative_text": "The Roman Republic, officially named Res publica Romana [S41], existed from 509 BC to 27 BC [S2]. Its capital was Rome, located at approximately 41.9°N, 12.5°E [S20][S38]. As of 326 BC, the Republic's territory measured about 10,000 km² [S40]; over the interval from 400 BC to 300 BC, the recorded spatial extent grew from approximately 9,906 km² to 51,176 km² across two documented changes [K2]. The official languages of the Republic were Latin [S21][S39] and Greek [S22]. Its basic form of government was a republic [S27], and the state religion was Roman religion [S7][S26]. The currency in use was Roman currency [S10].",
+      "data_note": "Data basis for -400–-300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (26 Roman Republic:outOfScopeParagraphs, 4 Roman Republic:inScopeParagraphs, 4 passages); WIKIDATA: USED (7 outOfScopeStatements, 45 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:roman_republic:-300--100",
+      "from": -300,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Roman Republic, -300–-100",
+      "narrative_text": "The Roman Republic, officially named Res publica Romana [S41], existed from 509 BC to 27 BC [S2]. Its capital was Rome, located at approximately 41.9°N, 12.5°E [S20][S38]. As of 326 BC, the Republic's territory measured about 10,000 km² [S40]; over the interval from 300 BC to 100 BC, the recorded spatial extent grew from approximately 51,176 km² to 210,848 km² across two documented changes [K2]. The official languages of the Republic were Latin [S21][S39] and Greek [S22]. Its basic form of government was a republic [S27], and the state religion was Roman religion [S7][S26]. The currency in use was Roman currency [S10].",
+      "data_note": "Data basis for -300–-100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (26 Roman Republic:outOfScopeParagraphs, 4 Roman Republic:inScopeParagraphs, 4 passages); WIKIDATA: USED (7 outOfScopeStatements, 45 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

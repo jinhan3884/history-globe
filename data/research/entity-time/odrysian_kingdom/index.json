@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:odrysian_kingdom",
+  "entity_name": "Odrysian Kingdom",
+  "contexts": [
+    {
+      "context_id": "ctx:odrysian_kingdom:-1--1",
+      "from": -1,
+      "to": -1,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Odrysian Kingdom, -1–-1",
+      "narrative_text": "At the recorded boundary date of 1 BC, the documented record contains no dated narrative events; the evidence consists solely of registry statements for the Odrysian kingdom: its classification as a historical country in Europe, and its native name recorded in Ancient Greek as Βασίλειον Ὀδρυσῶν [S6][S11][S14]. The kingdom's recorded position lay at the coordinates given for the territory [S2], with Thracian recorded among its languages in registry form [S12].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for -1–-1: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (24 Odrysian kingdom:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

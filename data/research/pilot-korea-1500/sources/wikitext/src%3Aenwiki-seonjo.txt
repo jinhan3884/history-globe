@@ -1,0 +1,237 @@
+{{Short description|King of Joseon from 1567 to 1608}}
+{{Distinguish|Sejo of Joseon|Sunjo of Joseon}}
+{{Use dmy dates|date=January 2024}}
+{{Infobox royalty
+| name              = Seonjo
+| dynasty           = [[House of Yi|Yi]]
+| image             = 朝鮮宣祖.jpg
+| caption           = Portrait traditionally attributed to be of King Seonjo
+| succession        = [[List of kings of Joseon|King of Joseon]]
+| reign             = 12 August 1567 – 16 March 1608
+| coronation        = 17 August 1567<br>[[Geunjeongjeon]], [[Gyeongbokgung]]
+| cor_type          = Enthronement
+| predecessor       = [[Myeongjong of Joseon|Myeongjong]]
+| regent            = [[Queen Insun|Queen Dowager Uiseong]] (1567–1568)
+| successor         = [[Gwanghaegun of Joseon|Gwanghaegun]]
+| spouses           = {{plainlist|
+* {{marriage|[[Queen Uiin]]|1569|1600|end=died}}
+* {{marriage|[[Queen Inmok]]|1602}}
+}}
+| issue             = {{plainlist|
+* [[Prince Imhae]]
+* [[Gwanghaegun of Joseon]]
+* [[Prince Jeongwon]]
+* [[Prince Sunhwa]]
+* [[Princess Chŏngsin (daughter of Seonjo)|Princess Jeongseon]]
+* [[Princess Jeongmyeong]]
+* [[Grand Prince Yeongchang]]
+}}
+| issue_link        = #Family
+| full_name         = Yi Yeon ({{Korean|hangul=이연|hanja=李昖|labels=no}})
+| era_dates         = ''Adopted the [[Korean era name|era name]] of the [[Ming dynasty]]''{{efn|Yunggyeong ([[Longqing Emperor|Longqing]]) ({{korean|hangul=융경|hanja=隆慶|labels=no}}): 1567–1572<br>Mallyeok ([[Wanli Emperor|Wanli]]) ({{korean|hangul=만력|hanja=萬曆|labels=no}}): 1572–1608}}
+| regnal_name       = {{hidden||Jeongryun Ibgeuk Seongdeok Hongryeol Jiseong Daeui Gyeokcheon Heeun Gyeongmyeong Sinryeok Honggong Yungeob ({{korean|hangul=정륜입극성덕홍렬지성대의격천희운경명신력홍공융업|hanja=正倫立極盛德洪烈至誠大義格天熙運景命神曆弘功隆業|labels=no}}){{efn|Known as [[Regnal name#Sinosphere|honorific name]] (존호; 尊號) in the [[Sinosphere]], its closest equivalent in the English-speaking world is the regnal name.}}}}
+| posthumous_name   = {{plainlist|
+* [[Joseon]]: Great King Sogyeong Hyeonmun Uimu Seongye Dalhyo ({{korean|hangul=소경현문의무성예달효대왕|hanja=昭敬顯文毅武聖睿達孝大王|labels=no}})
+* [[Ming dynasty]]: Sogyeong ({{korean|hangul=소경|hanja=昭敬|labels=no}})
+}}
+| temple_name       = Seonjong ({{Korean|hangul=선종|hanja=宣宗|labels=no}}) → Seonjo ({{Korean|hangul=선조|hanja=宣祖|labels=no}}){{efn|Conferred in 1608 and 1616, respectively.}}
+| house             = [[Jeonju Yi clan|Jeonju Yi]]
+| house_type        = Clan
+| father            = {{plainlist|
+* [[Deokheung Daewongun|Grand Internal Prince Deokheung]] {{small|(biological)}}
+* [[Myeongjong of Joseon|King Myeongjong]] {{small|(adoptive)}}
+}}
+| mother            = {{plainlist|
+* [[Hadong Budaebuin|Grand Internal Princess Consort Hadong]] {{small|(biological)}}
+* [[Queen Insun]] {{small|(adoptive)}}
+}}
+| birth_name        = Yi Gyun ({{korean|hangul=이균|hanja=李鈞|labels=no}})
+| birth_date        = 6 December 1552
+| birth_place       = Dojeonggung,{{efn|{{korean|hangul=도정궁|hanja=都正宮}}; the residence of [[Deokheung Daewongun|Prince Deokheung]].}} Indal-bang, [[Seoul|Hanseong]], [[Joseon]]
+| death_date        = {{death date and age|1608|3|16|1552|12|6|df=y}}
+| death_place       = [[Deoksugung|Haenggung]],{{efn|{{korean|hangul=행궁|hanja=行宮}}; {{literal translation|'Temporary Palace'}}; also known as "Jeongneung-dong Haenggung" ({{korean|hangul=정릉동 행궁|hanja=貞陵洞 行宮|labels=no}}).}} Hanseong, Joseon
+| burial_place      = Mongneung, [[Donggureung|Donggureung Cluster]], [[Guri]], South Korea
+| religion          = [[Korean Confucianism|Confucianism]] {{small|([[Neo-Confucianism]])}}
+| module            = {{Infobox Korean name/auto
+|child=yes
+|hangul=^선조
+|hanja=宣祖
+|lk="Radiant Progenitor"
+|hangulrt=^하성군
+|hanjart=河城君
+}}
+}}
+{{Joseon monarchs}}
+
+'''Seonjo''' ({{Korean|hangul=선조|hanja=宣祖}}; 6 December 1552 – 16 March 1608),{{Efn|In the [[Korean calendar]] ([[Lunisolar calendar|lunisolar]]), he was born on the 11th day of the 11th lunar month and died on the  1st day of the 2nd lunar month.}} personal name '''Yi Gyun''', later changed to '''Yi Yeon''', was the 14th monarch of [[Joseon]]. The youngest son of [[Deokheung Daewongun|Prince Deokheung]] and a grandson of [[Jungjong of Joseon|King Jungjong]], he acceded to the throne at the age of 14, upon the death of his uncle, [[Myeongjong of Joseon|King Myeongjong]]. At the beginning of his reign, he promoted [[Korean Confucianism|Confucianism]] and attempted reforms. However, he later gained infamy due to the political discord and incompetent leadership during the [[Imjin War]].<ref name="seonjo doosan">{{in lang|ko}} [http://100.naver.com/100.nhn?docid=91049 Seonjo] {{Webarchive|url=https://archive.today/20130104012841/http://100.naver.com/100.nhn?docid=91049 |date=4 January 2013 }} at [[Doosan Encyclopedia]]</ref>
+
+==Biography==
+===Early life===
+King Seonjo was born '''Yi Yeon''' in 1552 in [[Seoul|Hanseong]] (today, Seoul), capital of Korea, as the third son of [[Deokheung Daewongun|Prince Deokheung]] ({{Korean|hangul=덕흥군|labels=no}}), himself son of [[Jungjong of Joseon|King Jungjong]] and Royal Noble Consort Chang of the Ansan An clan ({{Korean|hangul=창빈 안씨|labels=no}}).
+
+He was given the title of Prince Haseong, and was eventually adopted by [[Queen Insun]]. When [[Myeongjong of Joseon|King Myeongjong]] died young without an heir, Prince Haseong was the next in the line of succession. Then, by decision of the royal court, he was crowned king in 1567 at the age of 16.<ref name="seonjo doosan" /><ref name="seonjo ekc">{{in lang|ko}} [http://100.nate.com/dicsearch/pentry.html?s=K&i=234570&v=42 Seonjo] {{webarchive|url=https://web.archive.org/web/20110610005929/http://100.nate.com/dicsearch/pentry.html?s=K&i=234570&v=42 |date=2011-06-10 }} at Encyclopedia of Korean Culture</ref> His father had the status of ''Grand Internal Prince'' (대원군, ''Daewongun'', 'Great Prince of the Court).<ref name="daewongun">{{in lang|ko}} [http://100.naver.com/100.nhn?docid=45201 Daewongun] at [[Doosan Encyclopedia]]. An honorary title given to the father of the king who is not a direct heir from the previous king.</ref>
+
+===Beginning of reign (1567–1575)===
+According to imperial sources, King Seonjo focused on improving the lives of the common people and rebuilding the nation after the political corruption of the chaotic reigns of kings [[Yeonsangun of Joseon|Yeonsangun]] and [[Jungjong of Joseon|Jungjong]]. He encouraged the [[Sarim]] scholars, who had been persecuted by the entrenched aristocracy in [[Korean literati purges|four literati purges]] between 1498 and 1545, during the reigns of Yeonsangun and Jungjong. Seonjo continued the political reforms of King Myeongjong and appointed many renowned Confucian scholars, including [[Yi Hwang]], [[Yi I]], [[Chŏng Ch'ŏl]], and [[Yu Sŏngnyong]], to office.<ref name="seonjo doosan"/>
+
+Seonjo also reformed the civil service examination system, particularly the civil official qualification exam. The previous exam was primarily concerned with literature rather than politics or history. The king himself ordered the system to be reformed by increasing the importance of these other subjects. He also restored the reputations of executed scholars such as [[Cho Kwangjo]], who died in the [[Korean literati purges#Third Literati Purge of 1519|1519 literati purge]], and denounced the accomplishments of corrupt aristocrats, notably [[Nam Kon]], who instigated the purge under Jungjong and contributed greatly to the corruption of the era. These acts earned the king the respect of the general populace, and the country enjoyed a brief era of peace.<ref name="seonjo doosan"/><ref name="neo-confucian literati">The Academy of Korean Studies, ''Korea through the Ages Vol. 1'' p189-p195, The Editor Publishing Co., Seoul, 2005. {{ISBN|89-7105-544-8}}</ref>
+
+===Political division and East-West feud (1575–1592)===
+{{See also|Political factions of Joseo}}
+Among the scholars, King Seonjo called to the government were [[Sim Ŭigyŏm|Shim Eui-gyeom]] and [[Kim Hyowŏn]]. Shim was a relative of the queen and heavily conservative.<ref>{{in lang|ko}} [http://100.naver.com/100.nhn?docid=103210 Sim Ŭigyŏm] at [[Doosan Encyclopedia]]</ref> Kim was the leading figure of the new generation of officials and called for liberal reforms.<ref>{{in lang|ko}} [http://100.naver.com/100.nhn?docid=32921 Kim Hyowŏn] {{Webarchive|url=https://web.archive.org/web/20200526092818/https://terms.naver.com/entry.nhn?docId=1073407&cid=40942&categoryId=33383 |date=26 May 2020 }} at [[Doosan Encyclopedia]]</ref> The scholars who supported King Seonjo began to split into two factions, headed by Shim and Kim. Members of the two factions even lived in the same neighbourhood; Sim's faction lived on the west side of the city while Kim's followers gathered on the east side. Consequently, the two factions came to be known as the [[Westerners (Korea)|Westerners]] and the [[Easterners (Korean political faction)|Easterners]]; this two-faction political system lasted 200 years and later contributed to the state's collapse.<ref name="seonjo ekc"/><ref name="neo-confucian literati"/>
+
+Initially, the Westerners earned the king's favour because Shim was related to the queen and enjoyed greater support from wealthy nobles. However, their attitudes on reformation and Shim's indecisiveness helped the Easterners take power, and the Westerners fell out of favor. Reforms were accelerated during the first period of Eastern influence, but many Easterners then urged others to slow the reforms. The Easterners divided further into Northern and Southern factions. [[Yu Sŏngnyong]] led the Southern faction while the Northerners divided even further after arguments over many issues; the greater Northern faction came to become extremely liberal in the scope of their reform goals, while the "lesser" Northern faction was less reformist but still more open to reform than the Southerners.<ref name="seonjo ekc"/>
+
+When [[Sengoku period|Hideyoshi unified Japan in 1592]], many Koreans began to fear that their country would be conquered and annexed. Many officials concerned with the kingdom's defence urged the king to send delegates to Hideyoshi, with the primary purpose of determining whether he was preparing an invasion. However, the two political factions disagreed on this, so one delegate from each faction was sent to Japan. When they returned to Korea, their reports only caused more controversy and confusion.<ref name="seonjo doosan"/><ref name="seonjo ekc"/><ref name="neo-confucian literati"/> [[Hwang Yun-gil]], a Westerner, reported that Hideyoshi was raising huge numbers of troops,<ref name="hwang doosan">{{in lang|ko}} [http://100.naver.com/100.nhn?docid=173842 Hwang Yun-gil] {{Webarchive|url=https://web.archive.org/web/20200426203044/https://terms.naver.com/entry.nhn?docId=1155721&cid=40942&categoryId=33383 |date=26 April 2020 }} at [[Doosan Encyclopedia]]</ref> but [[Kim Sŏngil (born 1538)|Kim Sŏngil]], an Easterner, told the king that he thought these large forces were not for the war against Korea since Toyotomi Hideyoshi was trying to complete his reforms quickly to prevent lawlessness and quash the bandits now roaming the countryside.<ref name="Kim Seong-Il doosan">{{in lang|ko}} [http://100.naver.com/100.nhn?docid=31243 Kim Seong-il] at [[Doosan Encyclopedia]]</ref>
+
+Since the Easterners had the bigger voice in government at the time, Hwang's reports were ignored and Seonjo decided not to prepare for war, even though the attitude of Hideyoshi in his letter to Seonjo clearly showed his interest in the conquest of Asia.<ref name="hwang doosan"/><ref name="imjinwaeran doosan">{{in lang|ko}} [http://100.naver.com/100.nhn?docid=130742 Japanese invasions of Korea 1592–1598] {{Webarchive|url=https://web.archive.org/web/20200426203053/https://terms.naver.com/entry.nhn?docId=1137019&cid=40942&categoryId=33383 |date=26 April 2020 }} at [[Doosan Encyclopedia]]</ref>
+
+The factional infighting of the Joseon court, combined with the [[1589 rebellion of Chŏng Yŏrip]] that led to the purge of more than 1,000 scholars affiliated with the Eastern faction, led to Joseon's military unpreparedness. Political divisions weakened the nation, as the size of the military was a key issue on the reform agenda. [[Yi I]], a neutral conservative, urged the king to increase the size of the army to prepare against future invasions from [[Jurchen people|Jurchen]] groups and the [[Ashikaga shogunate]] of Japan. However, both factions rejected Yi's suggestions, and the army's size was further reduced, as many believed the peaceful period would last. The Jurchens and Japanese used this opportunity to expand their influence in [[East Asia]], resulting in repeated invasions by [[Toyotomi Hideyoshi]]'s forces known as the Imjin War.<ref name="neo-confucian literati"/>
+
+===Imjin War (1592–1598)===
+{{Main|Japanese invasions of Korea (1592–1598)}}
+In 1591, after the delegates had returned from Japan, Toyotomi Hideyoshi sent his own delegates to visit King Seonjo, and asked permission to pass through the Korean Peninsula to invade China, in effect declaring war against the Joseon kingdom. The king was surprised; after refusing the Japanese request he sent a letter to [[Beijing]] to alert the Chinese that the Japanese were actually preparing for full-scale war against the Korean-Chinese alliance. He also ordered the construction of many forts in the coastal regions and sent generals [[Sin Rip]] and [[Yi Il]] to the southern coast to prepare for war. While the Koreans were busy making their preparations, the Japanese manufactured muskets for many of their soldiers, mobilized warriors from across the entire country.<ref name="imjinwaeran doosan"/><ref name="imjinwaeran ekc">{{in lang|ko}} [http://100.nate.com/dicsearch/pentry.html?s=K&i=257073&v=44 Japanese invasions of Korea 1592–1598] {{webarchive|url=https://web.archive.org/web/20110610010011/http://100.nate.com/dicsearch/pentry.html?s=K&i=257073&v=44 |date=2011-06-10 }} at Encyclopedia of Korean Culture</ref>
+
+On May 23, 1592, 700 Japanese ships carrying 18,700 troops under [[Konishi Yukinaga]] invaded Korea. Konishi burned [[Busan|Fort Busan]] and [[Dongnae District|Fort Dongnae]], killed commanders [[Chŏng Pal]] and [[Song Sanghyŏn]] and marched northward to Hanyang. On the next day, [[Katō Kiyomasa]] and [[Kuroda Nagamasa]] with 22,800 and 11,000 troops respectively landed, also marching toward Hanyang. The Japanese fleet under [[Todo Takatora]] and [[Kuki Yoshitaka]] supported them from the sea. General Yi Il faced Katō Kiyomasa at the [[Battle of Sangju (1592)|Battle of Sangju]], which was won by the Japanese. Yi Il met up with General Sin Rip and engaged Konishi's troops at the [[Battle of Chungju]], but were defeated. Then Seonjo appointed General Kim Myeong-won as Commander-in-Chief and Field Marshal, and ordered him to defend the capital and moved to [[Pyongyang]] as the Japanese began encroaching upon the city. He later moved even further north to the border city of [[Uiju]] just before the fall of Pyongyang. While the king was absent from the capital, many people who had lost hope in the government plundered the palace and burned many public buildings, including the [[Gyeongbokgung]].<ref name="imjinwaeran doosan"/><ref name="imjinwaeran ekc"/><ref>{{Cite web |script-title=ko:임진왜란 (壬辰倭亂) |url=https://encykorea.aks.ac.kr/Article/E0047674 |website=[[Encyclopedia of Korean Culture]]}}</ref> During Seonjo's stay at Uiju, he wrote the Joseon government's first public document written solely in [[Hangul]], rather than Hanja. Historians believe that the king deliberately chose Hangul to ensure commoners could understand the message and to prevent the Japanese from understanding it.<ref>{{cite news |last1=Kim |first1=Se-jeong |title=King Seonjo's 1593 letter: first official document to use Hangeul only |url=https://www.koreatimes.co.kr/www/nation/2024/01/113_361027.html |access-date=15 January 2024 |agency=The Korea Times |date=October 15, 2023}}</ref>
+
+Although the army continued to lose men and battles, the navy under Admiral [[Yi Sun-sin]] defeated the Japanese fleet several times and did much damage to the supply ships. With the navy blocking supplies, Ming forces arrived at the request of Seonjo and began to push the Japanese southward, eventually retaking Pyongyang. Konishi Yukinaga successfully blocked a Chinese advance at [[Battle of Byeokjegwan]], and again tried to push the Koreans northward,<ref>{{in lang|ko}} [http://100.naver.com/100.nhn?docid=75138 Battle of Byeokjegwan] {{Webarchive|url=https://web.archive.org/web/20200526095619/https://terms.naver.com/100.nhn/ |date=26 May 2020 }} at [[Doosan Encyclopedia]]</ref> but the crucial blow came at the [[Battle of Hangju]], where General [[Gwon Yul]] defeated the Japanese with a much smaller force.<ref>{{in lang|ko}} [http://100.naver.com/100.nhn?docid=24332 Gwon Yul] at [[Doosan Encyclopedia]]</ref> The Japanese then decided to enter into peace negotiations, while both sides continued fighting. A month before he returned to Hanyang, Seonjo wrote an edict in Hangeul where anyone that either captured Japanese forces in battle, reported on invading troop movements, or rescued Korean prisoners would receive the title of government official regardless of class.<ref>{{cite web|url=http://english.cha.go.kr/chaen/search/selectGeneralSearchDetail.do;jsessionid=Hb4raR44gBJXlnkBTrFkJXlM6toqWaUKoIznkCpVolfxoeY07dn1qjr480Bv57wx.cha-was02_servlet_engine4?mn=EN_02_02&sCcebKdcd=12&ccebAsno=09510000&sCcebCtcd=38&pageIndex=100&region=&canAsset=&ccebPcd1=&searchWrd=&startNum=&endNum=&stCcebAsdt=&enCcebAsdt=&canceled=&ccebKdcd=12&ccebCtcd=|title=Royal Edict of King Seonjo Written in Hangeul|date=June 16, 1988|publisher=[[Cultural Heritage Administration]]|archiveurl=https://ghostarchive.org/archive/20230331180332/http://english.cha.go.kr/chaen/search/selectGeneralSearchDetail.do;jsessionid=Hb4raR44gBJXlnkBTrFkJXlM6toqWaUKoIznkCpVolfxoeY07dn1qjr480Bv57wx.cha-was02_servlet_engine4?mn=EN_02_02&sCcebKdcd=12&ccebAsno=09510000&sCcebCtcd=38&pageIndex=100&region=&canAsset=&ccebPcd1=&searchWrd=&startNum=&endNum=&stCcebAsdt=&enCcebAsdt=&canceled=&ccebKdcd=12&ccebCtcd=|archive-date=31 March 2023|access-date=1 April 2023|url-status=live}}</ref> During these negotiations Korean forces retook Hanseong, but the palaces had all been burnt to the ground, so Seonjo repaired one of the old royal family's houses and renamed it to [[Deoksugung]], making it one of the official palaces.<ref>{{in lang|ko}} [http://100.naver.com/100.nhn?docid=46624 Deoksugung] {{Webarchive|url=https://web.archive.org/web/20200426203144/https://terms.naver.com/entry.nhn?docId=1082062&cid=40942&categoryId=33079 |date=26 April 2020 }} at [[Doosan Encyclopedia]]</ref>
+
+The peace negotiations between the Chinese and Japanese ended unsuccessfully, due to disagreements between the two sides and misrepresentation of the Koreans. The Japanese again invaded Korea in 1597; but this time all three nations were ready for war, and the Japanese were not able to advance as easily as in 1592. The Japanese tried to take Hanyang from both land and sea routes. At first the plan seemed to work well when Todo Takatora defeated Admiral [[Wŏn Kyun]] at the [[Battle of Chilchonryang]],<ref>{{in lang|ko}} [http://100.nate.com/dicsearch/pentry.html?s=K&i=271264&v=44 Won Gyun] {{webarchive|url=https://web.archive.org/web/20110610010220/http://100.nate.com/dicsearch/pentry.html?s=K&i=271264&v=44 |date=2011-06-10 }} at Encyclopedia of Korean Culture</ref> but it was eventually thwarted when the Korean navy under Admiral Yi Sun-sin defeated the Japanese fleet under Todo Takatora in the [[Battle of Myeongnyang]] with only 13 ships. After the sudden death of Toyotomi Hideyoshi in 1598, the Japanese completely withdrew from Korea in 1598. The ensuing [[Battle of Noryang]] marked the end of the war, with the last Japanese units under Konishi Yukinaga leaving Korea.<ref name="neo-confucian literati"/><ref name="imjinwaeran doosan"/><ref name="imjinwaeran ekc"/>
+
+===Later days (1598–1608)===
+Despite all the efforts put in by Seonjo during the war, such as establishing army training facilities and reforming taxation laws – which awarded people with increase of social class, exemption of labor or crimes in return for payment of tax in rice – the war left a devastated land and starving people.<ref name="seonjo doosan"/> After the war, his wish of reconstructing the nation was impeded by the political turmoil caused by quarrelling political factions and famine.<ref name="seonjo ekc"/> His Crown Prince [[Gwanghaegun of Joseon|Gwanghaegun]] aided him in his ruling of the country. However, when the queen gave birth to [[Grand Prince Yeongchang]] (Gwanghaegun was the second son of Lady Kim, the king's concubine), the succession also became a matter of contention.<ref>{{in lang|ko}} [http://100.nate.com/dicsearch/pentry.html?s=K&i=234538&v=42 Gwanghaegun] {{webarchive|url=https://web.archive.org/web/20110610013821/http://100.nate.com/dicsearch/pentry.html?s=K&i=234538&v=42 |date=2011-06-10 }} at Encyclopedia of Korean Culture</ref> King Seonjo died in 1608.
+
+==Family==
+{{More citations needed|section|date=March 2024}}
+* Biological father: [[Deokheung Daewongun|Grand Internal Prince Deokheung]] ({{Korean|hangul=덕흥대원군|labels=no}}; 2 April 1530 – 14 June 1559)<ref name="daewongun"/>
+** Grandfather: [[Jungjong of Joseon|King Jungjong]] ({{Korean|hangul=중종대왕|labels=no}}; 25 April 1488 – 9 December 1544)
+** Biological grandmother: [[Changbin An|Concubine Chang]] ({{korean|hangul=창빈|labels=no}}), of the Ansan An clan ({{Korean|hangul=안산 안씨|labels=no}}; 11 September 1499 – 17 November 1549)
+** Legal grandmother: [[Queen Munjeong]] ({{korean|hangul=문정왕후|labels=no}}), of the Papyeong Yun clan ({{korean|hangul=파평 윤씨|labels=no}}; 12 December 1501 – 15 May 1565)
+* Adoptive father: [[Myeongjong of Joseon|King Myeongjong]] ({{Korean|hangul=명종대왕|labels=no}}; 13 July 1532 – 12 August 1567)
+* Biological mother: [[Hadong Budaebuin|Grand Internal Princess Consort Hadong]] ({{korean|hangul=하동부대부인|labels=no}}), of the Hadong Jeong clan ({{Korean|hangul=하동 정씨|labels=no}}; 24 September 1530 – 24 June 1567) 
+** Grandfather: Jeong Se-ho ({{korean|hangul=정세호|labels=no}}; 1486–1563)
+** Grandmother: Lady, of the Gwangju Yi clan ({{Korean|hangul=광주 이씨|labels=no}})
+* Adoptive mother: [[Queen Insun]] ({{korean|hangul=인순왕후|labels=no}}), of the Cheongsong Shim clan ({{Korean|hangul=청송 심씨|labels=no}}; 7 July 1532 – 22 February 1575)
+;Consort(s) and their respective issue
+* [[Queen Uiin]] ({{korean|hangul=의인왕후|labels=no}}), of the Bannam Park clan ({{Korean|hangul=반남 박씨|labels=no}}; 15 May 1555 – 26 July 1600)
+* [[Queen Inmok]] ({{korean|hangul=인목왕후|labels=no}}), of the [[Yonan Kim clan]] ({{Korean|hangul=연안 김씨|labels=no}}; 15 December 1584 – 13 August 1632)
+** [[Princess Jeongmyeong]] (정명공주; 27 June 1603 – 8 September 1685), 10th daughter
+** ''Unnamed daughter'' (1604)
+** Yi Ui ({{korean|hangul=이의|labels=no}}), [[Grand Prince Yeongchang]] ({{Korean|hangul=영창대군|labels=no}}; 12 April 1606 – 19 March 1614), 13th son
+* [[Gongbin Kim|Concubine Gong]] ({{korean|hangul=공빈|labels=no}}), of the [[Gimhae Kim clan]] ({{Korean|hangul=김해 김씨|labels=no}}; 26 November 1553 – 23 June 1577)
+** Yi Jin ({{korean|hangul=이진|labels=no}}), [[Prince Imhae]] ({{Korean|hangul=임해군|labels=no}}; 20 September 1572 – 2 June 1609), first son
+** Yi Hon ({{korean|hangul=이혼|labels=no}}), [[Gwanghaegun of Joseon|Gwanghaegun]] ({{Korean|hangul=광해군|labels=no}}; 14 June 1575 – 7 August 1641), second son
+* [[Inbin Kim|Concubine In]] ({{korean|hangul=인빈|labels=no}}), of the Suwon Kim clan ({{Korean|hangul=수원 김씨|labels=no}}; 31 March 1555 – 30 November 1613)
+** Yi Seong ({{korean|hangul=이성|labels=no}}), Prince Uian ({{Korean|hangul=의안군|labels=no}}; 20 August 1577 – 20 March 1588), third son
+** Yi Hu ({{korean|hangul=이후|labels=no}}), Prince Sinseong ({{Korean|hangul=신성군|labels=no}}; 6 January 1579 – 8 December 1592), fourth son
+** Yi Bu ({{korean|hangul=이부|labels=no}}), [[Prince Jeongwon]] ({{Korean|hangul=정원군|labels=no}}; 12 August 1580 – 23 January 1620), fifth son
+** [[Princess Chŏngsin (daughter of Seonjo)|Princess Jeongsin]] ({{Korean|hangul=정신옹주|labels=no}}; 18 August 1582 – 13 March 1653), first daughter
+** Princess Jeonghye ({{Korean|hangul=정혜옹주|labels=no}}; 2 May 1584 – 22 December 1638), second daughter
+** Princess Jeongsuk ({{Korean|hangul=정숙옹주|labels=no}}; 26 April 1587 – 12 December 1627), third daughter
+** Yi Gwang ({{korean|hangul=이광|labels=no}}), Prince Uichang ({{Korean|hangul=의창군|labels=no}}; 1589 – 2 December 1645), eighth son
+** Princess Jeongan ({{Korean|hangul=정안옹주|labels=no}}; 1590 – 27 September 1660), fifth daughter
+** Princess Jeonghwi ({{Korean|hangul=정휘옹주|labels=no}}; 7 August 1593 – 6 September 1653), sixth daughter
+* Concubine Sun ({{korean|hangul=순빈|labels=no}}), of the [[Gimhae Kim clan]] ({{Korean|hangul=김해 김씨|labels=no}}; ?–1647)
+** Yi Po ({{korean|hangul=이보|labels=no}}), [[Prince Sunhwa]] ({{Korean|hangul=순화군|labels=no}}; 16 November 1580 – 14 April 1607), sixth son
+* Concubine Jeong ({{korean|hangul=정빈|labels=no}}), of the [[Yeoheung Min clan]] ({{Korean|hangul=여흥 민씨|labels=no}}; 30 October 1567 – 20 December 1626)
+** Yi Gong ({{korean|hangul=이공|labels=no}}), Prince Inseong ({{Korean|hangul=인성군|labels=no}}; 17 December 1588 – 21 June 1628), seventh son
+** Princess Jeongin ({{Korean|hangul=정인옹주|labels=no}}; 1590 – 4 February 1656), fourth daughter
+** Princess Jeongseon ({{Korean|hangul=정선옹주|labels=no}}; 20 May 1594 – 4 September 1674), seventh daughter
+** Princess Jeonggeun ({{Korean|hangul=정근옹주|labels=no}}; 1599 – 26 August 1613), ninth daughter
+** Yi Yeong ({{korean|hangul=이영|labels=no}}), Prince Inheung ({{Korean|hangul=인흥군|labels=no}}; 7 March 1604 – 6 January 1652), 12th son
+* Concubine Jeong ({{korean|hangul=정빈|labels=no}}), of the [[Namyang Hong clan]] ({{Korean|hangul=남양 홍씨|labels=no}}; 25 August 1563 – 4 April 1638)
+** Princess Jeongjeong ({{Korean|hangul=정정옹주|labels=no}}; 15 February 1595 – 3 October 1666), eighth daughter
+** Yi Ju ({{korean|hangul=이주|labels=no}}), Prince Gyeongchang ({{Korean|hangul=경창군|labels=no}}; 12 November 1596 – 23 February 1654), ninth son
+* Concubine On ({{korean|hangul=온빈|labels=no}}), of the [[Cheongju Han clan]] ({{Korean|hangul=청주 한씨|labels=no}}; 12 November 1581 – 30 November 1664)
+** Yi Je ({{Korean|hangul=이제|labels=no}}), Prince Heungan ({{Korean|hangul=흥안군|labels=no}}; 1598 – 3 April 1624), 10th son
+** Yi Neuk ({{korean|hangul=이륵|labels=no}}), Prince Gyeongpyeong ({{Korean|hangul=경평군|labels=no}}; 27 July 1600 – 4 January 1674), 11th son
+** Princess Jeonghwa ({{Korean|hangul=정화옹주|labels=no}}; 1604–1667), 11th daughter
+** Yi Gye ({{korean|hangul=이계|labels=no}}), Prince Yeongseon ({{Korean|hangul=영선군|labels=no}}; 21 January 1607 – 24 October 1649), 14th son
+* ''Gwiin'' ({{korean|hangul=귀인|labels=no}}), of the Yeonil Jeong clan ({{Korean|hangul=연일 정씨|labels=no}}; 6 November 1557 – 1 June 1579)
+* ''Sugui'' ({{korean|hangul=숙의|labels=no}}), of the Dongnae Jeong clan ({{Korean|hangul=동래 정씨|labels=no}}; 1564–1580)
+* ''Sugui'' ({{korean|hangul=숙의|labels=no}}), of the Kim clan ({{Korean|hangul=김씨|labels=no}})
+* ''Sugui'' ({{Korean|hangul=숙의|labels=no}}), of the Han clan ({{Korean|hangul=한씨|labels=no}})
+* ''Sowon'' ({{korean|hangul=소원|labels=no}}), of the Yun clan ({{Korean|hangul=윤씨|labels=no}}; ?–1632){{Efn|Stripped of her rank and executed.}}
+* [[Kim Kaesi|Palace Lady]] ({{korean|hangul=상궁|labels=no}}), of the Kim clan ({{korean|hangul=김씨|labels=no}}; 1584–1623), given name Gae-si ({{Korean|hangul=개시|labels=no}}){{Efn|''[[Sanggung]]'' (상궁; 尚宫); female official of the senior fifth rank in the [[Naemyŏngbu|internal court]].|name=sanggung}}
+* Palace Lady ({{korean|hangul=상궁|labels=no}}), of the Park clan ({{Korean|hangul=박씨|labels=no}}){{Efn||name=sanggung}}
+* Unknown
+** ''Unnamed daughter'' (1596–1601)
+** ''Unnamed son'' (?–1603)
+** ''Unnamed daughter'' (?–1603)
+
+== Ancestry ==
+{{unsourced section|date=November 2026}}
+{{ahnentafel
+|collapsed=yes |align=center
+|boxstyle_1=background-color: #fcc;
+|boxstyle_2=background-color: #fb9;
+|boxstyle_3=background-color: #ffc;
+|boxstyle_4=background-color: #bfc;
+|boxstyle_5=background-color: #9fe;
+|1= '''King Seonjo'''
+|2= [[Deokheung Daewongun|Grand Internal Prince Deokheung]]<br>({{Korean|hangul=덕흥대원군|labels=no}})
+|3= [[Hadong Budaebuin|Grand Internal Princess Consort Hadong]], of the Hadong Jeong clan<br>({{Korean|hangul=하동부대부인 하동 정씨|labels=no}})
+|4= [[Jungjong of Joseon|King Jungjong]]<br>({{Korean|hangul=중종대왕|labels=no}})
+|5= [[Changbin Yi|Concubine Chang]], of the Ansan An clan<br>({{Korean|hangul=창빈 안산 안씨|labels=no}})
+|6= Jeong Se-ho<br>({{Korean|hangul=정세호|labels=no}})
+|7= Lady, of the Gwangju Yi clan<br>({{Korean|hangul=광주 이씨|labels=no}})
+|8= [[Seongjong of Joseon|King Seongjong]]<br>({{Korean|hangul=성종대왕|labels=no}})
+|9= [[Queen Jeonghyeon]], of the Papyeong Yun clan<br>({{Korean|hangul=정현왕후 파평 윤씨|labels=no}})
+|10= An Tan-dae<br>({{Korean|hangul=안탄대|labels=no}})
+|11= Lady, of the Hwang clan<br>({{Korean|hangul=황씨|labels=no}})
+|12= Jeong Sang-jo<br>({{Korean|hangul=정상조|labels=no}})
+|13= Lady, of the Juksan An clan<br>({{Korean|hangul=죽산 안씨|labels=no}})
+|16= [[Crown Prince Ŭigyŏng|King Deokjong]]<br>({{Korean|hangul=덕종대왕|labels=no}})
+|17= [[Queen Insu|Queen Sohye]], of the [[Cheongju Han clan]]<br>({{Korean|hangul=소혜왕후 청주 한씨|labels=no}})
+|18= Yun Ho, Internal Prince Yeongwon<br>({{Korean|hangul=영원부원군 윤호|labels=no}})
+|19= Princess Consort Yeonan, of the Damyang Jeon clan<br>({{Korean|hangul=연안부부인 담양 전씨|labels=no}})
+|24= [[Chŏng Inji|Jeong In-ji]]<br>({{korean|hangul=정인지|labels=no}})
+|25= Lady, of the Gyeongju Yi clan<br>({{korean|hangul=경주 이씨|labels=no}})
+|26= An On-cheon<br>({{korean|hangul=안온천|labels=no}})
+|27= Lady, of the [[Jeonju Yi clan]]<br>({{korean|hangul=전주 이씨|labels=no}})}}
+
+== In popular culture ==
+{{Unreferenced section|date=March 2024}}
+*Portrayed by Kim Sung-ok in the 1995 [[KBS2]] TV series ''[[West Palace]]''.
+*Portrayed by Park Chan-hwan in the 1999–2000 [[MBC TV|MBC]] TV series ''[[Hur Jun (TV series)|Hur Jun]]''.
+*Portrayed by Im Dong-jin in the 2003 [[SBS TV|SBS]] ''The King's Woman''.
+*Portrayed by [[Choi Cheol-ho]] in the 2004–2005 [[KBS1]] TV series ''[[Immortal Admiral Yi Sun-sin]]''.
+*Portrayed by [[Kim Chang-wan]] in the 2010 film ''[[Blades of Blood]]''.
+*Portrayed by [[Jeon No-min]] in the 2013 MBC TV series ''[[Hur Jun, The Original Story]]''.
+*Portrayed by [[Jeong Bo-seok]] in the 2013 MBC TV series ''[[Goddess of Fire]]''.
+*Portrayed by [[Lee Sung-jae]] in the 2014 KBS2 TV series ''[[The King's Face]]''.
+*Portrayed by [[Kim Tae-woo (actor)|Kim Tae-woo]] in the 2015 KBS1 TV series ''[[The Jingbirok: A Memoir of Imjin War]]''.
+*Portrayed by [[Park Yeong-gyu]] in the 2015 MBC TV series ''[[Splendid Politics]]''.
+*Portrayed by [[Lee Ji-hoon (actor, born 1988)|Lee Ji-hoon]] in the 2016 [[JTBC]] TV series ''[[Mirror of the Witch]]''.
+*Portrayed by Kim Hyun-bin in the 2016 MBC TV series ''[[Flowers of the Prison]]''.
+*Portrayed by [[Jang Hyuk]] in the 2019 [[tvN]] TV Series ''[[The Crowned Clown]]''.
+*Portrayed by [[Cha Seung-won]] in the 2024 film ''[[Uprising (2024 film)|Uprising]]''.
+
+==See also==
+*[[History of Korea]]
+*[[List of monarchs of Korea]]
+*[[Styles and titles in Joseon]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{s-start}}
+{{s-hou|[[House of Yi]]|6 December|1552|16 March|1608}}
+{{s-roy}}
+{{s-bef|before=[[Myeongjong of Joseon|Myeongjong]]}}
+{{s-ttl|title=[[List of kings of Joseon|King of Joseon]]
+|years=12 August 1567 – 16 March 1608}}
+{{s-aft|after=[[Gwanghaegun of Joseon|Gwanghaegun]]}}
+{{s-end}}
+
+{{House of Yi}}
+{{Authority control}}
+
+{{DEFAULTSORT:Seonjo Of Joseon}}
+[[Category:1552 births]]
+[[Category:1608 deaths]]
+[[Category:16th-century Korean monarchs]]
+[[Category:17th-century Korean monarchs]]

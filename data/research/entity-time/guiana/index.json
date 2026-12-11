@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:guiana",
+  "entity_name": "Guiana",
+  "contexts": [
+    {
+      "context_id": "ctx:guiana:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Guiana: historical territory and polity, 1815–1815",
+      "narrative_text": "In 1815, French Guiana — also known by its French name Guyane — appears as a territory in transition. A Portuguese-British naval squadron had taken it for the Portuguese Empire in 1809 [P3], and following that conquest João Severiano Maciel da Costa served as its only governor until 1817 [P2]. Portugal returned the region to France with the signing of the Treaty of Paris in 1814 [P3], yet it kept a military presence there until 1817 [P3][P4]. At the date in question, formal restoration to France therefore coexisted with a Portuguese governor still serving [P2] and a military presence still maintained [P4]. Why Portugal maintained this presence after restoring the region is not explained, and the direct cause remains unresolved after research [P3][P4]. For the territory's extent, two recorded changes are noted, yet neither added nor lost area, and the net change stood at zero square kilometres [K2]. Slavery, whose system had continued until the French Revolution, had been abolished when the National Convention voted in February 1794 to end the French slave trade and slavery in France's overseas colonies; the 1794 decree was implemented in French Guiana [P1]. Guiana is also recorded as having been replaced by another polity, a link left without supporting references [S2].",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (7 n3Passages, 7 passages); WIKIDATA: USED (2 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

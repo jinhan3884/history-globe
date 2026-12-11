@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:principality_of_kyiv",
+  "entity_name": "Principality of Kyiv",
+  "contexts": [
+    {
+      "context_id": "ctx:principality_of_kyiv:1200-1200",
+      "from": 1200,
+      "to": 1200,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Principality of Kyiv, 1200–1200",
+      "narrative_text": "At the recorded boundary date of 1200, the documented record describes the principality's decline: the importance of the Kievan Principality began to decline; in the years 1150-1180 many of its cities such as Vyshhorod, Kaniv, and Belgorod sought independence as individual principalities [P1]. The principality's language is recorded in registry form [S5].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1200–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (6 Principality of Kiev:outOfScopeParagraphs, 2 Principality of Kiev:inScopeParagraphs, 1 passages); WIKIDATA: USED (18 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:spanish_morocco",
+  "entity_name": "Spanish Morocco",
+  "contexts": [
+    {
+      "context_id": "ctx:spanish_morocco:1914-1914",
+      "from": 1914,
+      "to": 1914,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Spanish Morocco: historical territory and polity, 1914–1914",
+      "narrative_text": "Spanish Morocco in 1914 existed as a formal protectorate recently consolidated through a sequence of diplomatic agreements. The Spanish Protectorate in Morocco had been established on 27 November 1912 by a treaty between France and Spain that converted the Spanish sphere of influence, then under French protection, into a formal Spanish protectorate [S1, P1]. The final Spanish zone of influence consisted of a northern strip and a southern strip centered on Cape Juby [P9]. While the sparsely populated Cape Juby was administered as a single entity with Spanish Sahara, the northern territories were administered separately as a Spanish protectorate with its capital at Tetuán, and the protectorate system was established in 1912 by the Treaty of Fes after a second Moroccan Crisis caused by the German gunboat Panther's visit to Agadir in 1911 [P10]. The consideration of the southern strip as part of the protectorate in 1912 later gave Morocco a legal claim to the territory in the 1950s [P9]. Earlier diplomatic context included the convention of 27 June 1900 recognizing separate zones of influence without specifying boundaries, French offers in 1902 that Spain declined, acknowledgment of Spain's right to a zone in Article 8 of the Entente cordiale of 8 April 1904, and the Franco-Spanish treaty of 3 October 1904 defining precise zones, under which the northern strip neither reached the border of French Algeria nor included Tangier [P2, P3, P6]. No changes to the territorial extent are recorded for 1914 itself [K2]. The direct cause of the absence of recorded change in 1914 remains unresolved after research.",
+      "data_note": "Data basis for 1914–1914: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (32 n3Passages, 32 passages); WIKIDATA: USED (6 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

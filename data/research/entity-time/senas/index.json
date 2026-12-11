@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:senas",
+  "entity_name": "Senas",
+  "contexts": [
+    {
+      "context_id": "ctx:senas:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Senas: historical territory and polity, 1000–1100",
+      "narrative_text": "During the interval from 1000 to 1100, the territory associated with Sénas is recorded as undergoing a historical transition. The spatial measurements for this period document three recorded changes, yet the overall extent of the territory remained constant: its area stood at 205321 km² at the beginning of the interval and at 205321 km² at its end, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. In other words, although change of some kind was registered on three occasions, no measurable alteration of the territory's boundaries or surface area accompanied these entries [K2].\n\nThe evidence thus presents a transition that is administrative or classificatory in character rather than territorial in a measurable sense, since the recorded changes coincide with an entirely stable spatial footprint [K2]. What the changes specifically consisted of, why they were recorded, and what historical actors or events prompted them cannot be determined from the evidence available. The direct cause of these recorded changes remains unresolved after research, as does the question of whether they corresponded to any contemporary political, ecclesiastical, or social development at Sénas during the eleventh century.\n\nWhat can be stated is limited to location and persistence: Sénas is today a commune in the Bouches-du-Rhône department in the Provence-Alpes-Côte d'Azur region in Southern France, and the territory attributed to it across the interval 1000 to 1100 retained an unchanged extent of 205321 km² despite three recorded changes [K2]. Any fuller account of the polity and its transformation awaits further evidence.",
+      "data_note": "Data basis for 1000–1100: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

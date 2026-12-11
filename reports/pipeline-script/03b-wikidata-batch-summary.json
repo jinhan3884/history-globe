@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-09-17T06:15:15.441Z",
+  "totalRegistryEntities": 3004,
+  "apiCallsAttempted": 1321,
+  "cacheHits": 1321,
+  "elapsedSeconds": 1657.1,
+  "dryRun": false,
+  "COMPLETE": 1321,
+  "UNMATCHED": 1678,
+  "AMBIGUOUS": 0,
+  "WRONG_ENTITY": 0,
+  "FAILED": 0,
+  "SKIPPED_CACHE_VALID": 5,
+  "reconciliationCheck": true
+}

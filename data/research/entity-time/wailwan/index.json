@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wailwan",
+  "entity_name": "Wailwan",
+  "contexts": [
+    {
+      "context_id": "ctx:wailwan:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wailwan: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Wailwan underwent a classified historical transition while remaining spatially unchanged. The recorded measurements show two changes of type noted for this interval, yet the area held steady at 48331 square kilometres at both the beginning and the end, with no land added, no land lost, and a net change of zero square kilometres [K2]. The Wayilwan are an Aboriginal Australian people of the state of New South Wales [K2].\n\nThe stability of the area across the interval is the clearest finding: despite the transition classification and the two recorded changes, the territorial extent did not grow or shrink [K2]. What those two changes consisted of, and why the polity was classified as undergoing a transition during 1600 to 1650, cannot be determined from the evidence available for this period, as no passage or statement evidence has been preserved for this entity and interval [K2].\n\nBecause no documentary passages or statements pertain to the Wailwan between 1600 and 1650, the direct cause of the recorded transition remains unresolved after research. Likewise, the social, political, or environmental circumstances of the Wayilwan people during these decades, and the internal character of the two recorded changes against an unchanged area of 48331 square kilometres, remain unresolved after research [K2].",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wailwan:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wailwan: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Wailwan remained unchanged in its spatial extent. The Wayilwan are an Aboriginal Australian people of the state of New South Wales, and the measurements recorded for this interval show an area of 48331 square kilometres at the beginning of the period and the same area of 48331 square kilometres at its end. No land was added to the territory during these decades, no land was lost, and the net change across the interval was zero square kilometres, indicating a stable territorial footprint throughout the fifty-year span [K2].\n\nBecause the classification for this interval is a historical transition, the stability of the territory is itself the notable feature of the period: a polity spanning 48331 square kilometres persisted without measurable contraction or expansion between 1650 and 1700 [K2].\n\nBeyond this spatial continuity, the available evidence permits little further elaboration. No documentary passages or statements survive to explain who exercised authority among the Wailwan during these years, what events may have occurred within their lands, or how the people related to neighbouring groups. Whether the unchanged boundaries reflect deliberate stewardship, the absence of external pressure, or simply a lack of records remains unresolved after research. The direct cause of the territorial stability observed between 1650 and 1700 likewise cannot be established from the evidence at hand, and no specific events within the interval can be affirmed. What can be stated with confidence is only the continuity of the 48331-square-kilometre territory and the identity of the Wayilwan as an Aboriginal Australian people of New South Wales [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wailwan:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wailwan: historical territory and polity, 1700–1715",
+      "narrative_text": "The Wayilwan are an Aboriginal Australian people of the state of New South Wales. Between 1700 and 1715, the territory associated with them remained unchanged: measurements taken for this interval record a stable extent, with an area of 48331 km² at the start and the same 48331 km² at the end, with nothing added and nothing lost, yielding a net change of 0 km² [K2]. On this basis, the interval is classified as a historical transition of a stable spatial character rather than one involving territorial growth or contraction [K2].\n\nWhat the evidence establishes, therefore, is continuity of the territory's extent across these years. It does not, however, explain why that stability held. No passage or statement evidence is available for this interval, so the circumstances of the Wayilwan during 1700 to 1715, the character of their society and any events affecting them, remain unrecorded here. The direct cause of the observed territorial stability likewise remains unresolved after research, since the sources at hand document the measurement but not the underlying historical conditions [K2]. Any further account of this people during these years would require additional evidence not presently available.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wailwan:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wailwan: historical territory and polity, 1715–1783",
+      "narrative_text": "The Wayilwan, an Aboriginal Australian people of the state of New South Wales, passed through the interval from 1715 to 1783 with their territorial extent wholly unchanged. The land associated with them covered 48331 km² in 1715, and by 1783 it still covered the same 48331 km², with 0 km² added, 0 km² lost, and a net change of 0 km² across the sixty-eight years; the change is classified as stable [K2]. In other words, no territory entered their extent and none departed from it at any point between those dates [K2]. For a people whose country thus held firm over nearly seven decades, this continuity is the clearest fact the evidence yields: their boundaries, as recorded, did not shift by a single square kilometre throughout the period [K2]. Beyond this stability, however, the record is silent. Why the extent remained fixed, and what demographic, political, or environmental circumstances attended the Wayilwan's life in these years, cannot be established; the direct cause of the continuity remains unresolved after research. Likewise, no events within their territory between 1715 and 1783 are attested, and none may be recounted here.",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wailwan:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wailwan: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Wayilwan, an Aboriginal Australian people of the state of New South Wales, remained spatially unchanged. The recorded measurements show an area of 48331 km² at the start of the interval and the same area of 48331 km² at its end, with no land added, no land lost, and a net change of zero square kilometres across the two recorded changes [K2].\n\nThis stability means that the polity's extent was maintained throughout the period under review; the two recorded changes [K2] did not alter the overall area in any measurable way. The classification of this interval as a historical transition is therefore not reflected in a shift of territorial size, since the figures record continuity rather than contraction or expansion [K2].\n\nBeyond these spatial measurements, the available evidence is limited. The identity of the Wayilwan as an Aboriginal Australian people of the state of New South Wales is established, but the evidence provides no further detail on events, actors, or internal developments during 1783 to 1800. Why the two changes were recorded despite the unchanged area, and what social, political, or demographic processes accompanied this period, remain unresolved after research. No direct cause for the recorded changes can be established from the evidence currently available, and no additional events can be stated without further material [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

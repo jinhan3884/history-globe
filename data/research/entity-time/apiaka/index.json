@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:apiaka",
+  "entity_name": "Apiaká",
+  "contexts": [
+    {
+      "context_id": "ctx:apiaka:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Apiaká: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the available record for the Apiaká consists of a dated observation with no measured change in territory: two changes are recorded, yet the area remains 0 km² throughout, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2]. The historical status of the group is documented through language: Apiaká is a recently extinct Tupi language of the Apiacá people of the upper Rio Tapajos area of Mato Grosso, Brazil [K2]. Beyond these points, the evidence does not establish the circumstances of the group's situation at that date, and any direct cause of the recorded condition remains unresolved after research [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

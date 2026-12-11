@@ -1,0 +1,690 @@
+[
+  {
+    "haEntityId": "ha:polity:akwe",
+    "registryName": "Akwê",
+    "qid": "Q978982",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:amorua",
+    "registryName": "Amorúa",
+    "qid": "Q3613688",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:anuu",
+    "registryName": "Añuu",
+    "qid": "Q773919",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ayahuacas",
+    "registryName": "Ayahuacas",
+    "qid": "Q136126372",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:bantou",
+    "registryName": "Bantou",
+    "qid": "Q11578792",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:beaver_lake_cree",
+    "registryName": "Beaver Lake Cree",
+    "qid": "Q4878117",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:berber_tribes",
+    "registryName": "Berber Tribes",
+    "qid": "Q131626094",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:betoy",
+    "registryName": "Betoy",
+    "qid": "Q926551",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:bokhara_khanate",
+    "registryName": "Bokhara Khanate",
+    "qid": "Q746558",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:burmese_kingdoms",
+    "registryName": "Burmese kingdoms",
+    "qid": "Q106881694",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:chaparra",
+    "registryName": "Chaparra",
+    "qid": "Q20584954",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:chelamela",
+    "registryName": "Chelamela",
+    "qid": "Q11048362",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:cherokee_oklahoma",
+    "registryName": "Cherokee (Oklahoma)",
+    "qid": "Q2019238",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:chibuleo",
+    "registryName": "Chibuleo",
+    "qid": "Q4742467",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:chichas",
+    "registryName": "Chichas",
+    "qid": "Q130599010",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:chinese_warlords",
+    "registryName": "Chinese Warlords",
+    "qid": "Q58441322",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:choctaw_oklahoma",
+    "registryName": "Choctaw (Oklahoma)",
+    "qid": "Q3098721",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:coast_yuki",
+    "registryName": "Coast Yuki",
+    "qid": "Q12629116",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:cochima",
+    "registryName": "Cochimà",
+    "qid": "Q3915551",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:copena",
+    "registryName": "Copena",
+    "qid": "Q138712248",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:denendeh",
+    "registryName": "Dënéndeh",
+    "qid": "Q2007",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:e_nepa",
+    "registryName": "E'ñepá",
+    "qid": "Q5850108",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:england_and_ireland",
+    "registryName": "England and Ireland",
+    "qid": "Q27514509",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:fourche_maline_culture",
+    "registryName": "Fourche Maline Culture",
+    "qid": "Q5475773",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:gamberre",
+    "registryName": "Gamberre",
+    "qid": "Q10502327",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ghaznavid_emirate",
+    "registryName": "Ghaznavid Emirate",
+    "qid": "Q12844800",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:gitga_at",
+    "registryName": "Gitga’at",
+    "qid": "Q5565079",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:glades_culture",
+    "registryName": "Glades Culture",
+    "qid": "Q5566240",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:guamares",
+    "registryName": "Guamares",
+    "qid": "Q1258619",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:hunters_gatherers",
+    "registryName": "Hunters-gatherers",
+    "qid": "Q27443",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:jiwere",
+    "registryName": "Jiwere",
+    "qid": "Q1790907",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:k_asho_got_ine",
+    "registryName": "K’asho Got’ine",
+    "qid": "Q1092352",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:k_omoks",
+    "registryName": "K’ómoks",
+    "qid": "Q1406599",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:kantarure",
+    "registryName": "Kantaruré",
+    "qid": "Q3812866",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:kayambi",
+    "registryName": "Kayambi",
+    "qid": "Q35367234",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:koko_bera",
+    "registryName": "Koko-bera",
+    "qid": "Q6426699",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:kura",
+    "registryName": "Kurâ",
+    "qid": "Q15117826",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:kuuku_ya_u",
+    "registryName": "Kuuku-ya’u",
+    "qid": "Q10550697",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:lagunero",
+    "registryName": "Lagunero",
+    "qid": "Q104098828",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:laklano",
+    "registryName": "Laklanõ",
+    "qid": "Q3027930",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:lemhi_shoshone",
+    "registryName": "Lemhi-Shoshone",
+    "qid": "Q6521141",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:maitraka_kingdom",
+    "registryName": "Maitraka Kingdom",
+    "qid": "Q129254753",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:malacatos",
+    "registryName": "Malacatos",
+    "qid": "Q13190007",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:malak_malak",
+    "registryName": "Malak malak",
+    "qid": "Q6741120",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:manoki",
+    "registryName": "Manoki",
+    "qid": "Q3409301",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:marksville_culture",
+    "registryName": "Marksville Culture",
+    "qid": "Q6375529",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:miami_oklahoma",
+    "registryName": "Miami (Oklahoma)",
+    "qid": "Q2350102",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:mocho",
+    "registryName": "Mochó",
+    "qid": "Q1941682",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:moqoit",
+    "registryName": "Moqoit",
+    "qid": "Q3099764",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:murrinh_patha",
+    "registryName": "Murrinh-patha",
+    "qid": "Q2980398",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ngan_gikurunggurr",
+    "registryName": "Ngan’gikurunggurr",
+    "qid": "Q23928173",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ngan_giwumirri",
+    "registryName": "Ngan’giwumirri",
+    "qid": "Q28224574",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:nukini",
+    "registryName": "Nukini",
+    "qid": "Q3879306",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:nyaki_nyaki",
+    "registryName": "Nyaki-nyaki",
+    "qid": "Q17315090",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:nyanganyatjara",
+    "registryName": "Nyanganyatjara",
+    "qid": "Q17323964",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:onawmanient",
+    "registryName": "Onawmanient",
+    "qid": "Q7091733",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:oohenumpa",
+    "registryName": "Oohenumpa",
+    "qid": "Q1588618",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:pankara",
+    "registryName": "Pankará",
+    "qid": "Q117072467",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:parikwene",
+    "registryName": "Parikwene",
+    "qid": "Q2712146",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:parkateje",
+    "registryName": "Parkatejê",
+    "qid": "Q98078568",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:pawnee_oklahoma",
+    "registryName": "Pawnee (Oklahoma)",
+    "qid": "Q3240408",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:pisones",
+    "registryName": "Pisones",
+    "qid": "Q135267593",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:puruwa",
+    "registryName": "Puruwá",
+    "qid": "Q25906833",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:rio_de_oro",
+    "registryName": "Rio De Oro",
+    "qid": "Q1526621",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:riro",
+    "registryName": "Riro",
+    "qid": "Q1569381",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:sahtu_got_ine",
+    "registryName": "Sahtú Got’ine",
+    "qid": "Q130247306",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:salasaka",
+    "registryName": "Salasaka",
+    "qid": "Q13190615",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:samoyedes",
+    "registryName": "Samoyèdes",
+    "qid": "Q941253",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:saunan",
+    "registryName": "Saunan",
+    "qid": "Q135402829",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:silia",
+    "registryName": "Silia",
+    "qid": "Q20001291",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ta_an_kwach_an",
+    "registryName": "Ta'an Kwäch'än",
+    "qid": "Q2386166",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:tawahka",
+    "registryName": "Tawahka",
+    "qid": "Q57396040",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:te_mexw_treaty_association",
+    "registryName": "Te’mexw Treaty Association",
+    "qid": "Q7690708",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:tse_khene",
+    "registryName": "Tse’khene",
+    "qid": "Q1186518",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:ulwas",
+    "registryName": "Ulwas",
+    "qid": "Q137424539",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:uwottuja",
+    "registryName": "Uwottüja",
+    "qid": "Q1179410",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:vacacocha",
+    "registryName": "Vacacocha",
+    "qid": "Q31204109",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:wauja",
+    "registryName": "Waujá",
+    "qid": "Q3450522",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:wawula",
+    "registryName": "Wawula",
+    "qid": "Q124391460",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yankuntjatjara",
+    "registryName": "Yankuntjatjara",
+    "qid": "Q48805138",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yaros",
+    "registryName": "Yaros",
+    "qid": "Q2423",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yeopim",
+    "registryName": "Yeopim",
+    "qid": "Q111462730",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yupangathi",
+    "registryName": "Yupangathi",
+    "qid": "Q67781584",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yuri",
+    "registryName": "Yurí",
+    "qid": "Q16282815",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:yuwi",
+    "registryName": "Yuwi",
+    "qid": "Q29325988",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  },
+  {
+    "haEntityId": "ha:polity:zo_e",
+    "registryName": "Zo’é",
+    "qid": "Q8073148",
+    "previousStatus": "NOT_FOUND",
+    "retryReason": "QID_AVAILABLE_BUT_TITLE_RESOLUTION_FAILED",
+    "resolutionMethod": "wikidata_sitelink"
+  }
+]

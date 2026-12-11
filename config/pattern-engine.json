@@ -1,0 +1,14 @@
+{
+  "runLengthThreshold": 6,
+  "recurrenceThreshold": 2,
+  "globalSupportThreshold": 6,
+  "chainLengthThreshold": 2,
+  "evidence": {
+    "note": "Thresholds are dataset-distribution-based (percentiles of observed runs / recurrences / sequence lengths), not arbitrary constants.",
+    "runLengthP90": 6,
+    "recurrenceP90": 2,
+    "sequenceSupportP75": 6,
+    "runLengthDistribution": 1,
+    "recurrenceDistribution": 1
+  }
+}

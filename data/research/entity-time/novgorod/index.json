@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:novgorod",
+  "entity_name": "Novgorod",
+  "contexts": [
+    {
+      "context_id": "ctx:novgorod:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Novgorod: historical territory and polity, 1279–1300",
+      "narrative_text": "Between 1279 and 1300, the territory associated with Novgorod underwent a recorded transition in classification, yet its spatial extent remained stable throughout the period [K2]. The measured area stood at 1915529 square kilometres at the start of the interval and at 1915529 square kilometres at its close, with no territory added and none lost, yielding a net change of zero square kilometres [K2].\n\nTwo recorded changes are noted for this interval, but the measurement shows that neither involved any alteration of the territory's boundaries or overall size; both additions and losses registered as zero [K2]. The classification of the entity for this span is designated as a historical transition, indicating a shift in recorded status rather than in territorial extent [K2].\n\nThe evidence available for this period is limited to these spatial measurements. No passage or statement sources document the political, social, or economic circumstances of Novgorod during these years, and no named actors or events are recorded in the material provided. Consequently, the nature of the transition, the reasons why the classification changed while the area remained constant, and the identity of any actors involved all remain unresolved after research [K2]. What can be stated with confidence is that the territorial footprint of Novgorod, as measured, was continuous and unchanged across the interval from 1279 to 1300 [K2].",
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:novgorod:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Novgorod: historical territory and polity, 1300–1400",
+      "narrative_text": "Between 1300 and 1400, Novgorod functioned as an effectively independent city-state dominated by a small group of wealthy merchant and noble families, a form of political organisation unique in Russia, where princes typically held supreme authority [P2]. Within this polity, the prince of Novgorod continued to reside in Gorodische, a practice that persisted until the late 15th century [P1]. The veche elected officials such as the tysyatsky, originally the head of the Novgorodian militia and later a commercial and judicial official [P3]. Novgorod remained the largest Russian state until it was surpassed by Moscow in the 15th century [P2]. Its economy drew substantial numbers of German merchants, and the city was one of the most important centres of Russian art and culture throughout the Middle Ages [P4].\n\nAcross this interval, the territory attributed to the polity contracted measurably, from 1915529 km² to 1847686 km², with no area recorded as added or lost and a net change of zero km² [K2]. The evidence provides no explanation for this recorded contraction, and its direct cause remains unresolved after research. Likewise, while the sources describe Novgorod's later food scarcity, its dependence on grain imports from Russian lands to the southwest, and deteriorating relations with Moscow over autonomy [P5], these developments are not firmly dated to the 1300–1400 period, and the evidence does not establish their chronology within this interval. The founding date of 859 is attested [S1], but the evidence is otherwise insufficient to explain the causes of the territorial transition during the fourteenth century.",
+      "data_note": "Data basis for 1300–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (7 n3Passages, 7 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

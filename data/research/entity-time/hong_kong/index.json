@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:hong_kong",
+  "entity_name": "Hong Kong",
+  "contexts": [
+    {
+      "context_id": "ctx:hong_kong:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1650–1700",
+      "narrative_text": "The interval covers the Great Clearance era. Although the traders were expelled after military clashes in the 1520s, Portuguese-Chinese trade relations were re-established by 1549 [P2]. After the Qing conquest, maritime trade was banned under the Haijin policies; from 1661 to 1683, the population of most of the area that forms present-day Hong Kong was cleared under the Great Clearance, turning the region into a wasteland [P6][P2]. The state's recorded position lay at the coordinates given for the territory [S148], with Cantonese recorded among its languages in registry form [S42].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (54 Hong Kong:outOfScopeParagraphs, 8 Hong Kong:inScopeParagraphs, 89 History of Hong Kong:outOfScopeParagraphs, 12 History of Hong Kong:inScopeParagraphs, 20 passages); WIKIDATA: USED (149 outOfScopeStatements, 219 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the surrounding maritime-trade era and registry data. The Kangxi Emperor lifted the maritime trade prohibition, allowing foreigners to enter Chinese ports in 1684 [P3's narrative recorded in the duplicated passages]. The state's recorded position lay at the coordinates given for the territory [S148], with Cantonese recorded among its languages in registry form [S42].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (52 Hong Kong:outOfScopeParagraphs, 10 Hong Kong:inScopeParagraphs, 89 History of Hong Kong:outOfScopeParagraphs, 12 History of Hong Kong:inScopeParagraphs, 22 passages); WIKIDATA: USED (149 outOfScopeStatements, 219 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1715–1783",
+      "narrative_text": "The interval covers the Canton System era. The Kangxi Emperor had lifted the maritime trade prohibition, allowing foreigners to enter Chinese ports in 1684; Qing authorities established the Canton System in 1757 to regulate trade more strictly, restricting non-Russian ships to the port of Canton [P3][P8]. Although European demand for Chinese commodities like tea, silk, and porcelain was high, Chinese interest in European manufactured goods was insignificant, so [P8]. The state's recorded position lay at the coordinates given for the territory [S148], with Cantonese recorded among its languages in registry form [S42].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (51 Hong Kong:outOfScopeParagraphs, 11 Hong Kong:inScopeParagraphs, 89 History of Hong Kong:outOfScopeParagraphs, 12 History of Hong Kong:inScopeParagraphs, 23 passages); WIKIDATA: USED (149 outOfScopeStatements, 219 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1783–1800",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Canton System era and registry data. Qing authorities had established the Canton System in 1757 to regulate trade more strictly, restricting non-Russian ships to the port of Canton; although European demand for Chinese commodities like tea, silk, and porcelain was high, Chinese interest in European manufactured goods was insignificant [P8]. The state's recorded position lay at the coordinates given for the territory [S148], with Cantonese recorded among its languages in registry form [S42].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (51 Hong Kong:outOfScopeParagraphs, 11 Hong Kong:inScopeParagraphs, 86 History of Hong Kong:outOfScopeParagraphs, 15 History of Hong Kong:inScopeParagraphs, 26 passages); WIKIDATA: USED (149 outOfScopeStatements, 219 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the Canton System era and registry data. The Canton System restricted non-Russian ships to the port of Canton; European demand for Chinese commodities like tea, silk, and porcelain was high, while Chinese interest in European manufactured goods was insignificant. The state's recorded position lay at the coordinates given for the territory [S151], with Cantonese recorded among its languages in registry form [S44].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (53 Hong Kong:outOfScopeParagraphs, 9 Hong Kong:inScopeParagraphs, 82 History of Hong Kong:outOfScopeParagraphs, 19 History of Hong Kong:inScopeParagraphs, 28 passages); WIKIDATA: USED (145 outOfScopeStatements, 223 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1815–1880",
+      "narrative_text": "The interval falls in the early colonial decades of Hong Kong. British forces began controlling Hong Kong shortly after the signing of the convention, on 26 January 1841; Britain occupied the island on 25 January 1841 and used it as a military staging point, the occupation following the First Opium War of 1839–1842, in which China's commissioner Lin Zexu had voiced the Qing state's opposition to the opium trade [P4][P23]. After more than a year of further hostilities — both countries being dissatisfied and not ratifying the agreement — Hong Kong Island was formally ceded to the United Kingdom in the 1842 Treaty of Nanking; administrative infrastructure was quickly built by early 1842, though piracy, disease, and hostile Qing policies initially prevented the government from attracting commerce [P4][P10].\r\n\r\nConditions improved during the Taiping Rebellion of the 1850s, when many Chinese refugees, including wealthy merchants, fled mainland turbulence and settled in the colony [P5][P10]. Rapid economic improvement during the 1850s attracted foreign investment, as potential stakeholders became more confident in Hong Kong's future [P6][P11]. Further tensions between the British and Qing over the opium trade escalated into the Second Opium War; the Qing were again defeated and forced to give up the Kowloon Peninsula and Stonecutters Island in the Convention of Peking. By the end of that war, Hong Kong had evolved from a transient colonial outpost into a major entrepôt [P5][P11].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S151], with English recorded as its official language [S44]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (49 Hong Kong:outOfScopeParagraphs, 13 Hong Kong:inScopeParagraphs, 76 History of Hong Kong:outOfScopeParagraphs, 25 History of Hong Kong:inScopeParagraphs, 38 passages); WIKIDATA: USED (145 outOfScopeStatements, 223 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1880–1900",
+      "narrative_text": "The interval opened within the colonial era (1841–1930s), which the record frames from Britain's China trade — itself heavily dependent on tea, silk, and porcelain, counterbalanced by the opium trade [P24]. In 1898 the colony was further expanded when the United Kingdom obtained a 99-year lease of the New Territories [P6][P13]. In April 1899, the residents of Kam Tin rebelled against the colonial government [P28]. The Third Pandemic of Bubonic Plague struck in the 1894 Hong Kong plague, providing the pretext for racial zoning through the Peak Reservation Ordinance and underlining the importance of the colony's first hospital [P32]. In 1890 came the first electric company — the first gas company had opened in 1862 — and Sun Yat-sen attended the To Tsai Church, founded by the London Missionary Society in 1888, while studying in the colony [P30][P28].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S151], with English recorded as its official language [S44]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (47 Hong Kong:outOfScopeParagraphs, 15 Hong Kong:inScopeParagraphs, 75 History of Hong Kong:outOfScopeParagraphs, 26 History of Hong Kong:inScopeParagraphs, 41 passages); WIKIDATA: USED (145 outOfScopeStatements, 223 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1900–1914",
+      "narrative_text": "The interval's documented development centres on education and revolution. The University of Hong Kong was established in 1911 as the territory's first institution of higher education — the forerunner of its School of Medicine being the Hong Kong College of Medicine for Chinese, founded by the London Missionary Society in 1887, from which Sun Yat-sen was one of the first two graduates in 1892 [P5][P12][P25]. Sun attended the To Tsai Church, founded by the London Missionary Society in 1888, while studying in the colony; with fellow students Yeung Hok-ling, Chan Siu-bak and Yau Lit — known by the Qing as the Four Bandits — he promoted the overthrow of the Qing empire, and Sun led the 1911 Revolution, which changed China from an empire to a republic [P25]. The colony had been further expanded in 1898 when the United Kingdom obtained a 99-year lease of the New Territories [P5][P12].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S151], with English recorded as its official language [S43]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1900–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (48 Hong Kong:outOfScopeParagraphs, 14 Hong Kong:inScopeParagraphs, 73 History of Hong Kong:outOfScopeParagraphs, 28 History of Hong Kong:inScopeParagraphs, 42 passages); WIKIDATA: USED (145 outOfScopeStatements, 223 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1914–1920",
+      "narrative_text": "The interval opened with war fears: on the outbreak of World War I in 1914, fear of a possible attack on the colony led to an exodus of 60,000 Chinese; Hong Kong nonetheless saw no direct military action, and its population continued to boom — from 530,000 in 1916 to 725,000 in 1925 [P24].\r\n\r\nThe documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research. The country's recorded position lay at the coordinates given for the territory [S151], with English recorded as its official language [S43]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (50 Hong Kong:outOfScopeParagraphs, 12 Hong Kong:inScopeParagraphs, 76 History of Hong Kong:outOfScopeParagraphs, 25 History of Hong Kong:inScopeParagraphs, 37 passages); WIKIDATA: USED (145 outOfScopeStatements, 223 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1920–1930",
+      "narrative_text": "The interval's infrastructure and unrest both grew. Kai Tak Airport began operation in 1924, and the colony avoided a prolonged economic downturn after the 1925–26 Canton–Hong Kong strike [P4][P11]. In 1924 the gate of Kat Hing Wai — blasted open and shipped to London for exhibition after the British attacks on the walled village — was eventually returned in 1925 by the 16th governor, Sir Reginald Stubbs, at the demand of the Tang clan [P28]. Nonetheless, the crisis in mainland China in the 1920s and 1930s left Hong Kong vulnerable to a strategic invasion from Imperial Japan [P31].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S152], with English recorded as its official language [S43]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (48 Hong Kong:outOfScopeParagraphs, 14 Hong Kong:inScopeParagraphs, 69 History of Hong Kong:outOfScopeParagraphs, 32 History of Hong Kong:inScopeParagraphs, 46 passages); WIKIDATA: USED (143 outOfScopeStatements, 225 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1930–1938",
+      "narrative_text": "The interval ended on the brink of war. Nonetheless, the crisis in mainland China in the 1920s and 1930s left Hong Kong vulnerable to a strategic invasion from Imperial Japan, and in 1937 Hong Kong was struck by a major typhoon [P29]. At the start of the Second Sino-Japanese War in 1937, Governor Geoffry Northcote declared Hong Kong a neutral zone to safeguard its status as a free port [P4]. Imperial Airways had set up a base in 1936 — local travel having shifted from rickshaws to buses, ferries, and trams, with the first electric company opening in 1890 and the first gas company in 1862 [P27]. Under the demand of the Tang clan, the iron gate of Kat Hing Wai — blasted open and shipped to London after the British attacks on the walled village — was eventually returned in 1925 by the 16th governor, Sir Reginald Stubbs [P26].\r\n\r\nThe record's overview also restates the 1898 New Territories lease, the 1911 establishment of the University of Hong Kong, the 1924 opening of Kai Tak Airport, and the colony's avoidance of a prolonged economic downturn after the 1925–26 Canton–Hong Kong strike [P3][P9].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S152], with English recorded as its official language [S43]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (50 Hong Kong:outOfScopeParagraphs, 12 Hong Kong:inScopeParagraphs, 69 History of Hong Kong:outOfScopeParagraphs, 32 History of Hong Kong:inScopeParagraphs, 44 passages); WIKIDATA: USED (141 outOfScopeStatements, 227 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1938–1945",
+      "narrative_text": "The interval fell inside the Japanese occupation of Hong Kong. The colony was occupied by Japan from 23 December 1941 to 15 August 1945 — the period called \"3 years and 8 months\", which halted the economy [P32]. The British, Canadians, Indians, and the Hong Kong Volunteer Defence Forces resisted the Japanese invasion commanded by Sakai Takashi, which started on 8 December 1941, eight hours after the attack on Pearl Harbor; Japan achieved air superiority on the first day [P32].\r\n\r\nThe territory's recorded official language is given in registry form [S152]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (48 Hong Kong:outOfScopeParagraphs, 14 Hong Kong:inScopeParagraphs, 69 History of Hong Kong:outOfScopeParagraphs, 32 History of Hong Kong:inScopeParagraphs, 46 passages); WIKIDATA: USED (140 outOfScopeStatements, 228 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1945–1960",
+      "narrative_text": "The interval opened with liberation and an influx. The British resumed control on 30 August 1945; the population rebounded quickly after the war as skilled Chinese migrants fled the Chinese Civil War and more refugees crossed the border when the Chinese Communist Party took control of mainland China in 1949 [P16][P5]. The communist revolution in China in 1949 led to another population boom — thousands of refugees emigrated from mainland China, making Hong Kong an important entrepôt until the United Nations ordered a trade embargo on mainland China due to the Korean War; more refugees came during the Great Leap Forward [P48]. Skills and capital brought by refugees from Shanghai, with a vast pool of cheap labour, helped revive the economy; foreign firms relocated their offices from Shanghai, and Hong Kong transformed from entrepôt trade to industry and manufacturing [P49]. Hong Kong became the first of the Four Asian Tiger economies to industrialise during the 1950s, with the colonial government attempting reforms to improve infrastructure and public services [P17][P5]. Widespread public discontent nevertheless led to multiple protests from the 1950s onwards, including pro-Republic of China and pro-Chinese Communist Party demonstrations [P6][P17]. Public-housing conditions were very basic, with several families sharing communal cooking facilities; North Point became known as \"Little Shanghai\" [P51].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S172], with its recorded official language given in registry form [S47]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (36 Hong Kong:outOfScopeParagraphs, 26 Hong Kong:inScopeParagraphs, 57 History of Hong Kong:outOfScopeParagraphs, 44 History of Hong Kong:inScopeParagraphs, 69 passages); WIKIDATA: USED (104 outOfScopeStatements, 264 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1960–1994",
+      "narrative_text": "The interval covers the industrial take-off and the run-up to the handover. The flag of British Hong Kong from 1959 to 1997; Peking Road in Tsim Sha Tsui in 1971; its population rebounded quickly after the war, as skilled Chinese migrants fled from the Chinese Civil War and more refugees crossed the border when the C [P6]. Hong Kong became the first of the Four Asian Tiger economies to industrialise during the 1950s; with a rapidly increasing population, the colonial government attempted reforms to improve infrastructure and public services; the public-housing [P31]. Nevertheless, widespread public discontent led to multiple protests from the 1950s to 1980s, including pro-Republic of China and pro-Chinese Communist Party demonstrations; in the 1967 Hong Kong riots, pro-PRC protestors clashed with the Br [P7]. In the 1967 Hong Kong riots, pro-PRC protestors clashed with the British colonial government; as many as 51 were killed, and 802 were injured in the violence, including dozens killed by the Royal Hong Kong Police via beatings and shootings [P32]. In 1974, Murray McLehose founded the ICAC, the Independent Commission Against Corruption, to combat corruption within the police force; the corruption was so widespread that a mass police petition took place resisting prosecutions; despite [P85]. By the early 1990s, Hong Kong had established itself as a global financial centre and shipping hub; Chinese special administrative region: further information on the Handover of Hong Kong; Victoria Harbour and Hong Kong Island, 2007; the colony face [P8]. Over half a million people left the territory during the peak migration period, from 1987 to 1996; the Legislative Council became a fully elected legislature for the first time in 1995; it extensively expanded its functions and organisation [P9]. On 4 April 1990, the Hong Kong Basic Law was officially accepted as the mini-constitution of the Hong Kong SAR after the handover; the pro-B [P96]. Cantonese is recorded in registry form [S47].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record carries the later skyline context: eight additional skyscrapers over 250 meters (820 feet) have also been completed during this time; Occupy Central with Love and Peace was a single-purpose Hong Kong civil disobedience campaign convened by Reverend [P102]. Cantonese is recorded in registry form [S48]; the state's recorded position lay at the coordinates given for the territory [S216].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (11 Hong Kong:outOfScopeParagraphs, 57 Hong Kong:inScopeParagraphs, 18 History of Hong Kong:outOfScopeParagraphs, 83 History of Hong Kong:inScopeParagraphs, 132 passages); WIKIDATA: USED (1 outOfScopeStatements, 358 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 1994–2000",
+      "narrative_text": "The interval covers the handover. The flag of British Hong Kong from 1959 to 1997; Peking Road in Tsim Sha Tsui in 1971; its population rebounded quickly after the war, as skilled Chinese migrants fled from the Chinese Civil War and more refugees crossed the border [P4]. 1990 to 1997 Victoria, Hong Kong, 1990s: 1990s in Hong Kong and Handover of Hong Kong; on 4 April 1990, the Hong Kong Basic Law was officially accepted as the mini-constitution of the Hong Kong SAR after the handover [P87]. Many left Hong Kong for the United States, Canada, the United Kingdom, Australia, Japan, and anywhere else in the world without any communist influence; Hong Kong's Cinema enjoyed one run that put it on the international map [P78]. Immediately after the handover, Hong Kong was severely affected by several crises; the Hong Kong gov [P8]. The Hong Kong government was forced to use substantial foreign exchange reserves to maintain the Hong Kong dollar's currency peg during the 1997 Asian financial crisis, and the recovery from this was muted by an H5N1 avian-flu outbreak and [P34]. Eight additional skyscrapers over 250 meters (820 feet) have also been completed during this time; Occupy Central with Love and Peace was a single-purpose Hong Kong civil disobedience campaign convened by [P93]. Chinese special administrative region (1997-ongoing): 2000s in Hong Kong and 2010s in Hong Kong; Southern Kowloon and Victoria, Hong Kong, 2000s; Chinese communists portrayed the re [P90]. Cantonese is recorded in registry form [S47]; the state's recorded position lay at the coordinates given for the territory [S213].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. Cantonese is recorded in registry form [S48]; the state's recorded position lay at the coordinates given for the territory [S214].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (14 Hong Kong:outOfScopeParagraphs, 54 Hong Kong:inScopeParagraphs, 24 History of Hong Kong:outOfScopeParagraphs, 77 History of Hong Kong:inScopeParagraphs, 123 passages); WIKIDATA: USED (2 outOfScopeStatements, 357 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:hong_kong:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Hong Kong, 2000–2010",
+      "narrative_text": "The interval covers the post-handover decade. By the early 1990s, Hong Kong had established itself as a global financial centre and shipping hub; Chinese special administrative region: the handover of Hong Kong; Victoria Harbour and Hong Kong Island, 2007 [P6]. Immediately after the handover, Hong Kong was severely affected by several crises; the Hong Kong government was forced to use substantial foreign exchange reserves to maintain the Hong Kong dollar's currency peg during the 1997 Asian financ [P8]. Patten had been the chairman of the Conservative Party in the United Kingdom until he lost his parliamentary seat in the general election earlier that year; relations with the PRC government in Beijing became increasingly strained, as Patte [P87]. Within a short time, the political climate heated up and the chief executive position was challenged culturally, politically and managerially; Hong Kong's skylines have continued to evolve, with three new skyscrapers dominating, each in Kow [P91]. Furthermore, its proximity to China and its millions of mainland visitors annually would make it vulnerable; some experts now believe the habit of wearing masks in public since the SARS epidemic of 2003 may have helped keep its co [P98]. Chinese special administrative region (1997-ongoing): the 2000s and 2010s sections, with Southern Kowloon and Victoria, Hong Kong, 2000s, and 2014; Chinese communists portra [P89]. Cantonese is recorded in registry form [S47]; the state's recorded position lay at the coordinates given for the territory [S213].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data. Cantonese is recorded in registry form [S48]; the state's recorded position lay at the coordinates given for the territory [S214].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (14 Hong Kong:outOfScopeParagraphs, 54 Hong Kong:inScopeParagraphs, 25 History of Hong Kong:outOfScopeParagraphs, 76 History of Hong Kong:inScopeParagraphs, 122 passages); WIKIDATA: USED (2 outOfScopeStatements, 357 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

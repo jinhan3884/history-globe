@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:french_guiana",
+  "entity_name": "French Guiana",
+  "contexts": [
+    {
+      "context_id": "ctx:french_guiana:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1880–1900",
+      "narrative_text": "The interval covers the penal-colony era. The prisoners would arrive at St Laurent du Maroni before being transported to various camps throughout the co [P26]. According to Ndagano (1996), Ismaïl Urbain and Fabien Flavien would be considered the first French Guianan poe [P22]. The state's recorded position lay at the coordinates given for the territory [S15], with French recorded among its languages in registry form [S22].\r\n\r\nTwo recorded changes left the measured extent of 83,060 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (61 French Guiana:outOfScopeParagraphs, 22 French Guiana:inScopeParagraphs, 1 History of French Guiana:outOfScopeParagraphs, 5 History of French Guiana:inScopeParagraphs, 27 passages); WIKIDATA: USED (30 outOfScopeStatements, 89 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1900–1914",
+      "narrative_text": "The interval covers the penal colonies and the brief gold rush. French Guiana experienced a long period of demographic stagnation during the days of the Cayenne and Saint-Laurent-du-Maroni penal colonies (19th century and first half of the 20th century), when, with the exception of a brief gold rush in the 1900s and 1910s, it suffered from a bad reputation due to its as [P18]. The 1902 Montagne Pelée eruption brought migrants from Martinique [P26]. According to Ndagano (1996), Ismaïl Urbain and Fabien Flavien would be considered the first French Guianan poe [P30]. The state's recorded position lay at the coordinates given for the territory [S15], with French recorded among its languages in registry form [S22].\r\n\r\nThe measured extent of 83,060 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1900–1914: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (53 French Guiana:outOfScopeParagraphs, 30 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 34 passages); WIKIDATA: USED (28 outOfScopeStatements, 91 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes French Guiana's demographic stagnation during the penal-colony era and registry data. With the exception of a brief gold rush in the 1900s and 1910s, the territory suffered from a bad reputation due to its as [P18]. The state's recorded position lay at the coordinates given for the territory [S15], with French recorded among its languages in registry form [S22].\r\n\r\nThe measured extent of 83,060 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1914–1920: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (53 French Guiana:outOfScopeParagraphs, 30 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 34 passages); WIKIDATA: USED (27 outOfScopeStatements, 92 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1920–1930",
+      "narrative_text": "The interval closes with the creation of the Inini territory. The territory of Inini consisted of most of the interior of French Guiana when it was created in 1930 [P3]. The penal-colony era continued, with prisoners arriving at St Laurent du Maroni before being transported to camps throughout the co [P36]. The state's recorded position lay at the coordinates given for the territory [S15], with French recorded among its languages in registry form [S22].\r\n\r\nThe measured extent of 83,060 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (67 French Guiana:outOfScopeParagraphs, 33 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 37 passages); WIKIDATA: USED (25 outOfScopeStatements, 94 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1930–1938",
+      "narrative_text": "The interval covers the Inini territory and the Éboué governorship. The territory of Inini consisted of most of the interior of French Guiana when it was created in 1930 [P3]. In 1936, Félix Éboué from Cayenne became the first black man to serve as governor in a French colony [P11][P3]. The penal-colony system persisted, with prisoners arriving at St Laurent du Maroni before being transported to various camps throughout the co [P37]. The state's recorded position lay at the coordinates given for the territory [S16], with French recorded among its languages in registry form [S23].\r\n\r\nThe measured extent of 83,060 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (66 French Guiana:outOfScopeParagraphs, 34 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 38 passages); WIKIDATA: USED (24 outOfScopeStatements, 95 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1938–1945",
+      "narrative_text": "The interval fell in the Second World War years. In 1936, Félix Éboué from Cayenne had become the first black man to serve as governor in a French colony [P11]. During World War II and the fall of France to German forces, French Guiana became part of Vichy France; Guiana officially rallied to Free France on 16 March 1943 [P16][P11]. The colony then abandoned its status and became a French department on 19 March 1946 by the Law on Departmentalization, just beyond the interval's end [P16][P11][P4].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S17], with French recorded as its official language [S24]. The record describes a stable territorial extent across the interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (65 French Guiana:outOfScopeParagraphs, 35 French Guiana:inScopeParagraphs, 3 History of French Guiana:outOfScopeParagraphs, 3 History of French Guiana:inScopeParagraphs, 38 passages); WIKIDATA: USED (22 outOfScopeStatements, 97 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1945–1960",
+      "narrative_text": "The interval opened with the departmentalization completed: on 19 March 1946, by the Law on Departmentalization, the territory abandoned its colony status and became a French department [P4][P13][P18].\r\n\r\nDemography turned after long stagnation. French Guiana had experienced stagnation during the days of the Cayenne and Saint-Laurent-du-Maroni penal colonies — apart from a brief gold rush in the 1900s and 1910s, it suffered from a bad reputation through its association with the penal colonies and bad sanitary conditions (yellow fever and malaria in particular); from the 1950s onwards the population began to grow tremendously [P24].\r\n\r\nLetters shared the turn: the period from 1900 to 1950 constituted an important stage in local literature, giving birth to writers of considerable influence, such as those of Negritude; the French Guianan writing of the 1950s and 1960s is notable for taking up the black cause [P37].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S17], with French recorded as its official language [S25]. The record describes a stable territorial extent across the interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (61 French Guiana:outOfScopeParagraphs, 39 French Guiana:inScopeParagraphs, 3 History of French Guiana:outOfScopeParagraphs, 3 History of French Guiana:inScopeParagraphs, 42 passages); WIKIDATA: USED (19 outOfScopeStatements, 100 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1960–1994",
+      "narrative_text": "Immigration reshaped the territory across the interval. The creation of the Guiana Space Center in Kourou accelerated immigration, especially from Brazil; Surinamese migration surged during the 1982–1990 civil war, while Haitian arrivals grew during the Duvalier regime and increased through family reunification in the 1990s; in 1977, Hmong refugees from Laos arrived to support agricultural development — part of France's resettlement of several hundred Hmong refugees from Laos during the 1970s and 80s after the communist takeover by the Pathet Lao [P79][P47][P4]. The 1902 Montagne Pelée eruption had earlier brought migrants from Martinique [P79]. In the 1980s the \"largely untouched forests\" of the country were opened to logging under structural adjustment [P65? see note below].\r\n\r\nDemography turned as well: after the long stagnation of the penal-colony era, the population began to grow tremendously from the 1950s onwards [P65].\r\n\r\nLetters took up the same themes: the French Guianan writing of the 1950s and 1960s is notable for writing about the black cause [P89]. Since 1970, different generations of writers have become aware of the black cause and of slavery, taking this painful period into account in their writings and political activities; for this generation Christiane Taubira remains the figurehead [P90].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S17], with French recorded as its official language [S25]. The record describes a stable territorial extent across the interval, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (8 French Guiana:outOfScopeParagraphs, 92 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 96 passages); WIKIDATA: USED (1 outOfScopeStatements, 118 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no dated narrative events; the evidence consists of bibliography and registry data for the department rather than an account of the period.\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S17], with French recorded as its official language [S25]. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. The direct causes of change for 1994 to 2000 remain unresolved after research.",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (15 French Guiana:outOfScopeParagraphs, 85 French Guiana:inScopeParagraphs, 2 History of French Guiana:outOfScopeParagraphs, 4 History of French Guiana:inScopeParagraphs, 89 passages); WIKIDATA: USED (3 outOfScopeStatements, 116 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_guiana:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Guiana, 2000–2010",
+      "narrative_text": "Demography defined the interval. In the 21st century the birth rate remained high, and new arrivals of migrants seeking asylum — in particular from Haiti, and more recently from Syria and Afghanistan — kept population growth above 2% per year until the middle of the 2010s [P60]. Until the mid-2000s, most immigrants were from Suriname, Brazil, and Haiti; origins then became more diverse, including Spanish-speaking countries (Colombia, Venezuela, Peru, Cuba, the Dominican Republic) and the Middle East, notably Syrians and Palestinians [P73].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S17], with French recorded as its official language [S25]. Two recorded changes left the measured extent of 83,060 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. The documented record adds no further dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (15 French Guiana:outOfScopeParagraphs, 85 French Guiana:inScopeParagraphs, 4 History of French Guiana:outOfScopeParagraphs, 2 History of French Guiana:inScopeParagraphs, 87 passages); WIKIDATA: USED (3 outOfScopeStatements, 116 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

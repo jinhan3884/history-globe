@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kamerun",
+  "entity_name": "Kamerun",
+  "contexts": [
+    {
+      "context_id": "ctx:kamerun:1914-1914",
+      "from": 1914,
+      "to": 1914,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kamerun, 1914–1914",
+      "narrative_text": "At the recorded observation for 1914, Kamerun was a German colony at the outbreak of World War I, in which French, Belgian, and British troops invaded the German colony and fully occupied it during the Kamerun campaign [P15]. Following Germany's defeat, the Treaty of Versailles divided the territory into two Class B League of Nations mandates under the administration of the United Kingdom and France — French Cameroon and part of British Cameroon later reunifying in 1961 to form present-day Cameroon; German involvement did not end at once, and it would take until World War II before Germany was \"fully out\" of Cameroon [P15][P16]. The record's gallery shows the German surveyor in Kamerun of 1884, policemen at Duala on the Kaiser's birthday in 1901, bananas loaded for export to Germany in 1912, civilians in Dikoa in the far north in 1913, and the German Kamerun colonial troops of 1914 [P16][P38].\r\n\r\nThe state's recorded official language is given in registry form [S23]. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1914–1914: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 4 patterns); WIKIPEDIA: USED (24 Kamerun:outOfScopeParagraphs, 43 Kamerun:inScopeParagraphs, 38 passages); WIKIDATA: USED (0 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

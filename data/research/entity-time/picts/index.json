@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:picts",
+  "entity_name": "Picts",
+  "contexts": [
+    {
+      "context_id": "ctx:picts:800-900",
+      "from": 800,
+      "to": 900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 800–900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

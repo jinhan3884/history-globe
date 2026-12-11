@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:inupiaq",
+  "entity_name": "Inupiaq",
+  "contexts": [
+    {
+      "context_id": "ctx:inupiaq:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the territory associated with the Iñupiaq underwent a recorded historical transition while its spatial extent remained unchanged. The measured area at the start of the interval was 1467285 square kilometres, and the measured area at the end was likewise 1467285 square kilometres, with no land added and none lost, yielding a net change of zero square kilometres across the two recorded changes [K2]. The classification of this interval as a historical transition therefore reflects a change of a non-territorial character rather than any expansion or contraction of boundaries.\n\nThe available evidence identifies the entity as Iñupiaq, also rendered as Iñupiaq or Inupiaq, and known variously as Iñupiat, Inupiat, Iñupiatun, or Alaskan Inuit, an Inuit language, or perhaps a group of languages, spoken by the Iñupiat people in northern and northwestern Alaska, as well as in a small adjacent part of the Northwest Territories of Canada.\n\nWhat remains unresolved after research is the direct cause of the transition recorded for this interval. No passage or statement evidence is available to explain why the period 1530 to 1600 is marked as a transition while the spatial footprint remained constant at 1467285 square kilometres with no added or lost area [K2]. Whether the transition involved linguistic, social, or political developments among the Iñupiat cannot be determined from the evidence at hand, and no specific event of the interval can be asserted.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inupiaq:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Inupiaq remained unchanged in extent, holding steady at 1467285 square kilometres with no land added and none lost. [K2]\n\nThis stability is the only measurable aspect of the transition that the available evidence documents. The linguistic character of the Inupiaq is described as an Inuit language, or perhaps a group of languages, spoken by the Iñupiat people in northern and northwestern Alaska, as well as a small adjacent part of the Northwest Territories of Canada; the entity is known variously as Iñupiaq or Inupiaq, also known as Iñupiat, Inupiat, Iñupiatun or Alaskan Inuit. [K2]\n\nBeyond this territorial constancy, the evidence does not establish the causes, course, or consequences of any internal developments among the Iñupiat during the interval from 1600 to 1650. Whether population movements, social changes, or contacts with neighbouring groups occurred in these decades cannot be determined from the evidence at hand, and the direct cause of the observed territorial stability remains unresolved after research. What can be stated with confidence is that the boundaries of the area occupied during this period underwent no net expansion or contraction, remaining fixed at 1467285 square kilometres throughout. [K2]",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inupiaq:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Inupiaq remained unchanged in extent, measuring 1467285 square kilometers at the start of the interval and the same at its end, with no area added or lost [K2]. This stability indicates that the spatial extent attributed to the Inupiaq during this period neither expanded nor contracted [K2].\n\nThe Inupiaq are known as Iñupiaq or Inupiat, also called Iñupiatun or Alaskan Inuit, an Inuit language, or perhaps a group of languages, spoken by the Iñupiat people in northern and northwestern Alaska, as well as a small adjacent part of the Northwest Territories of Canada. However, no passage or statement evidence is available for this interval, so the historical processes behind this classification as a transition, and any events affecting the Iñupiat during 1650 to 1700, cannot be established from the evidence at hand. The direct cause of the recorded historical transition remains unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inupiaq:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Inupiaq remained spatially stable, measuring 1467285 square kilometers at both the beginning and the end of the interval, with no land added, none lost, and a net change of zero [K2]. The polity or people associated with this territory are identified as Iñupiaq or Inupiaq, also known as Iñupiat, Inupiat, Iñupiatun or Alaskan Inuit; this name refers to an Inuit language, or perhaps a group of languages, spoken by the Iñupiat people in northern and northwestern Alaska, as well as a small adjacent part of the Northwest Territories of Canada. Because no passage or statement evidence is available for this interval, the reasons for the absence of territorial change cannot be established from the material at hand, and the direct cause of this stability remains unresolved after research. Likewise, any social, linguistic, or political developments among the Iñupiat during 1700 to 1715 remain unresolved after research, since the available evidence bears only on the classification of the name and language and on the measured stability of the territory [K2]. Within these limits, the interval can be described as one of continuity: the boundaries and extent of the territory held constant across the fifteen-year span, and the associated designation remained that of an Inuit language or possible group of languages of northern and northwestern Alaska and the small adjacent part of the Northwest Territories of Canada.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inupiaq:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with the Inupiaq underwent a classified mixed change, yet the spatial measurements record no net alteration: the area remained 1467285 km² at both endpoints, with 0 km² added and 0 km² lost [K2]. This stability indicates that whatever internal reclassification prompted the transition, it did not translate into a measurable gain or loss of territory during the interval [K2].\n\nThe period is marked as a historical transition for this polity, but the available evidence documents only the boundary outcome, not the events or processes behind it [K2]. The direct cause of the transition therefore remains unresolved after research.\n\nWhat can be stated with confidence is the geographic and cultural context of the people concerned. The Iñupiaq language, also known as Iñupiat, Inupiat, Iñupiatun, or Alaskan Inuit, is an Inuit language, or perhaps a group of languages, spoken by the Iñupiat people in northern and northwestern Alaska, as well as a small adjacent part of the Northwest Territories of Canada. This linguistic distribution, however, is not itself linked by evidence to the boundary measurements of the interval, and any connection between demographic or linguistic developments and the recorded territorial constancy remains unestablished.\n\nIn sum, the evidence for 1715 to 1783 shows a territory of fixed extent undergoing a transition of undetermined character; the reasons for the classification, and any underlying causes, remain unresolved after research [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:inupiaq:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Inupiaq: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Iñupiat remained geographically stable, with recorded spatial measurements showing no change in area across the interval, holding at 1467285 km² with nothing added or lost [K2]. This stability suggests that whatever social or political transitions occurred during these years, they did not manifest as territorial contraction or expansion in the record [K2].\n\nThe evidence available for this period is limited. The Iñupiaq dialects are described as the most conservative forms of the Inuit language, having undergone less linguistic change than the other Inuit languages [P1]. The people speaking these dialects inhabited northern and northwestern Alaska, as well as a small adjacent part of the Northwest Territories of Canada [P1]. However, the sustained contact that would reshape Iñupiat life came later: it was in the mid to late 19th century that Russian, British, and American colonists made contact with Iñupiat people [P1]. This means that the interval from 1783 to 1800 falls before the documented arrival of these colonial actors, and the evidence does not describe any specific events, actors, or interactions involving the Iñupiat during these years.\n\nWhy the classification of this interval is marked as a transition cannot be determined from the passages provided. The direct cause of any transition during 1783 to 1800 remains unresolved after research, as no source passage identifies a triggering event, and no claims beyond the linguistic conservatism, geographic distribution, and later contact date can be substantiated [P1] [K2].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

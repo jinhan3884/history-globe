@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kokatha",
+  "entity_name": "Kokatha",
+  "contexts": [
+    {
+      "context_id": "ctx:kokatha:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1600–1650",
+      "narrative_text": "The documented record for the interval from 1600 to 1650 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kokatha:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1650–1700",
+      "narrative_text": "The documented record for the interval from 1650 to 1700 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kokatha:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1700–1715",
+      "narrative_text": "The documented record for the interval from 1700 to 1715 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kokatha:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1715–1783",
+      "narrative_text": "The documented record for the interval from 1715 to 1783 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kokatha:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1783–1800",
+      "narrative_text": "The documented record for the interval from 1783 to 1800 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:kokatha:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Kokatha, 1800–1815",
+      "narrative_text": "The documented record for the interval from 1800 to 1815 contains no dated narrative events; the evidence consists of registry data for the later people and land rather than an account of the period. The recorded position of the Kokatha country lies at latitude -31.2609, longitude 135.2374, at a recorded elevation of 190 metres [S4][S1], within Australia [S2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (1 outOfScopeStatements, 5 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

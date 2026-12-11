@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wallis_and_futuna_islands",
+  "entity_name": "Wallis and Futuna Islands",
+  "contexts": [
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1880–1900",
+      "narrative_text": "Between 1880 and 1900, the Wallis and Futuna Islands underwent a transition from independence to formal French protection. On 5 April 1887, the queen of Uvea, of the traditional chiefdom of Wallis, signed a treaty officially establishing a French protectorate [P1]. Shortly thereafter, on 16 February 1888, the kings of Sigave and Alo, on the islands of Futuna and Alofi, likewise signed a treaty establishing a French protectorate [P1]. From that moment, the islands were officially under the authority of the French colony of New Caledonia [P2]. The islands lie in the South Pacific, between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast, as described in the historical status line [S1].\n\nThe spatial record for this interval records two changes, with the area shifting from 172 km² to 86 km², while 0 km² were added and 0 km² lost, yielding a net change of 0 km² [K2]. The nature of these recorded changes cannot be further explained from the available evidence.\n\nThe annexation of the three traditional kingdoms of Uvea, Sigave, and Alo by France, and their integration into the colony of Wallis and Futuna, occurred only in 1917 and thus falls outside this interval [P2]. What motivated the treaties of 1887 and 1888, and what direct cause produced the recorded spatial changes, remains unresolved after research based on the evidence available.",
+      "data_note": "Data basis for 1880–1900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (5 n3Passages, 5 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1900–1914",
+      "narrative_text": "Between 1900 and 1914, the Wallis and Futuna Islands existed as territory under French protection, following treaties signed by the local rulers with France in the late 1880s. On 5 April 1887, the queen of Uvea, of the traditional chiefdom of Wallis, signed a treaty officially establishing a French protectorate, and on 16 February 1888 the kings of Sigave and Alo, on the islands of Futuna and Alofi, likewise signed a treaty establishing a French protectorate [P1]. From that moment, the islands were officially under the authority of the French colony of New Caledonia [P2]. Thus, throughout the interval under consideration, the three traditional kingdoms of Uvea, Sigave, and Alo continued in their protected status rather than as an incorporated colony.\n\nA change in the territory's spatial extent is recorded for this period, described as an expansion in which the measured area grew from 86 km² to 172 km² [K2]. The evidence accompanying this measurement records no added and no lost area, and a net change of 0 km² [K2], so the nature and cause of the doubled figure remain unresolved after research; no passage in the available evidence describes a territorial acquisition, boundary adjustment, or survey during these years.\n\nThe transition to full colonial status came only afterward: in 1917, the three traditional kingdoms of Uvea, Sigave, and Alo were annexed by France, integrated into the colony of Wallis and Futuna, and remained under the authority of the colony of New Caledonia [P2]. This annexation falls outside the 1900–1914 interval, so the direct cause of any constitutional shift within the interval itself remains unresolved after research.",
+      "data_note": "Data basis for 1900–1914: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (5 n3Passages, 5 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1914–1920",
+      "narrative_text": "Between 1914 and 1920, the territory associated with the Wallis and Futuna Islands remained spatially unchanged. The measured extent of 172 km² at the start of the interval was identical to the extent at its close, with no area added and no area lost, yielding a net change of 0 km²; the transition is therefore classified as stable in spatial terms [K2]. This continuity indicates that whatever administrative or political developments may have occurred during these years, they did not affect the territorial extent of the islands as measured across this interval [K2]. The territory is situated in the South Pacific between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast. Beyond this spatial stability and locational context, the available evidence does not document the specific events, decisions, or actors that shaped the polity during 1914 to 1920, nor does it establish any direct cause for the observed stability; these matters remain unresolved after research.",
+      "data_note": "Data basis for 1914–1920: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1920–1930",
+      "narrative_text": "Between 1920 and 1930, the Wallis and Futuna Islands underwent no measurable change in territory. The spatial evidence records the polity as stable across this interval, with its area holding at 172 km² at both endpoints; no land was added and none was lost, yielding a net change of 0 km² [K2]. This stability indicates that whatever administrative or political processes were at work during the 1920s, they did not alter the physical extent attributed to the islands' polity during this decade [K2].\n\nThe broader context of the entity is that Wallis and Futuna, officially the Territory of the Wallis and Futuna Islands, is a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast. The evidence, however, does not document when this status was established relative to the 1920–1930 interval, nor does it describe any internal political developments during the decade.\n\nWhat remains unresolved after research is the cause of the observed stability: no passage or statement evidence is available to explain the political, administrative, or diplomatic circumstances of the islands during 1920–1930. Consequently, any account of who governed the islands in this period, how the French collectivity status related to the decade in question, and why no territorial adjustments occurred cannot be made on the basis of the evidence provided. The only firmly supported conclusion is the continuity of the polity's extent at 172 km² throughout the interval [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1930–1938",
+      "narrative_text": "Between 1930 and 1938, the territory of the Wallis and Futuna Islands displayed no measurable alteration in extent. Its land area stood at one hundred seventy-two square kilometres at the beginning of the interval and at one hundred seventy-two square kilometres at its end, with nothing added, nothing lost, and a net change of zero [K2]. The interval is nonetheless characterized as one of historical transition, which makes this continuity in space the central fact requiring explanation. No documentary evidence bearing on the internal affairs, leadership, or external dealings of the islands across these years survives for examination, so the actors who shaped events there and the circumstances they confronted cannot be identified. Whether the unchanged bounds followed from deliberate arrangements among local leaders or between islanders and outside powers, or simply from the absence of any force capable of redrawing them, cannot be determined on the material available. The direct cause of this territorial stability between 1930 and 1938 therefore remains unresolved after research [K2]. What can be stated with confidence is the continuity itself: across those eight years the islands held the same one hundred seventy-two square kilometres, an unaltered territorial frame within which whatever political and social developments occurred during the period must have unfolded, even though those developments cannot now be reconstructed.",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1938–1945",
+      "narrative_text": "Between 1938 and 1945, the Wallis and Futuna Islands—officially the Territory of the Wallis and Futuna Islands, a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast—passed through an interval marked as a historical transition. What the surviving measurements establish with certainty is territorial constancy: the islands encompassed 172 km² in 1938 and encompassed 172 km² in 1945, with no land added, no land lost, and a net change of zero [K2]. The spatial change is accordingly recorded as stable in type [K2].\n\nConstancy of extent, however, does not by itself document continuity of political circumstance, and the interval's designation as a transition indicates a change of status rather than a merely uneventful span of years. No textual passages or recorded statements concerning these islands accompany the measurements for the period, so nothing in the available evidence explains what occurred there between 1938 and 1945, or how the territory was governed while its extent remained fixed. Whether the transition involved administrative reorganization, an altered allegiance, or some other institutional shift cannot be established from the material at hand. The direct cause of the recorded transition therefore remains unresolved after research; what stands established is only that the land itself held steady at 172 km², unadded to and undiminished, across the whole interval [K2].",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1945–1960",
+      "narrative_text": "Between 1945 and 1960, the territory of the Wallis and Futuna Islands remained unchanged in its spatial extent. The land area stood at one hundred seventy-two square kilometres at the start of the interval and at one hundred seventy-two square kilometres at its close, with no territory added, none lost, and a net change of zero square kilometres across the period [K2]. On this basis the territorial dimension of the entity is recorded as stable for these years, with the identical measured extent at both endpoints [K2].\n\nBeyond this measured stability, the evidence for the interval is limited. No passage or statement material documents the political, administrative, or social course of these years, so no account of governance, leadership, or local events between 1945 and 1960 can be constructed from what is available. In particular, the direct causes of the period's designation as a historical transition remain unresolved after research, as do any questions concerning internal developments, external relations, or institutional arrangements that may have shaped the islands during those years. What the evidence does establish is continuity of extent: the same one hundred seventy-two square kilometres in 1945 and in 1960, with neither expansion nor contraction recorded at any point in between [K2].",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1960–1994",
+      "narrative_text": "Between 1960 and 1994, the territory of the Wallis and Futuna Islands remained spatially stable, with no measurable change in its extent across the entire interval. Its area held at 172 km² in 1960 and at 172 km² in 1994, with 0 km² added and 0 km² lost, yielding a net change of 0 km² [K2]. This stability indicates that no territorial expansion or contraction was recorded for the polity during these decades [K2].\n\nThe polity during this period is identified as Wallis and Futuna, officially the Territory of the Wallis and Futuna Islands, a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast.\n\nWhile the spatial record confirms continuity of the territory's boundaries and area, the evidence does not document the internal political developments that occurred within the territory during the 1960–1994 interval, nor does it explain the processes by which the polity came to hold its status as a French island collectivity. The direct causes behind the classification of this period as a historical transition remain unresolved after research, as no passage or statement evidence is available to clarify what events, if any, accompanied the unchanged territorial extent recorded for these years [K2].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 1994–2000",
+      "narrative_text": "Between 1994 and 2000, the territory of the Wallis and Futuna Islands registered no spatial change. The measurements record an area of 172 km² at the start of the interval and an area of 172 km² at its end, with 0 km² added, 0 km² lost, and a net change of 0 km², indicating a stable extent throughout [K2].\n\nThe polity during this period was Wallis and Futuna, officially designated the Territory of the Wallis and Futuna Islands, a French island collectivity located in the South Pacific. Its position is described as lying between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast [K2].\n\nWithin the interval 1994 to 2000, the available evidence establishes only this stability of extent and the territorial designation and location of the collectivity. No passage or statement evidence is available for this period, so no specific political, administrative, or social events of these years can be recounted here, and the reasons why the classification of this interval is marked as a historical transition remain unresolved after research. The direct causes, if any, behind the transition designation cannot be determined from the evidence at hand. What can be affirmed with confidence is that the islands' measured extent of 172 km² remained unchanged, with no territory added or lost, across the years from 1994 to 2000 [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wallis_and_futuna_islands:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wallis and Futuna Islands: historical territory and polity, 2000–2010",
+      "narrative_text": "Wallis and Futuna, officially the Territory of the Wallis and Futuna Islands, is a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast. Across the interval from 2000 to 2010, the territory's extent measured 172 km² at the start of the period and 172 km² at its close: two changes were recorded over these years, yet no area was added and none was lost, so the net change amounted to zero kilometres [K2]. The decade is therefore marked above all by the stability of the islands' territorial dimensions, even as changes of some kind took place within it. The precise character of those two recorded changes cannot be determined from the material available, and the direct cause of the changes recorded between 2000 and 2010 remains unresolved after research. Likewise, no events of the period are attested in the surviving evidence, so no account of political, administrative, or social development within the decade can be offered beyond the constancy of extent described above. Any fuller reconstruction of this interval would require sources beyond those consulted for this account.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

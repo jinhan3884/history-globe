@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:santiam",
+  "entity_name": "Santiam",
+  "contexts": [
+    {
+      "context_id": "ctx:santiam:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Santiam: historical territory and polity, 1492–1492",
+      "narrative_text": "The polity known as Santiam is recorded here at the year 1492, a date that represents either the first or the last available dated observation of its territory. At that moment, the spatial record shows an extent of zero square kilometres, with no land added and none lost [K2]. Two changes of type 2 are noted for this interval, yet the measured area remains unchanged, standing at 0 square kilometres before and after, with a net difference of 0 square kilometres [K2].\n\nBecause the observations bracketing this date are unavailable in the present evidence, it cannot be determined whether 1492 marks the beginning or the end of the recorded span for Santiam. Likewise, the nature of the two recorded changes cannot be described in detail beyond their type and their absence of measurable effect on area, since no territory was added or lost [K2]. What can be stated with confidence is that, at 1492, Santiam's territory as measured stood at zero square kilometres, and that the recorded changes in that year produced no net territorial gain or loss [K2].\n\nThe reasons for this measured extent, and the historical circumstances underlying the recorded changes, are not illuminated by the evidence available here. Any account of why Santiam registered no territorial area in 1492, or what actors and events shaped its situation at that date, remains unresolved after research. Further testimony concerning Santiam's political and territorial condition would be required to write its history in greater detail.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

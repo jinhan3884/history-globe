@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kalmar_union",
+  "entity_name": "Kalmar Union",
+  "contexts": [
+    {
+      "context_id": "ctx:kalmar_union:1400-1500",
+      "from": 1400,
+      "to": 1500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kalmar Union, 1400–1500",
+      "narrative_text": "The interval fell within the Kalmar Union's troubled century. One main impetus for the union's formation had been to block German expansion northward into the Baltic region; its failure to survive stemmed from the perpetual struggle between the monarch — who wanted a strong unified state — and the Swedish and Danish nobility. The Union lost territory when Orkney and Shetland were pledged by Christian I, as King of Norway, as security for the payment of the dowry of his daughter Margaret, betrothed to James III of Scotland in 1468; the money was never paid, and in 1472 the Kingdom of Scotland annexed the islands [P4]. Diverging interests — especially the Swedish nobility's dissatisfaction with the dominant role of Denmark and Holstein — gave rise to conflict in several intervals starting in the 1430s: the Engelbrekt rebellion of 1434 led to the overthrow of King Erik in Denmark and Sweden in 1439 and Norway in 1442 [P5]. Discontent with Erik's regime, his lack of a standing army and limited tax revenues, is also cited; the death of the heirless Christopher of Bavaria in 1448 ended the period in which the three kingdoms were uninterruptedly united, and Karl Knutsson Bonde ruled Sweden in 1448–1457, 1464–1465, and 1467–1470, and Norway in 1449–1450 [P6]. Christian of Oldenburg was king of Denmark (1448–1481), Norway (1450–1481), and Sweden (1457–1464); Karl and Christian fought over control of the three kingdoms, Christian seizing Sweden from 1457 to 1464 before a rebellion returned Karl, and on Karl's death in 1470 Christian was defeated by Sten Sture the Elder at the 1471 Battle of Brunkeberg outside Stockholm [P7]. Sten Sture kept Sweden under his control until 1497, when the Swedish nobility deposed him [P8].\r\n\r\nThe union is recorded as a historical country in Europe [S15][S23], its recorded position at latitude 55.666667, longitude 12.566667 [S2].\r\n\r\nBeyond these, the documented record adds no dated developments for the remaining years, so the direct causes of change in those years remain unresolved after research. Two recorded changes are registered for the interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1400–1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (14 Kalmar Union:outOfScopeParagraphs, 29 Kalmar Union:inScopeParagraphs, 19 passages); WIKIDATA: USED (1 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

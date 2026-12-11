@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kingdom_of_norway",
+  "entity_name": "Kingdom of Norway",
+  "contexts": [
+    {
+      "context_id": "ctx:kingdom_of_norway:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kingdom of Norway, 900–900",
+      "narrative_text": "At the recorded observation for 900, the Norwegian kingdom was consolidating. From the 600s, Western Norwegian fish farmers had begun an exodus to Orkney, Shetland, the Western Isles, the Faroe Islands, Iceland, and Greenland — Norway was then the first to integrate these areas into its kingdom [P1][P5][P4]. On the mainland, Norwegian kings often left local power in the villages to jarls acting on their behalf [P2]. The Duchy of Normandy, founded in 911 after extensive raids on Paris and France, was ruled by Norwegian and Danish Vikings under Rollo, who swore vassalage to France rather than to Norway or Denmark [P6][P7]. Eric, the oldest son, was explicitly removed from the Norwegian line of succession — interpreted either as noble dissatisfaction with Norway's junior position in the union or as Magnus' dynastic policy of one kingdom per son [P3].\r\n\r\nNo territorial change is recorded for this date, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Kingdom of Norway (872–1397):outOfScopeParagraphs, 8 Kingdom of Norway (872–1397):inScopeParagraphs, 7 passages); WIKIDATA: USED (2 outOfScopeStatements, 40 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

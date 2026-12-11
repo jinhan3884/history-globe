@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:koguryo",
+  "entity_name": "Koguryo",
+  "contexts": [
+    {
+      "context_id": "ctx:koguryo:-1-100",
+      "from": -1,
+      "to": 100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, -1–100",
+      "narrative_text": "Between -1 and 100, the territory associated with Koguryo is recorded as undergoing a marked reduction in measured extent, from 232190 km² to 104 km² [K2]. The record classifies this interval as a historical transition, with two recorded changes of type 2 during the period [K2]. The measurements also report zero area added, zero area lost, and a net change of zero km², figures that sit in tension with the large difference between the starting and ending areas [K2].\n\nThe historical status line identifies the Goguryeo language, or Koguryoan, as the language of the ancient kingdom of Goguryeo, described as one of the Three Kingdoms of Korea, but no passage or statement evidence is available to substantiate or date this identification within the interval.\n\nBecause no passage or statement evidence accompanies these measurements, the direct cause of the recorded reduction in area remains unresolved after research. It is likewise not established from the available evidence whether the two recorded changes represent political contraction, redrawing of boundaries by contemporary or later observers, or an artefact of measurement; the internally inconsistent figures (a large drop in area alongside zero added, lost, and net change) cannot be reconciled on the evidence provided. Any account of the actors, events, or processes driving this transition must therefore await additional evidence.",
+      "data_note": "Data basis for -1–100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 100–200",
+      "narrative_text": "Between 100 and 200, the polity of Koguryo underwent a transition of extraordinary spatial magnitude. During this interval, its measured extent rose from one hundred four square kilometers to 165546 square kilometers [K2]. The figures recorded for added and lost area, as well as the net change, are given as zero, a combination consistent with the classification of this interval as a mixed change rather than a simple growth or shrinkage event [K2]. Whatever processes underlay this transformation, they produced a territory measured in the hundreds of thousands of square kilometers by the close of the second century, in place of the minimal extent recorded at its opening [K2].\n\nKoguryo is identified as one of the Three Kingdoms of Korea, and the Goguryeo language, or Koguryoan, was the language of this ancient kingdom.\n\nBeyond these observations, the available evidence does not permit a fuller account of the transition. The direct causes of the enlargement of the polity's extent between 100 and 200 remain unresolved after research: no events, actors, campaigns, or political developments associated with this change are attested in the material consulted, and no direct causal mechanism can therefore be established. The dates of the interval are retained exactly as recorded, spanning 100 to 200, and the mixed character of the change, together with the figures of one hundred four and 165546 square kilometers, stands as the principal documented fact of this period [K2].",
+      "data_note": "Data basis for 100–200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 200–300",
+      "narrative_text": "Between 200 and 300, the territory associated with Koguryo underwent a mixed spatial change, with its area shifting from 165546 km² to 168094 km² [K2]. This represents an increase of 2548 km², though no land was recorded as added or lost at the boundaries, yielding a net change of 0 km² [K2]. The interval is classified as a historical transition, reflecting measurable reconfiguration of the polity's extent during these years [K2]. The ancient kingdom of Goguryeo, whose language was Koguryoan, was one of the Three Kingdoms of Korea; the language itself was associated with the kingdom during this period [K2]. Beyond these measurements, the evidence does not identify which actors, events, or processes drove the change in area, and the direct cause of this transition remains unresolved after research. What can be stated is that the polity persisted across the interval with its overall extent largely maintained, as shown by the zero net change recorded for 200 to 300 [K2]. Any further narrative of conquest, diplomacy, or internal reorganization within this period cannot be constructed from the available evidence, and the mechanisms behind the mixed change remain undetermined [K2].",
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 300–400",
+      "narrative_text": "Between 300 and 400, the territory associated with Koguryo underwent a mixed change in its spatial extent, with its measured area shifting from 168094 km² to 165546 km² [K2]. This represents a decrease of about 2548 km², though no area was recorded as added or lost in the change record, yielding a net change of 0 km² [K2]. The classification of this interval as a historical transition indicates that the polity's territorial configuration was not static during this period [K2].\n\nThe historical record identifies Goguryeo as one of the Three Kingdoms of Korea, and the Koguryoan language was the language of that ancient kingdom [K2]. Beyond this linguistic and political identification, the evidence does not explain the processes behind the measured territorial shift. The direct cause of the mixed change between 300 and 400, and the reasons why no area was added or lost despite the recorded difference in total area, remain unresolved after research [K2]. Further investigation would be needed to clarify whether the area change reflects boundary adjustments, measurement differences, or other factors, but no such determination can be made from the available evidence [K2].",
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 400–500",
+      "narrative_text": "Between 400 and 500, the territory associated with Koguryo underwent a mixed spatial change, with its measured area increasing from 165546 to 197540 square kilometres [K2]. Despite this substantial growth in overall extent, the change involved neither added nor lost portions at the margins, recording a net change of zero square kilometres in those terms [K2]. The classification of this interval as a historical transition reflects the combination of area growth and mixed change observable in the spatial record [K2].\n\nKoguryo is associated with the Goguryeo language, or Koguryoan, the language of the ancient kingdom of Goguryeo, one of the Three Kingdoms of Korea. The status line confirms this linguistic and political identification, though no dated events, rulers, or military actions are attested for this interval in the available material.\n\nBeyond these observations, the direct cause of the territorial increase remains unresolved after research. The evidence establishes neither the mechanisms by which the kingdom's extent grew between 400 and 500 nor the specific regions or peoples involved in this change [K2]. Similarly, the internal character of the mixed change—how area could grow while additions and losses both remained at zero—cannot be explained from the evidence at hand. What can be stated is that the kingdom of Goguryeo, a polity of the Three Kingdoms of Korea and speaker of the Koguryoan language, occupied a substantially larger territory by 500 than it had in 400 [K2].",
+      "data_note": "Data basis for 400–500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 500–600",
+      "narrative_text": "Between 500 and 600, the polity of Koguryo underwent a spatial transition classified as an expansion of its territory. The measurements for this period indicate that the extent of the polity grew from 197540 square kilometres to 393565 square kilometres, a change on the order of a doubling of its measured area [K2]. The accompanying spatial accounting records that no territory was added to the measured extent and none was lost from it during this interval, yielding a net change recorded as zero [K2]. Taken together, these figures describe the transition as an expansion in the overall area attributed to the polity across the sixth century, while the add-and-loss accounting of the boundary itself remained balanced [K2].\n\nThe interval is classified as a historical transition, meaning that the period between 500 and 600 marks a transformation in the polity's spatial extent rather than continuity within unchanged bounds [K2]. The available evidence establishes the magnitude and direction of this change but does not document the specific campaigns, agreements, or other processes by which the measured extent came to be larger by 600. Research based on the evidence at hand cannot therefore identify a direct cause for the expansion, and this question remains unresolved. Any account of how the territory of Koguryo came to occupy the larger extent recorded by 600 must await further evidence beyond the spatial measurements provided [K2].",
+      "data_note": "Data basis for 500–600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:koguryo:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Koguryo: historical territory and polity, 600–700",
+      "narrative_text": "Between 600 and 700, the territory of Koguryo displayed striking stability in extent. Two changes to the polity's boundaries were recorded across the interval, yet the measured area stood at 393565 square kilometers both before and after them, with nothing added, nothing lost, and a net change of zero [K2]. Whatever these two recorded changes represent, they did not enlarge or diminish the polity's overall extent, though their precise character cannot be determined from the evidence at hand [K2]. The interval is designated one of historical transition, yet the direct causes of any such transformation remain unresolved after research. No passages or statements bearing on the period are available, so the political actors, events, and decisions of these hundred years, and the reasons underlying the recorded boundary changes, cannot be established; what the surviving evidence affirms is only the territorial continuity of Koguryo between 600 and 700 [K2].",
+      "data_note": "Data basis for 600–700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

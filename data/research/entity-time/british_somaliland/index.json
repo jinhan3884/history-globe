@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:british_somaliland",
+  "entity_name": "British Somaliland",
+  "contexts": [
+    {
+      "context_id": "ctx:british_somaliland:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Somaliland, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the protectorate's broader arc and registry data. British Somaliland 1920-1960: the British modernized the Berbera port with monetary exchange of goods that would pay in part for Somaliland Annual Protectorate Budgets [P13]. This chunk's statement set records the territory's coordinates and official language in registry form [S1][S15].\r\n\r\nTwo recorded changes left the measured extent falling from 478,966 km² to 166,920 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe remainder of the record duplicates the earlier evidence [P97]. This chunk's statement set records the state's classification in registry form [S2].",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (26 British Somaliland:outOfScopeParagraphs, 54 British Somaliland:inScopeParagraphs, 26 History of British Somaliland:outOfScopeParagraphs, 54 History of British Somaliland:inScopeParagraphs, 100 passages); WIKIDATA: USED (0 outOfScopeStatements, 29 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:british_somaliland:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Somaliland, 1920–1930",
+      "narrative_text": "The interval covers the end of the Dervish movement. The British tricked Hassan into preparing for an official visit, then launched bombing raids in the city of Taleh where most of his troops were stationed, causing the mullah to retreat into the desert; Hassan and his Dervish supporters fled to the Ogaden, where Hassan died in 1921 [P9]. British Somaliland 1920-1960: the British modernized the Berbera port with monetary exchange of goods that would pay in part for Somaliland Annual Protectorate Budgets [P13]. This chunk's statement set records the territory's coordinates and official language in registry form [S1][S15].\r\n\r\nThe measured extent of 166,920 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe remainder of the record duplicates the earlier evidence [P97]. This chunk's statement set records the state's classification in registry form [S2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (26 British Somaliland:outOfScopeParagraphs, 54 British Somaliland:inScopeParagraphs, 26 History of British Somaliland:outOfScopeParagraphs, 54 History of British Somaliland:inScopeParagraphs, 100 passages); WIKIDATA: USED (0 outOfScopeStatements, 29 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:british_somaliland:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Somaliland, 1930–1938",
+      "narrative_text": "British Somaliland entered the 1930s as a protectorate whose administration had passed through several hands: the British had garrisoned it from Aden and administered it from their colony of British India until 1898, then through the Foreign Office until 1905, and afterwards through the Colonial Office; in general the British took little interest in the resource-barren region [P1][P50]. The protectorate's territory was stable across the interval, its area standing at 166920 km² at both the beginning and the end [K2].\n\nFollowing the defeat of the Dervish resistance, the two fundamental goals of British policy in British Somaliland were the preservation of stability and the economic self-sufficiency of the protectorate, though the second goal remained particularly elusive because of local resistance to the taxation that might have been used to support the protectorate's administration [P7][P12][P61]. The British modernized the port of Berbera, whose monetary exchange of goods paid in part for the protectorate's annual budgets [P12][P61]. Growth in commercial trade motivated some livestock herders to leave the pastoral economy and settle in urban areas, and customs taxes also helped pay for British India's patrol of Somalia's Red Sea coast [P13][P62]. Among the military units stationed in the protectorate during the interwar period was a battalion of the Indian Army 4th Bombay Grenadiers [P13][P62].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (28 British Somaliland:outOfScopeParagraphs, 52 British Somaliland:inScopeParagraphs, 28 History of British Somaliland:outOfScopeParagraphs, 52 History of British Somaliland:inScopeParagraphs, 98 passages); WIKIDATA: USED (1 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:british_somaliland:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "British Somaliland, 1938–1945",
+      "narrative_text": "The interval covers the Italian occupation, recapture, and the 1945 rebellion. In March 1941, after a six-month Italian occupation, British forces recaptured the protectorate during Operation Appearance; the final remnants of the Italian guerrilla movement discontinued all resistance in British Somaliland by the autumn of 1943 [P16]. The 1945 Sheikh Bashir Rebellion was an uprising by tribesmen of the Habr Je'lo clan in the cities of Burao and Erigavo in the former British Somaliland protectorate against British authorities in July 1945, led by Sheikh Bashir, a Somali religious leader belonging to the Yeesif sub-division; on 2 July, Sheikh Hamza collected 25 of his followers [P36]. This chunk's statement set records the territory's coordinates and official language in registry form [S1][S13].\r\n\r\nTwo recorded changes left the measured extent rising from 166,920 km² to 206,825 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe remainder of the record duplicates the earlier evidence [P100]. This chunk's statement set records the state's classification in registry form [S2].",
+      "data_note": "Data basis for 1938–1945: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (26 British Somaliland:outOfScopeParagraphs, 54 British Somaliland:inScopeParagraphs, 26 History of British Somaliland:outOfScopeParagraphs, 54 History of British Somaliland:inScopeParagraphs, 100 passages); WIKIDATA: USED (1 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

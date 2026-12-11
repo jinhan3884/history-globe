@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ptolemaic_kingdom",
+  "entity_name": "Ptolemaic Kingdom",
+  "contexts": [
+    {
+      "context_id": "ctx:ptolemaic_kingdom:-300--200",
+      "from": -300,
+      "to": -200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ptolemaic Kingdom, -300–-200",
+      "narrative_text": "At this stage of the Ptolemaic kingdom, the documented record contains no dated narrative events within the interval; the evidence consists of registry data and later-period narrative. The state is recorded in registry form with its inception entered for 305 BC, located in Africa and Asia, with its recorded capital given in registry form [S8][S10][S11][S15]. The state's classification as a Hellenistic empire in the Greco-Roman Egypt frame is recorded in the registry [S3][S5][S4].\r\n\r\nTwo recorded changes left the measured extent rising from 625,653 km² to 686,674 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for -300–-200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (14 Ptolemaic Kingdom:outOfScopeParagraphs, 2 Ptolemaic Kingdom:inScopeParagraphs, 2 passages); WIKIDATA: USED (3 outOfScopeStatements, 24 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ptolemaic_kingdom:-200--100",
+      "from": -200,
+      "to": -100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ptolemaic Kingdom, -200–-100",
+      "narrative_text": "The documented record for this interval contains no dated narrative events; the evidence consists of registry data and later-period narrative. The state is recorded in registry form as located in Africa and Asia, with its recorded capital given in registry form [S9][S10][S15]. The Ptolemaic frame's classification as a Hellenistic empire in the Greco-Roman Egypt category is recorded in the registry [S3][S5]. A successor entity is recorded in the registry [S8].\r\n\r\nTwo recorded changes left the measured extent falling from 686,674 km² to 674,363 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for -200–-100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (14 Ptolemaic Kingdom:outOfScopeParagraphs, 2 Ptolemaic Kingdom:inScopeParagraphs, 2 passages); WIKIDATA: USED (4 outOfScopeStatements, 23 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:new_france",
+  "entity_name": "New France",
+  "contexts": [
+    {
+      "context_id": "ctx:new_france:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "New France, 1650–1700",
+      "narrative_text": "The interval covers the growth of New France under Louis XIV. Most of the French were farmers, and the rate of natural increase among the settlers themselves was very high; the women had about 30 per cent more children than their counterparts who remained in France [P2]. It was organized by Jean Talon, the first Intendant of New France, between 1665 and 1666; according to Talon's census there were 3,215 people in New France, comprising 538 separate families [P9]. To further strengthen the nascent France's colonial empire, Louis XIV sponsored single women, virtuous, physically fit, and aged between 15 and 30 years, known as the King's Daughters, or, in French, les filles du roi, t [P33]. By 1672, the population of New France had risen to 6,700 people, a marked increase from the population of 3,200 people in 1663 [P63]. French is recorded in registry form [S15].\r\n\r\nThree recorded changes left the measured extent recorded as 78,829 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record continues the settlement account: to further strengthen the nascent France's colonial empire, Louis XIV sponsored single women, virtuo [P120]. As couples married, cash incentives to have large families were put in place and proved effective [P149]. By 1672, the population of New France had risen to 6,700 people [P150]. French is recorded in registry form [S16]; the state's recorded position lay at the coordinates given for the colony [S26].\r\n\r\nThree recorded changes left the measured extent recorded as 78,829 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (104 New France:outOfScopeParagraphs, 105 New France:inScopeParagraphs, 104 History of New France:outOfScopeParagraphs, 105 History of New France:inScopeParagraphs, 174 passages); WIKIDATA: USED (2 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

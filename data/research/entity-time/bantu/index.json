@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bantu",
+  "entity_name": "Bantu",
+  "contexts": [
+    {
+      "context_id": "ctx:bantu:-8000--5000",
+      "from": -8000,
+      "to": -5000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bantu: historical territory and polity, -8000–-5000",
+      "narrative_text": "Between 8000 and 5000 BCE, the territory associated with the Bantu underwent recorded spatial changes in which its measured area shifted from 10420035 km² to 10264727 km², with no area added and none lost, yielding a net change of zero [K2]. This transition is classified as a historical transition rather than the founding or dissolution of a polity. The historical status of the Bantu in this period is defined by language rather than by statehood: the Bantu languages are a language family, or a branch of the proposed Niger-Congo language family, containing about 600 languages spoken by the Bantu peoples of Central, Southern, Eastern and Southeast Africa. Because no passage or statement evidence is available for this interval, the actors, events, and motivations behind the recorded boundary adjustments remain unknown, and the direct cause of the spatial changes remains unresolved after research. The only firm conclusions for this period are the measured extent of the territory at its beginning and end and the strictly neutral accounting of its area [K2]. Any account of Bantu expansion, settlement, or linguistic development during these three millennia would go beyond the surviving evidence and is therefore not attempted here.",
+      "data_note": "Data basis for -8000–-5000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bantu:-5000--4000",
+      "from": -5000,
+      "to": -4000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bantu: historical territory and polity, -5000–-4000",
+      "narrative_text": "The entity under consideration concerns the Bantu languages, a language family—or a branch of the proposed Niger-Congo language family—containing about 600 languages spoken by the Bantu peoples of Central, Southern, Eastern and Southeast Africa. During the interval from 5000 BC to 4000 BC, the territory associated with this designation underwent an expansion, growing from 10264727 km² to 10420035 km² [K2]. No area was added or lost at the margins during this change; the entire difference is net expansion of the measured extent [K2].\n\nThe evidence bearing on the historical process behind this transition is limited. The Bantu expansion is described as having come to dominate Sub-Saharan Africa east of Cameroon, an area where Bantu peoples now constitute nearly the entire population [P1]. However, dating the beginning of this expansion remains uncertain: while the interval treated here begins in 5000 BC, some other sources estimate that the Bantu Expansion started closer to 3000 BC [P1]. This discrepancy in proposed starting dates means the chronology of the expansion's earliest phases is not firmly established.\n\nBecause the evidence provided does not link a specific event or agent to the measured growth between 5000 BC and 4000 BC, the direct cause of this spatial expansion remains unresolved after research. Further investigation into the relationship between the proposed starting dates and the observed territorial change would be needed before any causal explanation could be advanced.",
+      "data_note": "Data basis for -5000–-4000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bantu:-4000--3000",
+      "from": -4000,
+      "to": -3000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bantu: historical territory and polity, -4000–-3000",
+      "narrative_text": "Between 4000 and 3000 BCE, the territory associated with the Bantu remained spatially unchanged. The measured area held constant at 10420035 km², with no land added and none lost, yielding a net change of zero km²; this stability is recorded in the spatial measurements [K2]. The historical status identifies the Bantu as a language family, or a branch of the proposed Niger-Congo language family, comprising about 600 languages spoken by the Bantu peoples of Central, Southern, Eastern and Southeast Africa. During this interval, the classification is one of historical transition, yet the spatial evidence indicates continuity rather than expansion or contraction [K2].\n\nWhat remains unresolved after research is the direct cause of this classified transition: the evidence provides no passages or statements explaining why the interval is marked as a transition while the territory itself shows no measurable change, and no account of the processes by which the Bantu languages came to be distributed across the regions where they are spoken. The relationship between the linguistic distribution and the stable territorial extent in this period likewise cannot be established from the available evidence. Any narrative of migration, dispersal, or linguistic development during these centuries would go beyond what the evidence supports, and the direct cause therefore remains unresolved after research, with only the spatial stability of 10420035 km² firmly attested for 4000–3000 BCE [K2].",
+      "data_note": "Data basis for -4000–-3000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bantu:-3000--2000",
+      "from": -3000,
+      "to": -2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bantu: historical territory and polity, -3000–-2000",
+      "narrative_text": "Between 3000 BCE and 2000 BCE, the territory associated with the Bantu underwent a recorded spatial expansion. The measured area grew from 10420035 km² to 12516401 km², an increase of 2096366 km², while the figures for added and lost area are each recorded as 0 km², yielding a net change recorded as 0 km² [K2]. The polity is classified as a historical transition for this interval, and the Bantu are identified as a language family, or a branch of the proposed Niger-Congo language family, comprising about 600 languages spoken by the Bantu peoples of Central, Southern, Eastern and Southeast Africa.\n\nNo passage or statement evidence is available for this interval, so the events, actors, and processes that might account for the change in measured extent cannot be described from the evidence. In particular, the direct cause of the recorded increase in area between 3000 BCE and 2000 BCE remains unresolved after research, as does the relationship between any linguistic developments among the Bantu peoples and the spatial change recorded for this period [K2]. Similarly, the mechanisms behind the classification of this interval as a historical transition, and any connection between that classification and the Bantu languages, remain unresolved after research [K2]. What can be stated with confidence is only the quantitative spatial record itself: the growth from 10420035 km² to 12516401 km² over the interval from -3000 to -2000 [K2].",
+      "data_note": "Data basis for -3000–-2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

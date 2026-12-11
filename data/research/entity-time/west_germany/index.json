@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:west_germany",
+  "entity_name": "West Germany",
+  "contexts": [
+    {
+      "context_id": "ctx:west_germany:1960-1960",
+      "from": 1960,
+      "to": 1960,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "West Germany, 1960–1960",
+      "narrative_text": "West Germany experienced two recorded territorial changes during its existence, with no net area change recorded for 1960 [K2]. The former occupying Western troops remained on the ground in West Germany as part of the North Atlantic Treaty Organization (NATO), which West Germany had joined on 9 May 1955 [P8]. The three Western Allies retained occupation powers in Berlin and certain responsibilities for Germany as a whole, stationing troops within West Germany for NATO defence [P12]. West Germany became a focus of the Cold War with its juxtaposition to East Germany, which was part of the Eastern Bloc [P8]. In 1960, Konrad Adenauer continued as chancellor, having led the country since its formation in 1949 [P15].\n\nKonrad Adenauer was 73 years old when he became chancellor in 1949, ruling for 14 years through 1963 [P130]. In the early 1960s, the rate of economic growth slowed down significantly [P133].\n\nNo evidence in this chunk falls within the 1960 interval.",
+      "data_note": "Data basis for 1960–1960: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (6 West Germany:outOfScopeParagraphs, 81 West Germany:inScopeParagraphs, 6 History of West Germany:outOfScopeParagraphs, 81 History of West Germany:inScopeParagraphs, 162 passages); WIKIDATA: USED (0 outOfScopeStatements, 87 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

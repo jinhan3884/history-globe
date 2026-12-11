@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:k_asho_got_ine",
+  "entity_name": "K’asho Got’ine",
+  "contexts": [
+    {
+      "context_id": "ctx:k_asho_got_ine:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "K’asho Got’ine: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the K’asho Got’ine stand at a dated observation that marks either the first or the last point at which their situation can be placed in time. At that date, the K’asho Got’ine are associated with recorded changes of type 2 [K2]. The extent ascribed to them measured 0 km² at the start of the interval and 0 km² at its end, both of which fall in the same year, so the measured area begins and closes at zero [K2]. Nothing was added and nothing was lost across the observation, and the net change accordingly stood at 0 km² [K2]. The historical state at 1492 is therefore one of no measurable extent and no measurable alteration, whether through growth or through loss [K2]. Why the measured extent stands at zero, and what the recorded changes of type 2 consisted of, cannot be established from the evidence at hand; the direct cause remains unresolved after research [K2]. No founding, expansion, contraction, or dissolution event can be inferred for this date on the strength of these measurements alone [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

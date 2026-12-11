@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:samanid_empire",
+  "entity_name": "Samanid Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:samanid_empire:900-900",
+      "from": 900,
+      "to": 900,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Samanid Empire, 900–900",
+      "narrative_text": "In 900, the Samanid Empire was at the height of its power under the emir Ismail Samani, ruling as a Persianate Sunni Muslim monarchy over Khorasan and Transoxiana with its capital at Bukhara [S3][S4][S5][S8]. The Samanid dynasty, which had ruled since 819, was descended from Saman Khuda, a dehqan of Iranian origin from Balkh [P1]. Persian and Arabic were the official languages of the empire [S4][S5]. The Samanids were part of the Iranian Intermezzo, a period that saw the effective breakup of Abbasid power and the rise of new Persian as an administrative and literary language [P43]. The empire's economy relied heavily on the slave trade as its main source of income [P9].\n\nIn the spring of 900, the Saffarid emir Amr ibn al-Layth clashed with Ismail near Balkh, but was defeated and taken into captivity [P6]. Ismail sent him to Baghdad, where he was executed, and was thereafter recognized by the Abbasid caliph as the ruler of all of Khorasan and Transoxiana, also receiving investiture over Tabaristan, Ray and Isfahan [P7]. Later in the same year, Ismail sent an army under Muhammad ibn Harun al-Sarakhsi against Muhammad ibn Zayd, the Zaydi ruler of Tabaristan and Gorgan; the invasion succeeded in killing Muhammad ibn Zayd and conquering Tabaristan [P9]. At this period the Samanids ruled as far as Qazvin in the west and Peshawar in the east [P10]. The area of the empire was recorded at 2.85 km², with two recorded changes and no net territorial change [K2][S7].",
+      "data_note": "Data basis for 900–900: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (78 Samanid Empire:outOfScopeParagraphs, 53 Samanid Empire:inScopeParagraphs, 47 passages); WIKIDATA: USED (2 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

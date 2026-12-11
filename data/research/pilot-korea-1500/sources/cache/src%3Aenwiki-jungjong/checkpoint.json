@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "source": "wikipedia",
+  "generatedAt": "2026-12-11T04:43:40.031Z",
+  "updatedAt": "2026-12-11T04:43:44.185Z",
+  "entries": [
+    {
+      "entityId": "src:enwiki-jungjong",
+      "source": "wikipedia",
+      "status": "COMPLETE",
+      "attemptCount": 0,
+      "lastAttemptAt": "2026-12-11T04:43:44.185Z",
+      "completedAt": "2026-12-11T04:43:44.185Z",
+      "sourceRevision": "1389303127",
+      "outputPath": "data\\research\\pilot-korea-1500\\sources\\cache\\src%3Aenwiki-jungjong\\Jungjong_of_Joseon.json",
+      "errorCode": null,
+      "errorMessage": null
+    }
+  ]
+}

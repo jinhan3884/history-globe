@@ -24,5 +24,5 @@
     "exactOptionalPropertyTypes": true,
     "noImplicitOverride": true
   },
-  "include": ["vite.config.ts", "vitest.config.ts"]
+  "include": ["vite.config.ts", "vitest.config.ts", "tests/layoutRegression.test.ts", "tests/changeCause.test.ts", "tests/n1Research.test.ts", "tests/n2Voice.test.ts", "tests/n3Workspace.test.ts", "tests/koreaPilotWindow.test.ts", "tests/koreaPilotLedger.test.ts", "tests/pipeline-acceptance.test.ts", "tests/pipeline-readiness-repair.test.ts"]
 }

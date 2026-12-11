@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:tu_i_tonga_empire",
+  "entity_name": "Tuʻi Tonga Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:tu_i_tonga_empire:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 500–600",
+      "narrative_text": "No territorial change is indexed for the Tuʻi Tonga Empire in the period 500–600 [K2]. This interval lies before the founding of the Tuʻi Tonga Empire, which began around 950 CE. The Tuʻi Tonga was classified as an empire [S2] that operated as an absolute monarchy [S3] located in the Pacific Ocean with its capital centered at approximately 21.179°S, 175.116°W [S4][S5]. The empire's later history describes a large navy with vessels such as the Tongafuesia, ʻĀkiheuho, Lomipeau, and Takaʻipōmana, which enabled trade and tribute to flow into the royal treasury, with voyaging extending as far as the Tuvaluan archipelago [P1][P9]. The oral history of Nanumea describes its founding ancestor as from Tonga, while oral tradition from Niutao records Tongan warriors being defeated in battles on the reef of Niutao in the 15th century and again in the late 16th century [P2][P9]. During the 15th and 16th centuries, Tongan invasions of the Wallis and Futuna islands met varying resistance and assimilation, with Futuna retaining more pre-Tongan cultural features while Wallis (Uvea) underwent greater fundamental changes in society, language, and culture [P3]. The Tuʻi Tonga decline began due to numerous wars and internal pressure, with Samoans expelling the Tongans after Tuʻi Tonga Talakaifaiki was defeated in battle [P3][P11]. Kauʻulufonua I established the Haʻa Takalaua dynasty after pursuing his father's killers, delegating everyday governance to the Tuʻi Haʻatakalaua while the Tuʻi Tonga became the nation's spiritual leader [P4]. The empire became increasingly Samoan in orientation, with Tuʻi Tonga kings becoming ethnic Samoans who married Samoan women and resided in Samoa; succeeding Tuʻi Tonga such as Vakafuhu, Tapu'osi, and ʻUluakimata were allegedly more Samoan than Tongan [P5][P8]. The high chief of Safata in Samoa, Ama Lele, married Soliʻai, a daughter of the Tui Manuʻa, and their daughter Tohuʻia Limapo formed the connection to the Tongan royal lineage [P5][P12]. The division between the two moieties was marked by the old coastal road Hala Fonua moa, with the Kau Hala ʻUta and Kau Hala Lalo as the two chief groups [P6][P13]. No specific documented events can be attributed to the interval 500–600, as all available evidence concerns developments in the 13th through 16th centuries.",
+      "data_note": "Data basis for 500–600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (31 Tuʻi Tonga Empire:outOfScopeParagraphs, 13 Tuʻi Tonga Empire:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:600-1000",
+      "from": 600,
+      "to": 1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 600–1000",
+      "narrative_text": "No territorial change is indexed for the Tuʻi Tonga Empire in the period 600–1000 [K2]. Around 950 AD, as Samoa's Tui Manuʻa maritime empire began to decline, the first Tuʻi Tonga, ʻAhoʻeitu, started to expand his rule outside of Tonga [P1][P10]. According to Tongan and Samoan oral traditions, the first Tuʻi Tonga was the son of the god Tangaloa [P1][P10]. The Manuʻa islands of Samoa, considered the ancestral homeland of the Tuʻi Tonga dynasty and the abode of deities such as Tagaloa ʻEitumatupuʻa, Tonga Fusifonua, and Tavatavaimanuka, were regarded as sacred by the early Tongan kings [P1][P10]. The founding of the empire is dated to approximately 951 [S3].",
+      "data_note": "Data basis for 600–1000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 2 events, 2 relationships, 0 patterns); WIKIPEDIA: USED (25 Tuʻi Tonga Empire:outOfScopeParagraphs, 19 Tuʻi Tonga Empire:inScopeParagraphs, 17 passages); WIKIDATA: USED (2 outOfScopeStatements, 13 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1000–1100",
+      "narrative_text": "During the interval from 1000 to 1100, the Tuʻi Tonga Empire was an absolute monarchy centered at Muʻa on Tongatapu, with its influence extending across the western Pacific. [S2][S3][S4][S5][S11] The empire maintained a large navy of long-distance double-hulled canoes fitted with triangular sails, which allowed Tonga to grow wealthy through extensive trade and tribute flowing into the royal treasury. [P1][P11] Voyaging during this early period of the empire extended as far as the Tuvaluan archipelago. [P1][P12] The empire's official languages included Tongan, as well as English and Tuvaluan, reflecting the wide reach of its influence across Oceania. [S7][S8][S9][S11] No territorial changes are indexed for this interval, and territorial extent records are unavailable. [K2] The historical status line places the empire's peak between 1200 and 1500, indicating that during the 1000–1100 period the empire was still in a phase of early expansion whose specific events are not detailed in the available evidence. [K2]",
+      "data_note": "Data basis for 1000–1100: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Tuʻi Tonga Empire:outOfScopeParagraphs, 21 Tuʻi Tonga Empire:inScopeParagraphs, 17 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1100–1200",
+      "narrative_text": "By the interval from 1100 to 1200, the Tuʻi Tonga Empire continued as an absolute monarchy centered at Muʻa on Tongatapu, with its influence felt across the western Pacific. [S2][S3][S4][S5][S11] By the time of the 10th Tuʻi Tonga, Momo, and his successor Tuʻitātui (the 11th Tuʻi Tonga), the empire had grown to include much of the former domains of the Tui Fiti and Tui Manuʻa, with the Manuʻa group being the only exception, remaining under Tui Manuʻa rule. [P1] The empire's influence was renowned throughout the Pacific, and many neighbouring islands participated in widespread trade of resources and new ideas. [P1] The capital was moved to a location by the lagoon at Lapaha, Tongatapu to better govern the expanding territory. [P1] The empire's large navy of long-distance double-hulled canoes with triangular sails allowed Tonga to accumulate wealth through trade and tribute, with voyages extending as far as the Tuvaluan archipelago. [P2][P11] The Tuʻi Tonga's official languages included Tongan, as well as English and Tuvaluan. [S7][S8][S9] No territorial changes are indexed for this interval, and extent records are not available. [K2]",
+      "data_note": "Data basis for 1100–1200: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (25 Tuʻi Tonga Empire:outOfScopeParagraphs, 19 Tuʻi Tonga Empire:inScopeParagraphs, 17 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1200-1279",
+      "from": 1200,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1200–1279",
+      "narrative_text": "Under the 10th Tuʻi Tonga, Momo, and his son Tuʻi-tā-tui (11th Tuʻi Tonga), the Tuʻi Tonga Empire reached the height of its expansion during the first half of the 13th century [P1][P9]. The empire had grown to include much of the former domains of the Tui Fiti and Tui Manuʻa, with only the Manuʻa group remaining independent under Tui Manuʻa rule [P1]. To better govern the large territory, the throne was moved by the lagoon at Lapaha, Tongatapu [P1]. The influence of the Tuʻi Tonga was renowned throughout the Pacific, and many neighbouring islands participated in widespread trade of resources and new ideas [P1].\n\nThe success of the empire was based largely upon its imperial navy, whose most common vessels were long-distance double-canoes fitted with triangular sails [P10]. Notable vessels included the Tongafuesia, ʻĀkiheuho, the Lomipeau, and the Takaʻipōmana [P2]. The large navy brought wealth through trade and tribute flowing into the royal treasury [P2]. The annual tribute, known as the ʻInasi, was conducted at Muʻa following the harvest season, when all subject countries brought a gift for the gods, who was recognized as the Tuʻi Tonga [P9]. Voyaging during this period extended as far as the Tuvaluan archipelago [P2].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1200–1279: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1279–1300",
+      "narrative_text": "In the late 13th century, the Tuʻi Tonga Empire's expansion began to meet resistance. The Tuʻi Tonga decline began due to numerous wars and internal pressure. In the 13th or 14th centuries, the Samoans expelled the Tongans from their lands after Tuʻi Tonga Talakaifaiki was defeated in battle by the brothers Tuna, Fata, and Savea, progenitors of the Malietoa family [P3][P11]. In response, the falefā was created as an advisory council to the empire [P11]. The falefā officials were initially successful in maintaining some hegemony over other subjected islands, but increased dissatisfaction led to the assassination of several rulers in succession [P11].\n\nThe large imperial navy continued to support Tongan wealth through trade and tribute flowing into the royal treasury, with voyaging extending as far as the Tuvaluan archipelago [P1]. The success of the empire was based largely upon its navy, whose vessels included the Tongafuesia, ʻĀkiheuho, the Lomipeau, and the Takaʻipōmana [P1].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1279–1300: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (31 Tuʻi Tonga Empire:outOfScopeParagraphs, 13 Tuʻi Tonga Empire:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1300–1400",
+      "narrative_text": "During the 14th century, the Tuʻi Tonga Empire faced growing challenges to its authority. The Tuʻi Tonga decline had begun due to numerous wars and internal pressure. In the 13th or 14th centuries, the Samoans had expelled the Tongans from their lands after Tuʻi Tonga Talakaifaiki was defeated in battle by the brothers Tuna, Fata, and Savea, progenitors of the Malietoa family [P3][P11]. In response, the falefā was created as a council of political advisors to the empire [P11]. The falefā officials were initially successful in maintaining some remaining hegemony over other subjected islands, but increased dissatisfaction led to the assassination of several rulers in succession [P11].\n\nThe large imperial navy, whose notable vessels included the Tongafuesia, ʻĀkiheuho, the Lomipeau, and the Takaʻipōmana, continued to bring wealth through trade and tribute into the royal treasury, with voyaging extending as far as the Tuvaluan archipelago [P1].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1300–1400: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (31 Tuʻi Tonga Empire:outOfScopeParagraphs, 13 Tuʻi Tonga Empire:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1400–1492",
+      "narrative_text": "During the 15th century, the Tuʻi Tonga Empire's influence extended across the Pacific through both warfare and exchange. Tongan warriors invaded Niutao, where they were defeated in a battle on the reef of Niutao; later invasions in the 15th century were again repelled [P2][P9]. The oral history of Nanumea describes the founding ancestor as being from Tonga, reflecting continued Tongan voyaging during this period [P2][P9]. Tongan naval expeditions, using long-distance double-canoes fitted with triangular sails, extended as far as the Tuvaluan archipelago [P1][P8].\n\nDuring the Tongan invasions of the Wallis and Futuna islands in the 15th and 16th centuries, the islands defended themselves with varying levels of resistance but also accepted varying degrees of assimilation [P3]. Futuna retained more of its pre-Tongan cultural features, while Wallis (Uvea) underwent greater fundamental changes in its society, language, and culture [P3].\n\nA significant internal division arose within Tongan society, marked by the old coastal road named Hala Fonua moa (dry land road) [P6][P13]. Chiefs who derived their authority from the Tuʻi Tonga became known as the Kau Hala ʻUta (inland road people), while those from the emerging Tuʻi Kanokupolu line were known as the Kau Hala Lalo (low road people) [P6][P13]. The Tuʻi Haʻatakalaua supporters, when this division arose in the 15th century, aligned themselves as the Kauhalalalo [P13].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1400–1492: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (31 Tuʻi Tonga Empire:outOfScopeParagraphs, 13 Tuʻi Tonga Empire:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1492–1500",
+      "narrative_text": "In the final years of the 15th century, the Tuʻi Tonga Empire continued to experience the pressures that had been building over earlier decades. The falefā, created as political advisors to the empire, had been initially successful in maintaining some hegemony over subjected islands, but increased dissatisfaction led to the assassination of several rulers in succession [P4]. Continuing conflicts in the region saw Tongan warriors again defeated during invasions of Niutao [P2][P10].\n\nTongan naval expeditions, using long-distance double-canoes fitted with triangular sails, continued to project power across the Pacific, with voyaging extending as far as the Tuvaluan archipelago [P1][P9]. The oral history of Nanumea describes the founding ancestor as being from Tonga, reflecting the enduring influence of Tongan voyaging [P2][P10].\n\nThe internal division between the Kau Hala ʻUta (inland road people) and the Kau Hala Lalo (low road people) persisted, with the Tuʻi Haʻatakalaua supporters aligned among the latter [P7][P15].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1492–1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1500–1530",
+      "narrative_text": "In the early 16th century, the Tuʻi Tonga Empire continued to project naval power across the Pacific, with voyaging extending as far as the Tuvaluan archipelago [P1][P10]. The oral history of Nanumea describes the founding ancestor as being from Tonga, while oral traditions of Niutao recount battles with Tongan warriors who were repelled [P10]. The empire's navy, which included vessels such as the Tongafuesia, ʻĀkiheuho, the Lomipeau, and the Takaʻipōmana, maintained trade and tribute networks [P1].\n\nDuring this period, Tongan invasions of the Wallis and Futuna islands met with varying levels of resistance and assimilation. Futuna retained more of its pre-Tongan cultural features, while Wallis (Uvea) underwent greater fundamental changes in its society, language, and culture [P3].\n\nThe falefā, created as political advisors in response to earlier challenges, attempted to maintain hegemony over subject islands [P4]. However, internal pressures continued to mount, and several rulers in succession—including Havea I, Havea II, and Takalaua—were known for their tyrannical rule [P4].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1500–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1530–1600",
+      "narrative_text": "In AD 1535, the 23rd Tuʻi Tonga, Takalaua, was assassinated by two foreigners while swimming in the lagoon of Muʻa [P5][P17]. His successor, Kauʻulufonua I, pursued the killers all the way to ʻUvea, where he killed them [P6][P17]. Because of the many assassination attempts on the Tuʻi Tonga, Kauʻulufonua established a new dynasty called the Haʻa Takalaua in honour of his father and gave his brother, Moʻungamotuʻa, the title of Tuʻi Haʻatakalaua [P6][P17]. Under this arrangement, the new dynasty was to deal with the everyday decisions of the empire, while the position of Tuʻi Tonga was to be the nation's spiritual leader, though he still controlled the final say in the life or death of his people [P6].\n\nThe falefā had earlier been created as political advisors to the empire, and they were initially successful in maintaining some hegemony over other subject islands, but increased dissatisfaction led to the assassination of several rulers in succession [P16]. The most notable of these tyrannical rulers were Havea I (19th Tuʻi Tonga), Havea II (22nd Tuʻi Tonga), and Takalaua (23rd Tuʻi Tonga) [P5][P17]. The Tuʻi Tonga decline had begun due to numerous wars and internal pressure [P4][P16].\n\nDuring this period, the Tuʻi Tonga Empire became Samoan in orientation, as the Tuʻi Tonga kings themselves became ethnic Samoans who married Samoan women and resided in Samoa [P6]. Kauʻulufonua's mother was a Samoan from Manuʻa, and subsequent rulers—Tuʻi Tonga Kauʻulufonua II and Tuʻi Tonga Puipuifatu—had Samoan mothers, and as they married Samoan women the succeeding Tuʻi Tonga—Vakafuhu, Tapuʻosi, and ʻUluakimata—were allegedly more \"Samoan\" than \"Tongan\" [P7]. The royal tomb at Muʻa, built by ʻUluakimata in the 16th century, stands as a monument from this era [P4][P16].\n\nIn Samoa, the high chief of Safata, Ama Lele, married Soliʻai, a daughter of the Tui Manuʻa, and they produced a son, Peseta, and a daughter, Tohuʻia Limapo [P7][P18]. Tohuʻia Limapo travelled to Tonga with her father Ama Lele at the express request of the 6th Tuʻi Haʻatakalaua of Tonga, bringing a large wedding party that consisted of the Ama family and the Safata warriors under the charge of Ama Lele [P18][P19]. The product of this marriage was Ngata [P19].\n\nDuring the 16th century, the Tongan invasions of the Wallis and Futuna islands continued, with the islands defending themselves with varying levels of resistance while also accepting varying degrees of assimilation [P4]. Futuna retained more of its pre-Tongan cultural features, while Wallis (Uvea) underwent greater fundamental changes in its society, language, and culture [P4]. In the Tuvaluan archipelago, a third and fourth invasion of Niutao occurred in the late 16th century, with the Tongans again being defeated [P3].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Tuʻi Tonga Empire:outOfScopeParagraphs, 21 Tuʻi Tonga Empire:inScopeParagraphs, 21 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1600–1650",
+      "narrative_text": "In 1610, the 6th Tuʻi Haʻa Takalaua, Moʻungatonga, created the position of Tuʻi Kanokupolu for his half-Samoan son Ngata, dividing regional rule between the two dynasties [P7][P17]. The title Tuʻi Kanokupolu, translated as the \"Heart of Upolu,\" was a direct homage to Ngata's maternal Samoan heritage and granted him considerable power [P8]. The Tuʻi Kanokupolu dynasty oversaw the importation and institution of many Samoan policies and titles, and according to Tongan scholars this \"Samoanized\" form of government and custom continues today in the modern Kingdom of Tonga [P8][P18]. As time went on, the Tuʻi Kanokupolu's power became more and more dominant over Tonga [P7][P17].\n\nThe first Europeans arrived in 1616, when the Dutch explorers Willem Schouten and Jacob Le Maire spotted Tongans in a canoe off the coast of Niuatoputapu [P8][P18]. This was followed by Abel Tasman, who passed by the islands on 20 January 1643 [P8][P18]. These visits were brief, however, and did not significantly change the islands [P9].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (25 Tuʻi Tonga Empire:outOfScopeParagraphs, 19 Tuʻi Tonga Empire:inScopeParagraphs, 19 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1650–1700",
+      "narrative_text": "During this period, the Tuʻi Kanokupolu dynasty continued to consolidate its authority, with the \"Samoanized\" form of government and custom persisting [P7][P16]. The dynasty oversaw the importation and institution of many Samoan policies and titles [P7][P16]. The Samoan orientation of the empire that had begun in the preceding century remained entrenched, as the Tuʻi Tonga kings continued their Samoan lineage and marital connections [P4][P5]. The power of the Tuʻi Kanokupolu grew increasingly dominant over Tonga [P6][P15]. No further European visits of significance occurred after the brief encounters earlier in the century, and the islands remained largely unchanged by outside contact [P8].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (27 Tuʻi Tonga Empire:outOfScopeParagraphs, 17 Tuʻi Tonga Empire:inScopeParagraphs, 17 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1700–1715",
+      "narrative_text": "Through this period, the Samoan-influenced governance structure that had been established under the Tuʻi Kanokupolu dynasty continued [P12]. The Tuʻi Kanokupolu's power had become increasingly dominant over Tonga, operating alongside the older Tuʻi Tonga and Tuʻi Haʻatakalaua lines [P4][P5]. The division between the two moieties—those who derived authority from the Tuʻi Tonga (the Kau Hala ʻUta, or inland road people) and those from the Tuʻi Kanokupolu (the Kau Hala Lalo, or low road people)—was maintained [P6][P13]. The dividing line between them remained the old coastal road named Hala Fonua moa, meaning dry land road [P6][P13]. No further European visits of significance occurred, and the islands continued largely unchanged by outside contact [P6].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (31 Tuʻi Tonga Empire:outOfScopeParagraphs, 13 Tuʻi Tonga Empire:inScopeParagraphs, 13 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1715–1783",
+      "narrative_text": "In 1777, the British explorer Captain James Cook witnessed an ʻInasi ceremony at Muʻa [P1][P9]. The ʻInasi was the annual tribute conducted following the harvest season, when all countries subject to the Tuʻi Tonga were required to bring a gift for the gods, who was recognized as the Tuʻi Tonga [P1][P9]. This ceremony had been operating for centuries and continued to be observed during the period. The finest mats of Samoa, known as ʻie tōga (meaning \"treasured cloth\"), were traditionally presented at such ceremonies, and many such fine mats had come into the possession of the Tongan royal families through chiefly marriages with Samoan noblewomen, such as Tohuʻia, the mother of the first Tuʻi Kanokupolu, Ngata, who came from Safata, ʻUpolu, Samoa [P1][P10]. The Tuʻi Kanokupolu dynasty continued to oversee the importation and institution of Samoan policies and titles, and the division between the Kau Hala ʻUta and Kau Hala Lalo moieties remained in place [P7][P15]. No territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1783–1800",
+      "narrative_text": "During this late period of the Tuʻi Tonga Empire, the established structures of governance continued. The ʻInasi tribute system, whereby subject countries brought gifts to the Tuʻi Tonga at Muʻa following each harvest season, remained in practice [P1][P9]. The ʻie tōga, the finest treasured cloth of Samoa, continued to be held by Tongan royal families through the chiefly marriages that had connected the two island groups [P1][P10]. The Tuʻi Kanokupolu dynasty's authority had grown increasingly dominant over Tonga, and the Samoan-influenced governance structure remained in place [P15]. The division between the Kau Hala ʻUta and Kau Hala Lalo moieties, separated by the old coastal road named Hala Fonua moa, persisted [P7][P15]. The empire was approaching its dissolution, which is recorded as having occurred in 1826 [S2][S3].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (1 outOfScopeStatements, 14 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tu_i_tonga_empire:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tuʻi Tonga Empire, 1800–1815",
+      "narrative_text": "No territorial change is indexed for the Tuʻi Tonga Empire in the period 1800–1815 [K2]. The empire, which began around 950 CE and reached its peak between 1200 and 1500, was in its final phase of existence during this interval. The tribute system known as ʻInasi, which Captain James Cook had witnessed in 1777, had historically been conducted annually at Muʻa following the harvest season, when all subject countries brought gifts for the gods recognized as the Tuʻi Tonga [P1][P9]. The finest mats of Samoa (ʻie tōga), which came into the possession of Tongan royal families through chiefly marriages with Samoan noblewomen, remained among the crown jewels of the Tupou line [P1][P10]. The empire was classified historically as an absolute monarchy [S5], and its capital was located at approximately 21.179°S, 175.116°W [S7]. The Tuʻi Tonga title itself was formally dissolved in 1826 [S2][S3]. The direct cause of the empire's final dissolution in this period remains unresolved after research.",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 Tuʻi Tonga Empire:outOfScopeParagraphs, 15 Tuʻi Tonga Empire:inScopeParagraphs, 15 passages); WIKIDATA: USED (1 outOfScopeStatements, 14 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

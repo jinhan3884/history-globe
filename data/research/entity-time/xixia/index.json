@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:xixia",
+  "entity_name": "Xixia",
+  "contexts": [
+    {
+      "context_id": "ctx:xixia:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xixia: historical territory and polity, 1000–1100",
+      "narrative_text": "Between 1000 and 1100, the territory associated with Xixia is recorded as having undergone a transition classified as historical in nature, during which two distinct changes were recorded for the area it occupied. Despite these recorded changes, the spatial extent itself shows a striking stability: the area stood at 974401 km² at the outset of the interval and remained exactly 974401 km² at its close [K2]. No territory was added and none was lost, so the net change amounts to zero km² [K2].\n\nThis pattern — two recorded changes against an unaltered total area and a zero net figure — indicates that whatever boundary adjustments occurred during the eleventh century were balanced, affecting the shape or configuration of the territory without diminishing or enlarging its measured extent [K2].\n\nBeyond these measurements, the available evidence is limited. The historical status line provides a general characterization of Tangut writing: the Tangut script is a logographic writing system, formerly used for writing the extinct Tangut language of the Tanguts; however, this statement concerns the script and language rather than the territorial or political events of the interval, and it is not accompanied by dated passages that could anchor the transition to specific happenings between 1000 and 1100.\n\nAccordingly, the direct cause of the two recorded changes within the interval, as well as the political events that produced the balanced boundary adjustments, remains unresolved after research. Further evidence is needed to explain what motivated the changes recorded for Xixia's territory during this period [K2].",
+      "data_note": "Data basis for 1000–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:xixia:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Xixia: historical territory and polity, 1100–1200",
+      "narrative_text": "During the interval 1100 to 1200, Xixia persisted with an unchanged territorial extent: its measured area remained 974401 km², with no land added or lost, and no net change recorded [K2]. The polity's inception is dated to 1036 [S1], which precedes the interval under consideration. Within the period, actors in Xixia translated a great number of Buddhist scriptures from Tibetan and Chinese, and these were block printed in the Tangut script [P1]. The Tangut script itself is a logographic writing system, formerly used for writing the extinct Tangut language of the Tanguts [S2/HISTORICAL STATUS LINE]. Although the dynasty later collapsed in 1227, the script continued to be used for another few centuries afterward [P1], a continuation that postdates the interval.\n\nWhat remains unresolved after research is the direct cause of the transition classified for this interval: the evidence provided records no territorial change and no dated event between 1100 and 1200 beyond the translation and printing activity [K2][P1], so the specific historical driver of the classified transition cannot be established from the available evidence.",
+      "data_note": "Data basis for 1100–1200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: USED (1 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

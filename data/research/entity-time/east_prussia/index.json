@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:east_prussia",
+  "entity_name": "East Prussia",
+  "contexts": [
+    {
+      "context_id": "ctx:east_prussia:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "East Prussia, 1920–1930",
+      "narrative_text": "The interval covers inter-war East Prussia between the wars. In the election to the Prussian Landtag, the moderate socialist Majority Social Democrats won the most votes from East Prussia; in the Königsberg city council race, it was the more leftist Independent Social Democrats that took the largest number of seats [P16]. Treaty of Versailles and territorial losses: inter-war East Prussia (from 1923 to 1939); under the Treaty of Versailles, the terms of which were announced on 7 May 1919, East Prussia lost 10% of its former land area and 9% of its population; the Działdowo district in the Allenstein region was ceded to [P65]. As a result of the territorial changes, East Prussia became an exclave, separated from the rest of Germany by the Polish Corridor; the Seedienst Ostpreußen (Sea Service East Prussia) was established to provide transport service to East Prussia that did not pass through Polish territory; the Memellan [P17]. The Seedienst Ostpreußen (Sea Service East Prussia) was established to provide transport service to East Prussia that did not pass through Polish territory; the Memelland (today the Klaipėda Region of Lithuania), which was 43.5% German-speaking in 1925, became a League of Nations mandate in 1920 [P66]. In accordance with Articles 94 to 97 of the Treaty of Versailles, a plebiscite took place in the mixed German-Polish regions of the southern Allenstein administrative district of East Prussia and also in parts of eastern West Prussia [P19]. The East Prussian plebiscite, held on 11 July 1920, asked the regions' inhabitants if the areas should remain in Germany or become part of Poland; of the voters in the East Prussian part of the plebiscite district, 97.8% opted to stay in Germany, as did 92.4% in the West Prussian district [P68]. The state's recorded position lay at the coordinates given for the province [S3], with German recorded in registry form [S31].\r\n\r\nThree recorded changes left the measured extent rising from 20,046 km² to 61,290 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nThree recorded changes left the measured extent rising from 20,046 km² to 61,290 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (81 East Prussia:outOfScopeParagraphs, 161 East Prussia:inScopeParagraphs, 144 passages); WIKIDATA: USED (3 outOfScopeStatements, 42 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

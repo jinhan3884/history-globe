@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:french_equatorial_africa",
+  "entity_name": "French Equatorial Africa",
+  "contexts": [
+    {
+      "context_id": "ctx:french_equatorial_africa:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Equatorial Africa, 1914–1920",
+      "narrative_text": "The interval covers the federation's First World War years. French Equatorial Africa was a federation of French colonial territories in Equatorial Africa which consisted of Gabon, French Congo, Ubangi-Shari, and Chad; it is recorded in registry form as established in 1910, with its dissolution entered for 1958, its capital Brazzaville, and its government form recorded [S7][S8][S4][S1]. Its currency is recorded with qualifiers dating its use from 1917 to 1945 [S5]. In this interval the federation's measured extent rose from 426,006 km² to 2,545,491 km² with the incorporation of Chad and Ubangi-Shari into the federation structure [K2's two recorded changes].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 French Equatorial Africa:outOfScopeParagraphs, 7 French Equatorial Africa:inScopeParagraphs, 49 History of French Equatorial Africa:outOfScopeParagraphs, 20 History of French Equatorial Africa:inScopeParagraphs, 22 passages); WIKIDATA: USED (0 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_equatorial_africa:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Equatorial Africa, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of registry statements for French Equatorial Africa: the federation of French colonial territories consisting of Gabon, French Congo, Ubangi-Shari, and Chad, established in 1910, with its dissolution entered for 1958, its capital Brazzaville, and its government form recorded [S7][S8][S4][S1]. Its currency is recorded with qualifiers dating its use from 1917 to 1945 [S5].\r\n\r\nThe measured extent of 2,545,491 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 French Equatorial Africa:outOfScopeParagraphs, 7 French Equatorial Africa:inScopeParagraphs, 46 History of French Equatorial Africa:outOfScopeParagraphs, 23 History of French Equatorial Africa:inScopeParagraphs, 25 passages); WIKIDATA: USED (0 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:french_equatorial_africa:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "French Equatorial Africa, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the federation's background narrative and registry data. In French Equatorial Africa, the French authorities had long tolerated indigenous slavery, but finally acted against the slave trade of the Sultan of Dar Kuti in 1908, taking action against his slave raids in 1911, declaring the slaves in Dar al Kuti free and annexing the territory in 1912; during the late 1920s and early 1930s an [P4]. The federation is recorded in registry form as consisting of Gabon, French Congo, Ubangi-Shari, and Chad, established in 1910, with its dissolution entered for 1958, its capital Brazzaville, and its government form recorded [S7][S8][S4][S1].\r\n\r\nTwo recorded changes left the measured extent falling from 2,545,491 km² to 2,215,276 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1930–1938: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (4 French Equatorial Africa:outOfScopeParagraphs, 7 French Equatorial Africa:inScopeParagraphs, 40 History of French Equatorial Africa:outOfScopeParagraphs, 29 History of French Equatorial Africa:inScopeParagraphs, 31 passages); WIKIDATA: USED (0 outOfScopeStatements, 31 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

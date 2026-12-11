@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chowanoke",
+  "entity_name": "Chowanoke",
+  "contexts": [
+    {
+      "context_id": "ctx:chowanoke:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Chowanoke: historical territory and polity, 1492–1492",
+      "narrative_text": "The Chowanoke, also known as the Chowanoc, were an Algonquian-speaking Native American tribe who historically lived near the Chowan River in North Carolina. Around the close of the fifteenth century, the earliest dated observation considered here places them in this homeland, though the evidence for that moment records no measurable change in the territory they held: no land was added or lost, and the net change in area was zero km² [K2].\n\nThe fullest evidence about their situation concerns the later sixteenth century. When English colonists arrived in 1584, the Chowanoc lived along the Chowan River near the Nottoway and Meherrin rivers, and they were the most populous tribe in their region, numbering about one thousand two hundred to two thousand five hundred people [P1]. Colonial Governor Ralph Lane encountered the tribe at a time when they were led by the elderly Chief Menatonon [P1][P2]. No evidence links these sixteenth-century developments to the state of the territory at the earlier date, and the direct cause of any change between the two moments remains unresolved after research.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (2 n3Passages, 2 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

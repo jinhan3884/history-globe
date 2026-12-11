@@ -1,0 +1,736 @@
+{{다른 뜻||1392년에 태조 이성계가 건국한 나라}}{{다른 뜻|대한제국||1897년 이후의 조선}}
+{{옛한글}}
+{{조선 표}}
+{{한국사}}
+
+'''조선'''(朝鮮)은 [[한반도]]에 있던 [[옛 나라 목록#한반도|옛 국가]]이다.<ref>[https://encykorea.aks.ac.kr/Article/E0051904 조선], 한국민족문화대백과사전</ref> [[1392년]] [[태조 (조선)|이성계]]가 건국하여<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n312600&code=kc_age_30 태조 이성계], 한국사연대기, 우리역사넷</ref> [[1897년]] [[조선 고종|고종]]의 [[칭제건원론|칭제건원]]으로 대한제국 선포<ref name="민백대한제국">
+{{웹 인용
+| url=https://encykorea.aks.ac.kr/Article/E0015187
+| 제목=대한제국
+| 성1=서
+| 이름1= 영희
+| 웹사이트=[[한국민족문화대백과사전]]
+| 출판사=[[한국학중앙연구원]]
+| 확인날짜=2026-02-01}}
+</ref>로 국호 변경 후 1910년 [[한일합병]]<ref name="민백조선">
+{{웹 인용
+| url=https://encykorea.aks.ac.kr/Article/E0051904
+| 제목=조선
+| 성1= 오
+| 이름1= 종록
+| 웹사이트=[[한국민족문화대백과사전]]
+| 출판사=[[한국학중앙연구원]]
+| 확인날짜=2026-02-01
+| 인용=정의: 1392년부터 1910년까지 518년간 한반도에 존재한 왕조 국가.}}
+</ref><ref name="역사넷연표">
+{{웹 인용
+| url=https://contents.history.go.kr/front/ta/view.do?levelId=ta_e51_0020_0020_0010&whereStr=%40where+%7B+IDX_TITLE%28HASALL%7C%27%EA%B5%AD%EC%82%AC+%EC%97%B0%EB%8C%80%ED%91%9C%27%7C1000%7C0%29+or+IDX_CONTENT%28HASALL%7C%27%EA%B5%AD%EC%82%AC+%EC%97%B0%EB%8C%80%ED%91%9C%27%7C100%7C0%29+or+IDX_ALL%28HASALL%7C%27%EA%B5%AD%EC%82%AC+%EC%97%B0%EB%8C%80%ED%91%9C%27%7C1%7C0%29+%7D
+| 제목=국사 연대표
+| 웹사이트=우리역사넷
+| 출판사=[[국사편찬위원회]]
+| 확인날짜=2026-02-01}}
+</ref>까지 존속하였다. 수도는 지금의 [[서울특별시]]인 [[한성부|한양]]이었고<ref>임용한, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002198039 조선초기 한성부의 기능과 한성판윤]〉, 《서울과 역사》, 2017년, 통권 제95호, pp. 129-168 (40 pages)</ref> [[압록강]]과 [[두만강]]을 경계로 [[만주]] 및 [[연해주]]와 국경이 있었다.<ref>[https://m.khan.co.kr/culture/book/article/202205061504001#c2b 두만강 북쪽은 누구 땅인가? 한·중·일 근대는 ‘국경 만들기’에서 시작됐다], 경향신문, 2022년 5월 6일</ref>
+
+[[조선의 정치]]는 [[유교]]의 한 갈래인 [[성리학]]을 지배 이념으로 삼아<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0100&levelId=tg_003_1210 성리학], 교과서 용어해설, 우리역사넷</ref> [[사대부]]를 근간으로한 [[중앙집권]]적인 [[관료제]]로서 운영되었다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0020_0020_0010 관료체제의 특징], 신편한국사, 우리역사넷</ref> [[조선의 국왕]]은 이론적으로 [[절대주의|전제군주]]의 지위를 지녔으며 스스로를 절제하는 모습을 보임으로써 [[양반]] 관료와 타협하여 정치를 운영하였다.<ref>이헌창, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002306568 조선왕조의 정치체제: 절대군주제]〉, 《경제사학》, 2017, vol.41, no.3, 통권 65호 pp. 215-272 (58 pages)</ref> 양반 관료는 초기에 [[훈구파]]와 [[사림파]]로 나뉘어 갈등을 보였으나<ref>김용흠, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000959072 조선전기 훈구·사림의 갈등과 그 정치사상적 함의]〉, 《동방학지》, 2004년, 통권 제124호, pp. 273-329 (57 pages)</ref> 중기 이후 사림파가 득세하였고 이후 여러 정파로 나뉘어 경쟁하는 [[붕당 정치]]를 형성하였다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_o300300&code=kc_age_30 붕당], 한국사연대기, 우리역사넷</ref> 조선 중기에서 후기에 걸쳐 사색당파로 굳어지던 붕당 정치는 성리학의 학풍과도 밀접한 연관을 맺고 있어 [[예송논쟁]]<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0100&levelId=tg_003_2740 예송], 교과서 용어해설, 우리역사넷</ref>이나 [[호락논쟁]]<ref>[https://www.hani.co.kr/arti/SERIES/678/home01.html 이경구의 조선, 철학의 왕국-호락논쟁 이야기], 한겨레</ref>과 같은 주제가 정치의 첨예한 쟁점으로 부각되기도 하였다. 19세기에 이르러 [[세도 정치]]가 등장하면서 붕당 정치 체제는 쇠락하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0029786 세도정치], 한국민족문화대백과사전</ref>
+
+[[조선군|조선의 군사]]는 초기 [[오위]] 체계로 편성되어 있다가 이후 지역 거점을 중심으로 방어 체계를 구축한 [[진관제]]와 이를 보완하는 [[제승방략]]을 핵심으로 하였다.<ref name="제승방략_용어해설">[http://contents.history.go.kr/front/tg/view.do?treeId=0105&levelId=tg_003_2810&ganada=&pageUnit=10 제승방략], 교과서 용어해설, 우리역사넷</ref> 이러한 전략은 [[임진왜란]]을 거치며 급작스런 외침에 맞서기 어렵다는 점이 부각되어 [[훈련도감]]을 시작으로 [[오군영]]의 중앙군을 두고<ref name="오군영_한국사연대기">[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_o300820&code=kc_age_30 오군영], 한국사연대기, 우리역사넷</ref> 각도에 [[속오군]]을 두어 지방을 방어하는 형태로 변화되었고<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/속오군(束伍軍) 속오군], 실록위키</ref>, 군사적 목적으로 설치되었던 [[비변사]]가 상설화 되면서 [[의정부]]를 제치고 실질적인 정치 의결 기구로 변화하였다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0100&levelId=tg_003_1110 비변사], 교과서 용어해설, 우리역사넷</ref> 조선군의 병력은 초기 부터 병역을 지는 사람들이 돌아가며 번을 서는 형태로 정착되었으나 양반들의 병역 기피가 극심하였고 이에 영향을 받아 양인들도 되도록 군포를 대납하고 병역을 대신하고자 하는 풍조가 일어 조선 후기 이후 실제 병역에 복무하는 사람들은 가난한 양민이나 천인들이 많아 속오군은 천예군이라고 멸시 받을 지경이었다.<ref>[https://encykorea.aks.ac.kr/Article/E0030432 속오군], 한국민족문화대백과사전</ref> 이는 조선 말 여러 위기에서 제대로 된 군사적 대응을 할 수 없는 요인으로 작용하였다.
+
+조선의 지배층이었던 양반은 지역에 할거하며 토지를 소유한 [[지주]]로서 [[농업]]을 우선하는 경제 정책을 펼쳤다. 이에 따라 [[조선의 경제]]는 [[화폐]]보다 현물에 의존하는 모습을 보였고 상당수의 교환이 상호간의 호의에 의해 선물을 주고받는 호혜경제의 모습을 보이는 가운데 국가의 조세 수취와 분배, 상품의 교환 등이 혼재하는 모습을 보였다.<ref name="조선시대사">홍순민 외, 《조선시대사 1 - 국가와 세계》, 푸른역사, 2015년, {{isbn|979-11-5612-043-8}}</ref>{{참고 쪽|175-192}} 조선 전기 및 중기의 상업은 [[금난전권]]이 주어진 독점적 상인들이 주축이 되어 이루어졌고<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0105&levelId=tg_003_1640&ganada=&pageUnit=10 금난전권], 교과서 용어해설, 우리역사넷</ref> 보다 자유로운 상업활동은 금난전권이 폐지된 [[신해통공]] 이후에 이루어졌다.<ref>[http://www.atlasnews.co.kr/news/articleView.html?idxno=819 정조의 신해통공, 시장진입 장벽 허물다], 아틀라스뉴스, 2019년 8월 13일</ref> 화폐의 원활한 보급은 조선 후기 일본으로부터 막대한 구리를 수입한 뒤에야 가능하였다.<ref name="유현재2">유현재, 〈[https://s-space.snu.ac.kr/handle/10371/121736 조선 후기 鑄錢정책과 財政활용]〉, 서울대학교, 2014년</ref> 후기에 들어 민간이 운영하는 수공업이 발달하여<ref>[http://contents.history.go.kr/mobile/ta/view.do?levelId=ta_m62_0020_0020 산업의 발달], 제6차 교육과정 중학교 국사(하), 우리역사넷</ref> 오늘날에도 지역 명산물로 꼽히는 [[한산모시]]나<ref>{{웹 인용 |url=https://hansanmosi.kr/11 |제목=한산모시축제 소개 |확인날짜=2023-12-10 |archive-date=2023-10-18 |archive-url=https://web.archive.org/web/20231018124049/https://hansanmosi.kr/11 |url-status= }}</ref>, [[전주시]]의 [[부채]]<ref>[https://ncms.nculture.org/woodcraft/story/3582 부채의 고장, 전주], 지역N문화</ref>와 같은 물품들이 등장하였다. 조선 후기에는 전국적인 상업망이 발전하면서 이익을 목적으로한 상업 활동이 활발해졌고<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_034_0020_0040_0010_0030 상인의 경제적 성장], 신편한국사, 우리역사넷</ref> 조선 후기 등장한 [[오일장]]과 같은 정규 시장은 오늘날에도 전통 시장의 형태로 이어지고 있다.<ref>[https://www.kculture.or.kr/brd/board/219/L/menu/456?brdType=R&thisPage=8&bbIdx=8349&rootCate=&searchField=&searchText=&recordCnt=10 오일장], 전통문화포털</ref>
+
+조선의 주요 운송 수단은 강과 바다를 이용한 [[수운]]이었다. 주요 교통 요지에 [[조창 (기관)|조창]]을 세워 세곡을 보관하였고 [[조운선]]을 통하여 한양까지 운반하였다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0209&levelId=tg_003_0550&ganada=&pageUnit=10 조운], 교과서 용어해설, 우리역사넷</ref> 육지의 교통로는 [[역참]]을 두어 국가의 주요 연락망으로 삼았고<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/역참(驛站) 역참], 실록위키</ref> 전국에서 서울로 이어지는 9 - 10 개의 도로를 운영하였다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_016_0040_0030_0010 물자 유통을 위한 전국의 도로망은 얼마나 되었을까], 한국문화사, 우리역사넷</ref>
+
+조선의 공식적 [[신분제]]는 [[양인]]과 [[천민]]만을 구분하는 [[양천제]]였으나<ref name="신분제개편_신편한국사">[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_025_0020_0020_0010 신분제의 개편], 신편한국사, 우리역사넷</ref>, 실제로는 [[양반]], [[중인]], [[양인|상민]], [[천민]] 등으로 세분화 되어 있었다.<ref name="신분_한국민족문화대백과사전">[https://encykorea.aks.ac.kr/Article/E0033021#section-4 신분], 한국민족문화대백과사전</ref>
+
+[[조선의 문화]]는 여러 이웃 문화의 수용과 독창적인 발전이 교차되며 형성되었다. 오늘날 한국의 대표적 전통 문화로 손꼽히는 [[한옥]], [[한복]], [[한국 요리|한식]] 등은 대부분 조선 후기에 완성된 문화를 기반으로 하고 있다.
+
+조선은 5백여 년 동안 이어진 국가로 그 사이 [[세계의 역사]]는 [[근세]]에서 [[근대]]에 이르는 커다란 변화를 겪었다. 조선 역시 이 기간 동안 안팎의 변화를 겪으며 정치, 경제, 사회, 문화 등의 각 부분에서 시기별로 서로 다른 모습을 보였다. 이에 따라 조선의 시기를 전기와 후기 또는 초기, 중기, 후기로 구분한다.<ref name="시기구분_신편한국사">[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_001_0040_0040_0010 조선왕조사의 특징과 시기구분], 신편한국사, 우리역사넷</ref> 시기에 대한 구분은 아직 학계 전반에서 명확히 정리되어 있지는 않으나 대략적으로 건국 및 체제 정비가 이루어진 15세기 - 16세기 초반 까지를 초기로 보고, 사림의 등장과 붕당 정치가 형성된 16세기 중반 - 17세기를 중기로 보며, 18세기 초 - 19세기의 시점을 후기로 본다.<ref name="송웅섭">송웅섭, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002613368 조선 중기 시기 구분에 대한 검토 — 사족사회의 형성 문제를 중심으로 —]〉, 《사림》, 2020년, 통권 제73호, pp. 129-153 (25 pages)</ref>
+
+== 건국과 국호 ==
+=== 명나라와 갈등을 빚던 고려 ===
+[[고려|고려왕조]] 말엽, [[원나라]]의 세력 약화와 [[명나라]]의 건국으로 국제 정치 지형은 크게 변화하였다. 국내에서는 새롭게 정치세력으로 성장한 [[신진사대부]]가 [[성리학]]에 입각한 국가 운영을 주장하고 있었다. 신진사대부는 [[정몽주]]와 같이 고려의 개혁을 통해 자신들의 정치 이상을 실현하려는 온건파와 [[조준]], [[남은]], [[정도전]]과 같이 [[역성혁명]]을 불사하고자 하는 급진파가 대립하였다. 이들은 [[요동반도]]에 대한 진출을 놓고 명나라와의 외교 관계를 놓고 갈등을 빚었고 요동의 정벌을 위해 출진하였던 고려의 장군 [[이성계]]가 [[위화도 회군]]을 통해 실권을 장악하였다.<ref name="위화도회군">[http://contents.history.go.kr/front/tg/view.do?levelId=tg_003_1350 위화도 회군], 교과서 용어해설, 우리역사넷</ref>
+
+=== 조선 건국, 고조선을 근거로 한 국호 ===
+[[파일:Gyoryonggi.jpg|섬네일|오른쪽|150px|황룡대기(黃龍大旗). 조선시대의 의장기, 황색 바탕에 [[황룡]]·국왕을 상징하고 행렬의 앞쪽 중앙에 받들었다.<ref>{{웹 인용|url=https://encykorea.aks.ac.kr/Article/E0043361|웹사이트=한국민족문화대백과사전|제목=의장기 (儀仗旗)|확인날짜=2026-03-17|출판사=한국학중앙연구원}}</ref>]]
+권력을 잡은 이성계를 중심으로 신흥무인세력, 신진사대부 급진파는 처음에는 국왕을 [[창왕|교]][[공양왕|체]]하고 고려의 국체를 유지하였으나, 결국 공양왕을 폐위시키고 [[태조 (조선)|이성계]]는 국왕으로 즉위하면서 [[고려]]를 멸망시키고 새로운 나라 [[조선]]을 건국하였다. 처음에는 국호를 변경하지 않고 잠시동안 고려로 유지했지만, 나중에는 고려라는 이름을 버리고, 명과의 관계 속에서 국호를 조선이라 정하였다. 국호의 결정은 [[고조선]]을 근거로한 조선과 이성계의 고향에서 유래한 화령(和寧)을 후보로 세우고 명나라에서 결정하는 모양새를 갖추었다. 국호가 조선으로 결정된 것은 [[기자조선]]의 사례를 들어 조선을 중국의 번국으로 인식하고자 하는 명나라와 [[단군조선]] 이래의 독자성을 의식한 신진사대부의 의지가 절충된 것이다. 이에 따라 [[조선 국왕]]은 대외적으로 중국의 책봉을 받는 형태로 재위하였으나 실제로는 독립적인 세습에 의해 계승되었으며, 조선의 국가 제도 역시 독자적인 국풍을 유지하였다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_022_0030_0020_0010_0020 태조 즉위의 승인과 국호개정], 신편한국사, 우리역사넷</ref>
+
+건국 초기 조선은 대내외적으로 불안한 정국이 지속되었다. 외교적으로는 명나라의 [[홍무제]]가 조선의 주권을 인정하지 않으려는 태도를 보였고 내부에서는 [[왕자의 난]]과 같은 분열과 [[두문불출]]과 같은 일부 사대부의 새 왕조에 대한 반감을 다독여야 하였다. 조선은 외교에서는 명과의 사대를 강화하고 내부에서는 왕권의 확립과 분열을 극복하기 위한 활동이 필요하였다. 명나라에 대해서는 [[영락제]]의 즉위 이후 사대 외교 관계가 수립되어 대외적 불안을 해소할 수 있었고, 내부적으로는 민본 사상과 천명을 앞세워 새왕조 건국의 정당성을 강화하였다.<ref>김윤주, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002736762 조선 초기 ‘조선 건국’에 대한 역사 인식의 형성과 추이]〉, 《사학연구》, 2021년, 통권 제142호, pp. 5-42 (38 pages)</ref>
+
+조선의 국서와 외교문서는 국명을 조선국(朝鮮國)으로 표기하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0027596 서계], 한국민족문화대백과사전</ref> 대조선국(大朝鮮國)이라는 명칭은 [[1876년]] [[부산항 조계 조약]] 체결 이후 사용되었다.<ref name='kza_11312017_002'>{{서적 인용|url=http://sillok.history.go.kr/id/kza_11312017_002|제목=고종실록|성=|이름=|날짜=1876년(조선 개국(開國) 485년; 고종 13년) 12월 17일(음력 10월 27일)|권=13권|출판사=|장=부산항 조계 조약을 체결하다|확인날짜=2020-07-18|인용문=竝錄副以地圖, 互鈐印以防他日之紛拏如是。<ins>大朝鮮國</ins>丙子年十二月十七日。東萊府伯洪祐昌印。大日本國 明治十年一月三十日。管理官近藤眞鋤印。}}</ref> 한편 이씨 조선(李氏朝鮮), 또는 이조(李鮮)라는 표현은 [[일제강점기]] 일본의 조선사 정리 사업으로 형성된 것이다. 한국은 해방 이후에도 이 용어를 별다른 비판없이 사용하다가 1970년대 후반에 들어 민족주의적 시각에서 비판하기 시작하였고 최근에는 거의 사용되지 않는다.<ref>[https://www.hani.co.kr/arti/culture/book/40870.html 이조와 조선], 한겨레, 2005년 6월 9일</ref>
+
+== 국체 및 이념 ==
+
+조선은 전제군주적인 국왕이 주권을 행사하는 왕국이었지만 실제 운영은 성리학적 이념에 따른 관료제로 이루어졌다.<ref>이헌창, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002306568 조선왕조의 정치체제: 절대군주제]〉, 《경제사학》, 2017, vol.41, no.3, 통권 65호 pp. 215-272 (58 pages)</ref> 건국 초기에는 많은 부분에서 고려의 제도를 계승하였으나 점차 새로운 국가 제도를 정비하였고 《[[경국대전]]》을 통하여 이를 명문화하였다.<ref name="경국대전_한국민족문화대백과사전" /> 성리학은 유학의 한 갈래로 [[송나라]] 시기 형성되어 한국에 전해졌다. 성립 시기 성리학은 [[양명학]], [[훈고학]] 등의 다른 유학 갈래들과 경쟁하는 이론이었다. 그러나 조선에서는 성리학만을 참된 학문으로 인정하고 유학의 다른 유파들은 배격하였다.<ref>[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002704041 조선 성리학자들의 양명학에 대한 비판적 인식 검토(6)], 한국양명학회, 2021년</ref>
+
+성리학이 독점하는 국가 이념의 수립은 이후  조선 내의 성리학 발달과 함께 [[사림파]]가 형성되는 이념적 배경이 되었다.<ref>김용헌, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001626149 조선전기 사림파 성리학의 전개와 특징]〉, 《국학연구》, 2011년, 통권 제19호, pp. 35-79 (45 pages)</ref> 조선의 정치는 성리학 학파와도 깊게 연결되어 있었고 학파의 수장으로서 자리잡은 유학자는 비록 현직 관료로 있지 않더라도 강한 영향력을 행사하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0026212 산림], 한국민족문화대백과사전</ref> 조선 후기에 들어 [[실학]]을 주장하는 유학자들이 성리학의 한계를 극복하기 위해 다양한 대안을 생각하였으나 그들 역시 성리학의 울타리를 완전히 벗어날 수는 없었다.<ref>[https://encykorea.aks.ac.kr/Article/E0033695 실학], 한국민족문화대백과사전</ref> 한편 성리학의 틀을 벗어나는 [[서학]]이나 [[동학]]과 같은 움직임은 [[사문난적]]으로 배격되었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/사문난적(斯文亂賊) 사문난적], 실록위키</ref><ref>[https://encykorea.aks.ac.kr/Article/E0016865 동학운동], 한국민족문화대백과사전</ref>
+
+== 역사 ==
+조선은 5백여 년 동안 이어진 국가로 그 사이 [[세계의 역사]]는 [[근세]]에서 [[근대]]에 이르는 커다란 변화를 겪었다. 조선 역시 이 기간 동안 안팍의 변화를 겪으며 정치, 경제, 사회, 문화 등의 각 부분에서 시기별로 서로 다른 모습을 보였다. 이에 따라 조선의 시기를 전기와 후기 또는 초기, 중기, 후기로 구분한다.<ref name="시기구분_신편한국사" /> 시기에 대한 구분은 아직 학계 전반에서 명확히 정리되어 있지는 않으나 대략적으로 건국 및 체제 정비가 이루어진 15세기 - 16세기 초반 까지를 초기로 보고, 사림의 등장과 붕당 정치가 형성된 16세기 중반 - 17세기를 중기로 보며, 18세기 초 - 19세기의 시점을 후기로 본다. 이러한 변화는 [[임진왜란]]과 [[병자호란]]의 양란을 기점으로 조선의 시기를 전후 양분하였던 기존의 구분이 지나치게 외적 요인에 의존적이라는 비판에 따른 것이다. 이에 반해 초중후의 삼분 방법은 사림의 등장 등 내적 변화를 주요 원인으로 삼고 있다.<ref name="송웅섭" />
+
+=== 조선 초기 ===
+{{본문|조선 초기}}
+[[파일:Hunmin jeong-eum.jpg|섬네일|세종어제 훈민정음]]
+조선 초기는 정치적으로는 [[이성계]]의 건국에서 《[[경국대전]]》의 완성과 사림의 등장에 따른 각종 [[사화]]가 있었던 시기로 생각할 수 있다.
+
+이성계의 건국은 성리학적 이상에 따른 정치 실현이라는 [[신진사대부]]의 요구와 함께 [[원나라]]가 [[북원]]으로 물러나고 [[명나라]]가 수립되는 국제질서의 변화에 대한 국내 세력의 갈등이 함께 맞물려 일어난 사건이다. 원나라 간섭기가 길어지면서 고려는 원나라의 부마국으로서 왕족과 [[권문세가]] 역시 원나라와 긴밀한 관계에 있었기 때문이다. 북원과 명에 대해 등거리 외교를 펼치던 [[공민왕]]이 시해된 후 고려와 명나라의 관계는 급속히 악화되었고, 고려는 고토회복을 명분으로 요동 정벌을 계획하여 명과의 전쟁을 시도하였다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i304700&code=kc_age_30 위화도회군], 한국사연대기, 우리역사넷</ref> 명나라가 명실상부한 중국의 패자라는 인식 아래 신흥무인세력과 급진적 신진사대부와 손을 잡은 이성계는 [[위화도회군]]을 단행하여 실권을 장악하고 이후 조선을 건국하게 된다.<ref name="위화도회군" />
+
+조선의 건국 초기 새로운 왕조의 정치 질서를 두고 많은 갈등이 벌어졌다. [[왕자의 난]]은 개국공신인 [[정도전]] 등과 왕권 중심의 정치 운영을 주장한 [[조선 태종|이방원]]의 갈등이 원인으로 결국 이방원이 즉위하여 국왕 중심의 정치를 시행하게 되었다.<ref name="조선시대사" />{{참고 쪽|19-20}} 왕권과 신권의 갈등은 이후로도 계속되어 [[세조 찬위]] 역시 이러한 갈등이 배경이 되었다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_022_0020_0030_0020_0010 세조의 왕권강화], 신편한국사, 우리역사넷</ref>
+
+한편, 조선 초기는 각종 제도와 문물을 정비하는 시기였다. [[조선 세종|세종]]은 《[[훈민정음]]》을 반포하는 한편<ref>[https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=11,00700000,11&pageNo=1_1_1_0 국보 훈민정음], 문화재청</ref> 전국을 조사하여 《[[세종실록지리지]]》를 작성하는 등<ref>[https://www.nl.go.kr/NL/contents/N20103000000.do?schM=contView&schOpt1=CA0000000001&schOpt2=CA0000000052&schOpt3=02&schIdSub=CO0000002334 세종실록지리지], 국립중앙도서관</ref> 여러 개혁적인 조치를 단행하였다. 이 시기 [[사군]]과 [[육진]]이 조선의 영토로 편입되어 조선의 영토는 오늘날 한반도의 지리적 경계와 유사하게 되었다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i300200&code=kc_age_30 세종, 여진족을 물리치고 영토를 개척하다], 한국사연대기, 우리역사넷</ref> 조선의 국가 운영을 위한 법전인 《[[경국대전]]》은 세조 시기 준비되어 [[조선 성종|성종]] 즉위 초 반포되었다. 이후 조선은 《[[속대전]]》과 《[[대전회통]]》 등의 보완 체제를 추가하였으나 [[갑오경장]]에 이르러 폐지될 때까지 《경국대전》을 공식적인 법제로서 유지하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0002296 경국대전], 한국민족문화대백과사전</ref>
+
+=== 조선 중기 ===
+[[파일:동래부순절도 (東萊府殉節圖) (cropped).jpg|섬네일|[[임진왜란]] 초기 전투를 묘사한 [[동래부순절도]] ]]
+{{본문|조선 중기}}
+제도의 정비가 일단락 된 성종 시기 조선의 국왕은 안정된 정국의 운영과 함께 강력한 왕권을 발휘할 수 있었다. 그러나 뒤를 이은 [[연산군]]의 폭정은 절제되지 않는 전제군주의 왕권에 대한 반감을 가져왔고 [[중종반정]]이 일어나면서 [[사림파]]가 정치의 중심에 들어서게 되었다.<ref>[https://h21.hani.co.kr/arti/culture/culture_general/52681.html 성종은 성공하고 연산군은 실패한 이유?], 한겨레21, 2022년 10월 9일</ref> 이후 사림파는 재야의 학연을 바탕으로 정치를 주도하게 되었다. 학파와 정치의 연계는 후일 [[붕당]] 형성의 중요한 원인이 된다.<ref name="붕당정치" />
+
+중종반정 이후 정치를 주도한 사림파는 [[조광조]]의 과감한 개혁이 좌절된 후 몇 차례의 [[사화]]를 겪으며 부침이 반복되었으나 결국 조선의 정치 실권을 장악하게 되었다. 사림의 정치주도는 반대적으로 왕권의 제약을 의미하였고 조정의 공식적인 회의인 윤대에서 군약신강(君弱臣强)이란 표현이 등장하기도 하였다.<ref>[https://sillok.history.go.kr/id/kka_10410005_001 심의의 일과 도적을 잡을 방책에 대해 의논하다], 《중종실록》 9권, 중종 4년 10월 5일</ref> 그러나 조선의 국왕은 이론적으로 어떠한 제약도 받지 않는 절대군주였기 때문에 스스로 절제하는 모습을 보임으로써 신료의 지지를 받고자 하였다. 함부로 권력을 휘둘렀을 경우 언제든 반정이 일어나 폐위될 위험이 있었기 때문이다.
+
+사림파가 정치를 주도하게 된 후 사림 내에서는 학파와 인맥에 따라 [[붕당]]이 형성되었다. 먼저 [[동인 (붕당)|동인]]과 [[서인]]의 분열이 있었고, 다시 [[북인]], [[남인]], [[노론]], [[소론]]의 사색정파가 형성되었다. 이들은 정치적 사안의 결과에 따라 정국을 주도하기도 하고 밀려나기도 하는 경쟁적 관계였다.<ref name="붕당정치" />
+
+조선 중기의 가장 큰 사건들 가운데 [[임진왜란]]과 [[정묘호란]], [[병자호란]] 등의 전쟁이 있다. 조선은 전대인 고려 시기와 달리 비교적 안정적인 국제 관계가 지속되는 시기에 놓여있었기 때문에 국경의 자잘한 충돌이나 초기의 [[왜구]] 침입과 같은 소요가 아닌 큰 전쟁은 드물었다. 임진왜란은 비교적 평온하였던 조선 사회를 크게 뒤흔든 전쟁으로 이후 조선의 정치, 사회, 문화에 큰 변화를 가져왔다.<ref>[https://encykorea.aks.ac.kr/Article/E0047674 임진왜란], 한국민족문화대백과사전</ref> 임진왜란 이후 국제 정세 변동기에서 조선의 정치는 다시 왕권과 신권이 갈등하여 [[광해군]]이 폐위되는 [[인조반정]]이 일어나게 된다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/인조반정(仁祖反正) 인조반정], 실록위키</ref>
+
+[[후금]]이 무너진 명나라를 대신하여 중국을 통치하게 된 [[청나라]]의 건국 역시 조선에 큰 영향을 주었다. 후금은 명나라와의 전쟁 이전에 후방인 조선을 억누르고자 정묘호란을 일으켰고 이후 청나라로 이름을 바꾼 뒤 일어난 병자호란에서 조선은 [[정축하성]]으로 청에 굴복하게 되었다.<ref>[https://www.asiatime.co.kr/article/20210224500084#_enliple#_mobwcvr 병자호란의 끝 정축하성⋯ 삼전도의 굴욕], 아시아타임즈, 2021년 2월 24일</ref>
+
+=== 조선 후기 ===
+{{본문|조선 후기}}
+{| class="toccolours" style="float: left; margin-left: 1em; margin-right: 2em; font-size: 85%; background:#white; color:black; width:30em; max-width: 40%;" cellspacing="5"
+|style="text-align: left;"| 강원도 정선군의 한 마을에 어떤 양반이 살고 있었는데 그 양반은 성품이 어질고 글 읽기를 매우 좋아했다. …… 그러나 그 양반은 워낙 집이 가난해서 해마다 나라에서 관리하는 양곡을 꾸어다 먹었는데 그렇게 여러 해를 지내다 보니 어느덧 관가에서 빌려 먹은 양곡이 1000석이 다 되었다.
+
+《[[양반전]]》<ref>[http://contents.history.go.kr/mobile/hm/view.do?levelId=hm_113_0070 박지원의 양반 풍자], 사료로 본 한국역사</ref>
+|}
+
+후기에 들어 조선은 많은 변화를 맞았다. 전후 복구를 위해 발행되기 시작한 [[공명첩]] 등은 신분제의 구분을 흐리게 하였고<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/공명첩(空名帖) 공명첩], 실록위키</ref> 조선 후기 지방의 양반 상당수는 가세가 기울어 일반 백성과 다를 바 없는 몰락 양반으로 잔반(殘班)이라 불렸다.<ref>정진영, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002205493 조선시대 양반들의 경제생활-간찰과 일기를 통해본 일반적고찰]〉, 《고금서연구》, 2017년, 제50호, pp. 129-158 (30 pages)</ref> 한편 [[상평통보]]가 본격적으로 유통되면서 상업 활동과 각종 산업이 발전하였고 비교적 재력있는 양인들이 양반으로 신분상승을 꾀하여 17세기 후반 지역에 따라 10 ~ 20 %의 비율을 보이던 양반의 인구 구성비는 19세기 초에 이르면 30 ~ 80 %까지 크게 증가한다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_034_0020_0010_0010 양반인구의 증가], 신편한국사, 우리역사넷</ref> 양반은 각종 부역과 군역이 면제되었기 때문에 재력 있는 양인은 어떻게든 양반으로 등록되고자 하였다. 조선 후기의 신분제 혼란 중에는 노비 출신 후손이 면천과 공명첩을 통해 양반으로 등록된 경우도 있다.<ref>[https://www.sisain.co.kr/news/articleView.html?idxno=21271 노비에서 벗어나 양반으로], 시사인, 2014년 9월 20일</ref>
+
+[[예송]] 논쟁은 국왕에게도 사대부의 가례(家禮)를 강제하여 국왕 역시 성리학적 예법에 종속된 존재라는 점을 확인하면서 신료들에 의한 관료제가 공고하게 굳어졌다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0100&levelId=tg_003_2740 예송], 교과서 용어해설, 우리역사넷</ref> [[조선 숙종|숙종]] 시기 붕당은 전형적인 정치 활동의 형태로 굳었다. 숙종은 각 정파와 때로 협력하고 때로는 견제하며 정치를 운영하여야 하였다. 숙종은 [[환국]]을 통해 자신이 이러한 정치 상황에서 주도권을 갖고자 하였다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/환국(換局) 환국], 실록위키</ref> [[장희빈]]의 등장과 죽음은 이러한 정치 상황과 밀접한 관련이 있었다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i301700&code=kc_age_30 기사환국], 한국사연대기, 우리역사넷</ref> 숙종 즉위 시기 조선의 붕당은 점차 [[노론]]이 정치 운영에서 막강한 영향력을 발휘하는 형태로 변화하여 갔고 이들의 영향력은 [[조선 경종|경종]] 시기 경종의 아우였던 연잉군을 전례에 없던 왕세제로 봉하게 되면서 절정에 달했다.
+
+[[파일:Bifyu 8.jpg|섬네일|정조 시기 축성된 [[수원 화성]] ]]
+노론의 지지로 즉위한 [[조선 영조|영조]]는 지나치게 막강해진 노론을 견제하고자 [[탕평책]]을 제시하였다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/노론(老論) 노론], 실록위키</ref> 후임인 [[조선 정조|정조]]는 [[사도세자]]의 죽음 이후 왕세손으로서 즉위하였고 정국은 [[벽파]]와 [[시파]]로 나뉘어 있었다. 정조는 왕권이 보다 강화된 형태의 탕평책인 준론 탕평 정책을 실시하여 기존의 붕당 정치는 이에 따라 재편되었다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_032_0020_0030_0010_0010 준론 탕평의 적용], 신편한국사, 우리역사넷</ref> 한편 노론 내부에서는 청나라와의 관계와 지방 양반의 지위 등이 배경이 된 [[호락논쟁]]이 일어나 또 다른 갈등 요소로 작용하였다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_024_0050_0050_0040 호락논쟁의 역사적 의의], 한국문화사, 우리역사넷</ref>
+
+19세기 [[세도정치]]가 들어서며 붕당 정치는 종결되었다. 세도정치는 정조가 왕권의 강화를 목적으로 시작하였으나 정치권력이 혈연을 통한 특정 가문에 집중되면서 많은 부작용을 낳았다.<ref>[https://www.cctoday.co.kr/news/articleView.html?idxno=1064100 "정조가 추진한 왕권강화 정책, 19세기 세도정치로 이어져"], 충청투데이, 2017년 5월 31일</ref> 세도정치 가문으로는 [[안동 김씨]]<ref>윤민경, [https://s-space.snu.ac.kr/handle/10371/132209 세도정치기 안동김문의 정치적 기반 - 국왕, 유력가문과의 관계를 중심으로], 서울대학교</ref>, [[풍양 조씨]] 등이 있다.<ref>[http://www.grandculture.net/dobong/toc/GC04900446 풍양조씨], 디지털도봉문화대전</ref> 60여년 간 지속된 세도정치 시기 조선은 안팍으로 많은 문제에 봉착하여 있었고 [[조선 고종|고종]]이 즉위하여 [[흥선대원군]]이 실권을 잡은 뒤 혁파되었다.<ref>[https://world.kbs.co.kr/service/contents_view.htm?lang=k&menu_cate=history&id=&board_seq=41588&page=37&board_code= 흥선대원군의 개혁], KBS, 2012년 10월 20일</ref>
+
+조선 후기는 한편으로 여러 위기가 고조되던 시기이기도 하였다. 대외적으로는 [[이양선]]이 출몰하기 시작하면서 서구 [[제국주의]]의 영향력이 조선에 까지 미치기 시작하였고<ref>전제훈, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002415699 조선시대 이양선과 해난구조사상 연구]〉, 《한국도서연구》, 2018년, 제30권 제4호, 통권 65호 pp. 1-24 (24 pages)</ref> 대내적으로는 전지구적인 [[소빙기]]의 영향으로 [[경신대기근]]이나 [[을병대기근]]과 같은 기근을 겪었다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_030_0050_0030_0020 소빙기 자연재해와 인구 동향], 신편한국사, 우리역사넷</ref> 여기에 조선의 제도에 따른 모순인 [[삼정의 문란]]이 더해지면서 [[임술농민봉기]]와 같은 [[민란]]이 지속적으로 발생하였다.<ref>서정우 외, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002860576 삼정문란과 조세저항]〉, 《세무학연구》, 2022년, 제39권 제2호, pp. 9-34 (26 pages)</ref>
+
+조선의 내부적 문제를 해결하려는 시도는 [[실학]]의 연구, [[서학]]의 수용, [[동학]]의 수립 등으로 전개되었으나 결국 해법을 찾지 못하다가 [[동학 농민 혁명]]으로 표출되었으나 외세가 개입된 진압으로 실패하였다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i401500&code=kc_age_40 동학농민운동], 한국사연대기, 우리역사넷</ref> 외부적인 문제인 서양의 접근에 대해서도 [[척화비]]를 세우며 강경하게 거부한 흥선대원군의 척화론과 새로운 문물의 수용을 주장한 [[개화파]]의 갈등은 자주적인 해결책을 찾지 못하고 불평등조약인 [[강화도조약]]을 통해 강압적으로 전개되면서 이후 [[위정척사파]]의 등장과 외세에 대한 무조건적인 거부가 일어나는 배경이 되었다.<ref>[https://encykorea.aks.ac.kr/Article/E0001508 강화도조약], 한국민족문화대백과사전</ref>
+
+[[1897년]] 고종의 [[칭제건원론|칭제건원]]으로 국호를 [[대한제국|대한국]]으로 개칭하였다. 이후의 역사를 대한제국으로 분리하는 시각도 있으나, 왕조의 연속성, 그리고 조선에서의 연속성을 자인하는 [[대한국국제]] 제2조<ref name="민백대한국국제">{{웹 인용 |url=https://encykorea.aks.ac.kr/Article/E0014933|제목=대한국국제|성1= 서|이름1= 영희|웹사이트=[[한국민족문화대백과사전]]|출판사=[[한국학중앙연구원]]|확인날짜=2026-02-01}}</ref>의 내용 등을 토대로 대한제국의 역사를 조선사에 포함하는 시각이 강하다.<ref name="민백조선"/><ref name="역사넷연표"/><ref>{{뉴스 인용 |저자=이정철 |제목=이념적인 것과 현실적인 것 |url=https://www.khan.co.kr/article/202311012053005 |뉴스=[[경향신문]] |날짜=2023-11-01 |확인날짜=2026-02-01|인용=조선왕조는 태조 이성계부터 마지막 순종까지 27대 518년 동안 이어졌다.}}</ref><ref>{{뉴스 인용 |저자=온라인 중앙일보 |제목=조선왕조계보, 조선 500년 역사·27명 왕위 계승…한 눈에 보기 |url=https://www.joongang.co.kr/article/18852950 |뉴스=[[중앙일보]] |날짜=2015-10-14 |확인날짜=2026-02-01|인용=조선시대는 1392년부터 1910년까지 518년간 집권했던 왕조로 태조부터 순종까지 27명의 왕이 승계했다.}}</ref>
+
+== 정치 ==
+{{본문|조선의 정치}}
+[[조선의 정치]]는 [[성리학]]을 이념으로 하는 [[중앙집권]]적인 [[관료제]]로 운영되었다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0010 조선 초기의 정치구조], 신편한국사, 우리역사넷</ref> [[조선 국왕]]은 이론적으로 [[절대왕정|전제군주]]였으며 왕권과 관료층의 권한이 긴장과 타협 속에서 조정되어 국정에 반영되었다.<ref>신병주, [http://contents.history.go.kr/mobile/km/view.do?levelId=km_023_0060_0010_0030_0010 조선 왕의 다양한 특성], 한국문화사, 우리역사넷</ref> 조선의 정치 체계와 구조는 《[[경국대전]]》으로 집대성되어 관료 체제가 규정되었고<ref name="경국대전_한국민족문화대백과사전">[https://encykorea.aks.ac.kr/Article/E0002296 경국대전], 한국민족문화대백과사전</ref> 다양한 층위의 논쟁과 갈등 속에 이를 실제적으로 적용하였다. 조선 전기의 주요 갈등은 국왕과 신료 사이의 권력 형성을 두고 일어났고 중기 이후 [[사림파]]의 등장은 [[붕당 정치]]의 발전으로 이어졌다. 이는 후기의 [[호락논쟁]]과 같이 성리학의 이해에 대한 학문적 차이 및 붕당의 인맥, 그리고 실천적인 정치 쟁점 등이 중층적으로 뒤섞인 독특한 정치지형을 만들어내었다.<ref>[http://www.m-economynews.com/news/article.html?no=25772‘타자’(他者)를 어떻게 인정할 것인가… 조선 호락(湖洛)논쟁의 핵심], 이코노미뉴스, 2019년 7월 5일</ref>
+
+=== 왕권과 신권 ===
+{{참고|조선 국왕}}
+[[파일:영조어진.jpg|섬네일|180 px|[[조선 영조|영조]]의 어진]]
+이론적으로 국왕이 주권을 지녔다는 점에서 [[전제군주제]]의 면모를 보이지만, 동시에 신료의 영향력이 막강하게 작용하는 관료제를 운용하였다.<ref>이헌창, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002306568 조선왕조의 정치체제: 절대군주제]〉, 《경제사학》, 2017, vol.41, no.3, 통권 65호 pp. 215-272 (58 pages)</ref> [[양반]]과 [[사대부]]를 기반으로 한 관료제는 국왕과 신료들의 통치 기구를 통하여 정치적 발언권을 가질 수 있었고 그 체제는 《경국대전》에 의해 규정되었다.<ref>[http://contents.history.go.kr/mobile/ta/view.do?levelId=ta_h71_0040_0030_0030_0010 중앙 정치 체제와 지방 행정 조직], 고등학교 국사 7차, 우리역사넷</ref> 국왕이 신료 장악에 실패하면 [[반정]] 등 각종 역모가 발생하였기 때문에 국왕은 절제하는 모습을 보임으로써 신료와 타협하였다. 조선 건국부터 [[신진사대부]]가 정치를 주도함으로써 왕권 견제와 재상권 주도가 두드러졌다.<ref name="조선시대사">홍순민 외, 《조선시대사 1 - 국가와 세계》, 푸른역사, 2015년, {{isbn|979-11-5612-043-8}}</ref>{{참고 쪽|19-20}} 국왕은 여러 차례 왕권 강화를 도모하였으나, 대부분 신하들과 적당한 선에서 협력하였다. 초창기 [[왕자의 난]]은 [[이방석]]을 앞세워 재상중심제를 주장한 [[정도전]]과 국왕의 친정을 주장한 [[태종 (조선)|이방원]]의 충돌이다.<ref name="조선시대사" />{{참고 쪽|20}} [[세조찬위]] 역시 비슷한 충돌의 성격이다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_022_0020_0030_0020_0010 세조의 왕권강화], 신편한국사, 우리역사넷</ref> 조선은 전기-중기-후기에 따라 정치 쟁점과 지형이 변화를 겪었으나 왕권과 신권의 긴장과 타협은 늘 정치의 주요 원동력이었다.
+
+=== 관료제 ===
+{{참고|조선의 과거 제도}}
+조선의 정치는 관료에 의해 운영되었고 이러한 관료의 선발은 주로 [[조선의 과거 제도|과거 제도]]를 통해 이루어졌다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0100&levelId=tg_002_0510&ganada=&pageUnit=10 과거 제도], 교과서 용어해설</ref> 과거는 문과<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0060_0040_0010 문과], 신편한국사, 우리역사넷</ref>, 무과<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0060_0040_0030 무과], 신편한국사, 우리역사넷</ref>, 그리고 각종 기술직을 뽑는 잡과<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0060_0040_0040 잡과], 신편한국사, 우리역사넷</ref>가 있었다. 고려시대부터 이어져 오던 승려 선발 시험인 [[승과]]는 조선 초까지 유지되었으나 [[숭유억불정책]]으로 폐지되었다.<ref>[https://encykorea.aks.ac.kr/Article/E0032156 승과], 한국민족문화대백과사전</ref>
+
+관료의 선발에는 과거 제도 이외에도 유력한 인물이 추천하는 천거, 공신이나 왕족의 자손에게 관직을 하사하는 음서 등의 방법이 있었지만 과거를 통한 선발이 가장 보편적인 방식이었다. 조선의 문인들은 음서 제도에 대해 부정적인 인식을 보였으나 국왕과 고위 관료 모두 자신들의 특권을 유지하기 위한 방편으로 삼았다.<ref>이국진, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002699695 조선시대 문인들의 음서제에 대한 비판적 인식 양상 연구]〉, 《한국한문학연구》, 2021년, 제 81호, pp. 9-54 (46 pages)</ref>
+
+등용된 관리들은 직위에 따라 종9품에서 정1품까지의 18단계에 이르는 [[품계]]가 주어졌다.<ref>[https://www.joongang.co.kr/article/2884169#home 키워드로푸는역사 - 조선시대 품계는 직품+관계], 중앙일보, 2007년 9월 14일</ref> 왕족이나 공신 등에게는 작위가 수여되는 [[봉작]]이 있어 남성 왕족의 경우 군, 대군 등의 작위가 주어졌고 여성 왕족은 공주, 옹주 등의 작위가 주어졌다. 왕비의 아버지에게는 부원군의 작위가 주어졌다. 공신에게도 군의 작위가 주어졌으나 세습되지는 않아 고려 시대의 귀족 신분과는 성격이 달랐다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/봉작(封爵) 봉작], 실록위키</ref>
+
+한편, 조선의 관료제 제일 하부에는 [[아전]]을 비롯한 여러 하급 관료들이 있었다. 이들 상당수는 급료 없이 근무하였고 과거 시험의 응시가 제한되어 [[중인]] 계급을 형성하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0034401 아전], 한국민족문화대백과사전</ref> 조선은 강력한 중앙집권제의 실시를 위해 지방 향리의 경제적 지위를 억압하고자 하였다. 국가의 급료가 없는 향리는 자신 소유의 토지에서 나오는 소출과 함께 읍, 리 단위로 부과되는 세금에 자신의 몫인 읍징분(邑徵分)을 수취하여 경제적 기반으로 삼았다. 향리의 이러한 추가적인 수취는 규정에 없는 임의적인 행위였지만 관행으로서 용납되었다.<ref>[https://encykorea.aks.ac.kr/Article/E0062905#section-8 향리], 한국민족문화대백과사전</ref> 조선 후기에 이르러 향리의 이러한 수탈은 민란의 원인이 되기도 하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0020407 밀양민란], 한국민족문화대백과사전</ref>
+
+=== 붕당정치 ===
+{{본문|붕당정치}}
+조선 중기 이후 [[사림파]]가 정치의 중심에 들어서며 [[붕당]]이 형성되며 [[붕당 정치]]가 발달하였다. 초기에는 이른바 [[훈구파]]와 경쟁하였던 사림파는 몇 차례의 [[사화]]를 겪으며 위기를 맞기도 하였으나 결국 훈구파를 퇴출시키고 조선 정치의 핵심 세력으로 등장하였다. 붕당은 [[동인 (붕당)|동인]]과 [[서인]]의 분화로 촉발되어 이후 [[남인]], [[북인]], [[노론]], [[소론]] 등이로 분화되었고 영조 시기 사도세자의 죽음을 두고 [[벽파]]와 [[시파]]가 생기기도 하였다.<ref>[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_o300300&code=kc_age_30 붕당], 한국사연대기, 우리역사넷</ref> 동인과 서인이 갈라선 붕당의 발생은 조정의 요직을 둘러싼 인사권의 장악이 표면적 이유였으나, 양반 계층의 인구 증가에 비해 관직의 수가 고정되어 있는 현실과 각종 정책의 시행에서의 대립 등이 배경에 있었다.<ref name="붕당정치">[https://encykorea.aks.ac.kr/Article/E0025062 붕당정치], 한국민족문화대백과사전</ref> 한편 이러한 붕당 정치의 발생에는 지속적인 왕권의 약화가 하나의 원인이 되었다. 반정을 통해 추대된 왕의 경우 반정공신의 영향력을 무시하기 어려웠고 임진왜란과 정묘호란, 병자호란을 거치면서는 민심의 이반을 달래기 위해서라도 신료와 타협할 수 밖에 없었기 때문이다.<ref name="조선시대사" />
+
+=== 통치 기구 ===
+{{본문|조선의 통치 기구}}
+조선의 통치 기구는 국왕을 정점으로 지역의 향리에 이르기까지 촘촘하게 구성되어 있었다. 통치기구는 서울과 지방을 나누어 경관직과 외관직으로 구분할 수 있고<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0209&levelId=tg_003_0050&ganada=&pageUnit=10 경관직], 교과서 용어해설, 우리역사넷</ref><ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0105&levelId=tg_003_0460&ganada=&pageUnit=10 외관직], 교과서 용어해설, 우리역사넷</ref> 수행 임무에 따라 국왕의 직할 부서, 의정부 관할 부서, 지방 행정 부서로 구분할 수 있다.
+{|border=0 cellpadding=2 cellspacing=0 style="text-align:center; border-color:gray; font-size:85%;"
+|-
+|width="15px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="40px"|　
+|width="15px"|　
+|-
+|rowspan=20|　
+|colspan=5 rowspan=2|　
+| colspan="4" style="border: 2px solid rgb(0, 0, 153); border-image: none;" height="30px" bgcolor="#eeeeff" |<big>[[조선의 역대 국왕|국왕]]</big>
+|colspan=8 rowspan=2|　
+|rowspan=20 width="10px"|　
+|-
+|colspan=2 style="border-width:0 1px 0 0; border-style:solid;" |　
+|colspan=2 style="border-width:0 0 0 1px; border-style:solid;" |　
+|-
+|rowspan=15 |　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|[[종친부]]
+|colspan=4 style="border-width:0 1px 1px 0; border-style:solid;" |　
+|colspan=4 style="border-width:0 0 1px 1px; border-style:solid;" |　
+|bgcolor=#E1FFE1 colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;" |경연
+|colspan=4 rowspan=5 |　
+|-
+|colspan=2 style="border-width:1px 2px 0 2px; border-style:solid;"|[[돈녕부]]
+|colspan=4 rowspan=2 style="border-width:1px 1px 0 0; border-style:solid;" |　
+|colspan=4 rowspan=2 style="border-width:1px 0 0 1px; border-style:solid;" |　
+|-
+|colspan=2 style="border-width:1px 2px 0 2px; border-style:solid;"|[[충훈부]]
+|colspan=2 |　
+|-
+|colspan=2 style="border-width:1px 2px 1px 2px; border-style:solid;"|[[의빈부]]
+|rowspan=2|　
+|colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;"|[[의금부]]
+|style="border-width:0 1px 1px 0; border-style:solid;" |　
+|style="border-width:0 0 1px 1px; border-style:solid;" |　
+|colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;"|[[승정원]]
+|colspan=3 rowspan=2|　
+|-
+|colspan=2 style="border-width:1px 2px 2px 2px; border-style:solid;"|[[중추부]]
+|style="border-width:1px 1px 0 0; border-style:solid;"|　
+|style="border-width:1px 0 0 1px; border-style:solid;" |　
+|-
+|colspan=3 rowspan=10 style="border-width:0 0 1px 0; border-style:solid;"|　
+|colspan=3 style="border-width:0 1px 0 0; border-style:solid;"|　
+|colspan=6 style="border-width:0 0 0 1px; border-style:solid;"|　
+|colspan=4 rowspan=8 style="text-align:left; border-width:2px 2px 2px 2px; border-style:solid;"|
+''' 지방 행정 조직'''
+* [[한성부]] : 정2품 [[판윤]] (경관직으로 취급)
+* [[개성부]] : 종2품 [[유수 (관직)|유수]]
+* [[팔도|각 도]] 감영 : 종2품 [[관찰사]]
+*  각 [[도호부]] : 종2품 [[부윤]]
+* [[팔도|각 도]] 군영
+: 병영 [[병마절도사]]
+: 수영 [[수군절도사]]
+:
+|-
+|colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;"|[[사헌부]]
+|style="border-width:0 1px 1px 0; border-style:solid;" |　
+|style="border-width:0 0 1px 1px; border-style:solid;" |　
+|colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;"|[[사간원]]
+|colspan=2 rowspan=2|　
+|
+|-
+|style="border-width:1px 1px 0 0; border-style:solid;"|　
+|style="border-width:1px 0 0 1px; border-style:solid;" |　
+|
+|-
+|colspan=3 style="border-width:0 1px 0 0; border-style:solid;"|　
+|colspan=6 style="border-width:0 0 0 1px; border-style:solid;"|　
+|-
+|colspan=2 style="border-width:2px 2px 1px 2px; border-style:solid;"|[[내금위]]
+|style="border-width:0 1px 1px 0; border-style:solid;" |　
+|style="border-width:0 0 1px 1px; border-style:solid;" |　
+|colspan=2 rowspan=2 style="border-width:2px 2px 2px 2px; border-style:solid;"|[[오위도총부]]
+|colspan=2 rowspan=2|　
+|
+|-
+|colspan=2 style="border-width:1px 2px 2px 2px; border-style:solid;"|[[겸사복]]
+|style="border-width:1px 1px 0 0; border-style:solid;"|　
+|style="border-width:1px 0 0 1px; border-style:solid;" |　
+|
+|-
+|colspan=3 rowspan=2 style="border-width:0 1px 0 0; border-style:solid;"|　
+|colspan=6 style="border-width:0 0 1px 1px; border-style:solid;"|　
+|-
+|colspan=6 style="border-width:1px 0 0 1px; border-style:solid;"|　
+|-
+|rowspan=2 style="border-width:0 0 1px 0; border-style:solid;"|　
+|bgcolor=#eeeeff colspan=4 style="border-width:2px 2px 2px 2px; border-style:solid;" height="30px"|<big>[[의정부]]</big>
+|rowspan=2 colspan=7 style="border-width:0 0 1px 0; border-style:solid;"|　
+|rowspan=2 style="border-width:0 0 0 0; border-style:solid;"|　
+|-
+|colspan=2 style="border-width:0 1px 1px 0; border-style:solid;" |　
+|colspan=2 style="border-width:0 0 1px 1px; border-style:solid;" |　
+|-
+|style="border-width:0 1px 0 0; border-style:solid;" |　
+|colspan=3 style="border-width:1px 1px 0 1px; border-style:solid;" |　
+|colspan=3 style="border-width:1px 1px 0 1px; border-style:solid;" |　
+|colspan=3 style="border-width:1px 1px 0 1px; border-style:solid;" |　
+|colspan=3 style="border-width:1px 1px 0 1px; border-style:solid;" |　
+|colspan=3 style="border-width:1px 1px 0 1px; border-style:solid;" |　
+|style="border-width:0 0 0 1px; border-style:solid;" |　
+|-
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[이조 (육조)|이조]]</big>
+|rowspan=2|　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[호조]]</big>
+|rowspan=2|　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[예조]]</big>
+|rowspan=2|　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[병조]]</big>
+|rowspan=2|　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[형조]]</big>
+|rowspan=2|　
+|colspan=2 style="border-width:2px 2px 0 2px; border-style:solid;"|<big>[[공조 (육조)|공조]]</big>
+|-
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[충익부]]<br/>
+・ [[내시부]]<br/>
+・ [[상서원]]<br/>
+・ [[종부시]]<br/>
+・ [[사옹원]]<br/>
+・ [[내수사]]<br/>
+・ [[액정서]]
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[내자시]]<br/>
+・ [[내섬시]]<br/>
+・ [[사도시 (조선)|사도시]]<br/>
+・ [[사섬시]]<br/>
+・ [[군자감]]<br/>
+・ [[제용감]]<br/>
+・ [[사재감]]<br/>
+・ [[풍저창]]<br/>
+・ [[광흥창]]<br/>
+・ [[전함사]]<br/>
+・ [[평시서]]<br/>
+・ [[사온서]]<br/>
+・ [[의영고]]<br/>
+・ [[장흥고]]<br/>
+・ [[사포서]]<br/>
+・ [[양현고]]<br/>
+・ [[오부 (한성부)|오부]]
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[홍문관]]<br/>
+・ [[예문관]]<br/>
+・ [[성균관]]<br/>
+・ [[춘추관]]<br/>
+・ [[승문원]]<br/>
+・ [[통례원]]<br/>
+・ [[봉상시]]<br/>
+・ [[교서관]]<br/>
+・ [[내의원]]<br/>
+・ [[예빈시]]<br/>
+・ [[장악원]]<br/>
+・ [[관상감]]<br/>
+・ [[전의감]]<br/>
+・ [[사역원]]<br/>
+・ [[세자시강원]]<br/>
+・ [[종학]]<br/>
+・ [[소격서]]<br/>
+・ [[종묘서]]<br/>
+・ [[사직서]]<br/>
+・ [[빙고 (관청)|빙고]]<br/>
+・ [[전생서]]<br/>
+・ [[사축서]]<br/>
+・ [[혜민서]]<br/>
+・ [[도화서]]<br/>
+・ [[활인서]]<br/>
+・ [[귀후서]]<br/>
+・ [[사부학당|사학]]<br/>
+・ [[문소전]]<br/>
+・ [[연은전]]<br/>
+・ [[경기 능전]]<br/ >
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[오위]]<br/>
+・ [[훈련원]]<br/>
+・ [[사복시]]<br/>
+・ [[군기시]]<br/>
+・ [[전설사]]<br/>
+・ [[세자익위사]]<br/>
+・ [[세손위종사]]
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[장례원]]<br/>
+・ [[전옥서]]
+|colspan=2 valign=top style="text-align:left; border-width:1px 2px 2px 2px; border-style:solid;"|
+・ [[상의원]]<br/>
+・ [[선공감]]<br/>
+・ [[수성금화사]]<br/>
+・ [[전연사]]<br/>
+・ [[장원서]]<br/>
+・ [[조지서]]<br/>
+・ [[와서]]
+|}
+
+=== 지방 행정 기구 ===
+{{참고|팔도}}
+
+{{Image label begin|image=Administrative_divisions_of_Late_Joseon.png|width=350|float=right|font-size=90%}}&nbsp;<br>
+'''팔도의 위치'''{{Image label|text='''[[경기도]]'''|scale=1|x=120|y=320}}
+{{Image label|scale=1|text='''[[충청도]]'''|x=120|y=375}}
+{{Image label|scale=1|text='''[[경상도]]'''|x=190|y=410}}
+{{Image label|scale=1|text='''[[전라도]]'''|x=115|y=445}}
+{{Image label|scale=1|text='''[[강원도]]'''|x=165|y=300}}
+{{Image label|scale=1|text='''[[평안도]]'''|x=65|y=185}}
+{{Image label|scale=1|text='''[[황해도]]'''|x=65|y=270}}
+{{Image label|scale=1|text='''[[함경도]]'''|x=160|y=135}}
+{{Image label end}}
+
+조선은 전국을 [[팔도]]로 나누어 통치하였다. 서울의 주변은 동양의 오랜 전통에 따라 [[경기도]]로 불렀고, 다른 행정 구역은 그 도에서 가장 대표적인 두 도시의 이름의 머리글자를 합하여 만들었다. 예를 들어 경상도는 [[경주시|경주]]와 [[상주시|상주]]의 앞글자를 붙여 부른 이름이다. 조선 팔도는 아래와 같다.
+
+{| class="toccolours" style="border: 2px solid #aeaeae; margin: 0 0 1em 1em; font-size: smaller; text-align:center;"
+|+  조선 팔도
+! 이름 !! 청사 위치 !! 비고
+|- style="background:#eaeaea;"
+| [[경기도]] || [[경기감영]] || [[돈의문]] 밖에 있다가 [[수원시|수원]]으로 이전
+|- style="background:#eaeaea;"
+| [[평안도]] || [[평양시|평양]] || 
+|- style="background:#eaeaea;"
+| [[함경도]] || [[함흥시|함흥]] || 함길도에서 명칭 변경
+|- style="background:#eaeaea;"
+| [[황해도]] || [[해주시|해주]] ||
+|- style="background:#eaeaea;"
+| [[강원도]] || [[원주시|원주]] ||
+|- style="background:#eaeaea;"
+| [[충청도]] || [[충주시|충주]] || 감영 이전에 따라 충공도, 공청도 등으로 명칭을 변경한 이력 있음
+|- style="background:#eaeaea;"
+| [[전라도]] || [[전주시|전주]] ||
+|- style="background:#eaeaea;"
+| [[경상도]] || [[상주시|상주]] ||
+|}
+
+도 밑으로는 부, 군, 목, 현 등의 하위 지방 행정 구역을 두었다. 이 가운데 부는 특별히 중요한 거점으로 도의 수장인 [[관찰사]]와 같은 [[품계]]인 종2품의 부윤을 파견하였다. 각 하위 지방 행정 구역의 수령은 모두 중앙에서 파견하여 중앙집권적 통치체계를 이루었다.<ref name="도군현_신편">[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_023_0040_0040_0010_0010 도역과 군현 및 면·리 편성], 신편한국사, 우리역사넷</ref> 《경국대전》은 수령의 임기를 5년으로 규정하고 있으나 실제로는 그 보다 교체 시기가 더 짧았다.<ref>[https://encykorea.aks.ac.kr/Article/E0031317 수령], 한국민족문화대백과사전</ref> 지방 행정 구역 수령의 품계는 아래와 같다.<ref name="도군현_신편"/>
+{| class="toccolours" style="border: 2px solid #aeaeae; margin: 0 0 1em 1em; font-size: smaller; text-align:center;"
+|+  지방 행정관의 품계
+! 행정구역 !! 관리의 명칭 !! 품계
+|- style="background:#eaeaea;"
+| 도 || 관찰사 || 종2품
+|- style="background:#eaeaea;"
+| 부 || 부윤 || 종2품
+|- style="background:#eaeaea;"
+| 대도호부 || 부사 || 정3품
+|- style="background:#eaeaea;"
+| 목 || 목사 || 정3품
+|- style="background:#eaeaea;"
+| 도호부 || 부사 || 종3품
+|- style="background:#eaeaea;"
+| 군 || 군수 || 종4품
+|- style="background:#eaeaea;"
+|rowspan="2"| 현 || 현령 || 종5품
+|- style="background:#eaeaea;"
+| 현감 || 종6품
+|}
+
+== 군사 ==
+{{참고|조선군}}
+[[파일:우수영전진도첩의 학익진도.png|섬네일|1780년 무렵 제작된 전라우수영의 《우수영전진도첩》에 수록된 학익진도]]
+
+조선은 원칙적으로 15세 이상 60세 미만의 모든 남성에게 병역의 의무가 있었지만 실제 운영은 매우 복잡하였다. 군역을 실제로 담당하는 정인과 이들의 군역에 필요한 경비를 부담하는 보인의 편성은 조선의 독자적인 병력 운영방식이었다.<ref name="부병제_한국민족문화대백과사전">[https://encykorea.aks.ac.kr/Article/E0024172 부병제], 한국민족문화대백과사전</ref>
+
+=== 병력 ===
+조선의 [[양인]]은 원칙적으로 모두 병역의 의무가 있었다. 군역을 비롯한 각종 부역은 만60세에 종료되어 그 이상의 나이든 사람은 [[노인]]으로 여겼다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_028_0030_0030_0010 누가 노인인가], 한국문화사, 우리역사넷</ref> 군역을 지는 사람들은 다시 정인과 보인을 구분하였다. 실제 군역을 치르는 사람들은 정인으로서 번을 돌아가며 복무하여야 하였고 이들의 복무 비용은 보인을 두어 부담하게 하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0023185 보], 한국민족문화대백과사전</ref> 조선의 병역이 이러한 모양을 띄게 된 것은 고려 시대 있었던 [[군역전]]을 폐지하였기 때문이다. 고려 시대에는 군역전의 산물로서 병력 유지 비용을 충당하였으나 군역전이 없던 조선 전기에는 이를 민간의 부담으로 전환하였다.<ref name="군역_실록위키">[http://dh.aks.ac.kr/sillokwiki/index.php/군역(軍役) 군역], 실록위키</ref> 조선 후기 [[균역법]]의 시행 이후 군역전이 다시 설치되었으나 상비군의 증가와 국방 비용이 늘어나자  재정은 늘 부족하였다.<ref>[https://encykorea.aks.ac.kr/Article/E0076364 군역전], 한국민족문화대백과사전</ref>
+
+조선의 병력은 기본적으로 번을 돌며 근무하는 번상제로 운영되었다.<ref name="군역_실록위키" /> 번의 체계는 군종마다 달랐는데 육군의 경우 8 개의 조로 나뉘어 한 번에 2 개월을 근무하는 8번 2삭상체(八番二朔相遞)였고 [[조선 수군|수군]]은 2번 1삭상체(二番一朔相遞)로 1년 중 6 개월을 근무하여야 하였다. 이때문에 수군이 되는 것을 기피하여 병역의 의무가 있는 양인 중에도 세력이 없는 사람들이 주로 수군이 되었다.<ref name="수군_한국민족문화대백과사전">[http://encykorea.aks.ac.kr/Contents/SearchNavi?keyword=%EC%88%98%EA%B5%B0&ridx=0&tot=193 수군], 한국민족문화대백과사전</ref> 병역은 무척 고된 부역이었기 때문에 되도록이면 기피하고자 하였다.  재력이 있는 양인은 대가를 지불하고 자신을 대신하여 군역을 설 대립(代立)을 세웠으며 결국 국가도 실제 군역 대신 [[군포]]를 납부하는 방군수포(放軍收布)를 용인하게 되었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/방군수포(放軍收布) 방군수포], 실록위키</ref> 군역은 원래 [[양반]]에게도 부가되었으나 점차 특권화 되면서 양반은 군역을 지지 않게 되었다. 양반은 《경국대전》의 학자 육성 조치였던 [[성균관]]과 [[향교]]의 유생에 대한 군역 면제 조치를 이용하였고, 군포로 무관 명예직을 얻어 군역을 대신하기도 하였다. 한량(閑良)은 원래 군역을 지지 않는 사람을 뜻하였던 말이다.<ref>[https://www.joongang.co.kr/article/23870724#home 양반의 병역꼼수 집요했다…나라도 망할뻔한 조선 병역비리], 중앙일보, 2020년 9월 13일</ref>
+
+번상제로 운영되는 병력은 [[오위]]나 [[오군영]]과 같은 중앙군의 경우 전국에서 상번하는 입번군을 받아 운영되었고<ref>http://dh.aks.ac.kr/sillokwiki/index.php/입번군(入番軍) 입번군], 실록위키</ref> 지방의 병영과 수영은 유진군(留鎭軍)을 받아 운영하였다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/유진군(留鎭軍) 유진군], 실록위키</ref> 한편 중앙군은 상시적인 병력이 필요하여 계속하여 근무하는 직업 군인인 장번군(長番軍)을 운영하였다.<ref name="훈련도감_한국사연대기">[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_o301600&code=kc_age_30 훈련도감], 한국사연대기</ref>
+
+병력 유지를 위한 비용은 보인이나 방수군포를 통해 걷는 군포 등으로 충당하였다. 조선 후기 중앙군인 [[오군영]]의 운영을 위해 [[삼수미]]를 별도로 걷었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/삼수미(三手米) 삼수미], 실록위키</ref>
+
+=== 편제 ===
+조선군의 기초 편제는 초(哨)로 대략 100 여 명의 인원으로 구성되어 있었고 초의 예하에는 대(隊)와 오(伍)가 있었다. 가장 작은 규모의 집단은 오로 5 명의 병졸로 이루어졌고 6 개의 오가 모인 대는 30 명 규모였다. 3 개의 대가 모여 하나의 초를 이룬다. 초의 지휘관인 초관은 종9품의 무관이었고<ref>[https://encykorea.aks.ac.kr/Article/E0056949 초관], 한국민족문화대백과사전</ref> 예하의 대와 오의 장은 관리가 아니라 일반 병사에서 가려 뽑은 자들이었다.<ref>[https://encykorea.aks.ac.kr/Article/E0014679 대장], 한국민족문화대백과사전</ref>
+
+5개의 초가 모여 1개의 사(司)를 이루었고 사의 지휘관은 종4품의 [[파총]]이었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/파총(把摠) 파총], 실록위키</ref> 다시 4 개의 사가 하나의 [[군영]]을 이루었다. 군영의 지휘관인 영장(營將)은 정3품이었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/영장(營將) 영장]], 실록위키</ref> 조선 전기의 [[진관제]]에서는 주요거점에 진을 마련하고 진영을 설치하였기 때문에 진영장(鎭營將)이라고도 하였다. [[조선 수군]]의 경우 [[수영 (군사)|수영]]을 따로 설치하였고 지휘관은 [[수군절도사]]였다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/수영(水營) 수영], 실록위키</ref>
+
+조선은 초기에 지방의 주요 거점에 진을 설치하고 지역을 방어하는 진관제를 운영하면서 큰 외적의 침입이 있을 때는 각 진들이 협력하는 [[제승방략]]을 전략으로 삼았다.<ref name="제승방략_용어해설" /> 그러나 [[임진왜란]]을 겪으면서 일시에 침공해 오는 외적을 방어하는데 한계를 겪었고 이후 《[[기효신서]]》에 따른 [[삼수병]]의 육성과 중앙군의 강화를 추진하였다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0200&levelId=tg_003_1840&ganada=&pageUnit=10 삼수병], 교과서 용어해설, 우리역사넷</ref> 조선 후기 중앙군으로는 [[훈련도감]]을 비롯한 [[오군영]]을 두었고 각 지에는 [[속오군]]을 비롯한 지방군을 두어 방어하게 하였다.
+
+== 경제 ==
+{{본문|조선의 경제}}
+[[파일:Sangpyeongtongbo 01.jpg|섬네일| [[상평통보]]는 조선의 대표적 화폐이다.]]
+[[조선의 경제]]는 [[농업]] 중심의 자급적 지역 경제를 기반으로 한 가운데 개인 간의 호혜를 바탕으로한 선물과 부조, 국가의 조세 수취와 자원의 공적 분배와 함께 시장에서 이루어지는 상업 경제가 혼재되어 있었다.<ref name="조선시대사">홍순민 외, 《조선시대사 1 - 국가와 세계》, 푸른역사, 2015년, {{isbn|979-11-5612-043-8}}</ref>{{참고 쪽|175-192}} 이러한 상황은 이전 왕조인 [[고려]]가 국제 무역을 비롯한 상업 활동에 적극적이었다는 점과 비교된다.<ref name="조선 초기의 경제구조">[http://contents.history.go.kr/front/nh/view.do?levelId=nh_024_0010 조선 초기의 경제구조], 신편한국사, 우리역사넷</ref>
+
+경제 활동은 크게 보아 [[생산]]과 [[소비]], 그리고 둘 사이를 연결하는 교환·유통을 담당하는 [[상업]]으로 구분지어 생각할 수 있다. 조선은 중기 이전까지 생산은 농업을 중심으로 한 자급 체계를 중심으로 진행되었고 소비는 많은 부분이 상호 호혜에 의존하였다. [[유희춘]]의 《[[미암집]]》에는 별다른 댓가 없이 선물로서 받은 물품이 총 2,855 회 기록되어 있다.<ref name="조선시대사" />{{참고 쪽|175-176}} 조선의 호혜 경제는 전기에는 개인간의 친분에 의한 선물의 형태로 진행되다가 후기로 들면 [[계 (조직)|계]]나 [[향약]], [[두레]] 등의 집단에 의한 공동 부조의 성격이 강화되었다.<ref>조영준, 〈[https://s-space.snu.ac.kr/bitstream/10371/82280/1/조선후기_조직의_賻儀와_경제적_성격.pdf 조선후기 조직의 賻儀와 경제적 성격]〉, 《규장각》, 제40호, 2009년</ref> 이러한 관행은 오늘날에도 결혼이나 장례에 부의금을 내는 형태로 [[한국 문화]]에 남아있다.<ref name="조선시대사" />{{참고 쪽|176}}
+
+조선은 농업 중심 국가로서 토지는 가장 큰 자산이자 경제 기반이었다. 조선의 국토는 이론적으로 [[조선 국왕|국왕]]이 최종적인 주인으로서 몰수와 배분 등의 처분을 내릴 수 있었지만 고려 말 [[공민왕]] 시기의 과전법으로 사유지가 재분배 된 이후<ref name="조선 초기의 경제구조" /> 조선 초까지 매매가 금지되던 토지는 [[조선 세종|세종]] 대에 이르러 거래가 인정되었다. 이는 당시 이미 정착된 토지 거래 관행을 국가가 인정한 것이다. 경작지의 주인인 전주(田主)는 자신의 토지를 국가의 아무런 규제 없이 매각하거나 증여, 또는 상속할 수 있었다.<ref>[http://contents.history.go.kr/front/km/view.do?levelId=km_027_0050_0050_0010 토지 소유 관계의 변화], 한국문화사, 우리역사넷</ref>
+
+조선의 공업은 크게 보아 관청에서 자신이 필요한 물품을 제조하며 여유분을 시장에 유통하는 경우와 전문적인 장인이 제작하여 판매하는 경우로 나눌 수 있다. 조선은 각종 물품을 제조하는 공장(工匠)을 《공장안》(工匠案)에 등록시켜 관영 수공업 체제로 흡수하였다. 그러나 중기 이후 관청에 등록되지 않은 장인의 생산과 판매를 묵인함으로써 관영 수공업은 점차 민영 수공업 체제로 전환되었다.<ref name="공장">[https://encykorea.aks.ac.kr/Article/E0004428 공장], 한국민족문화대백과사전</ref>
+
+조선은 상업 활동에 대한 규제가 엄격하였다. 국가가 지정한 품목은 [[육의전]] 등의 시전을 통해서만 공급되었고 사사로이 장사를 하는 난전은 [[금난전권]]으로 금지되었다. 금난전권은 조선 후기까지 유지되다가 [[조선 정조|정조]] 시기 [[신해통공]]으로 폐지되었다.<ref name="신해통공">[http://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i304000&code=kc_age_30 신해통공], 한국사 연대기, 우리역사넷</ref> 조선 중기까지 국제 무역은 중국과의 거래는 사신 행차와 함께 동행하는 공무역이 주를 이루고 일본과의 거래는 [[왜관]]을 통하여 이루어졌다. 이러한 구조에서는 [[역관]]과 같은 관리가 자신의 직위를 이용하여 막대한 부를 거머쥘 수 있었다.<ref>[http://contents.history.go.kr/front/ht/view.do?levelId=ht_005_0020_0010 최상층 중인 역관과 의관], 주제로 본 한국사, 우리역사넷</ref> 그러나 임진왜란 이후 일본과의 공식적 무역 거래는 크게 감소하였고 중국과는 공무역 이외에도 사무역이 성행하면서 [[경강상인|경상]], [[송상]], [[만상]]과 같은 상인 조직이 출현한다.<ref>노혜경, 노태협,〈[https://preview.kstudy.com/W_files/kiss5/29800648_pv.pdf 경상(京商)과 송상(松商)의 상거래 유통망에 관한 비교 연구] {{웹아카이브|url=https://web.archive.org/web/20231015025530/https://preview.kstudy.com/W_files/kiss5/29800648_pv.pdf}}〉, 《경영사학》 제25집 제2호(통권 54호), 2010년</ref>
+
+조선은 상업의 비교적 늦은 발달과 현물화폐 사용의 일상화로 [[주화]] 역시 후기에 들어서야 일반화 되었다. 조선 중기까지 화폐 발행이 제대로 이루어지지 않은 것은 무엇보다 주화를 제작할 구리가 부족한 이유가 컸다. 이러한 문제는 일본에서 대규모 구리 광산이 개발되어 조선의 구리 수입이 원활해진 뒤에야 해결되었다.<ref name="왜동">[http://dh.aks.ac.kr/sillokwiki/index.php/왜동(倭銅) 왜동], 실록위키</ref> [[조선 숙종|숙종]] 이후 발행된 [[상평통보]]는 조선의 대표적 화폐가 되었다.<ref name="동전의_보급">이헌창, 〈[http://contents.history.go.kr/mobile/km/view.do?levelId=km_008_0040_0020_0030 동전의 보급]〉, 한국문화사, 우리역사넷</ref>
+
+== 교통 ==
+{{본문|조선의 교통}}
+조선은 대규모 운송을 [[수운]]에 의지하였고 주요 운송수단은 [[조운선]]이었다. 육로는 9-10 개의 간선 도로가 있었고 [[역참]]을 두어 국가의 통신에 사용하였다.
+=== 도로 ===
+[[파일:Main roads of Joseon.svg|섬네일|조선의 도로망|300px]]
+《[[증보문헌비고]]》에는 9개의 간선 도로가, 《[[대동지지]]》에는 10개의 간선 도로가 기록되어 있다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_016_0040_0030_0010 물자 유통을 위한 전국의 도로망은 얼마나 되었을까], 한국문화사, 우리역사넷</ref>
+
+{| class="toccolours" style="border: 2px solid #aeaeae; margin: 0 0 1em 1em; font-size: smaller; text-align:center;"
+|+  조선의 간선 도로
+! 이름 !! 시점 !! 종점 !! 주요 경로 !! 비고
+|- style="background:#eaeaea;"
+|style="width:10em;" | 제1로 <br /> 연행로
+|style="width:6em;" | [[돈의문]]
+|style="width:6em;" | [[의주군|의주]] || 한양 돈의문-[[홍제원]]-[[고양시|고양]]-[[파주시|파주]]-[[장단군|장단]]-[[개성시|개성]]-[[금천군|금천]]-[[평산군|평산]]-차령-금교-서흥-일수-봉산-동선령-사인암-[[황주군|황주]]-구현-중화-대동강-[[평양시|평양]]-순안-숙천-[[안주시|안주]]-가산-정주-곽산-선천-철산-용주-[[의주시|의주]] || 중국과의 교통로
+|- style="background:#eaeaea;"
+| 제2로 <br /> 관북로 || [[흥인지문]] || 함경북도 서수라 || 한양-다락원(樓院)-만세교-김화-금성-회양-철령-안변-원산-문천-고원-영흥-정평-함흥-북청-이성(利城)-마운령-마천령-길주-명천-경성-부령-무산-회령-종성-온성-경원-경흥-서수라 ||
+|- style="background:#eaeaea;"
+| 제3로 || 흥인지문 || 강원도 평해 || 한성-망우리-평구역-양근-지평-원주-안흥역-방림역-진부역-횡계역-대관령-강릉-삼척-울진-평해 ||
+|- style="background:#eaeaea;"
+| 제4로 || [[숭례문]] || [[부산광역시|부산]] || 한양-한강-판교-용인-양지-광암-달내(達川)-충주-조령-문경-유곡역(幽谷驛)-낙원역(洛原驛)-낙동진(洛東津)-대구-청도-밀양-황산역-양산-동래-부산 ||
+|- style="background:#eaeaea;"
+| 제5로 || 숭례문 || [[통영시|통영]] || 한양-한강-판교-용인-양지-광암-달내(達川)-충주-조령-문경-유곡역-함창-상주-비천-성주-현풍-상포진(上浦津)-칠원-함안-진해-고성-통영 ||
+|- style="background:#eaeaea;"
+| 제6로 || 숭례문 || 통영 || 한양-동작나루-과천-미륵당-유천(柳川)-청호역(菁好驛, 수원)-진위-성환역(成歡驛)-천안-차령-공주-노성-은진-여산-삼례-전주-오수역(獒樹驛)-남원-운봉-함양-진주-사천-고성-통영 ||
+|- style="background:#eaeaea;"
+| 제7로 || 숭례문 || [[제주특별자치도|제주]] || 한양-제6로-삼례역-금구-태인-정읍-장성-나주-영암-해남-관두량-바닷길 (海路)-제주 || 
+|- style="background:#eaeaea;"
+| 제8로 || 숭례문 || [[보령시|보령]] <br /> 충청수영 || 한양-제6로-소사-평택-요로원(要路院)-곡교천(曲橋川)-신창-신례원(新禮院)-충청 수영 ||
+|- style="background:#eaeaea;"
+| 제9로 || [[돈의문]] || [[강화도]] || 한양-양화도-양천-김포-통진-강화 ||
+|}
+
+=== 역참 ===
+{{본문|역참}}
+[[파일:오마패.JPG|섬네일|마패]]
+조선은 주요 요지에 [[역참]]을 두어 국가에 필요한 육로 교통 시설로 이용하였다. 역참은 왕명과 공문서의 전달, 사신 왕래에 따른 영송과 접대, 공공 물자의 운송, 통행인의 규찰 등을 담당하였다. 고려 시대부터 이어져온 교통 시설로 조선 시대에는 [[조선 세조|세조]] 기기 체제가 정비되어 41 역도에 543 속역이 존재하였다. 역참의 관리를 위해 군역을 대신하는 역민을 두었고 역사를 두어 사무를 보게 하였다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/역참(驛站) 역참], 실록위키</ref> 공무를 위해 움직이는 관리는 [[마패]]를 지니고 역참에서 말의 지급과 교환을 요청할 수 있었다.<ref>[http://dh.aks.ac.kr/sillokwiki/index.php/마패(馬牌) 마패], 실록위키</ref>
+
+=== 수운 ===
+한반도는 산지가 많아 근대 이전 시기 원활한 육상 교통을 확보하기가 어려웠다. 특히 많은 양의 곡물을 한 번에 운송하는 것은 [[수운]]에 의지하여야 하였다. 조선은 전국의 교통 요지에 [[조창 (기관)|조창]]을 설치하여 인근의 세곡을 저장하고 한양까지는 [[조운선]]을 이용하여 운송하였다. 조운선이 이용한 수로는 크게 보아 서해안을 이용하는 해로와 한강을 이용하는 수로가 있었다. 경상도, 전라도의 세곡은 낙동강과 영산강 등을 이용하여 바다로 나온 뒤 서해안을 따라 북상하고 다시 한강 하구를 이용하여 한양에 닿았다. 한편 원주, 충주 등의 내륙지는 한강을 이용한 수운이 이루어졌다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_024_0060_0030_0010_0020 조창의 설치와 관리], 신편한국사, 우리역사넷</ref>
+
+== 사회 ==
+{{참고|조선의 사회제도}}
+
+조선은 [[왕족]], [[양인]], [[천민]]의 구분이 있는 [[신분제]] 사회였다. 조선의 공식적 [[신분제]]는 [[양인]]과 [[천민]]만을 구분하는 [[양천제]]였으나<ref name="신분제개편_신편한국사" /> 실제로는 [[양반]], [[중인]], [[양인]], [[천민]] 등으로 세분화 되어 있었다.<ref name="신분_한국민족문화대백과사전" /> 조선의 신분제는 세부 신분에 대한 명확한 구분도 없고 각자가 맡은 직업인 직역이 고정되어 있던 것도 아니란 점에서 이웃한 [[일본]]의 신분제와 달랐고, 실제로 별다른 신분의 구분이 없던 중국의 제도와도 달랐다. 조선의 신분제는 명시적으로 규정되지는 않았으나 관습적으로 작동하는 많은 제도와 연결되어 있었다.<ref>미야지마 히로시 , 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000887034 조선시대의 신분, 신분제 개념에 대하여]〉, 《대동문화연구》, 2003년, 통권 제42호, pp. 289-308 (20 pages)</ref>
+
+양반은 세대를 거듭하여 관료를 담당함으로써 스스로 특권화된 계층으로 [[혼인]], 학연 등을 기반으로 다른 계층과 구분되는 [[사회 계급]]을 형성하였다.<ref>[http://contents.history.go.kr/mobile/nh/view.do?levelId=nh_025_0020_0030_0010 양반의 개념], 신편한국사, 우리역사넷</ref> 중인은 지방의 [[향리 (관리)|향리]]를 비롯하여 의원, 역관 등의 기술직에 종사하는 계층으로 이들의 신분 상승은 매우 제한적이었다.<ref>[http://contents.history.go.kr/front/ht/view.do?levelId=ht_005_0020_0010 최상층 중인 역관과 의관], 주제로 본 한국사, 우리역사넷</ref> 인구의 대다수를 차지하던 양인은 주로 농사에 종사하였으며 각종 세금의 징수, 국가 노역의 동원, 병역의 부담 등을 떠안았다.<ref>[https://encykorea.aks.ac.kr/Article/E0035708 양인], 한국민족문화대백과사전</ref> 조선의 천민은 전대인 [[고려]] 시기의 향, 소, 부곡 등의 경우와 달리 지역 전체가 천민으로 지정되는 경우는 없었으나 여전히 사회의 일부를 이루고 있었다. 관청에 소속된 [[관노]]나 개인의 종으로 부려진 사노비와 같은 [[노비]], [[백정]]과 같은 특수한 직업을 지닌 사람, [[남사당]]과 같은 재인(才人) 등이 천민에 속했다.<ref>[https://encykorea.aks.ac.kr/Article/E0055997 천인], 한국민족문화대백과사전</ref> 이러한 신분의 구분은 [[갑오경장]]을 계기로 공식적으로 혁파되었으나<ref>[http://contents.history.go.kr/mobile/hm/view.do?levelId=hm_133_0010 갑오개혁기 신분제와 사회관습 개혁안], 사료로 본 한국사, 우리역사넷</ref> 사회의 차별은 20세기 초까지도 남아있었다.<ref>[http://contents.history.go.kr/front/tg/view.do?treeId=0202&levelId=tg_004_2020&ganada=&pageUnit=1 형평사 운동], 교과서 용어해설, 우리역사넷</ref>
+
+결혼과 가족의 구성에서 [[일부일처제]]가 원칙이었으나 재력이 있는 남성의 경우 [[첩]]을 두는 경우가 많았다. [[결혼]]은 개인 간의 결합이라기 보다 [[가문 (사회)|가문]]의 결합으로 이해되었기 때문에 공식적인 [[아내]]는 오직 한 명만이 인정되었고 중혼할 경우 처벌받았지만, 첩의 경우에 대해서는 별다른 제약이 없었다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_001_0050_0030_0030_0010 첩을 들이는 이유], 한국문화사, 우리역사넷</ref> 양반의 경우 결혼은 인생의 주요 통과의례인 [[관혼상제]] 가운데 하나였고 가문이 결정한 바에 따라 이루어졌다. 그러나 첩을 들이는 것은 남성이 주도권을 행사하였다. 조선 초기에는 본처가 새로 들인 천민 출신의 첩을 살해하는 등 양반 여성의 저항도 상당하였으나 중기인 [[조선 중종|중종]] 시기 국가의 강력한 개입으로 이러한 행위가 처벌되면서 처의 반발은 제한적일 수 밖에 없게 되었다.<ref>강명관, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002519125 조선전기 사족여성(士族女性)의 비녀(婢女) 살해]〉, 《여성학연구》, 2019년, 제 29호, 제 2 호(통권 46호), pp. 173-204 (32 pages)</ref>
+
+{| class="toccolours" style="float: left; margin-left: 1em; margin-right: 2em; font-size: 85%; background:#white; color:black; width:30em; max-width: 40%;" cellspacing="5"
+|style="text-align: left;"| “쇼인이 평ᄉᆡᆼ 셜운 바ᄂᆞᆫ, 대감 졍긔로 당당ᄒᆞ온 남ᄌᆡ 되여ᄉᆞ오니 부ᄉᆡᆼ모휵지은이 깁ᄉᆞᆸ거ᄂᆞᆯ, 그 부친을 부친이라 못ᄒᆞ옵고, 그 형을 형이라 못ᄒᆞ오니 엇지 사ᄅᆞᆷ이라 ᄒᆞ오리잇가.”
+
+《홍길동전》
+|}
+첩은 양인을 맞이하는 경우도 있었지만 [[기생|관기]]와 같은 천민을 맞이하고 면천시키는 경우도 있었다. 조선은 [[종모법]]으로 어머니의 신분이 자식에게 대물림 되었기 때문에 천민 여성에게서 태어난 자식은 천민으로 등록되었다. 처에게서 태어난 적자와 첩에게서 태어난 서자 사이에는 차별이 존재하였다.<ref>[http://contents.history.go.kr/front/km/view.do?levelId=km_035_0060_0010_0010 혈통 또는 신분의 중요성], 한국문화사, 우리역사넷</ref> 첩이 천민일 경우 자식도 천민이었기 때문에 "아버지를 아버지라 부르지 못하는"<ref>[[:s:홍길동전 30장 경판본]], 위키문헌</ref>경우도 많았다. [[적서 제도|적서차별]]은 조선시대 양반 사회의 고질적인 문제로 폐단이 끊임없이 거론되었지만 결국 없어지지 않았다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_028_0040_0040_0030_0010 적서의 문제], 한국문화사, 우리역사넷</ref>
+
+조선은 중기를 넘기면서 점점 더 [[가부장제]] 모습을 보였다. 조선 초기 양반 사이에서 상속과 제사의 봉행에는 남녀 차별이 없었으나 어느 시점에서 여성이 배제되었다. 조선 후기에 이르면 결혼한 여성은 "출가외인"으로 취급되었다.<ref>윤진숙, 〈[https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001797366 조선시대 균분상속제도와 그 의미]〉, 《법철학연구》, 2013년, 제 16 권, 제 2 호, pp. 273-292 (20 pages)</ref> 성리학적 윤리의 강조는 여성이 남편과 사별한 이후에도 재혼하지 못하도록 하였으며<ref>[https://ncms.nculture.org/ceremonial/story/1652 제약이 많았던 조선시대의 혼인풍속], 생활N문화</ref>, 심지어 남편을 따라 죽는 순사(殉死)를 조장하는 분위기마저 있었다.<ref>[https://encykorea.aks.ac.kr/Article/E0037036 열녀], 한국민족문화대백과사전</ref> 그러나 이러한 엄격한 가부장제적 가족 구성은 지역마다 편차가 있었으며 양반이 아닌 사람들은 보다 이혼이나 재혼이 자유로기 때문에 조선 전체에 걸쳐 일률적으로 시행되는 강력한 제도는 아니었다는 주장이 있다.<ref>[https://weekly.donga.com/culture/article/all/11/66816/1 조선 후기 여성사 다시 써야 할 판], 주간동아, 2005년 1월 5일</ref>
+
+== 문화 ==
+{{본문|조선의 문화}}
+[[파일:Ogokbap namul bureom.jpg|섬네일|[[정월대보름]]에 먹는 오곡밥과 나물, 부럼]]
+[[문화]]는 한 사회의 생활 양식 전반을 일컫는 개념으로<ref>Tylor, Edward. (1871). Primitive Culture. Vol 1. New York: J.P. Putnam's Son</ref> 조선 역시 [[의식주]]를 비롯한 사회 여러 분야에서 독특한 문화를 형성하였다. 조선의 문화 가운데 상당수는 오늘날 [[한국 문화]]의 바탕이 되었다.<ref>[https://encykorea.aks.ac.kr/Article/E0020149 민속], 한국문화대백과사전</ref> 한반도를 비롯한 중국, 일본을 포함한 동아시아는 지리적으로 이웃하고 있고 삼국시대 이래로 계속하여 서로 교류하여 상당한 문화적 유사성을 보이면서도 각자 독자적인 발전을 통한 독특한 문화를 이루었다.<ref>[https://m.khan.co.kr/culture/culture-general/article/202010261637001#c2b 한국, 한국인의 정체성?…한중일 3국의 역사문화 속에서 찾다], 경향신문, 2020년 10월 26일</ref>
+
+오늘날 [[한복]]의 모습은 조선 후기에 정형화 된 것이다.<ref>[http://www.hanajudan.com/page/page6 한복의 의미와 역사], 김영희 우리옷</ref> 조선의 의복은 [[철릭]]의 경우와 같이 같은 형태의 옷이라도 시기에 따라 차츰 다른 모습을 보였다.<ref>[https://encykorea.aks.ac.kr/Article/E0056124 철릭], 한국민족문화대백과사전</ref> [[한국 요리|한식]]의 경우 보다 다양한 요소들의 혼합과 발전을 보인다. 조선 중기 이후 [[고추]]와 같은 외래 향신료가 보급되면서 [[김치]] 역시 큰 변화를 겪게 되었다.<ref>[http://contents.history.go.kr/mobile/km/view.do?levelId=km_012_0070_0010_0070 김치의 혁명], 한국문화사 , 우리역사넷</ref> 전통적인 주거 공간인 [[한옥]]은 지역에 따라 환경에 적응하여 발전하였다. 추운 겨울이 긴 중부 및 북부의 한옥은 마당을 가운데 두고 사방으로 집을 짓는 폐쇄적인 모습을 보이고 더운 여름이 긴 남부의 한옥은 일자(一字) 모양의 개방적인 구조에 너른 마루를 지녔다.<ref>[https://ncms.nculture.org/house/story/5975 한국 가옥의 지역별 특징], 지역N문화</ref>
+
+사회적 관계의 변화나 경제의 변화 역시 문화의 변화를 가져왔다. 시를 짓고 문집을 만드는 일은 조선 초기 및 중기까지 주로 양반의 문화였지만, 후기에 들면 양민들이나 천민들도 문학 활동을 하게 되었다. [[서당]]이 일반화되면서 서민들도 교육을 받을 수 있는 기회가 확산되었고, 한글 소설 등이 널리 유행하면서 독자층도 늘었기 때문이다. [[탈춤]], [[판소리]]와 같은 새로운 문화는 서민들과 밀접한 관계 속에서 발전하여 양반들의 것과는 다른 서민들의 바램을 담고 있었다.<ref>[https://if-blog.tistory.com/5334 조선 후기의 서민문화], 교육부 공식 블로그</ref>
+
+조선은 각종 [[절기]]와 [[명절]]에 따른 [[세시풍속]]을 지니고 있었다. 특히 [[설날]], [[정월대보름]], [[한식 (절기)|한식]], [[단오]], [[추석]], [[동지]] 등의 절기에 여러 가지 놀이를 즐겼다. 이 가운데 몇몇은 오늘날에도 여전히 [[한국인]]의 주요 풍속으로 남아있다.<ref>[http://www.grandculture.net/jindo/toc/GC00500815 세시풍속], 디지털진도문화대전</ref>
+
+== 연표 ==
+{{본문|조선 시대 연표}}
+조선 시대의 대표적인 사건에 대한 연표는 아래와 같다.
+
+{| class="toccolours" style="border: 2px solid #aeaeae; margin: 0 0 1em 1em; font-size: smaller; text-align:center;"
+|+  조선시대 연표
+! 국왕 !! 연도 !! 사건
+|- style="background:#eaeaea;"
+|rowspan="3" | [[조선 태조|태조]] || 1392년 || 건국
+|-
+|- style="background:#eaeaea;"
+|1394년 || 한양 천도
+|- style="background:#eaeaea;"
+|1398년 || |제1차 왕자의 난
+|- style="background:#eaeaea;"
+| [[조선 정종|정종]] || 1400년 || 제2차 왕자의 난
+|- style="background:#eaeaea;"
+| [[조선 세종|세종]] || 1446년 || [[훈민정음]] 반포
+|- style="background:#eaeaea;"
+| [[조선 세조|세조]] || 1455년 || [[세조찬위]]
+|- style="background:#eaeaea;"
+| [[조선 예종|예종]] ||               ||                      
+|- style="background:#eaeaea;"
+| [[조선 성종|성종]] || 1485년 || 《[[경국대전]]》 완성
+|- style="background:#eaeaea;"
+| [[연산군]] || 1498년 || [[무오사화]]
+|- style="background:#eaeaea;"
+|rowspan="2" | [[조선 중종|중종]] || 1506년 || [[중종반정]]
+|- style="background:#eaeaea;"
+| 1519년 || [[기묘사화]]
+|- style="background:#eaeaea;"
+|rowspan="2" | [[조선 명종|명종]] || 1555년 || [[을묘왜변]]
+|- style="background:#eaeaea;"
+|1559년 || [[임꺽정]] 출몰
+|- style="background:#eaeaea;"
+|rowspan="4" | [[조선 선조|선조]] || 1583년 || [[이탕개의 난]]
+|- style="background:#eaeaea;"
+| 1592년 || [[임진왜란]] 발발
+|- style="background:#eaeaea;"
+| 1594년 || [[훈련도감]] 설치
+|- style="background:#eaeaea;"
+| 1597년 || [[정유재란]] 발발
+|- style="background:#eaeaea;"
+|rowspan="3" | [[광해군]] || 1608년 || [[창덕궁]] 준공
+|- style="background:#eaeaea;"
+| 1617년 || [[인목대비]] 폐비
+|- style="background:#eaeaea;"
+| 1619년 || [[강홍립]] 청에 투항
+|- style="background:#eaeaea;"
+|rowspan="4" | [[조선 인조|인조]] || 1623년 || [[인조반정]]
+|- style="background:#eaeaea;"
+| 1624년 || [[이괄의 난]]
+|- style="background:#eaeaea;"
+| 1627년 || [[정묘호란]]
+|- style="background:#eaeaea;"
+| 1636년 || [[병자호란]]
+|- style="background:#eaeaea;"
+|rowspan="2" | [[조선 현종|현종]] || 1659년 || 기해[[예송]]
+|- style="background:#eaeaea;"
+| 1674년 || 갑인예송
+|- style="background:#eaeaea;"
+|rowspan="4" | [[조선 숙종|숙종]] || 1680년 || [[경신환국]]
+|- style="background:#eaeaea;"
+| 1689년 || [[기사환국]]
+|- style="background:#eaeaea;"
+| 1694년 || [[갑술환국]]
+|- style="background:#eaeaea;"
+| 1712년 || [[백두산 정계비]] 세움
+|- style="background:#eaeaea;"
+|rowspan="5" | [[조선 영조|영조]] || 1727년 || [[정미환국]]
+|- style="background:#eaeaea;"
+| 1728년 || [[이인좌의 난]]
+|- style="background:#eaeaea;"
+| 1736년 || 《[[속대전]]》 간행
+|- style="background:#eaeaea;"
+| 1762년 || [[무고의 옥]]
+|- style="background:#eaeaea;"
+| 1772년 || [[탕평책]] 실시
+|- style="background:#eaeaea;"
+|rowspan="3" | [[조선 정조|정조]] || 1776년 || [[규장각]] 설치
+|- style="background:#eaeaea;"
+| 1780년 || [[홍국영]] 축출
+|- style="background:#eaeaea;"
+| 1791년 || [[신해박해]], [[신해통공]]
+|- style="background:#eaeaea;"
+| [[조선 순조|순조]] || 1811년 || [[홍경래]]의 난
+|- style="background:#eaeaea;"
+| [[조선 헌종|헌종]] || 1846년 || 프랑스 세실제독 함대가 국서 전달
+|- style="background:#eaeaea;"
+|rowspan="2" | [[조선 철종|철종]] || 1860년 || [[동학]] 탄생
+|- style="background:#eaeaea;"
+| 1862년 || [[임술농민봉기]]
+|- style="background:#eaeaea;"
+|rowspan="10" | [[조선 고종|고종]] || 1866년 || [[병인박해]]
+|- style="background:#eaeaea;"
+| 1866년 || [[제너럴 셔먼호 사건]]
+|- style="background:#eaeaea;"
+| 1867년 || [[경복궁]] 재건
+|- style="background:#eaeaea;"
+| 1871년 || [[신미양요]]
+|- style="background:#eaeaea;"
+| 1876년 || [[강화도 조약]]
+|- style="background:#eaeaea;"
+| 1882년 || [[임오군란]]
+|- style="background:#eaeaea;"
+| 1884년 || [[갑신정변]]
+|- style="background:#eaeaea;"
+| 1894년 || [[동학 농민 혁명]], [[갑오경장]]
+|- style="background:#eaeaea;"
+| 1895년 || [[을미사변]]
+|- style="background:#eaeaea;"
+| 1897년 || [[칭제건원론|칭제건원]]
+|}
+
+== 같이 보기 ==
+* [[한국의 역사]]
+* [[조선왕조실록]]
+* [[대한제국 황실]]
+* [[조선의 정치]]
+* [[대한제국]]
+* [[조선의 사회제도]]
+* [[조선의 신분제도]]
+* [[조선의 문화]]
+
+== 각주 ==
+'''내용주'''
+<references group="lower-alpha" />
+
+'''참조주'''
+{{각주}}
+
+== 참고 문헌 ==
+*《[[조선왕조실록]](朝鮮王朝實錄)》
+**《세종실록(世宗實錄)》
+**《문종실록(文宗實錄)》
+**《단종실록(端宗實錄)》
+*《[[승정원일기]](承政院日記)》
+*《[[비변사등록]](備邊司謄錄)》
+*《[[일성록]](日省錄)》
+*《[[동문휘고]](同文彙考)》
+*《[[신증동국여지승람]](新增東國輿地勝覽)》
+*《[[국조방목]](國朝榜目)》
+*《[[해동명신록]](海東名臣錄)》
+*《[[사숙재집]](私淑齋集)》
+*《[[경재집]](敬齋集)》
+*《[[연려실기술]](燃藜室記述)》
+*《[[영남인물고]](嶺南人物考)》
+*《[[열조통기]](列朝通紀)》
+*《[[박은식전서]]》
+*《[[단재신채호전집]]》
+*《조선초기 정치지배세력연구》(정두희, 일조각, 1983)
+*《조선전기사회사상연구》([[한영우]], 지식산업사, 1983)
+*《조선전기 토지제도사연구》([[김태영]], 지식산업사, 1983)
+*《조선전기사회경제연구》(한영우, 을유문화사, 1983)
+*《근대한중관계사연구》([[송병기]], 단국대출판부, 1983)
+*《조선후기사회변동연구》(정석종, 일조각, 1983)
+*《韓國史人物列傳》이상각
+*《袁世凱與朝鮮》(林明德, 臺北, 中央硏究院 近代史硏究所, 1970)
+*《朝鮮開國外交史》(渡邊勝美, 東光堂書店, 1943)
+*《朝鮮中世社會史の硏究》(旗田巍, 法政大出版局, 1972) 《韓國의 經濟組織と經濟單位》(福田德三, 經濟學硏究, 1907)
+*《李朝人口に關する硏究》(四方博, 朝鮮社會法制史硏究, 1937)
+*〈朝鮮後期の田畓文記に關する硏究〉(周藤吉之, 《歷史學硏究》 7―7·8·9, 1937)
+*〈李朝人口に關する身分階級別的觀察〉(四方博, 《朝鮮經濟の硏究》 3, 1938)
+*〈高麗末期より李朝初期に至る奴婢の硏究〉(周藤吉之, 《歷史學硏究》 9―1∼4, 1939)
+*〈敎祖崔濟愚における東學思想の歷史的展開〉(石井壽夫, 《歷史學硏究》 11―1, 1941)
+*〈李朝時代の都市と農村とに關する試論〉(四方博, 《京城大學法學會論集》 12―3·4, 1941)
+*〈朝鮮初について京在所と留鄕所について〉(周藤吉之, 《加藤紀念東洋史集說》, 1941)
+* 〈近代朝鮮における政治的改革〉(田保橋潔, 《 近代朝鮮史硏究》, 1944)
+* 〈李朝初期の徭役〉(有井智德, 《朝鮮學報》 30·31, 1961)
+* 〈李氏朝鮮開港直後における朝日貿易の展開〉(姜德相, 《歷史學硏究》 265, 1962)
+* 〈近代における朝鮮人と日本觀〉(旗田巍, 《思想》 520, 1967)
+* 〈李朝の鄕規について 1·2·3〉(田川孝三, 《朝鮮學報》 76·78·81, 1975·1976)
+* 〈朝鮮後期農業の硏究〉(宮嶋博史, 《人文學報》 43, 1977)
+*God, Mam-mon and the Japanese;Dr.Horace Allen and Korean―American Relations 1884∼1905(F.H.Harrington, University of Wisconsin Press, 1944)
+*Russian Far Eastern Policy, 1881∼1904(Andrew, Malozemoff, University of California Press, 1958)
+*The Japanese Seizure of Korea 1868∼1910(Hilary Conroy, 1960)
+*Korea and the Politics of Imperialism 1876∼1910(C.I.Eugene·Han Kyo Kim, University of California Press, 1967)
+*Korea’s 1884 Incident(Harold, F.Cook, Seoul, Tae won publishing Co., 1972)
+Confucian Gentleman and Barbarian Envoys(Martina Deuchler, University of Washington Press, 1977)
+*The Last Phase of the East Asian World Order; Korea, Japan and Chinese Empire 1860∼1882(Key―Hiuk Kim, 1980)
+*The Abacus and the Sword - The Japanese Penetration of Korea, 1895-1910-(Peter Duus, Berkeley, Los Angeles and London , University of California Press, 1995)
+*Kim Ok―kyun and the Korean Progressive Movement, 1882∼1884(Andrew C.Nahm, Ph.D. dissertation, Stanford University, 1961)
+*The Russo―Japanese Struggle for Control of Korea, 1894∼1904(Seung Kwon Synn, Ph.D. dissertation, Havard University, 1967)
+*Korea’s Quest for Reform and Diplomacy in the 1880’s(Kim Dalchoong, Ph.D.dissertation, Fletcher School of Law and Diplomacy, 1972)
+*Confucian Behavior toward Modernization of Korea, 1864∼1910(Kang, Thomas Hosuck, Korea Jour-nal 13(7), 1973)
+*The Kabo Reform Movement;Korean―Japanese Reform Efforts in Korea 1894(Y.I.Lew, Ph.D.dissertation, Havard University, 1973)
+*Commoners in Early Yi Dynasty Civil Examinations(Choe Yong―ho, The Journal of Asian Studies 33―4, 1974)
+The Reform Efforts and Ideas of Pak Yong―hyo, 1894∼1895(Lew Young―Ick)
+*Korean pation in Government in Late 19th Century Korea; The Contribution of the Independence Club, 1896∼1898(Vipan Chandra, Ph.D.dissertation, Havard University, 1977)
+*Fukuzawa Yukichi on Korea(Pak SeongRae, Journal of Social Sciences and Humanities 45, 1977)
+Korean―Japanese Politics behind the Kobo―Ulmi Reform Movement, 1894∼1896(Y.I. Lew, The Journal of Korean Studies, 1981)
+*The Abacus and the Sword-The Japanese Penetration of Korea, 1895∼1910-(Berkerley, Los Angeles and London : University of California Press, 1995)
+* {{위키인용 |ref="태조실록 1413"| reference ={{서적 인용 |저자=춘추관 관원들 |연도=1413 |제목=[[태조실록]]}} }}
+* {{글로벌세계대백과|제목=조선 양반사회의 성립, 경제체제의 해이}}
+
+== 외부 링크 ==
+* {{위키공용분류-줄}}
+* [http://sillok.history.go.kr/main/main.jsp 인터넷 국역 조선왕조실록]
+* [https://www.yeoju.go.kr/brd/board/3988/L/CATEGORY/4021/menu/3919?category=4018&brdCodeField=CATEGORY&brdCodeValue=4021 세종인문도시/세종대왕공부/세종대왕 시대 문헌DB/세종시대가 만든 문헌/동국정운 - 사람중심 행복여주]
+
+{{조선}}
+{{조선의 왕자}}
+{{조선의 왕}}
+{{조선의 섭정}}
+{{조선의 행정 기관}}
+{{역사 전후
+|나라 = [[한국]]
+| 전 = {{국기|고려}}<br />[[탐라]]
+| 후 = {{국기|대한제국}}
+| 현재문서 = {{국기|조선}}
+| 시작 = 1392년
+| 종료 = 1897년
+}}
+
+{{전거 통제}}
+{{위키데이터 속성 추적}}
+
+[[분류:조선| ]]
+[[분류:1392년 설립]]
+[[분류:1897년 폐지]]
+[[분류:한국의 옛 나라]]
+[[분류:아시아의 옛 왕국]]

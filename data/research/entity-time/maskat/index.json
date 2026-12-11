@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:maskat",
+  "entity_name": "Maskat",
+  "contexts": [
+    {
+      "context_id": "ctx:maskat:1100-1100",
+      "from": 1100,
+      "to": 1100,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Maskat: historical territory and polity, 1100–1100",
+      "narrative_text": "In the year 1100, the territory associated with Maskat appears in the record as a dated observation marking an extremity of available evidence, without any indication of a founding or dissolution event at that moment [K2]. The spatial measurement for this observation records changes of a null character: no area was added and none was lost, with the extent standing at zero on both the starting and ending values, producing a net change of zero square kilometres [K2]. The record further classifies the changes as of a recorded type, yet the added, lost, and net figures all remain at zero [K2]. Taken together, these measurements indicate that at the date 1100 no positive territorial extent can be established for Maskat from the available evidence, and no growth or contraction in area is documented [K2]. The historical state of Maskat at 1100 is therefore known only through this dated spatial record, and any question of why the recorded extent takes the form it does, or what circumstances lay behind the classification assigned to the changes, remains unresolved after research, since no further evidence is available to connect the observation to specific historical causes [K2]. What can be stated factually is limited to the year 1100, the classification applied, and the zero-valued area figures recorded at that date [K2].",
+      "data_note": "Data basis for 1100–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

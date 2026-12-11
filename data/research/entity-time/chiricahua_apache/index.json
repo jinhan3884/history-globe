@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:chiricahua_apache",
+  "entity_name": "Chiricahua Apache",
+  "contexts": [
+    {
+      "context_id": "ctx:chiricahua_apache:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Chiricahua Apache: historical territory and polity, 1492–1492",
+      "narrative_text": "At the date in question, the Chiricahua appear in the historical record as a band of Apache Native Americans, with no dated territorial change recorded: the measured area stands at 0 km², with nothing added, lost, or gained in net terms [K2]. This absence of measurable change does not itself indicate an event of founding or dissolution; the record simply reflects the state observable at that moment.\n\nThe deeper past of the people is a matter of scholarly debate. Historians disagree on the exact dates of the migration of the Apache, with estimates ranging from the early 1100s to about 1500 [P1]. Within this period, historian Jack D. Forbes has speculated that there may have been two or more mass migrations [P1]. Whether the Chiricahua specifically were affected by one or more such migrations by this date, or how their presence relates to the timing proposed by Forbes, cannot be determined directly from the evidence available; the direct cause of their position at this moment in time remains unresolved after research [P1]. What can be said is that the band existed as an identified group of Apache Native Americans at the recorded observation, while the migration question remained open among historians [P1].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (1 n3Passages, 1 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

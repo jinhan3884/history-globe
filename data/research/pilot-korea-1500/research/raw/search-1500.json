@@ -1,0 +1,948 @@
+{
+  "producer": "RSearch1500",
+  "producedAt": "2026-12-11T03:30:00Z",
+  "region": "ha:polity:korea",
+  "windows": [
+    "[1500,1501)",
+    "[1500,1600)"
+  ],
+  "sources": [
+    {
+      "source_id": "src:sillok-kja-1500-10-22",
+      "url": "https://sillok.history.go.kr/id/kja_10610022_002",
+      "doc_title": "조선왕조실록 연산군일기 39권, 연산 6년 10월 22일 계묘 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록 (한국고전번역원 국역)",
+      "locator": "연산군일기 39권, 연산 6년 10월 22일 계묘 2/2 기사 / 1500년 명 홍치(弘治) 13년, 기사제목 「강도 홍길동을 잡았으니 나머지 무리도 소탕하게 하다」",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:hong-gildong-captured",
+        "hold:hong-gildong-june-capture-date"
+      ],
+      "excerpt": "영의정 한치형(韓致亨)·좌의정 성준(成俊)·우의정 이극균(李克均)이 아뢰기를, \"듣건대, 강도 홍길동(洪吉同)을 잡았다 하니 기쁨을 견딜 수 없습니다. 백성을 위하여 독을 제거하는 일이 이보다 큰 것이 없으니, 청컨대 이 시기에 그 무리들을 다 잡도록 하소서.\" 하니, 그대로 좇았다."
+    },
+    {
+      "source_id": "src:sillok-kja-1500-10-28",
+      "url": "https://sillok.history.go.kr/id/kja_10610028_002",
+      "doc_title": "조선왕조실록 연산군일기 39권, 연산 6년 10월 28일 기유 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "locator": "연산군일기 39권, 연산 6년 10월 28일 기유 2/2 기사 / 1500년, 기사제목 「홍길동을 도와준 엄귀손의 처벌을 의논하다」",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:eom-gwiseon-punishment-debated"
+      ],
+      "excerpt": "의금부가 아뢰기를, \"엄귀손(嚴貴孫)은 죄가 마땅히 곤장 1백 대를 때려 3천 리 밖으로 유배(流配)하고 고신(告身)을 모두 회수해야 되겠습니다.\" 하니, 정승들에게 의논하도록 하였다. … 한치형의 의논대로 하였다."
+    },
+    {
+      "source_id": "src:sillok-kja-1500-11-28",
+      "url": "https://sillok.history.go.kr/id/kja_10611028_001",
+      "doc_title": "조선왕조실록 연산군일기 39권, 연산 6년 11월 28일 무인 1/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "locator": "연산군일기 39권, 연산 6년 11월 28일 무인 1/2 기사 / 1500년, 기사제목 「정승들에게 홍길동의 무리인 엄귀손이 어찌 당상의 자리에 올랐는지 물어 보다」",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:eom-gwiseon-party-inquiry"
+      ],
+      "excerpt": "전교하기를, \"홍길동(洪吉同)의 초사(招辭)를 보건대, 엄귀손(嚴貴孫)은 비단 홍길동의 와주(窩主)일 뿐 아니라 바로 같은 무리이다. 이같은 행동이 있는데도 어떻게 벼슬이 당상(堂上)에까지 올라간 것인가. 그 정승들을 불러 이 초사를 보이라.\""
+    },
+    {
+      "source_id": "src:sillok-kja-1500-12-29",
+      "url": "https://sillok.history.go.kr/id/kja_10612029_001",
+      "doc_title": "조선왕조실록 연산군일기 39권, 연산 6년 12월 29일 기유 1/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록",
+      "locator": "연산군일기 39권, 연산 6년 12월 29일 기유 1/2 기사 / 1500년, 기사제목 「홍길동의 죄를 알고도 고발하지 않은 권농 이정들을 변방에 보내기로 하다」 (같은 날짜 일별목록에 「대제학 성현이 역대 제왕의 시문과 잡저를 편찬하여 올리다」)",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:hong-collaborators-exiled",
+        "kv:evt:yeokdae-jewang-simun-compiled"
+      ],
+      "excerpt": "의금부의 위관(委官) 한치형(韓致亨)이 아뢰기를, \"강도 홍길동(洪吉同)이 옥정자(玉頂子)와 홍대(紅帶) 차림으로 첨지(僉知)라 자칭하며 대낮에 떼를 지어 무기를 가지고 관부(官府)에 드나들면서 기탄없는 행동을 자행하였는데, 그 권농(勸農)이나 이정(里正)들과 유향소(留鄕所)의 품관(品官)들이 어찌 이를 몰랐겠습니까. … 이들을 모두 변방으로 옮기는 것이 어떠하리까.\" 하니, 전교하기를, \"알았다.\" 하였다."
+    },
+    {
+      "source_id": "src:encykorea-eonyang-eupseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036174",
+      "doc_title": "울주 언양읍성 (蔚州 彦陽邑城)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '울주 언양읍성' > '건립 경위' 및 '내용 요약' / 유적 정보 '건립 시기 1500년(연산군 6)'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:eonyang-eupseong-stone-rebuilt"
+      ],
+      "excerpt": "1500년(연산군 6)에 현감 이담룡(李聃龍)이 석성으로 개축하였으며, 당시 둘레 3,064척, 높이 13척이었다."
+    },
+    {
+      "source_id": "src:encykorea-hyeonsu-jeseung-beopsu",
+      "url": "https://encykorea.aks.ac.kr/Article/E0078046",
+      "doc_title": "현수제승법수 (賢首諸乘法數)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '현수제승법수' > '편찬 및 간행 경위' / 문헌정보 '간행 시기 1500년'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:hyeonsu-jeseung-beopsu-printed",
+        "kv:evt:haeinsa-tripitaka-printed"
+      ],
+      "excerpt": "경상도 합천의 봉서사(지금의 해인사 원당암)에서 1500년 7월에 간행한 판본이다. … 1500년에 그가 지은 \"인성대장경발(印成大藏經跋)\"에 의하면, 이 해 봄에 왕의 무강함과 원자의 보체를 위하여 해인사에서 대장경(大藏經)을 인출(印出)하였다고 한다."
+    },
+    {
+      "source_id": "src:encykorea-jindo-namdo-jinseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0011867",
+      "doc_title": "진도 남도진성 (珍島 南桃鎭城)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '진도 남도진성' > '연혁' 및 '내용 요약'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:mado-waebyeon",
+        "kv:evt:namdo-jinseong-built"
+      ],
+      "excerpt": "마도포진은 1499년 진성 축조 논의가 이루어진 후 1500년 마도왜변 때 이미 완성되어 있었고, 목포진성은 1501년(연산군 7)에 축성된 것으로 보아 남도진성은 1500∼1501년경에 축성된 것으로 보인다."
+    },
+    {
+      "source_id": "src:encykorea-sin-galpa-jin",
+      "url": "https://encykorea.aks.ac.kr/Article/E0032608",
+      "doc_title": "신갈파진 (新乫坡鎭)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '신갈파진' > '내용'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:sin-galpa-jin-fortress"
+      ],
+      "excerpt": "조선시대에는 가을파지보(加乙波知堡)라 하였으며, 1500년(연산군 6) 주위둘레 610척(尺), 높이 8척의 석성(石城)을 쌓고, 권관(權管) 1인을 두었다고 한다."
+    },
+    {
+      "source_id": "src:encykorea-gim-yeongjeong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0009876",
+      "doc_title": "김영정 (金永貞)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '김영정' > '생애 및 활동사항' 및 각주 [2] (인용: 『연산군일기』 37권, 1500년(연산 6) 3월 14일, \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\")",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:gim-yeongjeong-ming-envoy"
+      ],
+      "excerpt": "1500년에도 도총관을 거쳐 정조사로 북경에 다녀왔다. … 정조사로 북경행 : 『연산군일기』 37권, 1500년(연산 6) 3월 14일. \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\""
+    },
+    {
+      "source_id": "src:encykorea-gim-geukseong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0008797",
+      "doc_title": "김극성 (金克成)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '김극성' > '생애 및 활동사항'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:gim-geukseong-ming-envoy"
+      ],
+      "excerpt": "1500년 서장관으로 명나라에 다녀와서 북평사(北評事)가 되었다."
+    },
+    {
+      "source_id": "src:encykorea-gwon-geon",
+      "url": "https://encykorea.aks.ac.kr/Article/E0006822",
+      "doc_title": "권건 (權健)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '권건' > '생애 및 활동사항'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:gwon-geon-yeokdae-myeonggam"
+      ],
+      "excerpt": "1500년 병조참판으로 성현(成俔) 등과 함께 『역대명감(歷代明鑑)』을 편찬하였다."
+    },
+    {
+      "source_id": "src:encykorea-igukgyun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0043802",
+      "doc_title": "이극균 (李克均)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '이극균' > '생애 및 활동사항'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:igukgyun-woouijeong"
+      ],
+      "excerpt": "1500년에는 우의정이 되었다."
+    },
+    {
+      "source_id": "src:encykorea-hwangbangchon-yumul",
+      "url": "https://encykorea.aks.ac.kr/Article/E0065146",
+      "doc_title": "황방촌 유물 (黃尨村 遺物)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '황방촌 유물' > '내용'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:hwangbangchon-byeolgeup-mungi"
+      ],
+      "excerpt": "별급문기는 1500년(연산군 6) 황정(黃珽)이 가로 48㎝, 세로 54㎝의 장지에 기록한 재산 증여 문서다."
+    },
+    {
+      "source_id": "src:encykorea-woljeongsa-tripitaka",
+      "url": "https://encykorea.aks.ac.kr/Article/E0041065",
+      "doc_title": "월정사 팔만대장경 (月精寺 八萬大藏經)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '월정사 팔만대장경' > '내용'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:woljeongsa-tripitaka-printed"
+      ],
+      "excerpt": "이 대장경은 고려 때는 물론이고 조선 초기인 1393년(태조 2), 1458년(세조 4), 1500년(연산군 6) 등에 걸쳐 인출(印出)되어 유통되었으나 현재 국내에는 전질로 남아 있는 것이 없다."
+    },
+    {
+      "source_id": "src:encykorea-jangjeong",
+      "url": "https://encykorea.aks.ac.kr/Article/E0048787",
+      "doc_title": "장정 (張珽)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '장정' > '생애 및 활동사항'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "hold:changseong-euichang-fire"
+      ],
+      "excerpt": "1500년 다시 변방으로 나가 창성부사가 되었는데, 이 때 의창(義倉)에 불이 난 일로 파직될 뻔하였으나 그의 무재를 중히 여긴 재상들에 의하여 불문에 붙여졌다."
+    },
+    {
+      "source_id": "src:encykorea-yeonsangun",
+      "url": "https://encykorea.aks.ac.kr/Article/E0036803",
+      "doc_title": "연산군 (燕山君)",
+      "publisher": "한국학중앙연구원 한국민족문화대백과사전",
+      "locator": "항목 '연산군' > '정의' (인물 정보 '재위 1494~1506')",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "kv:evt:yeonsangun-reign"
+      ],
+      "excerpt": "조선시대 제10대 국왕(재위: 1494~1506)."
+    },
+    {
+      "source_id": "src:kowiki-1500",
+      "url": "https://ko.wikipedia.org/wiki/1500%EB%85%84",
+      "doc_title": "1500년",
+      "publisher": "위키백과 (한국어판)",
+      "locator": "문단 '사건'",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": "41882381",
+      "supports": [
+        "kv:evt:hong-gildong-captured"
+      ],
+      "excerpt": "* 10월 - 홍길동(조선 사람)이 체포되다."
+    },
+    {
+      "source_id": "src:jbsori-hong-gildong",
+      "url": "https://www.jbsori.com/news/articleView.html?idxno=3540",
+      "doc_title": "'홍길동'의 정체를 아십니까? (백승종의 '역사칼럼')",
+      "publisher": "전북의소리",
+      "locator": "칼럼 본문 (『연산군일기』 연산군 6년(1500) 11-12월 기사 참조 언급)",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "hold:eom-gwiseon-death",
+        "hold:hong-gildong-execution"
+      ],
+      "excerpt": "『조선왕조실록』에 기록된 대로라면 그는 연산군 때 충청도를 무대로 날뛴 도적의 우두머리였다. 1500년(연산군 6) 12월 29일자 기사를 보면, 그 당시 충청도 일대에는 홍길동에게 협력한 사람들이 많았다. … 그해 12월, 엄귀손은 옥중에서 사망했다."
+    },
+    {
+      "source_id": "src:blutom-yeonsangun-yeombo",
+      "url": "http://blutom.tistory.com/533",
+      "doc_title": "[펌] 연보(年譜)로 보는 연산군의 생애 (수정중)",
+      "publisher": "파란토마토 블로그 (원 출처: 다음 블로그 '언덕에서')",
+      "locator": "본문 '1500년 연산군 6년 (25세)' 항목",
+      "retrieved_at": "2026-12-11T03:25:00Z",
+      "revision_id": null,
+      "supports": [
+        "hold:jinseong-daegun-marriage",
+        "hold:hong-gildong-june-capture-date"
+      ],
+      "excerpt": "1500년 연산군 6년 (25세) 1월. 자순대비(慈順大妃)의 장자 진성대군(晋城大君)이 신수근의 딸과 혼인하여 사저로 출합(出閤)했다. … 이 해 문경 새재 부근에서 도적 홍길동(洪吉童)의 무리가 창궐했다. 6월 21일, 홍길동이 잡히지만, …"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "kv:evt:hong-gildong-captured",
+      "label": "강도 홍길동을 체포하다",
+      "label_en": "Hong Gildong captured",
+      "type": "치안/도적",
+      "agent": "조선 조정(의금부·영의정 한치형 등 3정승이 연산군에게 보고)",
+      "source_period_text": "연산군일기 39권, 연산 6년 10월 22일 계묘 / 1500년 명 홍치(弘治) 13년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:sillok-kja-1500-10-22",
+        "src:kowiki-1500"
+      ],
+      "discovery_path": "web_search '연산군 6년 1500 기사' → sillok.history.go.kr/id/kja_10610022_002",
+      "review_status": "ADOPTED",
+      "notes": "실록은 3정승이 '강도 홍길동을 잡았다'고 아뢴 일을 10월 22일 기사로 기록. 체포 장소는 이 기사에 없음."
+    },
+    {
+      "event_id": "kv:evt:eom-gwiseon-punishment-debated",
+      "label": "홍길동을 도와준 엄귀손의 처벌을 의논하다",
+      "label_en": "Punishment of Eom Gwiseon debated",
+      "type": "사법/재판",
+      "agent": "의금부·윤필상·어세겸·한치형·성준·이극균",
+      "source_period_text": "연산군일기 39권, 연산 6년 10월 28일 기유 / 1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선 한성",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:sillok-kja-1500-10-28"
+      ],
+      "discovery_path": "web_search '1500년 엄귀손 홍길동 연산군' (후속 질의) → sillok.history.go.kr/id/kja_10610028_002",
+      "review_status": "ADOPTED",
+      "notes": "의금부의 杖一百·流三千里 의견에 대해 정승들이 각각 의견을 진술, 한치형의 의논을 따름."
+    },
+    {
+      "event_id": "kv:evt:eom-gwiseon-party-inquiry",
+      "label": "정승들에게 엄귀손이 홍길동의 무리임을 추궁하다",
+      "label_en": "Ministers questioned over Eom Gwiseon as Hong's accomplice",
+      "type": "사법/재판",
+      "agent": "연산군·영의정 한치형·좌의정 성준·우의정 이극균",
+      "source_period_text": "연산군일기 39권, 연산 6년 11월 28일 무인 / 1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선 한성",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:sillok-kja-1500-11-28"
+      ],
+      "discovery_path": "web_search '1500년 엄귀손 홍길동 연산군' (후속 질의) → sillok.history.go.kr/id/kja_10611028_001",
+      "review_status": "ADOPTED",
+      "notes": "홍길동의 초사(招辭)를 근거로 엄귀손을 '바로 같은 무리'로 지목."
+    },
+    {
+      "event_id": "kv:evt:hong-collaborators-exiled",
+      "label": "홍길동의 죄를 알고도 고발하지 않은 권농·이정들을 변방으로 옮기다",
+      "label_en": "Hong Gildong's un-reported collaborators exiled to the frontier",
+      "type": "사법/행정",
+      "agent": "의금부 위관 한치형·연산군",
+      "source_period_text": "연산군일기 39권, 연산 6년 12월 29일 기유 / 1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:sillok-kja-1500-12-29"
+      ],
+      "discovery_path": "web_search '연산군 6년 1500 기사' → sillok 검색 결과에서 12월 29일 기사 확인",
+      "review_status": "ADOPTED",
+      "notes": "권농·이정·유향소 품관을 변방으로 이주시키라는 한치형의 건의를 연산군이 윤허."
+    },
+    {
+      "event_id": "kv:evt:yeokdae-jewang-simun-compiled",
+      "label": "대제학 성현이 역대 제왕의 시문과 잡저를 편찬하여 올리다",
+      "label_en": "Seong Hyeon submits a compilation of past kings' writings",
+      "type": "문화/출판",
+      "agent": "대제학 성현(成俔)",
+      "source_period_text": "연산군일기 39권, 연산 6년 12월 29일 기유 / 1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선 한성",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:sillok-kja-1500-12-29"
+      ],
+      "discovery_path": "web_search '연산군 6년 1500 기사' → sillok 12월 29일 일별목록",
+      "review_status": "ADOPTED",
+      "notes": "『연산군일기』 12월 29일 일별목록 제목. 권건 항목의 『역대명감』 편찬(1500)과 같은 편찬 사업으로 보이나 별도 기사."
+    },
+    {
+      "event_id": "kv:evt:eonyang-eupseong-stone-rebuilt",
+      "label": "울주 언양읍성을 석성으로 개축하다",
+      "label_en": "Eonyang eupseong rebuilt in stone",
+      "type": "군사/축성",
+      "agent": "언양현감 이담룡(李聃龍)",
+      "source_period_text": "1500년(연산군 6)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "울주(울산) 언양",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-eonyang-eupseong"
+      ],
+      "discovery_path": "web_search '연산군 1500년' → encykorea.aks.ac.kr/Article/E0036174 (울주 언양읍성)",
+      "review_status": "ADOPTED",
+      "notes": "이전의 토성(1390년 축조, 『경상도속찬지리지』)을 석성으로 개축, 둘레 3,064척·높이 13척."
+    },
+    {
+      "event_id": "kv:evt:hyeonsu-jeseung-beopsu-printed",
+      "label": "『현수제승법수』를 봉서사에서 간행하다",
+      "label_en": "'Hyeonsu Jeseung Beopsu' printed at Bongseosa",
+      "type": "종교/출판",
+      "agent": "해인사 승려 등곡(학조)·계은 등",
+      "source_period_text": "홍치 13년(1500) 7월 자자월",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "MONTH",
+      "end_precision": null,
+      "place_name": "경상도 합천 가야산 봉서사",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-hyeonsu-jeseung-beopsu"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' → encykorea.aks.ac.kr/Article/E0078046",
+      "review_status": "ADOPTED",
+      "notes": "발문 \"弘治十三年庚申自恣月海印寺老衲燈谷跋\". 자자월(自恣月)은 음력 7월."
+    },
+    {
+      "event_id": "kv:evt:haeinsa-tripitaka-printed",
+      "label": "해인사에서 대장경을 인출하다",
+      "label_en": "Tripitaka printed at Haeinsa",
+      "type": "종교/출판",
+      "agent": "등곡(학조) 등",
+      "source_period_text": "1500년 봄 (『인성대장경발』)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "경상도 합천 해인사",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-hyeonsu-jeseung-beopsu"
+      ],
+      "discovery_path": "direct_url encykorea → 항목 '현수제승법수' 편찬 및 간행 경위",
+      "review_status": "ADOPTED",
+      "notes": "왕의 무강과 원자의 보체를 빌기 위해 대장경을 인출했다고 함. 계절(봄)까지만 특정."
+    },
+    {
+      "event_id": "kv:evt:mado-waebyeon",
+      "label": "마도왜변",
+      "label_en": "Mado waebyeon (Japanese pirate raid)",
+      "type": "전쟁/왜구",
+      "agent": "왜구·조선 조정",
+      "source_period_text": "1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "전라도 마도(마도포진 일대)",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-jindo-namdo-jinseong"
+      ],
+      "discovery_path": "web_search '마도왜변 1500' (후속 질의, 최초 발견은 encykorea '1500년' 검색의 '진도 남도진성' 항목)",
+      "review_status": "ADOPTED",
+      "notes": "왜구 침입 사건. 연도(1500)만 특정되며 월일은 사료에 없음. 진도 남도진성 축성 시기 추정의 근거."
+    },
+    {
+      "event_id": "kv:evt:namdo-jinseong-built",
+      "label": "진도 남도진성을 축성하다",
+      "label_en": "Namdo jinseong fortress built at Jindo",
+      "type": "군사/축성",
+      "agent": "조선(전라우수영)",
+      "source_period_text": "1500∼1501년경",
+      "start_year": 1500,
+      "end_year": 1501,
+      "precision": "RANGE",
+      "end_precision": "RANGE",
+      "place_name": "전라도 진도 임회면",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-jindo-namdo-jinseong"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' → encykorea.aks.ac.kr/Article/E0011867",
+      "review_status": "ADOPTED",
+      "notes": "마도포진(1499년 논의 후 축성)과 목포진성(1501년) 사이로 미루어 1500~1501년경으로 추정."
+    },
+    {
+      "event_id": "kv:evt:sin-galpa-jin-fortress",
+      "label": "신갈파진에 석성을 쌓다",
+      "label_en": "Stone fortress built at Sin-Galpajin",
+      "type": "군사/축성",
+      "agent": "조선(권관 1인 파견)",
+      "source_period_text": "1500년(연산군 6)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "함경남도 삼수군 압록강변",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-sin-galpa-jin"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' 페이지 2 → encykorea.aks.ac.kr/Article/E0032608",
+      "review_status": "ADOPTED",
+      "notes": "주위둘레 610척·높이 8척의 석성, 권관 1인 배치."
+    },
+    {
+      "event_id": "kv:evt:gim-yeongjeong-ming-envoy",
+      "label": "김영정이 정조사로 명에 다녀오다",
+      "label_en": "Kim Yeongjeong returns from a mission to Ming",
+      "type": "외교",
+      "agent": "정조사 김영정(金永貞)",
+      "source_period_text": "연산군일기 37권, 연산 6년 3월 14일",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "DAY",
+      "end_precision": null,
+      "place_name": "조선 → 명(북경)",
+      "spatial_relation": "EXTERNAL_IMPACT",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-gim-yeongjeong"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' → encykorea.aks.ac.kr/Article/E0009876",
+      "review_status": "ADOPTED",
+      "notes": "백과 항목이 인용한 실록 기사 \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\"(1500-03-14)."
+    },
+    {
+      "event_id": "kv:evt:gim-geukseong-ming-envoy",
+      "label": "김극성이 서장관으로 명에 다녀오다",
+      "label_en": "Kim Geukseong returns from a mission to Ming as seojanggwan",
+      "type": "외교",
+      "agent": "서장관 김극성(金克成)",
+      "source_period_text": "1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "조선 → 명(북경)",
+      "spatial_relation": "EXTERNAL_IMPACT",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-gim-geukseong"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' 페이지 2 → encykorea.aks.ac.kr/Article/E0008797",
+      "review_status": "ADOPTED",
+      "notes": "명에 다녀온 뒤 북평사가 되었다고만 기록, 출발·귀환 월일은 미상."
+    },
+    {
+      "event_id": "kv:evt:gwon-geon-yeokdae-myeonggam",
+      "label": "권건 등이 『역대명감』을 편찬하다",
+      "label_en": "Gwon Geon and others compile 'Yeokdae Myeonggam'",
+      "type": "문화/출판",
+      "agent": "병조참판 권건·성현 등",
+      "source_period_text": "1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "조선 한성",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-gwon-geon"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' 페이지 2 → encykorea.aks.ac.kr/Article/E0006822",
+      "review_status": "ADOPTED",
+      "notes": "『역대명감(歷代明鑑)』. 12월 29일 실록의 성현 편찬 기사와 대응."
+    },
+    {
+      "event_id": "kv:evt:igukgyun-woouijeong",
+      "label": "이극균이 우의정이 되다",
+      "label_en": "Yi Geukgyun becomes Right State Councillor",
+      "type": "정치/인사",
+      "agent": "이극균(李克均)",
+      "source_period_text": "1500년",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "조선 한성",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-igukgyun"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' 페이지 2 → encykorea.aks.ac.kr/Article/E0043802",
+      "review_status": "ADOPTED",
+      "notes": "이듬해 좌의정 성준과 함께 『서북제번기』·『서북지도』 편찬."
+    },
+    {
+      "event_id": "kv:evt:hwangbangchon-byeolgeup-mungi",
+      "label": "'황방촌 유물' 별급문기가 작성되다",
+      "label_en": "Property-deed (byeolgeup-mungi) written in 1500",
+      "type": "경제/문서",
+      "agent": "황정(黃珽)",
+      "source_period_text": "1500년(연산군 6)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "경상북도 문경",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-hwangbangchon-yumul"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' 페이지 2 → encykorea.aks.ac.kr/Article/E0065146",
+      "review_status": "ADOPTED",
+      "notes": "황희(黃喜)의 증손 황정이 아들에게 논 25두락지와 유물을 별급한 문서."
+    },
+    {
+      "event_id": "kv:evt:woljeongsa-tripitaka-printed",
+      "label": "월정사에서 팔만대장경을 인출하다",
+      "label_en": "Tripitaka printed for Woljeongsa",
+      "type": "종교/출판",
+      "agent": "조선 불교계",
+      "source_period_text": "1500년(연산군 6)",
+      "start_year": 1500,
+      "end_year": null,
+      "precision": "YEAR",
+      "end_precision": null,
+      "place_name": "오대산 월정사",
+      "spatial_relation": "POINT_NAME",
+      "kind": "OCCURRENCE",
+      "evidence_ids": [
+        "src:encykorea-woljeongsa-tripitaka"
+      ],
+      "discovery_path": "direct_url encykorea 검색 '1500년' → encykorea.aks.ac.kr/Article/E0041065",
+      "review_status": "ADOPTED",
+      "notes": "1393·1458·1500년 등에 걸쳐 인출된 팔만대장경 중 1500년 인출 기록."
+    },
+    {
+      "event_id": "kv:evt:yeonsangun-reign",
+      "label": "연산군 재위 (1494~1506) — 1500년 당시 재위 중",
+      "label_en": "Reign of Yeonsangun in force during 1500",
+      "type": "정치/재위",
+      "agent": "연산군(이융)",
+      "source_period_text": "재위 1494년~1506년 (1500년 당시 연산군 6년)",
+      "start_year": 1500,
+      "end_year": 1500,
+      "precision": "YEAR",
+      "end_precision": "YEAR",
+      "place_name": "조선",
+      "spatial_relation": "POLITY_LEVEL",
+      "kind": "ONGOING_STATE",
+      "evidence_ids": [
+        "src:encykorea-yeonsangun"
+      ],
+      "discovery_path": "web_search '연산군 1500년' → encykorea.aks.ac.kr/Article/E0036803",
+      "review_status": "ADOPTED",
+      "notes": "단일 연도 창 안에서 '지속 중인 상태'로 표시. 재위 기간 전체는 1494~1506년."
+    }
+  ],
+  "search_log": [
+    {
+      "query": "Joseon 1500 events",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://www.worldhistory.org/Early_Joseon_Period/",
+        "https://www.metmuseum.org/toah/ht/08/eak"
+      ],
+      "decision": "REJECTED",
+      "reason": "연대기·개관 페이지로 1500년 단일 연도에 떨어지는 사건 문장이 없음."
+    },
+    {
+      "query": "조선 1500년 사건",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "http://encykorea.aks.ac.kr/Article/E0026916",
+        "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_i304300",
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0010_0030_0040"
+      ],
+      "decision": "ADOPTED",
+      "reason": "직접 적중은 창밖(1510 삼포왜란 등)이었으나 encykorea·우리역사넷을 유효 코퍼스로 확인."
+    },
+    {
+      "query": "연산군 1500년",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0036803",
+        "https://encykorea.aks.ac.kr/Article/E0036174",
+        "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n307100",
+        "http://blutom.tistory.com/533"
+      ],
+      "decision": "ADOPTED",
+      "reason": "『울주 언양읍성』 1500년 개축, 연산군 재위 정보, 연산군 연보 블로그 확보."
+    },
+    {
+      "query": "Korea 1500 kingdom Hanseong",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://en.wikipedia.org/wiki/Joseon_Kingdom",
+        "https://encykorea.aks.ac.kr/Article/E0061730",
+        "https://museum.seoul.go.kr/eng/exhibition/permanent/permExhibit/permExhibit1.jsp"
+      ],
+      "decision": "REJECTED",
+      "reason": "수도·왕조 일반 정보만 반환, 1500년 연대 문장 없음."
+    },
+    {
+      "query": "1500년 조선",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://ko.wikipedia.org/wiki/1500%EB%85%84",
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0030_0020_0030",
+        "https://www.ganghwa.go.kr/open_content/history/sub/period_joseon.jsp"
+      ],
+      "decision": "ADOPTED",
+      "reason": "ko.wikipedia '1500년' 항목에서 '10월 홍길동 체포' 문장 확보."
+    },
+    {
+      "query": "Joseon dynasty 1500 military conflict",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://kccuk.org.uk/en/about-korea/history/joseon",
+        "https://www.worldhistory.org/Early_Joseon_Period/",
+        "https://en.wikipedia.org/wiki/Joseon_Army"
+      ],
+      "decision": "REJECTED",
+      "reason": "임진왜란 등 16세기 후반 위주, 1500년 단일 연도 적중 없음."
+    },
+    {
+      "query": "1500년 조선 외교 사신",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "http://encykorea.aks.ac.kr/Article/E0025448",
+        "https://contents.history.go.kr/front/kc/main.do?levelId=kc_i305900",
+        "https://encykorea.aks.ac.kr/Article/E0028139"
+      ],
+      "decision": "REJECTED",
+      "reason": "'사대교린'·'통신사' 등 제도 개관만 반환, 1500년 특정 사행 기록 없음(이후 백과 인물항목에서 별도 발견)."
+    },
+    {
+      "query": "1500년 조선 가뭄 흉년",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://www.codil.or.kr/filebank/original/RK/OTKCRK500134/OTKCRK500134.pdf",
+        "https://www.waterjournal.co.kr/news/articleView.html?idxno=4960",
+        "https://www.joongang.co.kr/article/8552531"
+      ],
+      "decision": "REJECTED",
+      "reason": "조선시대 가뭄 총론만 반환, 1500년 특정 가뭄·흉년 기록 확인 못함 → holds 기록."
+    },
+    {
+      "query": "1500년 한성부 조선",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://mediahub.seoul.go.kr/archives/2018055",
+        "https://encykorea.aks.ac.kr/Article/E0061730",
+        "https://journal.kci.go.kr/hksh/archive/articlePdf?artiId=ART001355065"
+      ],
+      "decision": "REJECTED",
+      "reason": "한성부 제도·주택정책 총론, 1500년 단일 연도 사건 없음."
+    },
+    {
+      "query": "1500년 조선 유교 불교",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://www.ggbn.co.kr/news/articleView.html?idxno=55347",
+        "https://contents.history.go.kr/front/km/view.do?levelId=km_024_0020",
+        "https://encykorea.aks.ac.kr/Article/E0033382"
+      ],
+      "decision": "ADOPTED",
+      "reason": "불교 위축 서술의 '1500년대' 표현 확인 → 이후 encykorea 검색으로 1500년 봉서사 간행 건 확보."
+    },
+    {
+      "query": "연산군 6년 1500 기사",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://sillok.history.go.kr/id/kja_10610022_002",
+        "https://www.jbsori.com/news/articleView.html?idxno=3540",
+        "https://www.incheontoday.com/news/articleView.html?idxno=257602"
+      ],
+      "decision": "ADOPTED",
+      "reason": "실록 1500-10-22 홍길동 체포 기사 및 1500-12-29 기사 원문 확보(핵심 후보)."
+    },
+    {
+      "query": "1500년 왜구 조선 변방",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0039200",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_022_0030_0040_0020",
+        "https://www.kihoilbo.co.kr/news/articleView.html?idxno=326349"
+      ],
+      "decision": "REJECTED",
+      "reason": "왜구 총론 위주. 단 '연산군·중종대의 집중 토벌' 정도만 언급, 1500년 특정 왜변 없음."
+    },
+    {
+      "query": "1500년 축성 성곽 조선",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0036174",
+        "https://encykorea.aks.ac.kr/Article/E0023024",
+        "https://encykorea.aks.ac.kr/Article/E0070819"
+      ],
+      "decision": "ADOPTED",
+      "reason": "언양읍성(1500) 재확인, 별방진(1510)·정주읍성(조선후기)은 창밖으로 배제."
+    },
+    {
+      "query": "1500년 엄귀손 홍길동 연산군 (후속 질의)",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://sillok.history.go.kr/id/kja_10611028_001",
+        "https://sillok.history.go.kr/id/kja_10610028_002",
+        "https://sillok.history.go.kr/id/kja_10612029_001"
+      ],
+      "decision": "ADOPTED",
+      "reason": "홍길동 사건 관련 실록 3건(10-28·11-28·12-29) 원문 확보."
+    },
+    {
+      "query": "1500년 조선 인구 호구",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://contents.history.go.kr/front/nh/view.do?levelId=nh_033_0020_0010_0010",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_025_0020_0010_0020",
+        "https://encykorea.aks.ac.kr/Article/E0046845"
+      ],
+      "decision": "REJECTED",
+      "reason": "호구 통계는 1519년(중종 14)부터 제시, 1500년 수치 없음."
+    },
+    {
+      "query": "1500년 조선 일본 무역",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://contents.nahf.or.kr/id/NAHF.edeah.d_0004_0020_0020_0020",
+        "https://encykorea.aks.ac.kr/Article/E0039199",
+        "https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_028_0020_0050_0010_0030_0030"
+      ],
+      "decision": "REJECTED",
+      "reason": "왜관무역·사무역 서술이 16세기 전반·1520년대 중심, 1500년 단일 연도 사건 없음."
+    },
+    {
+      "query": "마도왜변 1500 (후속 질의)",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "https://encykorea.aks.ac.kr/Article/E0042945"
+      ],
+      "decision": "ADOPTED",
+      "reason": "'진도 남도진성' 항목에서 '1500년 마도왜변' 문장 확보(을묘왜변 1555는 창밖)."
+    },
+    {
+      "query": "마도왜변 마도포진 왜구 (후속 질의)",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "http://www.wandonews.com/news/articleView.html?idxno=217373"
+      ],
+      "decision": "DUPLICATE",
+      "reason": "독립 항목 없음, '진도 남도진성' 항목과 동일 진술 반복."
+    },
+    {
+      "query": "1500년 조선 재해 실록 기사",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://contents.history.go.kr/front/nh/view.do?levelId=nh_030_0050_0010_0030_0010",
+        "https://contents.history.go.kr/id/nh_030_0050_0010_0020",
+        "https://www.waterjournal.co.kr/news/articleView.html?idxno=4960"
+      ],
+      "decision": "REJECTED",
+      "reason": "1480~1750년 소빙기 총론과 재해 통계만, 1500년 개별 재해 없음."
+    },
+    {
+      "query": "1500년 조선 농사 풍년",
+      "target_window": "1500",
+      "path": "web_search",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/E0013156",
+        "https://contents.history.go.kr/mobile/km/view.do?levelId=km_026_0050_0020",
+        "https://encykorea.aks.ac.kr/Article/E0013114"
+      ],
+      "decision": "REJECTED",
+      "reason": "농업·농사직설 총론, 1500년 작황 기록 없음."
+    },
+    {
+      "query": "encykorea.aks.ac.kr 검색 '1500년' (직접 URL 열람, 2페이지)",
+      "target_window": "1500",
+      "path": "direct_url",
+      "result_urls": [
+        "https://encykorea.aks.ac.kr/Article/Search?query=1500%EB%85%84",
+        "https://encykorea.aks.ac.kr/Article/E0078046",
+        "https://encykorea.aks.ac.kr/Article/E0011867",
+        "https://encykorea.aks.ac.kr/Article/E0032608",
+        "https://encykorea.aks.ac.kr/Article/E0009876",
+        "https://encykorea.aks.ac.kr/Article/E0008797",
+        "https://encykorea.aks.ac.kr/Article/E0006822",
+        "https://encykorea.aks.ac.kr/Article/E0043802",
+        "https://encykorea.aks.ac.kr/Article/E0065146",
+        "https://encykorea.aks.ac.kr/Article/E0041065",
+        "https://encykorea.aks.ac.kr/Article/E0048787"
+      ],
+      "decision": "ADOPTED",
+      "reason": "'1500년'으로 색인된 백과 항목 다수 확보(간행·축성·인사·문서). 인물항목의 실록 각주도 근거로 채택."
+    }
+  ],
+  "holds": [
+    {
+      "candidate_label": "진성대군(뒤의 중종)이 1500년 1월 신수근의 딸과 혼인하여 사저로 출합",
+      "why_held": "1500년으로 기록된 자료가 2차 블로그(파란토마토)뿐이며, 그 블로그 자체가 '연대 또한 틀린 점이 많아서 실록에 맞게 수정 중'이라고 밝히고 있음. 실록·백과 등 named source에서 확인되지 않아 채택 보류.",
+      "evidence_ids": [
+        "src:blutom-yeonsangun-yeombo"
+      ]
+    },
+    {
+      "candidate_label": "홍길동이 1500년 6월 21일 체포됨",
+      "why_held": "연보 블로그는 6월 21일로 기술하나, 『연산군일기』는 체포를 10월 22일(계묘) 기사로 기록. 두 연대가 충돌하므로 채택 보류(실록 쪽을 정본으로 채택).",
+      "evidence_ids": [
+        "src:blutom-yeonsangun-yeombo",
+        "src:sillok-kja-1500-10-22"
+      ]
+    },
+    {
+      "candidate_label": "홍길동의 처형/사망 (1500년)",
+      "why_held": "처형을 명시한 1차·연대 기록이 없음. 칼럼은 '사형을 당한 것이 틀림없다'고 추정만 하고, 『연산군일기』에 처형 기사가 확인되지 않음.",
+      "evidence_ids": [
+        "src:jbsori-hong-gildong"
+      ]
+    },
+    {
+      "candidate_label": "엄귀손이 1500년 12월 옥중에서 사망",
+      "why_held": "칼럼(전북의소리)에만 '그해 12월, 엄귀손은 옥중에서 사망했다'고 기술. 확인한 실록 기사(10-28·11-28)에는 사망 진술이 없어 연대 확정 불가.",
+      "evidence_ids": [
+        "src:jbsori-hong-gildong"
+      ]
+    },
+    {
+      "candidate_label": "창성부사 장정 재임 중 의창(義倉) 화재",
+      "why_held": "백과 항목이 '1500년 창성부사가 되었는데 이 때 의창에 불이 난 일로…'로만 기술하여, 화재 자체의 연월일이 1500년 안에서도 특정되지 않음.",
+      "evidence_ids": [
+        "src:encykorea-jangjeong"
+      ]
+    },
+    {
+      "candidate_label": "1500년 조선의 가뭄·흉년(재해) 기록",
+      "why_held": "1500년을 특정한 가뭄·수재·흉년 기록을 찾지 못함. 검색은 16~17세기 소빙기 일반론과 16세기 통계만 반환.",
+      "evidence_ids": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kosala",
+  "entity_name": "Kosala",
+  "contexts": [
+    {
+      "context_id": "ctx:kosala:-500--500",
+      "from": -500,
+      "to": -500,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kosala, -500–-500",
+      "narrative_text": "At the recorded observation for 500 BC, Kosala is recorded as a historical country in Asia [S3][S5], with its recorded capital given in registry form [S6] and its recorded dissolution also entered in the registry for 500 BC [S9]. No founding event is established at this date, and the direct causes of change remain unresolved after research. The record contains no dated narrative events for the interval; knowledge of the polity is limited to its classification, its capital, and its dissolution year.\r\n\r\nNo territorial change is recorded for this date, with no area added, no area lost, and a net change of 0 km² [K2]. All remaining registry statements — the category reference, index, and encyclopedia entries — carry no period-specific content [S1][S2][S7][S8][S10].",
+      "data_note": "Data basis for -500–-500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (5 Kosala:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (1 outOfScopeStatements, 10 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

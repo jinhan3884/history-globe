@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:malays",
+  "entity_name": "Malays",
+  "contexts": [
+    {
+      "context_id": "ctx:malays:-200-1200",
+      "from": -200,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malays: historical territory and polity, -200–1200",
+      "narrative_text": "The Malays are an Austronesian ethnoreligious group native to the Malay Peninsula, eastern Sumatra, coastal Borneo, and the smaller islands between these locations, collectively known as the Malay world. Within the period under review, the territory associated with the Malays underwent substantial contraction, from 1524610 km² to 788822 km², with recorded changes in shape but no area added or lost in net terms [K2].\n\nEvidence bearing on Malay political history clusters in the late interval. A campaign led by Chandrabhanu Sridhamaraja (1230–1263) managed to capture the Jaffna kingdom in Sri Lanka between 1247 and 1258 [P3]. By the end of the 13th century, the remnants of the Malay empire in Sumatra were finally destroyed by Javanese invaders during the Pamalayu expedition, meaning \"war against the Malays\" [P2]. In 1299, with the support of the Orang laut, loyal servants of that empire, the Malay prince of Palembang origin Sang Nila Utama established the Kingdom of Singapura in Temasek [P2]. Islam became a defining component of Malay identity from the 13th century onward, shaped historically by trade, scholarship, and interactions with diverse communities across Southeast Asia [P4].\n\nSeveral matters remain unresolved after research. The sources do not establish a direct cause linking the territorial contraction recorded between the start of the interval and the later polity [K2]. All dated political events supplied fall at or beyond the close of the interval (1230–1299) [P2][P3], leaving the internal history of the Malays from 200 BCE through the early second millennium CE undocumented in the available evidence. Genetic and migration scholarship is referenced only bibliographically, without usable content [P1][P5].",
+      "data_note": "Data basis for -200–1200: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (5 n3Passages, 5 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

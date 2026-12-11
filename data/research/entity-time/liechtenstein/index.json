@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:liechtenstein",
+  "entity_name": "Liechtenstein",
+  "contexts": [
+    {
+      "context_id": "ctx:liechtenstein:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Liechtenstein, 1994–2000",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of Liechtenstein's mid-20th-century history and registry data. \"Rotter-Entführung\" in the Historisches Lexikon des Fürstentums Liechtenstein is recorded among the sources [P69]. Further Historisches Lexikon des Fürstentums Liechtenstein entries with Geiger's work and the Daily News's \"Prince Franz to Return to Estate\" (1 April 1938) are recorded [P70]. \"Zollanschlussvertrag\" in the Historisches Lexikon des Fürstentums Liechtenstein is recorded among the sources [P92]. Geiger 1997a, Schremser's Vogelsang entry and further references are recorded [P98]. Eventually, in July 1937, it was concluded by both judges that Hoop had not acted unconstitutionally [P114]. In response, approximately 2000 people demonstrated in front of the government house in Vaduz; in th [P135]. German is recorded in registry form [S109]; the state's recorded position lay at the coordinates given for the principality [S299].\r\n\r\nTwo recorded changes left the measured extent recorded as 221 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nTwo recorded changes left the measured extent recorded as 221 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1994–2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (27 Liechtenstein:outOfScopeParagraphs, 56 Liechtenstein:inScopeParagraphs, 50 History of Liechtenstein:outOfScopeParagraphs, 136 History of Liechtenstein:inScopeParagraphs, 155 passages); WIKIDATA: USED (13 outOfScopeStatements, 374 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:liechtenstein:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Liechtenstein, 2000–2010",
+      "narrative_text": "The interval covers constitutional and diplomatic change. Diplomatic relations were established between Liechtenstein and the Czech Republic on 13 July 2009, and with Slovakia on 9 December 2009; the Constitution of Liechtenstein was amended in March 2003 to give additional powers to the [P5]. The diplomatic conflict revolving around the controversial postwar Beneš decrees resulted in Liechtenstein not having international relations with the Czech Republic or Slovakia; diplomatic relations were established between Liech [P39]. The report indicated that though no evidence was found of the House's knowledge of the slave labour, the House bore responsibility [P6]. In response, approximately 2000 people demonstrated in front of the government house in Vaduz; in th [P135]. German is recorded in registry form [S109]; the state's recorded position lay at the coordinates given for the principality [S299].\r\n\r\nTwo recorded changes left the measured extent recorded as 221 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe documented record for this portion contains no events dated within the interval beyond the account above; the evidence consists of registry data.\r\n\r\nTwo recorded changes left the measured extent recorded as 221 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (27 Liechtenstein:outOfScopeParagraphs, 56 Liechtenstein:inScopeParagraphs, 50 History of Liechtenstein:outOfScopeParagraphs, 136 History of Liechtenstein:inScopeParagraphs, 155 passages); WIKIDATA: USED (13 outOfScopeStatements, 374 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

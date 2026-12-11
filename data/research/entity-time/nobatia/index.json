@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nobatia",
+  "entity_name": "Nobatia",
+  "contexts": [
+    {
+      "context_id": "ctx:nobatia:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Nobatia, 600–700",
+      "narrative_text": "The interval covers Nobatia's Christian era and absorption by Makuria. Around this time the Nobatian capital was established at Pakhoras (modern Faras); soon after, Nobatia converted to non-Chalcedonian Christianity; by 707, Nobatia had been annexed by their southern neighbor, Makuria, the circumstances of this merger being unknown [P1]. The merger most likely occurred before the Muslim conquest in 652, since the Arab histories speak of only one Christian state in Nubia and reached at least as far as Old Dongola; Nobatia seems to have maintained some autonomy in the new state, ruled by an eparch of Nobatia [P2]. Nobatia is recorded in registry form as a monarchy and historical country in Africa, with its dissolution entered in the registry for 650 [S11][S5][S14][S7].\r\n\r\nThree recorded changes left the measured extent of 153,816 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established within the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 600–700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 1 events, 1 relationships, 1 patterns); WIKIPEDIA: USED (2 Nobatia:outOfScopeParagraphs, 2 Nobatia:inScopeParagraphs, 2 passages); WIKIDATA: USED (1 outOfScopeStatements, 15 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

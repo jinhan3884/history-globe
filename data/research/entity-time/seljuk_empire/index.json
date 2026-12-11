@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:seljuk_empire",
+  "entity_name": "Seljuk Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:seljuk_empire:1100-1100",
+      "from": 1100,
+      "to": 1100,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Seljuk Empire, 1100–1100",
+      "narrative_text": "Around 1100, the Seljuk Empire was in a period of fragmentation following the death of Malik-Shah I in 1092 [P9][P30]. Upon Malik-Shah I's death, the empire split as his brother and four sons quarrelled over the apportioning of the empire among themselves [P9][P30]. In Persia, Malik-Shah I's four-year-old son Mahmud I was proclaimed sultan, but his reign was contested by his three brothers: Berkyaruq in Iraq, Muhammad I in Baghdad, and Ahmad Sanjar in Khorasan [P9][P30]. Additionally, Malik-Shah I's brother Tutush I made a claim to the throne but was killed in battle against Berkyaruq in February 1096 [P10][P31]. Upon Tutush's death, his sons Radwan and Duqaq inherited Aleppo and Damascus respectively and contested with each other, further dividing Syria amongst antagonistic emirs [P10][P31]. In 1096, Ahmad Sanjar was tasked to govern the province of Khorasan by his brother Muhammad I [P7][P24]. Over the next several years, Ahmad Sanjar would become the ruler of most of Iran, and eventually in 1118 the sole ruler of the Great Seljuk Empire [P7][P24].\n\nDuring this same period, the First Crusade began. The fractured Seljuk states were generally more concerned with consolidating their own territories and gaining control of their neighbours than with cooperating against the crusaders [P12][P33]. The Seljuks easily defeated the People's Crusade arriving in 1096, but they could not stop the progress of the army of the subsequent Princes' Crusade, which took important cities such as Nicaea, Iconium (Konya), Caesarea Mazaca (Kayseri), and Antioch on its march to Jerusalem [P12][P34]. In 1099, the crusaders finally captured the Holy Land and set up the first Crusader states [P12][P34]. The Seljuks had already lost Jerusalem to the Fatimids, who had recaptured it in 1098 just before its capture by the crusaders [P12][P34].\n\nElsewhere in nominal Seljuk territory were the Artuqids in northeastern Syria and northern Mesopotamia, who controlled Jerusalem until 1098 [P10][P32]. The Danishmend dynasty founded a state in eastern Anatolia and northern Syria and contested land with the Sultanate of Rum, and Kerbogha exercised independence as the atabeg of Mosul [P11][P32]. The army of the earliest Seljuks was not a professional army; warfare was a way of life for nearly all adult male Turkmens [P45]. The Seljuk Empire covered extensive territory from Central Asia to Anatolia, bordering China in the east and the Byzantine Empire in the west [P4][P22].",
+      "data_note": "Data basis for 1100–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (88 Seljuk Empire:outOfScopeParagraphs, 52 Seljuk Empire:inScopeParagraphs, 47 passages); WIKIDATA: USED (5 outOfScopeStatements, 32 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

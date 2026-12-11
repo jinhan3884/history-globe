@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:turks_and_caicos_islands",
+  "entity_name": "Turks and Caicos Islands",
+  "contexts": [
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1783–1800",
+      "narrative_text": "During the Anglo-French War (1778–1783), French forces captured the Turks and Caicos archipelago in 1783; however, the Treaty of Paris (1783) later confirmed the islands as a British colony [P1]. Following the American War of Independence (1775–1783), many Loyalists fled to British Caribbean colonies, bringing with them African slaves [P1].\n\nThe Loyalist settlers developed cotton as an important cash crop on the islands, but it was soon superseded by the salt industry, with labour carried out by slaves bought and transported from Africa or other Caribbean islands and their descendants, who soon came to outnumber the European settlers [P2]. Raking sea salt on the shores became the dominant economic activity [P1]. In 1799, both the Turks and the Caicos island groups were formally annexed by Britain as part of the Bahamas [P2][S1][S32].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (62 Turks and Caicos Islands:outOfScopeParagraphs, 13 Turks and Caicos Islands:inScopeParagraphs, 11 passages); WIKIDATA: USED (62 outOfScopeStatements, 71 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1800-1938",
+      "from": 1800,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1800–1938",
+      "narrative_text": "Following its annexation as part of the Bahamas in 1799, the Turks and Caicos Islands remained under the administration of the Bahamas through the early years of the nineteenth century [P2]. The salt industry, established in the late eighteenth century, continued as the dominant economic activity and a highly important export product from the West Indies into the nineteenth century [P2].\n\nIn 1807, Britain prohibited the slave trade, and in 1833, abolished slavery throughout its colonies [P2][P18]. British ships sometimes intercepted slave traders in the Caribbean, and some ships were wrecked off the coast of the islands [P2][P18]. In 1837, the Esperança, a Portuguese slaver, was wrecked off East Caicos; while the crew and 220 captive Africans survived the shipwreck, 18 Africans died before the survivors were taken to Nassau [P3][P18]. Africans from this ship may have been among the 189 liberated Africans whom British colonists settled in the Turks and Caicos from 1833 to 1840 [P3][P19].\n\nIn 1841, the Trouvadore, an illegal Spanish slave ship, was wrecked off the coast of East Caicos [P3][P19]. All of the 20-man crew and 192 captive Africans survived the sinking. Officials freed the Africans and arranged for 168 persons to be apprenticed to island proprietors on Grand Turk for one year, increasing the small population of the colony by seven per cent [P19][P20]. The remaining 24 liberated Africans were resettled in Nassau, Bahamas, and the Spanish crew were taken to Cuba for prosecution [P20]. An 1878 letter documents the \"Trouvadore Africans\" and their descendants as constituting an essential part of the \"labouring population\" on the islands [P4][P20].\n\nIn 1848, Britain designated the Turks and Caicos as a separate colony under a council president [P5][P21]. In 1873–74, the islands were made part of the Jamaica colony, and in 1894, the chief colonial official was restyled commissioner [P5][P21]. During the First World War, in 1917, Canadian Prime Minister Robert Borden suggested that the Turks and Caicos join Canada, but this suggestion was rejected by British Prime Minister David Lloyd George and the islands remained a dependency of Jamaica [P5][P22].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1800–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (47 Turks and Caicos Islands:outOfScopeParagraphs, 28 Turks and Caicos Islands:inScopeParagraphs, 26 passages); WIKIDATA: USED (41 outOfScopeStatements, 92 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1938–1945",
+      "narrative_text": "The evidence does not document specific political, economic, or social developments in the Turks and Caicos Islands during the 1938 to 1945 period. A 1938 postage stamp depicts the raking of salt, indicating that the salt industry—long established on the islands—remained part of island life during this era [P1]. The islands continued as a dependency of Jamaica under British colonial administration [S1][S32]. What specific effects the Second World War had on the islands, and whether any administrative or economic changes occurred during this interval, remain unresolved after research [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Turks and Caicos Islands:outOfScopeParagraphs, 20 Turks and Caicos Islands:inScopeParagraphs, 19 passages); WIKIDATA: USED (34 outOfScopeStatements, 99 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1945–1960",
+      "narrative_text": "Following the Second World War, the Turks and Caicos Islands continued as a dependency of Jamaica under British administration [S1][S32]. On 4 July 1959, the islands were again designated as a separate colony; the last commissioner was restyled administrator, though the governor of Jamaica also continued as the governor of the islands [P2][P26].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Turks and Caicos Islands:outOfScopeParagraphs, 32 Turks and Caicos Islands:inScopeParagraphs, 30 passages); WIKIDATA: USED (19 outOfScopeStatements, 114 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1960–1994",
+      "narrative_text": "When Jamaica was granted independence from Britain in August 1962, the Turks and Caicos Islands became a Crown colony [P4][P49]. Beginning in 1965, the governor of the Bahamas was also governor of the Turks and Caicos Islands and oversaw affairs for the islands [P4][P49]. The population of the islands during this period was recorded at 5,724 in 1960, declining slightly to 5,563 by 1968, before gradually rising again [S22][S23][S24][S25][S26][S27][S28][S29][S30][S31].\n\nWhen the Bahamas gained independence in 1973, the Turks and Caicos received their own governor, with the last administrator being restyled [P4][P50]. In 1974, Canadian New Democratic Party MP Max Saltsman proposed in his private member's bill C-249, \"An Act Respecting a Proposed Association Between Canada and the Caribbean Turks and Caicos Islands,\" that Canada form an association with the Turks and Caicos Islands; however, it was never submitted to a vote [P5][P50]. Since August 1976, the islands have had their own government headed by a chief minister (later premier), the first of whom was J. A. G. S. McCartney [P5][P50][P51]. The population, which had been 5,750 in 1971, grew steadily through the 1970s, reaching 7,057 by 1978 [S33][S34][S35][S36][S37][S38][S39][S40].\n\nMoves towards independence in the early 1980s were stalled by the election of an anti-independence party in 1980, and since then the islands have remained British territory [P6][P52]. Local government was suspended from 1986 to 1988 following allegations of government involvement with drug trafficking, which resulted in the arrest of Chief Minister Norman Saunders [P6][P52]. The population rose from 8,245 in 1982 to 14,597 by 1994, reflecting significant demographic growth during this period despite the political turbulence [S44][S45][S46][S47][S48][S49][S50][S51][S52][S53][S54][S55][S56].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (11 Turks and Caicos Islands:outOfScopeParagraphs, 64 Turks and Caicos Islands:inScopeParagraphs, 55 passages); WIKIDATA: USED (0 outOfScopeStatements, 133 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 1994–2000",
+      "narrative_text": "Following the suspension of local government from 1986 to 1988 and the arrest of Chief Minister Norman Saunders on drug trafficking charges, the islands remained British territory through the 1990s [P5][P51]. Moves towards independence had been stalled by the election of an anti-independence party in 1980, and no further progress towards sovereignty was made during this period [P5][P51]. The population of the islands rose steadily from 14,597 in 1994 to 18,876 by 2000, indicating continued growth [S56][S57][S58][S59][S60][S61][S62].\n\nNo territorial change has been indexed for this interval [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (13 Turks and Caicos Islands:outOfScopeParagraphs, 62 Turks and Caicos Islands:inScopeParagraphs, 54 passages); WIKIDATA: USED (0 outOfScopeStatements, 133 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:turks_and_caicos_islands:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Turks and Caicos Islands, 2000–2010",
+      "narrative_text": "In 2002, the Turks and Caicos Islands were re-designated a British Overseas Territory, with islanders gaining full British citizenship [P5]. A new constitution was promulgated in 2006 [P5]. In 2004, marine archaeologists affiliated with the Turks and Caicos National Museum discovered a wreck, called the \"Black Rock Ship\", that subsequent research suggested might be that of the Trouvadore [P1][P41]. In November 2008, a cooperative marine archaeology expedition funded by the United States National Oceanographic and Atmospheric Administration confirmed that the wreck contained artifacts whose style and date of manufacture linked them to the Trouvadore [P1][P18][P19][P45]. In 2009, Premier Michael Misick of the Progressive National Party resigned in the face of corruption charges, and the United Kingdom took over direct control of the government [P5]. During this period of direct British rule, in 2010, the leaders of the Bahamas and the Turks and Caicos Islands discussed the possibility of forming a federation [P5][P24][P51]. No territorial change was indexed for this interval [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (14 Turks and Caicos Islands:outOfScopeParagraphs, 61 Turks and Caicos Islands:inScopeParagraphs, 53 passages); WIKIDATA: USED (0 outOfScopeStatements, 133 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

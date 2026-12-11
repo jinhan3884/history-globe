@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:urartu",
+  "entity_name": "Urartu",
+  "contexts": [
+    {
+      "context_id": "ctx:urartu:-1500--1000",
+      "from": -1500,
+      "to": -1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Urartu, -1500–-1000",
+      "narrative_text": "Urartu (known natively as Urarṭu in Akkadian [S28]) was an Iron Age historical country situated in Asia [S4][S15]. It was centered on the Armenian highlands between Lake Van, Lake Urmia, and Lake Sevan, with coordinates at approximately 38.5°N, 43.3°E [S1]. The kingdom's terrain was classified as Q211263 (mountainous terrain feature) [S25]. Its capitals included Q766324 and Q281932 [S20][S21]. The languages used in the territory were recorded as Q36934, Q35740, Q10713, and Q3848498 [S16][S17][S18][S19]. Present-day Turkey (Q43) encompasses much of the former territory [S27]. The kingdom was eventually succeeded by Q18083901 [S24]. No indexed territorial changes are recorded for the period from 1500 BCE to 1000 BCE [K2]. The direct cause of Urartu's emergence as a distinct Iron Age polity on the Armenian highlands remains unresolved after research.",
+      "data_note": "Data basis for -1500–-1000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Urartu:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (3 outOfScopeStatements, 28 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:urartu:-1000--700",
+      "from": -1000,
+      "to": -700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Urartu, -1000–-700",
+      "narrative_text": "Urartu (native name Urarṭu) was an Iron Age kingdom centered on the Armenian highlands between Lake Van, Lake Urmia, and Lake Sevan, located in Asia [S15][S26][S29]. The kingdom emerged around 860 BC and existed during the period from approximately 1000 BC to 700 BC [S23][K2]. Tushpa (near modern Van) and Erebuni served as its principal centers [S20][S21].\n\nThe kingdom was classified as a historical country [S4]. Multiple languages were spoken within its realm, reflecting its diverse population and its position as a crossroads of ancient Near Eastern civilizations [S16][S17][S18][S19].\n\nNo specific territorial change is indexed for this interval, though the historical status line places Urartu as a kingdom centered on the Armenian highlands in the region of the great lakes [K2]. The direct causes of the kingdom's development during this period are not resolved by the available evidence, which provides only its attested existence, location, and founding date.",
+      "data_note": "Data basis for -1000–-700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 2 events, 2 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (7 Urartu:outOfScopeParagraphs, 0 passages); WIKIDATA: USED (2 outOfScopeStatements, 29 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

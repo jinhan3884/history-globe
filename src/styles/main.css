@@ -20,6 +20,41 @@ body,
     sans-serif;
 }
 
+/* WO-UI1-HF1: shared panel sizing (single source of truth) */
+:root {
+  --knowledge-panel-width: 340px;
+  --timebar-width: 56px;
+  --knowledge-panel-max-w: 92vw;
+}
+@media (max-width: 768px) {
+  :root {
+    --knowledge-panel-width: min(88vw, 420px);
+  }
+}
+.panel-open-hint {
+  position: absolute;
+  left: 1rem;
+  bottom: 3.5rem;
+  padding: 0.6rem 1rem;
+  background: rgba(11, 16, 32, 0.85);
+  color: #e6edf3;
+  border: 1px solid rgba(230, 237, 243, 0.25);
+  border-radius: 6px;
+  font-size: 12px;
+  pointer-events: none; /* never blocks globe interaction */
+  z-index: 15;
+  animation: hintPulse 5s ease-in-out infinite;
+}
+@keyframes hintPulse {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
 #root {
   position: relative;
 }
@@ -212,4 +247,90 @@ body,
 
 .about-panel[hidden] {
   display: none;
+}
+
+/* WO-UI2 — internal Wikipedia/Wikidata source viewer (fixed overlay).
+   Sits above the knowledge panel (z 40) and never touches the globe. */
+.source-viewer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 10, 20, 0.55);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.source-viewer {
+  background: #fff;
+  color: #222;
+  max-width: 560px;
+  width: 100%;
+  max-height: 80vh;
+  overflow: auto;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+  outline: none;
+}
+
+.source-viewer__close {
+  float: right;
+  border: 0;
+  background: transparent;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.1rem 0.4rem;
+}
+
+.source-viewer__heading {
+  font-size: 1.15rem;
+  margin: 0 0 0.35rem;
+  color: #1b2733;
+  padding-right: 1.6rem;
+}
+
+.source-viewer__type {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #777;
+  margin: 0 0 0.35rem;
+}
+
+.source-viewer__extract {
+  font-size: 0.9rem;
+  color: #222;
+  margin: 0 0 0.75rem;
+}
+
+.source-viewer__error {
+  font-size: 0.9rem;
+  color: #8a6d00;
+  margin: 0 0 0.75rem;
+}
+
+.source-viewer__status {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0 0 0.75rem;
+}
+
+.source-viewer__actions {
+  margin: 0 0 0.5rem;
+}
+
+.source-viewer__external {
+  color: #2c5d8f;
+  font-size: 0.85rem;
+}
+
+.source-viewer__attribution {
+  font-size: 0.7rem;
+  color: #777;
+  margin: 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid #eee;
 }

@@ -19,6 +19,8 @@ export interface YearSelectorCallbacks {
 export interface YearSelectorController {
   setYears(entries: YearEntry[]): void;
   setCurrentYear(year: number): void;
+  /** Fires onYearChange for the entry matching `year` exactly (deep links). */
+  selectYear(year: number): void;
 }
 
 export function createYearSelector(
@@ -36,7 +38,7 @@ export function createYearSelector(
       right: 0;
       top: 0;
       bottom: 40px;
-      width: 56px;
+      width: var(--timebar-width, 56px);
       background: rgba(11, 16, 32, 0.88);
       border-left: 1px solid rgba(255,255,255,0.15);
       z-index: 20;
@@ -193,6 +195,10 @@ export function createYearSelector(
     setCurrentYear(year: number) {
       currentYear = year;
       updateActiveState();
+    },
+    selectYear(year: number) {
+      const entry = entries.find((e) => e.year === year);
+      if (entry) selectYear(entry);
     },
   };
 }

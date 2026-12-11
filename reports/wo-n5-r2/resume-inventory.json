@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-09-11",
+  "measuredBy": "scripts/research-n5/status.ts + filesystem counts",
+  "entities": {
+    "registryTotal": 3004,
+    "corpusCompleteFiles": 1050,
+    "complete": 189,
+    "mappingReviewRequired": 809,
+    "retrievalPending": 1845,
+    "authoringPending": 161
+  },
+  "contexts": {
+    "total": 8467,
+    "accounted": 8467,
+    "missingFiles": 0,
+    "duplicateIds": 0,
+    "stages": {
+      "APPROVED_DEPLOYED": 683,
+      "AUTHORING_IN_PROGRESS": 622,
+      "AUTHORING_PENDING": 136,
+      "MAPPING_REVIEW_REQUIRED": 2090,
+      "SOURCE_RETRIEVAL_PENDING": 4936
+    }
+  },
+  "runtime": {"approvedDeployed": 683},
+  "workOrderReferenceNumbers": {"entities": 3004, "contexts": 8467, "corpusCompleteReported": 42, "deployedReported": 646, "reconciled": "42 was double-counted snapshot; ~2,962/7,821 were stale — use measured values above"},
+  "checkpointIntegrity": {"status": "OK", "lock": "none", "corpusSchema": "v1, idempotent resume by file skip"},
+  "supervisedProcesses": {"n5-retrieval": "failed exit=1 after 9h37m; last entries normal (islamic_states), resume = same command"}
+}

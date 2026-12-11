@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:laklano",
+  "entity_name": "Laklanõ",
+  "contexts": [
+    {
+      "context_id": "ctx:laklano:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Laklanõ: historical territory and polity, 1492–1492",
+      "narrative_text": "The Xokleng people of Brazil speak Xokleng, also known as Laklãnõ, a Southern Jê language; Laklanõ is the form of the name under consideration here. At 1492, this identification stands as the historical status that can be stated for Laklanõ. The measure for that year is exact and unchanging: the area reads 0 km² before the date and 0 km² after it, with 0 km² added, 0 km² lost, and a net change of 0 km² [K2].\n\nChanges are nevertheless recorded at 1492 [K2], yet none of them alters the measured extent, which remains zero on either side of the date. Why that extent registers as zero is not explained by the available evidence, and the direct cause remains unresolved after research. Nothing in the evidence permits a founding, an expansion, a contraction, or a dissolution to be placed at 1492; the date attests the situation as it then stood. What is established is the identification of Laklãnõ with Xokleng, a Southern Jê language of the Xokleng people of Brazil, together with a measured territorial extent that neither grew nor shrank across that year [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

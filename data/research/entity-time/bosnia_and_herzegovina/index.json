@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:bosnia_and_herzegovina",
+  "entity_name": "Bosnia and Herzegovina",
+  "contexts": [
+    {
+      "context_id": "ctx:bosnia_and_herzegovina:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bosnia and Herzegovina, 1994–2000",
+      "narrative_text": "The interval opens amid the Bosnian War's final phase. The Bosniak-Croat conflict ended in March 1994, with the signing of the Washington Agreement, leading to the creation of a joint Bosniak-Croat Federation of Bosnia and Herzegovina, which amalgamated HVO-held territory with that held by the Army of the Republic of Bosnia and Herzegovina [P22]. Dozens of concentration camps had been established in which inmates were subjected to violence and abuse, including rape [P21]. The ethnic cleansing culminated in the Srebrenica massacre of more than 8,000 Bosniak men and boys in July 1995, ruled to have been a genocide by the International Criminal Tribunal for the former Yugoslavia; Bosniak and Bosnian Croat forces also committed war crimes against civilians from different ethnic groups, though on a smaller scale, as recorded in the duplicated narrative of the other chunk. The state's official language is recorded in this chunk's statement set [S445].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 71,811 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].\n\nThe remainder of the record covers the war's end: international outrage at Serb war crimes and atrocities (most notably the Srebrenica massacre of as many as 8,000 Bosniak males in July 1995) helped turn the tide of war; the signing of the Dayton Agreement in Paris by the presidents of Bosnia and Herzegovina (Alija Izetbegović), Croatia (Franjo Tuđman), and Yugoslavia (Slobodan Milošević) brought a halt to the fighting, roughly establishing the basic structure of the present-day state [P202]. This chunk's statement set records the state's coordinates in registry form [S242].",
+      "data_note": "Data basis for 1994–2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (55 Bosnia and Herzegovina:outOfScopeParagraphs, 178 Bosnia and Herzegovina:inScopeParagraphs, 16 History of Bosnia and Herzegovina:outOfScopeParagraphs, 42 History of Bosnia and Herzegovina:inScopeParagraphs, 213 passages); WIKIDATA: USED (0 outOfScopeStatements, 447 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:bosnia_and_herzegovina:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Bosnia and Herzegovina, 2000–2010",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the post-war state's narrative and registry data. The state's official language is recorded in this chunk's statement set [S445].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 71,811 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].\n\nThe remainder of the record duplicates the earlier evidence [P130]. This chunk's statement set records the state's coordinates in registry form [S242].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (55 Bosnia and Herzegovina:outOfScopeParagraphs, 177 Bosnia and Herzegovina:inScopeParagraphs, 16 History of Bosnia and Herzegovina:outOfScopeParagraphs, 42 History of Bosnia and Herzegovina:inScopeParagraphs, 212 passages); WIKIDATA: USED (0 outOfScopeStatements, 447 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:milan",
+  "entity_name": "Milan",
+  "contexts": [
+    {
+      "context_id": "ctx:milan:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Milan, 1530–1600",
+      "narrative_text": "The interval falls in the early Spanish era of the Duchy of Milan. When the Emperor Charles V defeated Francis I at the Battle of Pavia in 1525, French rule in the Duchy of Milan came to an end; in 1535, the Sforza line went extinct; in 1556, Charles V abdicated in favour of his son Philip II and his brother Ferdinand I, with Charles's Italian possessions, including Milan, passing to Philip II and the line of the Spanish Habsburgs [P6][P16][P18]. The city's recorded position lay at the coordinates given for the territory [S2], with Italian recorded among its official languages [S162].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent falling slightly from 38,447 km² to 38,442 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (112 Milan:outOfScopeParagraphs, 21 Milan:inScopeParagraphs, 5 History of Milan:outOfScopeParagraphs, 4 History of Milan:inScopeParagraphs, 25 passages); WIKIDATA: USED (70 outOfScopeStatements, 198 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:milan:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Milan, 1600–1650",
+      "narrative_text": "The interval is dominated by the Great Plague. Milan had passed to Philip II and the line of the Spanish Habsburgs, while Ferdinand's Austrian line of Habsburgs ruled the Holy Roman Empire [P16]. The Great Plague of Milan in 1629-31 claimed the lives of an estimated 60,000 people out of a population of 130,000, causing unprecedented devastation in the city; it was effectively described by Alessandro Manzoni in his masterpiece The Betrothed, seen by many as the symbol of Spanish bad rule and decadence, and is considered one of the last outbreaks of the centuries-long pandemic of plague that began with the Black Death [P6][P16]. The city's recorded position lay at the coordinates given for the territory [S2], with Italian recorded among its official languages [S161].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent is recorded as rising from 38,442 km² to 39,386 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (114 Milan:outOfScopeParagraphs, 19 Milan:inScopeParagraphs, 5 History of Milan:outOfScopeParagraphs, 4 History of Milan:inScopeParagraphs, 23 passages); WIKIDATA: USED (71 outOfScopeStatements, 197 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:milan:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Milan, 1650–1700",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the city's broader arc, including the period of great prosperity under the House of Sforza, which saw the development of mulberry cultivation and silk processing, the completion of the Sforza Castle and the Ospedale Maggiore, and the Sforzas' attraction of artists to Milan [P5]. A 1680 map of Milan with the Spanish walls encircling the city is recorded in the evidence [P14]. The city's recorded position lay at the coordinates given for the territory [S2], with Italian recorded among its official languages [S161].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 39,386 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (114 Milan:outOfScopeParagraphs, 19 Milan:inScopeParagraphs, 5 History of Milan:outOfScopeParagraphs, 4 History of Milan:inScopeParagraphs, 23 passages); WIKIDATA: USED (71 outOfScopeStatements, 197 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:milan:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Milan, 1700–1715",
+      "narrative_text": "The interval covers the War of the Spanish Succession's Italian settlement. After Charles II's death, the War of the Spanish Succession began in 1701; in 1706, the French were defeated in Ramillies and Turin and were forced to yield northern Italy to the Austrian Habsburgs; in 1713 and 1714, the Treaties of Utrecht and Rastatt formally confirmed Austrian sovereignty over most of Habsburg Spain's Italian possessions including Lombardy and its capital, Milan [P16][P7]. The city's recorded position lay at the coordinates given for the territory [S2], with Italian recorded among its official languages [S161].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent falling from 39,386 km² to 17,104 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (114 Milan:outOfScopeParagraphs, 19 Milan:inScopeParagraphs, 5 History of Milan:outOfScopeParagraphs, 4 History of Milan:inScopeParagraphs, 23 passages); WIKIDATA: USED (71 outOfScopeStatements, 197 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

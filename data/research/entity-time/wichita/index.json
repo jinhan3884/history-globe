@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:wichita",
+  "entity_name": "Wichita",
+  "contexts": [
+    {
+      "context_id": "ctx:wichita:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wichita, 1492–1530",
+      "narrative_text": "During this period, the Wichita language is documented as a Caddoan language spoken by the Wichita and Affiliated Tribes [S1][S5]. It is classified as a modern language [S2] and considered an endangered language [S3], and it is recorded as being indigenous to the United States [S9][S10]. The language's status is recognized by UNESCO [S7] and it maintains an Ethnologue classification [S8]. The documented spatial extent of the Wichita region underwent recorded changes over this interval [K2], with the area shifting from approximately 254,221 km² to 145,922 km², though the net area added or lost was recorded as zero. The precise historical changes and their causes during this period remain unresolved given the available evidence.",
+      "data_note": "Data basis for 1492–1530: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wichita:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wichita, 1530–1600",
+      "narrative_text": "During this interval, the Wichita language is documented as a Caddoan language spoken by the Wichita and Affiliated Tribes [S1][S5]. It is classified as a modern language [S2] and considered an endangered language [S3], indigenous to the United States [S9][S10]. The language's status is recognized by UNESCO [S7] and it maintains an Ethnologue classification [S8]. The documented spatial extent of the Wichita region remained stable over this interval, with an area of approximately 145,922 km² [K2]. No evidence documents specific historical events or changes affecting the Wichita people during 1530–1600, and the direct causes of any developments in this period remain unresolved after research.",
+      "data_note": "Data basis for 1530–1600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wichita:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wichita, 1600–1650",
+      "narrative_text": "During this interval, the Wichita language is documented as a Caddoan language spoken by the Wichita and Affiliated Tribes [S1][S5]. It is classified as a modern language [S2] and considered an endangered language [S3], indigenous to the United States [S9][S10]. The language's status is recognized by UNESCO [S7] and it maintains an Ethnologue classification [S8]. The documented spatial extent of the Wichita region remained stable over this interval, with an area of approximately 145,922 km² [K2]. No evidence documents specific historical events or changes affecting the Wichita people during 1600–1650, and the direct causes of any developments in this period remain unresolved after research.",
+      "data_note": "Data basis for 1600–1650: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wichita:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wichita, 1650–1700",
+      "narrative_text": "During this interval, the Wichita language is documented as a Caddoan language spoken by the Wichita and Affiliated Tribes [S1][S5]. It is classified as a modern language [S2] and considered an endangered language [S3], indigenous to the United States [S9][S10]. The language's status is recognized by UNESCO [S7] and it maintains an Ethnologue classification [S8]. The documented spatial extent of the Wichita region remained stable over this interval, with an area of approximately 145,922 km² [K2], though two recorded changes were noted. No evidence documents specific historical events or changes affecting the Wichita people during 1650–1700, and the direct causes of any developments in this period remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:wichita:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Wichita, 1700–1715",
+      "narrative_text": "During this interval, the Wichita language is documented as a Caddoan language spoken by the Wichita and Affiliated Tribes [S1][S5]. It is classified as a modern language [S2] and considered an endangered language [S3], indigenous to the United States [S9][S10]. The language's status is recognized by UNESCO [S7] and it maintains an Ethnologue classification [S8]. The documented spatial extent of the Wichita region experienced two recorded changes over this interval, while the overall area remained at approximately 145,922 km², with no net gains or losses [K2]. No evidence documents specific historical events or changes affecting the Wichita people during 1700–1715, and the direct causes of any developments in this period remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (3 outOfScopeStatements, 12 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

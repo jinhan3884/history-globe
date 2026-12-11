@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:schaumburg_lippe",
+  "entity_name": "Schaumburg-Lippe",
+  "contexts": [
+    {
+      "context_id": "ctx:schaumburg_lippe:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Schaumburg-Lippe, 1783–1800",
+      "narrative_text": "During the period from 1783 to 1800, Schaumburg-Lippe was a small county within the Holy Roman Empire, having been created in 1647 through the partition of the County of Schaumburg [P1][P2]. Following the death of Count William in 1777, the junior line of Schaumburg-Lippe-Alverdissen inherited the county, thereby reuniting Schaumburg-Lippe with Lippe-Alverdissen [P1]. Count William had, in his reign from 1748 to 1777, retained a standing army of up to 1,000 troops — a considerable force for so small a territory — as a means of countering external threats [P1]. Philip II reigned as Count of Schaumburg-Lippe from 1777 until his death in 1787, after which George William succeeded him, reigning from 1787 onward [P2]. Schaumburg-Lippe remained a county throughout this interval; it would become a principality in 1807 [P1][P3]. The territory's recorded spatial area changed twice during the interval but ultimately remained stable at 183 km² with no net additions or losses [K2]. The county was located in what is now the state of Lower Saxony in Germany, with its capital at Bückeburg [status line].",
+      "data_note": "Data basis for 1783–1800: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (4 Schaumburg-Lippe:outOfScopeParagraphs, 3 Schaumburg-Lippe:inScopeParagraphs, 3 passages); WIKIDATA: USED (3 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:schaumburg_lippe:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Schaumburg-Lippe, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, Schaumburg-Lippe—also called Lippe-Schaumburg—underwent a transformation in its constitutional status while remaining territorially stable. The county, which had been created in 1647, covered 183 km² over the interval and neither gained nor lost territory, with recorded spatial changes confirming net zero change [K2]. Until 1807, Schaumburg-Lippe was a county of the Holy Roman Empire, with its capital at Bückeburg and an area of approximately 340 km² [S21]. It was the least populous state in the German Empire in 1913 and had over 40,000 inhabitants [P1].\n\nCount George William, who reigned as count from 1787, became the first prince of Schaumburg-Lippe in 1807 when the county was elevated to a principality, a change reflecting the broader reorganisation of German states during the Napoleonic period [P1][P2][P3][S12]. George William ruled as Count of Schaumburg-Lippe from 1787 to 1807 and subsequently as 1st Prince of Schaumburg-Lippe from 1807 to 1860 [P2][P3]. The principality belonged to the German Confederation from 1815, having been part of the Lower Saxon Circle prior to that [S23]. The official language was German, the form of government was monarchy, and the principality's flag and coat of arms were established symbols of the state [S18][S22][S25][S20][S24][S28]. The principality was a member of the German Confederation [S27][S29]. Schaumburg-Lippe lay within Europe and was bordered by the Principality of Lippe [S30][S31][S32].\n\nThe historical roots of the territory extended back to the earlier counts: William (reigned 1748–1777) had maintained a standing army of up to 1,000 troops, a considerable force for so small a territory [P1]. Upon his death in 1777, the junior line Schaumburg-Lippe-Alverdissen inherited the county, reuniting Schaumburg-Lippe with Lippe-Alverdissen [P1]. Philip II then ruled as count from 1777 until his death in 1787, when George William succeeded him [P2]. The direct cause of the elevation from county to principality in 1807 remains unresolved after research, though it coincided with the dissolution of the Holy Roman Empire and the restructuring of German states under French influence [P1][S12].",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (4 Schaumburg-Lippe:outOfScopeParagraphs, 3 Schaumburg-Lippe:inScopeParagraphs, 3 passages); WIKIDATA: USED (3 outOfScopeStatements, 33 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

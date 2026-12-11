@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:dutch_formosa",
+  "entity_name": "Dutch Formosa",
+  "contexts": [
+    {
+      "context_id": "ctx:dutch_formosa:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Dutch Formosa, 1650–1700",
+      "narrative_text": "The interval covers Dutch Formosa's final decades and the Zheng conquest. Indigenous rebellions in other areas of Taiwan: multiple indigenous villages rebelled against [P88]. The Dutch began to encourage large-scale Han immigration to the island, mainly from the south of Fuj [P34]. The Dutch did not feel threatened because most of the rebels were agriculturalists while the rich Ch [P38]. Chenggong continued the resistance against the Qing from Xiamen; in 1649, Chenggong gained control o [P41]. The Qing launched a surprise attack on Xiamen, forcing him to return to protect it [P42]. Qing reinforcements arrived and broke Chenggong's army, forcing them to retreat to Xiamen; in 1660 t [P43]. In the spring of 1655 no silk junks arrived in Taiwan; some company officials suspected that this wa [P44]. One junk was captured but another junk managed to escape; the Taiwanese trade slowed and for several [P46]. The Dutch held out at Keelung until 1668 when they withdrew from Taiwan completely; retaking of Keel [P52]. Shi Lang tried to attack Taiwan again in 1666 but turned back due to a storm; the Dutch continued to [P54].\r\n\r\nThree recorded changes are indexed for the interval with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind the recorded shift remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record continues the Zheng account and the Dutch withdrawal. In 1649, Chenggong gained control over Quanzhou but then lost it; in 1650 he planned a major offensi [P91]. From 1656 to 1658 he planned to take Nanjing; in the summer of 1658 he set sail but a storm turned h [P92]. In 1660 the Qing embarked on a coastal evacuation policy to starve Chenggong of his source of liveli [P93]. The Taiwanese trade slowed and for several months in late 1655 and early 1656 not a single Chinese v [P96]. In January 1662, a sergeant named Hans Jurgen Radis defected and informed the Zheng forces of a weak [P101]. Keelung was a lucrative possession for the Dutch East India Company with 26% of the company's profit [P104].\r\n\r\nThree recorded changes are indexed for the interval with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind the recorded shift remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1650–1700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (35 Dutch Formosa:outOfScopeParagraphs, 125 Dutch Formosa:inScopeParagraphs, 112 passages); WIKIDATA: USED (0 outOfScopeStatements, 25 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

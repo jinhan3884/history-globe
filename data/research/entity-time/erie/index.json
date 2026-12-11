@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:erie",
+  "entity_name": "Erie",
+  "contexts": [
+    {
+      "context_id": "ctx:erie:1492-1530",
+      "from": 1492,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Erie, 1492–1530",
+      "narrative_text": "The documented record for the interval from 1492 to 1530 contains no dated narrative events; the evidence consists of registry data and narrative for the later city rather than an account of the period. The recorded position of the territory lies at latitude 42.129561, longitude -80.0852138 [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1530: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Erie, Pennsylvania:outOfScopeParagraphs, 7 Erie, Pennsylvania:inScopeParagraphs, 7 passages); WIKIDATA: USED (12 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:erie:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Erie, 1530–1600",
+      "narrative_text": "The documented record for the interval from 1530 to 1600 contains no dated narrative events; the evidence consists of registry data and narrative for the later city rather than an account of the period. The recorded position of the territory lies at latitude 42.129561, longitude -80.0852138 [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Erie, Pennsylvania:outOfScopeParagraphs, 7 Erie, Pennsylvania:inScopeParagraphs, 7 passages); WIKIDATA: USED (12 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:erie:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Erie, 1600–1650",
+      "narrative_text": "The documented record for the interval from 1600 to 1650 contains no dated narrative events; the evidence consists of registry data and narrative for the later city rather than an account of the period. The recorded position of the territory lies at latitude 42.129561, longitude -80.0852138 [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Erie, Pennsylvania:outOfScopeParagraphs, 7 Erie, Pennsylvania:inScopeParagraphs, 7 passages); WIKIDATA: USED (12 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:erie:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Erie, 1650–1700",
+      "narrative_text": "The documented record for the interval from 1650 to 1700 contains no dated narrative events; the evidence consists of registry data and narrative for the later city rather than an account of the period. The recorded position of the territory lies at latitude 42.129561, longitude -80.0852138 [S12].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Erie, Pennsylvania:outOfScopeParagraphs, 7 Erie, Pennsylvania:inScopeParagraphs, 7 passages); WIKIDATA: USED (12 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:erie:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Erie, 1700–1715",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes Erie's later history and registry data. Indigenous peoples occupied the shoreline and bluffs in this area for thousands of years, taking advantage of the rich resources [P1]. The city's recorded position lay at the coordinates given for the place [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (54 Erie, Pennsylvania:outOfScopeParagraphs, 8 Erie, Pennsylvania:inScopeParagraphs, 8 passages); WIKIDATA: USED (12 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

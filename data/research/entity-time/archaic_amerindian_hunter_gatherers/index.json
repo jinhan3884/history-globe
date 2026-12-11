@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:archaic_amerindian_hunter_gatherers",
+  "entity_name": "Archaic Amerindian hunter-gatherers",
+  "contexts": [
+    {
+      "context_id": "ctx:archaic_amerindian_hunter_gatherers:-2000--2000",
+      "from": -2000,
+      "to": -2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for -2000–-2000: no indexed territorial change in this interval; KG: USED (1 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:kayambi",
+  "entity_name": "Kayambi",
+  "contexts": [
+    {
+      "context_id": "ctx:kayambi:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Kayambi: historical territory and polity, 1492–1492",
+      "narrative_text": "Kayambi appears in the record for the year 1492, with the available dated observation falling within the interval 1492 to 1492. The evidence for this polity consists solely of spatial measurements: two recorded changes are noted for the entity, while the measured area stands at 0 km², with 0 km² added, 0 km² lost, and a net change of 0 km² [K2].\n\nOn the strength of these measurements alone, it can be stated that Kayambi was recorded in 1492 as an entity subject to two recorded spatial changes, and that the quantified area associated with it registered as zero, with no measurable territory added or lost over the observed interval [K2]. The coincidence of recorded changes with a net change of 0 km² indicates that any alterations captured in the record did not translate into a measurable gain or loss of area for the entity at that date [K2].\n\nBeyond these quantified observations, no passages or statements bear on Kayambi in the available evidence. Consequently, the political character of Kayambi, the identity of its rulers or inhabitants, its relations with neighboring polities, and the circumstances surrounding the recorded changes in 1492 cannot be established from the material consulted. The direct cause of the two recorded changes likewise remains unresolved after research, as the evidence provides no explanatory context [K2]. What can be affirmed is limited to the measured record itself: a dated observation of Kayambi in 1492, marked by two recorded changes and a net territorial measurement of zero [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

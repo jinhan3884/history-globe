@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:salasaka",
+  "entity_name": "Salasaka",
+  "contexts": [
+    {
+      "context_id": "ctx:salasaka:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Salasaka: historical territory and polity, 1492–1492",
+      "narrative_text": "Salasaka appears in the historical record for the year 1492 with no textual passages or statements available to describe its political, social, or territorial circumstances at that date [K2]. The spatial record for that year shows two recorded changes to the territory's extent, yet these changes produced no measurable difference: the area stands at 0 km² both before and after, with nothing added and nothing lost, yielding a net change of 0 km² [K2]. What these recorded changes consisted of, and what actors or processes brought them about, cannot be determined from the available evidence, and the direct cause therefore remains unresolved after research [K2]. No founding, dissolution, conquest, or other dated event for Salasaka in 1492 can be established from the materials at hand; the record reflects only the observational state of the territory at that date [K2]. Consequently, any account of Salasaka's polity, inhabitants, or relations with neighboring groups in 1492 must remain unaddressed until further evidence comes to light [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

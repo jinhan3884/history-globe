@@ -1,0 +1,90 @@
+[
+  {
+    "haEntityId": "orphan:Belarus",
+    "cacheFileName": "Belarus.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Belarus"
+  },
+  {
+    "haEntityId": "orphan:British_colonization_of_the_Americas",
+    "cacheFileName": "British_colonization_of_the_Americas.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "British colonization of the Americas"
+  },
+  {
+    "haEntityId": "orphan:Chaulukya_dynasty",
+    "cacheFileName": "Chaulukya_dynasty.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Chaulukya dynasty"
+  },
+  {
+    "haEntityId": "orphan:Early_Slavs",
+    "cacheFileName": "Early_Slavs.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=2",
+    "expectedWikipediaTitle": "Early Slavs"
+  },
+  {
+    "haEntityId": "orphan:Grand_Principality_of_Moscow",
+    "cacheFileName": "Grand_Principality_of_Moscow.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=2",
+    "expectedWikipediaTitle": "Grand Principality of Moscow"
+  },
+  {
+    "haEntityId": "orphan:Kannauj",
+    "cacheFileName": "Kannauj.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Kannauj"
+  },
+  {
+    "haEntityId": "orphan:Noongar_language",
+    "cacheFileName": "Noongar_language.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Noongar language"
+  },
+  {
+    "haEntityId": "orphan:Qing_dynasty",
+    "cacheFileName": "Qing_dynasty.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=5",
+    "expectedWikipediaTitle": "Qing dynasty"
+  },
+  {
+    "haEntityId": "orphan:Rajput",
+    "cacheFileName": "Rajput.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Rajput"
+  },
+  {
+    "haEntityId": "orphan:The_Gambia",
+    "cacheFileName": "The_Gambia.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "The Gambia"
+  },
+  {
+    "haEntityId": "orphan:Wallis_and_Futuna",
+    "cacheFileName": "Wallis_and_Futuna.json",
+    "previousCollectorVersion": "03a-v3.1-r3",
+    "previousAcceptanceStatus": false,
+    "reasonForRecollect": "failed=0 serial=0 dup=1",
+    "expectedWikipediaTitle": "Wallis and Futuna"
+  }
+]

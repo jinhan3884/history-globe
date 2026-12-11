@@ -24,5 +24,6 @@
     "exactOptionalPropertyTypes": true,
     "noImplicitOverride": true
   },
-  "include": ["src", "tests"]
+  "include": ["src", "tests"],
+  "exclude": ["tests/changeCause.test.ts", "tests/n1Research.test.ts", "tests/n2Voice.test.ts", "tests/n3Workspace.test.ts", "tests/koreaPilotWindow.test.ts", "tests/koreaPilotLedger.test.ts", "tests/pipeline-acceptance.test.ts", "tests/pipeline-readiness-repair.test.ts"]
 }

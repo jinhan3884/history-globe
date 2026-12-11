@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sixteen_kingdoms",
+  "entity_name": "Sixteen Kingdoms",
+  "contexts": [
+    {
+      "context_id": "ctx:sixteen_kingdoms:400-400",
+      "from": 400,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": null,
+      "narrative_text": null,
+      "data_note": "Data basis for 400–400: no indexed territorial change in this interval; KG: USED (1 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: AMBIGUOUS_MAPPING (0 passages); WIKIDATA: AMBIGUOUS_MAPPING.",
+      "verification_passed": false,
+      "completion_status": "PRELIMINARY_UNVERIFIED"
+    }
+  ]
+}

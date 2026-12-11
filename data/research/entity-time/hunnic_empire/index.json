@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:hunnic_empire",
+  "entity_name": "Hunnic Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:hunnic_empire:400-400",
+      "from": 400,
+      "to": 400,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Hunnic Empire, 400–400",
+      "narrative_text": "At the recorded observation for 400, the Huns' westward movement had already transformed the Danube frontier: their sudden appearance in the written sources set off the chain of conquests — first the Alans east of the Don, defeated and forced into submission, then the Gothic kingdoms — a Hun army even bypassed the Goths and attacked them from the rear, forcing Athanaric to retreat towards the Carpathian Mountains [P4][P6][P11]. The Huns appear to have been in possession of large parts of Pannonia — the Hungarian plain — as early as 384 [P16]. In 388 Hun forces fought alongside Theodosius against the usurper Magnus Maximus, and Hun groups attacked the Alamanni [P17]. Hun raids had devastated parts of Asia Minor, Syria, and Cappadocia, threatening Antioch [P20]. The state's recorded official language is given in registry form [S11].\r\n\r\nNo dated events of 400 itself survive in the documented evidence, so the direct causes of change at this date remain unresolved after research. Two recorded changes left the measured extent of 0 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 400–400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (29 History of the Huns:outOfScopeParagraphs, 86 History of the Huns:inScopeParagraphs, 69 passages); WIKIDATA: USED (2 outOfScopeStatements, 23 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

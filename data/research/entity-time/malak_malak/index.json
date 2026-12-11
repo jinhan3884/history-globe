@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:malak_malak",
+  "entity_name": "Malak malak",
+  "contexts": [
+    {
+      "context_id": "ctx:malak_malak:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1600–1650",
+      "narrative_text": "Between 1600 and 1650, the territory associated with the Malak-Malak shows no recorded change in extent, measuring 4207 km² at both the beginning and end of the interval, with nothing added or lost [K2]. The polity is identified with the Mulluk-Mulluk people, whose language, Malak-Malak, is also known as Ngolak-Wonga (Nguluwongga). The classification of this interval as a historical transition therefore rests on factors other than territorial area, since the spatial record indicates continuity in extent. What prompted the transition designation, and what social, political, or linguistic changes may have occurred among the Mulluk-Mulluk during these decades, remains unresolved after research, as no passage or statement evidence is available to explain the nature of the transition or any events affecting the people or their territory during this period.",
+      "data_note": "Data basis for 1600–1650: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malak_malak:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1650–1700",
+      "narrative_text": "Between 1650 and 1700, the territory associated with the Malak-Malak shows no measurable change. Its extent remained stable across the interval, with an area of 4207 km² at the beginning and the same 4207 km² at the end; no land was added, none was lost, and the net change was 0 km² [K2].\n\nThe people connected with this polity are identified as the Mulluk-Mulluk, speakers of the Malak-Malak language, which is also known as Ngolak-Wonga (Nguluwongga) and is classified as an Australian Aboriginal language. Because no passage or statement evidence is available for this interval, the historical status line stands as the sole descriptive record of the group.\n\nWhat cannot be established from the surviving record is why the boundary remained unchanged. The stability of the area between 1650 and 1700 is confirmed by measurement, but no textual evidence explains the continuity, and the direct cause of the unchanged extent remains unresolved after research. Similarly, nothing in the evidence indicates events, actors, or processes within the territory during these decades; any account of daily life, leadership, or external contact would go beyond what is presently documented. The firm conclusions are therefore the identity of the language and its speakers, and the quantitatively stable territory of 4207 km² throughout the interval [K2].",
+      "data_note": "Data basis for 1650–1700: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malak_malak:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, the territory associated with the Malak-Malak remained unchanged in extent, measuring 4207 km² at both the start and the end of the interval, with no area added or lost [K2]. This stability is the only measurable aspect of the transition that can be stated with confidence. The people associated with this name are the Mulluk-Mulluk, speakers of the Malak-Malak language, also known as Ngolak-Wonga (Nguluwongga). Beyond this identification and the stable territorial extent, the evidence provides no information about events, movements, leadership, or social change during these years. What caused the boundary to remain stable—or whether any pressures existed at all—cannot be determined from the available record, and the direct causes of this continuity remain unresolved after research.",
+      "data_note": "Data basis for 1700–1715: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malak_malak:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1715–1783",
+      "narrative_text": "Between 1715 and 1783, the territory associated with Malak malak remained spatially stable. The measured extent stood at 4207 km² at the beginning of the interval, and the same figure of 4207 km² is recorded at its end, with no area added, none lost, and a net change of 0 km² across the period [K2]. This stability indicates that the boundaries of the territory did not expand or contract during these decades.\n\nThe entity is classified as a historical transition, yet the available record contains no passage or statement evidence documenting specific events within this interval. Consequently, the direct cause of the transition classification remains unresolved after research; no documented political, social, or territorial developments can be attributed to this period from the evidence at hand [K2].\n\nThe historical status line identifies Malak-Malak, also known as Ngolak-Wonga (Nguluwongga), as an Australian Aboriginal language spoken by the Mulluk-Mulluk people. However, because no passage or statement evidence is available for the interval in question, the relationship between the linguistic community and the territorial changes—or their absence—cannot be substantiated further, and any explanation of the transition beyond the measured spatial stability remains an open question for future research [K2].",
+      "data_note": "Data basis for 1715–1783: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malak_malak:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1783–1800",
+      "narrative_text": "Between 1783 and 1800, the territory associated with the Malak malak remained stable in extent, measuring 4207 km² at both the beginning and the end of the interval, with no area added or lost and a net change of 0 km² [K2]. This stability is the only territorial change documented for the polity during this period.\n\nThe historical status of the entity is recorded as Malak-Malak, also known as Ngolak-Wonga (Nguluwongga), an Australian Aboriginal language spoken by the Mulluk-Mulluk people. No passage or statement evidence is available to elaborate on events within this interval, so any direct causes behind the observed territorial stability remain unresolved after research. What can be stated with confidence is that the spatial extent of the territory did not change between 1783 and 1800, remaining constant at 4207 km² throughout [K2], and that the entity is identified with the language and people described above.",
+      "data_note": "Data basis for 1783–1800: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malak_malak:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malak malak: historical territory and polity, 1800–1815",
+      "narrative_text": "Between 1800 and 1815, the territory associated with the Malak-Malak shows no recorded change in extent. The spatial record indicates two recorded changes over this interval, yet the measured area remained constant at 4207 km² throughout, with nothing added and nothing lost, yielding a net change of zero square kilometres [K2]. In other words, whatever processes these two changes represent, they did not alter the overall size of the territory.\n\nThe historical status line identifies Malak-Malak, also known as Ngolak-Wonga (Nguluwongga), as an Australian Aboriginal language spoken by the Mulluk-Mulluk people.\n\nBecause no passage or statement evidence is available for this interval, several matters remain unresolved after research. The nature of the two recorded changes cannot be described, since no textual evidence explains what they consisted of or who carried them out. Likewise, the direct cause of the transition classification for this period remains unresolved; the evidence establishes only that the area itself did not change [K2]. Any account of the Mulluk-Mulluk people's activities, movements, or relations during 1800 to 1815 also lies beyond what the surviving evidence can support, and no such events can be asserted here.",
+      "data_note": "Data basis for 1800–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

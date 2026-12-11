@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:khmer_empire",
+  "entity_name": "Khmer Empire",
+  "contexts": [
+    {
+      "context_id": "ctx:khmer_empire:900-1000",
+      "from": 900,
+      "to": 1000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 900–1000",
+      "narrative_text": "The interval opens in the aftermath of the empire's formation: Indravarman I was followed by his son Yasovarman I (reigned 889–915), who established a new capital, Yasodharapura — the first city of the larger Angkor area — with its central temple on Phnom Bakheng [P43]. The East Baray, a massive water reservoir measuring 7.1 by 1.7 kilometres, was created under Yasovarman I [P7]. At the beginning of the 10th century the empire fractured: Jayavarman IV moved the capital to Lingapura (Koh Ker), some 100 kilometres northeast of Angkor, and only when Rajendravarman II ascended the throne (reigned 944–968) was the royal palace returned to Yasodharapura [P7][P44]. Rajendravarman took up the extensive building schemes of earlier kings — Pre Rup and the East Mebon on an artificial island in the East Baray — and several Buddhist temples and monasteries were also built [P8][P44]. In 950 the first war took place between Kambuja and the kingdom of Champa to the east [P8][P45]. Banteay Srei, a 10th-century temple dedicated to Shiva, was built in 967 [P2][P30][P36]. Rajendravarman's son Jayavarman V reigned from 968 to 1001 after establishing himself over the other princes — a largely peaceful period marked by prosperity and a cultural flowering, with a new capital named Jayendranagari and the state temple Ta Keo to its south [P8][P45][P3]. The temple-mountain Ta Keo was built around the year 1000 [P43]. Exchanges of travellers and missions with the Sailendras in Java had brought Cambodia not only ideas but technical and architectural details — Bakong bears striking similarities to Borobudur, suggesting it served as its prototype [P6].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S2], with Khmer recorded among its languages [S14]. Two recorded changes left the measured extent falling from 907,370 km² to 479,698 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 900–1000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (99 Khmer Empire:outOfScopeParagraphs, 78 Khmer Empire:inScopeParagraphs, 65 passages); WIKIDATA: USED (4 outOfScopeStatements, 22 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:khmer_empire:1000-1100",
+      "from": 1000,
+      "to": 1100,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 1000–1100",
+      "narrative_text": "The interval covers the establishment of Yasodharapura and the Suryavarman I succession. Bakong bears striking similarities to the Borobudur temple in Java, suggesting it may have served as the prototype for Bakong; there were at the time exchanges of travellers and missions between Kambuja and the Sailendras in Java, which brought to Cambodia not only ideas, but [P4]. Banteay Srei, a 10th-century Cambodian temple dedicated to the Hindu god Shiva, and Ta Keo, a state temple built around the year 1000, appear in the record; Indravarman I was followed [P45]. A decade of conflict followed the death of Jayavarman V; three kings reigned simultaneously as antagonists to each other until Suryavarman I (reigned 1006-1050) ascended to the throne by taking the capital Angkor; his rule was marked by repeated attempts by his opponents to overthrow him [P49][P8]. The pyramid of Koh Ker (Lingapura) was briefly the capital of Kambuja [P8]. The state's recorded position lay at the coordinates given for the empire [S2], with Khmer recorded among its languages in registry form [S13].\r\n\r\nThe measured extent is recorded as expanding from 479,698 km² to 528,655 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1000–1100: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (92 Khmer Empire:outOfScopeParagraphs, 85 Khmer Empire:inScopeParagraphs, 74 passages); WIKIDATA: USED (5 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:khmer_empire:1100-1200",
+      "from": 1100,
+      "to": 1200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 1100–1200",
+      "narrative_text": "The interval covers the golden age under Suryavarman II and Jayavarman VII. The Greater Angkor Region had a population of approximately 700,000 to 900,000 at its peak, making Angkor one of the most populous cities of the medieval world; the 12th century was a time of conflict and brutal power struggles under Suryavarman II (reigned 1113-1150) [P31][P7]. In the east, Suryavarman II's campaigns against Champa and Dai Viet were unsuccessful, though he sacked Vijaya in 1145 and deposed Jaya Indravarman III; the Khmers occupied Vijaya until 1149, when they were driven out by Jaya Harivarman I; in 1114, Suryavarman II sent a mission to Chola and presented a precious stone to the Chola emperor Kulottunga I [P32][P8]. In 1177, the capital was raided and looted in a naval battle on the Tonlé Sap lake by a Cham fleet under Jaya Indravarman IV, and Khmer king Tribhuvanadityavarman was killed [P33]. The reign of Jayavarman VII and Angkor Thom followed [P9]. This chunk's statement set records the state's coordinates and language in registry form [S2][S13].\r\n\r\nThe measured extent is recorded as expanding from 528,655 km² to 537,498 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1100–1200: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (114 Khmer Empire:outOfScopeParagraphs, 63 Khmer Empire:inScopeParagraphs, 52 passages); WIKIDATA: USED (5 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:khmer_empire:1200-1279",
+      "from": 1200,
+      "to": 1279,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 1200–1279",
+      "narrative_text": "The interval covers Jayavarman VII's conquests and Jayavarman VIII's Hindu reaction. Jayavarman VII ascended to the throne and continued to wage war against Champa for another 22 years, until the Khmer defeated the Chams in 1203 and conquered large parts of their territory; according to Chinese sources, Jayavarman VII added Pegu to the territory of the Khmer Emp [P29]. In the centre, the king (himself a follower of Mahayana Buddhism) had constructed as the state temple the Bayon, with towers bearing faces of the boddhisattva Avalokiteshvara [P7][P9]. Indravarman II was succeeded by Jayavarman VIII (reigned 1243-1295); in contrast to his predecessors, Jayavarman VIII was a follower of Hindu Shaivism and an aggressive opponent of Buddhism, destroying many Buddha statues and converting Buddhist temples to Hindu temples [P31]. Like his father, Indravarman II was a Buddhist, and he completed a series of temples begun under his father's rule; as a warrior he was less successful; in 1220, under mounting pressure from the increasingly powerful Đại Việt and its ally Champa, the Khmer withdrew from many of the provinces [P10]. This chunk's statement set records the state's coordinates and language in registry form [S2][S13].\r\n\r\nThe measured extent is recorded as contracting from 537,498 km² to 298,393 km² for this interval, with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1200–1279: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (120 Khmer Empire:outOfScopeParagraphs, 57 Khmer Empire:inScopeParagraphs, 46 passages); WIKIDATA: USED (5 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:khmer_empire:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 1279–1300",
+      "narrative_text": "The interval covers Jayavarman VIII's reign and the Theravada transition. In contrast to his predecessors, Jayavarman VIII (reigned 1243-1295) was a follower of Hindu Shaivism and an aggressive opponent of Buddhism, destroying many Buddha statues in the empire and converting Buddhist temples to Hindu temples; Kambuja was threatened externally in 1283 by the Mongol-led Yuan dynasty; Jayavarma [P27][P8]. Jayavarman VIII's rule ended in 1295 when he was deposed by his son-in-law Srindravarman (reigned 1295-1309); the new king was a follower of Theravada Buddhism, a school of Buddhism that had arrived in Southeast Asia from Sri Lanka and subsequently spread through most of the region; in August 1296, [P28]. In the centre, the king had constructed as the state temple the Bayon, with towers bearing faces of the boddhisattva Avalokiteshvara; further important temples built under Jayavarman VII were Ta Prohm for his mo [P6]. The state's recorded position lay at the coordinates given for the empire [S2], with Khmer recorded among its languages in registry form [S13].\r\n\r\nThe measured extent of 298,393 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1279–1300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (126 Khmer Empire:outOfScopeParagraphs, 52 Khmer Empire:inScopeParagraphs, 44 passages); WIKIDATA: USED (5 outOfScopeStatements, 21 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:khmer_empire:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Khmer Empire, 1300–1400",
+      "narrative_text": "The interval fell after the empire's great building centuries; the record notes that no written records of the Angkor period have survived other than stone inscriptions, with knowledge derived from archaeology, foundation steles, and temple reliefs [P1]. Earlier centuries had set the pattern: Jayavarman V's reign was a largely peaceful period of prosperity and cultural flowering, with philosophers, scholars, and artists at his court and the temples Banteay Srei and Ta Keo established [P3]; Suryavarman I established diplomatic relations with the Chola dynasty of south India early in his rule, and in the first decade of the 11th century Kambuja came into conflict with Tambralinga in the Malay Peninsula — Tambralinga sought aid from Srivijaya, leading to Chola conflict with Srivijaya, ending in victory for Chola and Kambuja; the alliances had religious nuance, Chola and Kambuja being Hindu Shaivite and Tambralinga and Srivijaya Mahayana Buddhist [P4][P5]. Jayavarman II, on the older interpretation, had lived at the Sailendra court in Java and brought back the devaraja concept, declaring Kambuja's independence from \"Java\" [P2].\r\n\r\nThe state's recorded position lay at the coordinates given for the realm [S2], with Khmer recorded among its languages [S15]. Two recorded changes left the measured extent falling from 298,393 km² to 268,221 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1300–1400: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (119 Khmer Empire:outOfScopeParagraphs, 61 Khmer Empire:inScopeParagraphs, 52 passages); WIKIDATA: USED (3 outOfScopeStatements, 23 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

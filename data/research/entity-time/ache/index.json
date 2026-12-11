@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ache",
+  "entity_name": "Aché",
+  "contexts": [
+    {
+      "context_id": "ctx:ache:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Aché: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the Aché appear in the record only as a dated observation marking the earliest available point of reference for this polity. What can be stated with confidence for that year is limited to the spatial measurements associated with the entity: two changes were recorded for the Aché, yet these changes resulted in no measurable alteration of territory. The area associated with the polity stood at 0 km², and across the recorded changes nothing was added and nothing was lost, producing a net change of 0 km² [K2]. The observation interval is confined to 1492 itself, so no development before or after that date can be described here [K2].\n\nBecause the interval contains no further documentation, the historical circumstances of the Aché at that moment cannot be characterised beyond this absence of territorial extent. Whether the recorded changes reflect internal reorganisation, external pressure, or shifts in how the polity was defined cannot be determined; the direct cause remains unresolved after research. It is likewise unclear why the measurements register zero area despite two recorded changes, and no explanation can be offered on the basis of the available evidence [K2]. What the record does establish is that at the sole dated point of observation, the Aché existed as a recognised entity whose territorial measurement showed no net gain or loss, with an area of 0 km² throughout [K2]. Any richer account of their society, economy, or political organisation would require evidence not presently available [K2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

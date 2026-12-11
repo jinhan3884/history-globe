@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:malawi",
+  "entity_name": "Malawi",
+  "contexts": [
+    {
+      "context_id": "ctx:malawi:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the general narrative arc of Malawi — from pre-colonial times through the British protectorate — and registry data for the later state. The protectorate was renamed Nyasaland in 1907, a name it retained for the remainder of its time under British rule [P9][P4]. Before the arrival of the Bantu peoples from the North around the 10th century CE, the part of Africa now comprising Malawi had earlier inhabitants responsible for rock paintings found south of Lilongwe in Chencherere and Mphunzi [P1][P12].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S21], with English recorded among its official languages [S10]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 114,435 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (28 Malawi:outOfScopeParagraphs, 11 Malawi:inScopeParagraphs, 5 History of Malawi:outOfScopeParagraphs, 1 History of Malawi:inScopeParagraphs, 12 passages); WIKIDATA: USED (220 outOfScopeStatements, 175 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the general narrative arc of Malawi — from pre-colonial times through the British protectorate — and registry data for the later state. The protectorate was renamed Nyasaland in 1907, a name it retained for the remainder of its time under British rule [P13][P4]. Before the arrival of the Bantu peoples from the North around the 10th century CE, the part of Africa now comprising Malawi had earlier inhabitants responsible for rock paintings found south of Lilongwe in Chencherere and Mphunzi [P18].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S23], with English recorded among its official languages [S7]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 114,435 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (22 Malawi:outOfScopeParagraphs, 17 Malawi:inScopeParagraphs, 3 History of Malawi:outOfScopeParagraphs, 6 History of Malawi:inScopeParagraphs, 23 passages); WIKIDATA: USED (192 outOfScopeStatements, 203 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence consists of the general narrative arc of Malawi — from pre-colonial times through the British protectorate — and registry data for the later state. The protectorate was renamed Nyasaland in 1907, a name it retained for the remainder of its time under British rule [P14][P4]. Before the arrival of the Bantu peoples from the North around the 10th century CE, the part of Africa now comprising Malawi had earlier inhabitants responsible for rock paintings found south of Lilongwe in Chencherere and Mphunzi [P19].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S25], with English recorded among its official languages [S8]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 114,435 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (21 Malawi:outOfScopeParagraphs, 18 Malawi:inScopeParagraphs, 3 History of Malawi:outOfScopeParagraphs, 6 History of Malawi:inScopeParagraphs, 24 passages); WIKIDATA: USED (182 outOfScopeStatements, 213 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:1938-1960",
+      "from": 1938,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1938–1960",
+      "narrative_text": "The interval covers the rise of nationalism in Nyasaland. In 1944, the Nyasaland African Congress (NAC) was formed to promote local interests to the British government [P16]. In 1953, Britain linked Nyasaland with Northern and Southern Rhodesia in what was the Federation of Rhodesia and Nyasaland, often called the Central African Federation (CAF), for mainly political reasons; even though the federation was semi-independent, the linking provoked opposition from African nationalists, and the NAC gained popular support [P5][P16]. An influential opponent of the CAF was Hastings Banda, a European-trained doctor working in Ghana who was persuaded to return to Nyasaland in 1958 to lead the nationalist movement [P5]. Banda was elected president of the NAC and worked to mobilize nationalist sentiment before being jailed by colonial authorities in 1959; he was released in 1960 and was asked to help draft a new constitution for Nyasaland, with a clause granting Africans the majority in the colony's Legislative Council [P17][P6].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S25], with English recorded among its official languages [S8]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 114,435 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (32 Malawi:outOfScopeParagraphs, 20 Malawi:inScopeParagraphs, 2 History of Malawi:outOfScopeParagraphs, 7 History of Malawi:inScopeParagraphs, 26 passages); WIKIDATA: USED (140 outOfScopeStatements, 254 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1960–1994",
+      "narrative_text": "The interval covers the Banda era and the transition to multi-party democracy. Banda was elected president of the NAC and worked to mobilize nationalist sentiment before being jailed by colonial authorities in 1959; he was released in 1960 and asked to help draft a new constitution for Nyasaland, with a clause granting Africans the majority in the colony's Legislative Council [P31][P5]. In 1961, Banda's Malawi Congress Party (MCP) gained a majority in the Legislative Council elections, and Banda became Prime Minister in 1963; the federation was dissolved in 1963, and on 6 July 1964, Nyasaland became independent from British rule and renamed itself Malawi, commemorated as the nation's Independence Day, a public holiday [P5][P32]. Under a new constitution, Malawi became a republic [P32]. Under pressure for increased political freedom, Banda agreed to a referendum in 1993, where the populace voted for a multi-party system; in late 1993, a presidential council was formed, the life presidency was abolished, and a new constitution was put into place, effectively ending the MCP's rule [P7]. In 1994 the first multi-party elections were held, and Banda was defeated by Bakili Muluzi, a former secretary general of the MCP and former Banda Cabinet minister [P7].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S27], with English recorded among its official languages [S8]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 114,435 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 2 patterns); WIKIPEDIA: USED (3 Malawi:outOfScopeParagraphs, 49 Malawi:inScopeParagraphs, 1 History of Malawi:outOfScopeParagraphs, 8 History of Malawi:inScopeParagraphs, 51 passages); WIKIDATA: USED (0 outOfScopeStatements, 392 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 1994–2000",
+      "narrative_text": "The interval opens with the new multi-party dispensation. In 1994 the first multi-party elections were held, and Banda was defeated by Bakili Muluzi, a former secretary general of the MCP and former Banda Cabinet minister; re-elected in 1999, Muluzi remained president [P6]. The transition itself had been set in 1993, when under pressure for increased political freedom Banda agreed to a referendum in which the populace voted for a multi-party system, and in late 1993 a presidential council was formed, the life presidency was abolished, and a new constitution effectively ended the MCP's rule [P6].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S27], with English recorded among its official languages [S8]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. The measured extent of 114,435 km² is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (4 Malawi:outOfScopeParagraphs, 48 Malawi:inScopeParagraphs, 1 History of Malawi:outOfScopeParagraphs, 8 History of Malawi:inScopeParagraphs, 50 passages); WIKIDATA: USED (0 outOfScopeStatements, 392 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:malawi:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Malawi, 2000–2010",
+      "narrative_text": "The interval covers the 2000s under the multi-party system. Although the political environment was described as \"challenging\", it was stated in 2009 that a multi-party system still existed in Malawi; elections were held in 2009, and Mutharika was successfully re-elected, despite allegations of electoral fraud from the opposition and observers; Mutharika was seen by some as increasingly autocratic and dismissive of human rights [P6]. A 2005-dated Freedom in the World report and a September 2008 World Bank Country Brief appear in the record [P14]. The country's recorded position lay at the coordinates given for the state [S27], with English recorded among its official languages [S8].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent of 114,435 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (6 Malawi:outOfScopeParagraphs, 46 Malawi:inScopeParagraphs, 1 History of Malawi:outOfScopeParagraphs, 8 History of Malawi:inScopeParagraphs, 48 passages); WIKIDATA: USED (0 outOfScopeStatements, 392 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

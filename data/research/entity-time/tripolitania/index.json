@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:tripolitania",
+  "entity_name": "Tripolitania",
+  "contexts": [
+    {
+      "context_id": "ctx:tripolitania:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tripolitania, 1715–1783",
+      "narrative_text": "During the interval from 1715 to 1783, Tripolitania existed as a historical region that would later form part of the modern state of Libya. [S1][S2] The region's predominant religious tradition was Islam. [S3] There were no indexed territorial changes for this period, and no area measurements are recorded in the available evidence. [K2] The evidence does not provide details on specific political events, rulers, or developments within Tripolitania during this era, and any account of internal governance, economic activity, or social conditions during the 1715–1783 interval must remain unresolved pending further research.",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 3 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tripolitania:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tripolitania, 1783–1800",
+      "narrative_text": "During the interval from 1783 to 1800, Tripolitania remained a historical region that would later form part of the modern state of Libya. [S1][S2] The region's religious tradition continued to be Islam. [S3] No indexed territorial changes occurred during this period, and no area measurements are available in the recorded evidence. [K2] The evidence provides no information about specific political events, rulers, or social developments within Tripolitania between 1783 and 1800, and such details remain unresolved without further research.",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 3 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:tripolitania:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Tripolitania, 1800–1815",
+      "narrative_text": "During the interval from 1800 to 1815, Tripolitania continued as a historical region that would ultimately form part of the modern state of Libya. [S1][S2] The region's religious tradition remained Islam. [S3] No indexed territorial changes are recorded for this period, and no area measurements are available from the evidence. [K2] The evidence does not document specific events, rulers, internal governance, or social conditions within Tripolitania between 1800 and 1815, leaving these aspects of its history unresolved without further research.",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: UNAVAILABLE_AFTER_ATTEMPT (0 passages); WIKIDATA: USED (2 outOfScopeStatements, 3 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

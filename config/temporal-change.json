@@ -1,0 +1,5 @@
+{
+  "absoluteAreaThresholdKm2": 442.4257846803939,
+  "relativeAreaThresholdPct": 3.8977913397508143e-13,
+  "basis": "Thresholds derived from the measured pair-metric distribution (Work Order §11). Not hard-coded into production code — consumed from config/temporal-change.json."
+}

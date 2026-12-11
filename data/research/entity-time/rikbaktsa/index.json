@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:rikbaktsa",
+  "entity_name": "Rikbaktsá",
+  "contexts": [
+    {
+      "context_id": "ctx:rikbaktsa:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Rikbaktsá: historical territory and polity, 1492–1492",
+      "narrative_text": "In 1492, the only dated observation available for the Rikbaktsa records no measurable change in the extent of the territory they occupied: no area was added or lost, and the net change stands at zero square kilometres [K2]. Because the record captures a single dated observation rather than a documented event, it cannot be used to establish any founding, expansion, or contraction of the polity in that year, and the direct cause of the absence of recorded spatial change remains unresolved after research.\n\nWhat the evidence does establish concerns the people and their language. The Rikbaktsa people live in Mato Grosso, Brazil, and speak the Rikbaktsa language, which is also spelled Aripaktsa, Erikbatsa, or Erikpatsa and is known ambiguously as Canoeiro. The language is classified either as forming its own branch of the Macro-Gê languages or as a language isolate. At the time of the record, the language was spoken by 40 of the Rikbaktsa people. No further historical events, dates, or territorial details are attested in the available evidence, so no additional claims about the polity's condition in 1492 can be made.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

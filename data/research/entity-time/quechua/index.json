@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:quechua",
+  "entity_name": "Quechua",
+  "contexts": [
+    {
+      "context_id": "ctx:quechua:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Quechua, 1492–1492",
+      "narrative_text": "Quechua, also called Runa simi in Southern Quechua, is an indigenous language family that originated in central Peru and thereafter spread to other countries of the Andes [K2]. The Quechua linguistic homeland may have been Central Peru, and it has been speculated that it may have been used in the Chavín and Wari civilizations [P1]. Quechua had already expanded across wide ranges of the central Andes long before the expansion of the Inca Empire [P1]. The Inca were one among many peoples in present-day Peru who already spoke a form of Quechua, which in the Cuzco region particularly has been heavily influenced by Aymara, hence some of the characteristics that still distinguish the Cuzco form of Quechua today [P1]. Diverse Quechua regional dialects and languages had already developed in different areas, influenced by local languages, before the Inca Empire expanded and further promoted Quechua as the official language of the Empire [P2].\n\nBy 1492, Quechua was a well-established language family spoken across much of the central Andes, with the Inca having promoted it as the administrative language of their expanding empire, while it had long been spoken by other Andean peoples before Inca ascendancy [P1][P2]. The Inca Empire was expanding into Central Chile, which later resulted in bilingual Quechua-Mapudungu Mapuche populations in that region at the time of Spanish arrival [P4]. The language family included numerous regional varieties, and has been classified as both a language family in its own right and as an indigenous language of the Americas [S2][S3][S5][S6][S7][S8][S9]. Quechua is designated with the ISO language code \"qu\" and uses the Latin script for its writing system, with its native name in Quechua being Qhichwa simi [S12][S13][S14]. It is also known as Quechua in Spanish, Qichwa in Quechua, quíchua in Portuguese, and кечуа in Russian, and has a Wikidata identifier as a language family [S1][S30][S31][S32][S33]. The direct cause of Quechua's widespread distribution by 1492 remains unresolved after research, but it clearly predated the Inca and was further institutionalized under Inca rule [P1][P2].",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (20 Quechuan languages:outOfScopeParagraphs, 6 Quechuan languages:inScopeParagraphs, 6 passages); WIKIDATA: USED (5 outOfScopeStatements, 46 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

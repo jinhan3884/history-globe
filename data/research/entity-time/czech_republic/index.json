@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:czech_republic",
+  "entity_name": "Czech Republic",
+  "contexts": [
+    {
+      "context_id": "ctx:czech_republic:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Czech Republic, 1994–2000",
+      "narrative_text": "At the start of the period the Czech Republic was barely a year old as an independent state. In November 1989 Czechoslovakia had again become a liberal democracy through the Velvet Revolution [P7][P77]. Slovak national aspirations strengthened, and on 31 December 1992 the country peacefully split into the independent countries of the Czech Republic and Slovakia; the official start of the current Czech Republic was set on 1 January 1993 [P77][P125]. Václav Havel, one of the most important figures in Czech history during the 20th century and leader of the Velvet Revolution, was the last president of Czechoslovakia and became the first president of the democratic state [P7][P77][P125].\n\nBoth successor countries went through economic reforms and privatizations, with the intention of creating a market economy, as they had been trying to do since 1990 when Czechs and Slovaks still shared the common state; this process was largely successful [P8][P77]. From 1991 the Czech Republic, originally as part of Czechoslovakia and since 1993 in its own right, was a member of the Visegrád Group, and from 1995 the OECD [P8][P78]. In these years the government was led by either the centre-left Czech Social Democratic Party or the centre-right Civic Democratic Party, as would remain the case until 2017 [P8][P78]. On 12 March 1999 the Czech Republic became a member of NATO [P8][P125]. The country's area remained 124429 km², with no land added or lost, across the period [K2].",
+      "data_note": "Data basis for 1994–2000: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (33 Czech Republic:outOfScopeParagraphs, 92 Czech Republic:inScopeParagraphs, 70 History of Czech Republic:outOfScopeParagraphs, 40 History of Czech Republic:inScopeParagraphs, 126 passages); WIKIDATA: USED (23 outOfScopeStatements, 551 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:czech_republic:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Czech Republic, 2000–2010",
+      "narrative_text": "The period opened with the Czech Republic consolidating the gains of its post-transition decade. Both successor countries of the 1992 split had gone through economic reforms and privatizations, with the intention of creating a market economy, as they had been trying to do since 1990 when Czechs and Slovaks still shared the common state; this process was largely successful, and in 2006 the Czech Republic was recognized by the World Bank as a \"developed country\" [P8][P77]. In 2009 the Human Development Index ranked it as a nation of \"Very High Human Development\" [P8][P77].\n\nThe country's international anchoring deepened: from 1991 the Czech Republic, originally as part of Czechoslovakia and since 1993 in its own right, had been a member of the Visegrád Group, and from 1995 the OECD [P8][P78]; it had joined NATO in 1999 [P8][P125]. The Czech Republic joined the European Union on 1 May 2004 and the Schengen Area in 2007 [P8][P125]. Until 2017, either the centre-left Czech Social Democratic Party or the centre-right Civic Democratic Party led the government [P8][P78]. The country's area remained 124429 km², with no land added or lost, across the period [K2].",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (33 Czech Republic:outOfScopeParagraphs, 92 Czech Republic:inScopeParagraphs, 70 History of Czech Republic:outOfScopeParagraphs, 40 History of Czech Republic:inScopeParagraphs, 126 passages); WIKIDATA: USED (23 outOfScopeStatements, 551 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

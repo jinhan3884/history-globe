@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:shan_states",
+  "entity_name": "Shan states",
+  "contexts": [
+    {
+      "context_id": "ctx:shan_states:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shan states, 1530–1600",
+      "narrative_text": "The early history of the Shan states is clouded in myth; most states claimed foundation upon a predecessor with the Sanskrit name Shen or Sen. Tai Yai chronicles relate the story of two brothers, Khun Lung and Khun Lai, who descended from heaven in the 6th century and landed in Hsenwi, where the local population hailed them as kings [P1]. The Shan people have inhabited the Shan Hills and other parts of northern modern-day Burma as far back as the 10th century AD [P1].\n\nBeginning in the 1380s, Möng Mao came into conflict with the Ming dynasty of China, and multiple clashes occurred until Möng Mao was finally defeated in 1444. Its territory was split among multiple Shan states, and the royal family moved west of the Irrawaddy to continue their rule in Möng Yang, which would eventually lead to the formation of the Confederation of Shan States [P2][P13].\n\nThe Confederation of Shan States was a group of Shan states that conquered the Ava Kingdom in 1527 and ruled Upper Burma until 1555. It originally consisted of Möng Yang, Möng Kawng, Bhamo, Möng Mit, and Kale [P2][P15]. It was led by Sawlon, the chief of Möng Yang and a descendant of the Möng Mao royal family. The Confederation raided Upper Burma throughout the early 16th century (1502–1527) and fought a series of wars against Ava and its ally Hsipaw [P3][P15]. The Confederation finally defeated Ava in 1527 and placed Sawlon's eldest son Thohanbwa on the Ava throne. Hsipaw and its tributaries Yawnghwe and Möng Pai also came over to the Confederation [P3][P16].\n\nThe enlarged Confederation extended its authority down to Prome (Pyay) in 1533 by defeating their erstwhile ally the Prome Kingdom, because Sawlon felt that Prome had not provided sufficient help in the war against Ava [P4][P16]. After the Prome war, Sawlon was assassinated by his own ministers, creating a leadership vacuum. Although Sawlon's son Thohanbwa tried to assume the leadership of the Confederation, he was never fully acknowledged as the first among equals by the other saophas [P4][P17]. An incoherent Confederation neglected to intervene in the first four years of the Toungoo–Hanthawaddy War (1535–1541) in Lower Burma [P5][P17].\n\nThe saophas did not appreciate the gravity of the situation until 1539, when Toungoo defeated Hanthawaddy and turned against its vassal Prome. The saophas finally banded together and sent a force to relieve Prome in 1539 [P5][P17]. However, the combined force was unsuccessful in holding Prome against another Toungoo attack in 1542 [P6][P18]. In 1543, the Burmese ministers assassinated Thohanbwa and placed Hkonmaing, the saopha of Hsipaw, on the Ava throne. Leaders of Möng Yang, led by Sithu Kyawhtin, felt that the Ava throne was theirs, but in light of the Toungoo threat they grudgingly agreed to Hkonmaing's leadership [P6][P18]. The Confederation launched a major invasion of Lower Burma in 1543, but its forces were driven back, and by 1544 Toungoo forces had occupied up to Pagan. The Confederation would not attempt another invasion [P7][P19].\n\nAfter Hkonmaing died in 1546, his son Mobye Narapati, the saopha of Möng Pai, became king of Ava. The Confederation's bickering resumed in full force. Sithu Kyawhtin set up a rival fiefdom in Sagaing across the river from Ava and finally drove out Mobye Narapati in 1552 [P7][P20]. The weakened Confederation proved no match for Bayinnaung's Toungoo forces. Bayinnaung captured Ava in 1555 and conquered all of the Shan States in a series of military campaigns from 1556 to 1557 [P8][P20]. The Shan States had an end date of 1563 in Wikidata entries, and Theravada Buddhism was the predominant religion of the Shan States during this period [S1][S2].\n\nNo territorial change for the Shan States is indexed for this interval [K2].",
+      "data_note": "Data basis for 1530–1600: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (14 Shan States:outOfScopeParagraphs, 21 Shan States:inScopeParagraphs, 20 passages); WIKIDATA: USED (1 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:shan_states:1600-1650",
+      "from": 1600,
+      "to": 1650,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shan states, 1600–1650",
+      "narrative_text": "Historical evidence for the Shan States between 1600 and 1650 is limited. Wikidata records indicate that the Shan States entity had an end date of 1563, which precedes this interval [S1]. General traditions note that the Shan people have inhabited the Shan Hills and other parts of northern modern-day Burma as far back as the 10th century AD, and that most states claimed foundation upon a predecessor with a Sanskrit name Shen or Sen, with Tai Yai chronicles relating the story of Khun Lung and Khun Lai descending from heaven in the 6th century [P1]. A passage on Möng Mao records that after its defeat by the Ming dynasty, its territory was split among multiple Shan states and the royal family moved west of the Irrawaddy to continue their rule in Möng Yang, which would eventually lead to the Confederation of Shan States [P4]. The Shan States followed Theravada Buddhism [S2]. No territorial change is indexed for this interval [K2]. Specific political, military, or dynastic developments in the Shan States between 1600 and 1650 are not covered by the provided evidence, and the direct causes of the lack of indexed territorial change remain unresolved on the basis of available material.",
+      "data_note": "Data basis for 1600–1650: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (24 Shan States:outOfScopeParagraphs, 6 Shan States:inScopeParagraphs, 5 passages); WIKIDATA: USED (1 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:shan_states:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shan states, 1650–1700",
+      "narrative_text": "Historical evidence for the Shan States between 1650 and 1700 is not present in the provided passages. The available material records general traditions that the Shan people have inhabited the Shan Hills and other parts of northern modern-day Burma as far back as the 10th century AD, and that most states claimed foundation upon a predecessor with a Sanskrit name Shen or Sen, with Tai Yai chronicles relating the story of Khun Lung and Khun Lai descending from heaven in the 6th century [P1]. The Shan States followed Theravada Buddhism [S1]. No territorial change is indexed for this interval [K2]. Specific political, military, or dynastic developments in the Shan States between 1650 and 1700 are not covered by the provided evidence, and the events of this period remain unresolved on the basis of available material.",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (26 Shan States:outOfScopeParagraphs, 4 Shan States:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 7 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:shan_states:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Shan states, 1700–1715",
+      "narrative_text": "The Shan states were a collection of Shan (Tai) principalities called möng whose rulers bore the title saopha (sawbwa) [P1][S2][S3]. During the interval from 1700 to 1715, no territorial change is indexed; the direct cause of political stasis in this period remains unresolved after research [K2]. The early history of the Shan states is clouded in myth—most states claimed having been founded upon a predecessor state with a Sanskrit name Shen or Sen, and Tai Yai chronicles usually begin with the story of two brothers, Khun Lung and Khun Lai, who descended from heaven in the 6th century and landed in Hsenwi, where the local population hailed them as kings [P1]. The Shan people have inhabited the Shan Hills and other parts of northern modern-day Burma as far back as the 10th century AD [P1].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (26 Shan States:outOfScopeParagraphs, 4 Shan States:inScopeParagraphs, 3 passages); WIKIDATA: USED (2 outOfScopeStatements, 7 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

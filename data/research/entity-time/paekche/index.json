@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:paekche",
+  "entity_name": "Paekche",
+  "contexts": [
+    {
+      "context_id": "ctx:paekche:100-200",
+      "from": 100,
+      "to": 200,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 100–200",
+      "narrative_text": "Between 100 and 200, the territory associated with Paekche underwent a recorded spatial change in which its measured area shifted from 49235 km² to 49894 km², an increase of 659 km² [K2]. This change was classified as a historical transition with two recorded changes of type 2, while the amounts of territory added and lost were both recorded as 0 km², yielding a net change of 0 km² [K2]. Paekche is known as a Korean kingdom located in southwestern Korea, existing from 18 BCE to 660 CE, a span that fully encompasses the 100 to 200 interval under consideration [K2]. The coexistence of a nonzero difference between the two area figures and a recorded net change of 0 km² means that the precise mechanics of the measured variation remain unresolved after research; no passage or statement evidence is available to explain the drivers of the change, and no direct cause for the recorded difference between 49235 km² and 49894 km² can be established from the evidence presently at hand [K2].",
+      "data_note": "Data basis for 100–200: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:paekche:200-300",
+      "from": 200,
+      "to": 300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 200–300",
+      "narrative_text": "Between 200 and 300 CE, the territory associated with Paekche underwent a measurable contraction in extent. The spatial record indicates a mixed change over this interval, with the kingdom's area declining from 49894 km² to 47826 km² [K2]. Notably, the same record shows that no territory was added and none was lost at the boundaries during this period, yielding a net change of 0 km² [K2]. Paekche is identified as a Korean kingdom located in southwestern Korea, with a documented existence from 18 BCE to 660 CE, placing the 200–300 interval well within its duration [K2]. The combination of an overall decrease in area alongside a recorded net boundary change of zero remains difficult to reconcile precisely; the direct cause of this mixed spatial change, and the mechanism by which area declined without recorded additions or losses, remains unresolved after research [K2].",
+      "data_note": "Data basis for 200–300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:paekche:300-400",
+      "from": 300,
+      "to": 400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 300–400",
+      "narrative_text": "Paekche, a Korean kingdom situated in southwestern Korea, existed from 18 BCE to 660 CE. During the interval from 300 to 400, the territory underwent a mixed spatial change, with its extent shifting from 47826 to 49894 km² [K2]. Despite this measured difference, the evidence records no territory as added or lost, yielding a net change of 0 km² [K2].\n\nThe status line identifies Paekche as a kingdom located in southwestern Korea throughout its long history, but the available evidence provides no narrative detail about political, military, or dynastic developments within the 300 to 400 interval specifically [K2]. Classification of this period as a historical transition is indicated, yet the underlying events that defined that transition are not described in the evidence.\n\nBecause no passage or statement evidence is available for this interval, the direct cause of the mixed spatial change—whereby the measured area altered while no land was gained or lost—remains unresolved after research. Similarly, any questions concerning rulers, warfare, diplomacy, or internal administration in Paekche between 300 and 400 cannot be answered from the evidence at hand, and no such developments may be asserted. What can be stated is confined to the kingdom's identity, location, founding and end dates, and the spatial measurements themselves [K2].",
+      "data_note": "Data basis for 300–400: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:paekche:400-500",
+      "from": 400,
+      "to": 500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 400–500",
+      "narrative_text": "Between 400 and 500, Paekche experienced a major territorial and political transition. During this interval, the area of the polity changed from 49894 to 53719 km², with no land added or lost in net terms, indicating a mixed change in shape rather than simple growth [K2]. This reconfiguration reflects the kingdom's reorientation during the 5th century, when Paekche retreated under the southward military threat of Goguryeo, and in 475 the Seoul region fell to Goguryeo [P4]. In the aftermath, Paekche's capital was located at Ungjin (present-day Gongju) from 475 to 538 [P4], even as most maps of the Three Kingdoms period show Paekche occupying the Chungcheong and Jeolla provinces, the core of the country in the Ungjin and Sabi periods [P5].\n\nThe kingdom itself had been established in 18 BCE and endured until 660 CE [S1][S2], and its earlier kings had shaped the state it entered the 5th century with: King Geunchogo (346–375) expanded territory northward through war against Goguryeo while annexing the remaining Mahan societies in the south [P1], and by 371 Paekche had defeated Goguryeo at Pyongyang, holding most of the western Korean peninsula except the two Pyeongan provinces [P2]. Buddhism, introduced in 384 [P3], was not yet the state religion during this interval; King Seong only officially established it in 528 [P3].\n\nThe direct cause of the measured mixed territorial change remains unresolved after research, though the Goguryeo threat and the loss of the Seoul region in 475 [P4] provide the documented context of pressure and relocation during these decades.",
+      "data_note": "Data basis for 400–500: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (7 n3Passages, 7 passages); WIKIDATA: USED (4 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:paekche:500-600",
+      "from": 500,
+      "to": 600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 500–600",
+      "narrative_text": "Paekche was a Korean kingdom located in southwestern Korea, with its historical existence spanning from 18 BCE to 660 CE. Within the interval from 500 to 600, the territory associated with Paekche shows a spatial measurement of 53719 square kilometers at both the beginning and the end of the period. The area added was 0 square kilometers, the area lost was 0 square kilometers, and the net change was 0 square kilometers, indicating a stable territorial extent throughout this interval. No passage or statement evidence is available concerning Paekche's political events, rulers, wars, or administrative developments during 500 to 600, and no evidence explains any internal or external dynamics within the kingdom during this century. The direct causes behind any political or social changes in Paekche during this interval remain unresolved after research, as the available evidence establishes only the continuity of the kingdom's territorial size between 500 and 600 and its broader historical placement in southwestern Korea. [K2]",
+      "data_note": "Data basis for 500–600: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:paekche:600-700",
+      "from": 600,
+      "to": 700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Paekche: historical territory and polity, 600–700",
+      "narrative_text": "Between 600 and 700, Paekche underwent a historical transition reflected in a measured contraction of its territory from 53719 km² to 50499 km², a reduction of roughly 3220 km² [K2]. The spatial record shows no areas added or lost at the boundaries during this change, yielding a net change of 0 km² despite the overall difference in area [K2]. Paekche is described as a Korean kingdom located in southwestern Korea from 18 BCE to 660 CE, and its classification in this interval as a historical transition is consistent with the fact that the kingdom's recorded existence ended within this period, in 660 CE [K2]. The precise reasons for the territorial change and the events surrounding the end of the kingdom remain unresolved after research, as no passage or statement evidence is available to explain the direct cause of these developments.",
+      "data_note": "Data basis for 600–700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

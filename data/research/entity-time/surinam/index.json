@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:surinam",
+  "entity_name": "Surinam",
+  "contexts": [
+    {
+      "context_id": "ctx:surinam:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Surinam, 1650–1700",
+      "narrative_text": "Surinam was a Dutch plantation colony in the Guianas, located on the continent of South America, and the predecessor polity of the modern country of Suriname [S8][S15][S17][K2]. The first Europeans to reach the area were Spanish explorers and Dutch traders visiting the 'Wild Coast' of South America [P11]. In 1614, the States of Holland granted any Dutch citizen a four-year monopoly of any harbor or place of commerce discovered in that region [P12]. The first significant European attempt at settlement was in 1630, when English settlers led by Captain Marshall founded a colony along the Suriname River, cultivating tobacco, though the venture failed financially [P11][P12]. In 1640, the French built an outpost near the mouth of the Suriname River [P11]. The colony of Surinam was established as a Dutch possession on 26 February 1667, when Dutch forces captured the English settlement under Francis Willoughby during the Second Anglo-Dutch War [P1][P6][S4]. The status quo of Dutch sovereignty over Surinam and English sovereignty over New Netherland was confirmed in the Treaty of Breda on 31 July 1667 and reaffirmed in the Treaty of Westminster of 1674 [P1][P6]. As a Dutch colony, Surinam was part of the Dutch Empire and the Dutch West Indies, owned by the Dutch Republic, with Dutch as its official language and Paramaribo as its capital [S3][S7][S11][S12][S13][S16].",
+      "data_note": "Data basis for 1650–1700: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (63 Surinam (Dutch colony):outOfScopeParagraphs, 13 Surinam (Dutch colony):inScopeParagraphs, 27 History of Surinam:outOfScopeParagraphs, 2 History of Surinam:inScopeParagraphs, 12 passages); WIKIDATA: USED (3 outOfScopeStatements, 20 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

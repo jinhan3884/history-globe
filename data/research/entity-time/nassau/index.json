@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:nassau",
+  "entity_name": "Nassau",
+  "contexts": [
+    {
+      "context_id": "ctx:nassau:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Nassau, 1815–1815",
+      "narrative_text": "At the recorded boundary date of 1815, the documented record contains no dated narrative events; the evidence describes the town's earlier history and registry data. The town that would be called Nassau was founded in 1670 by British noblemen [P1]; in 1776, the Battle of Nassau resulted in a brief occupation by American Continentals [P2]; in April 1783, Andrew Deveaux, an American Loyalist who resettled on the island, set forth and recaptured the island for the British Crown [P3]. The town is recorded in registry form as located in The Bahamas, on the Atlantic Ocean, with its demonym forms Nassovien and Nassovienne recorded in the registry [S17][S20][S30][S31]. The state's recorded position lay at the coordinates given for the town [S11].\r\n\r\nTwo recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2]. No founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (10 Nassau, Bahamas:outOfScopeParagraphs, 3 Nassau, Bahamas:inScopeParagraphs, 3 passages); WIKIDATA: USED (10 outOfScopeStatements, 35 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

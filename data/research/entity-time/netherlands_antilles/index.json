@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:netherlands_antilles",
+  "entity_name": "Netherlands Antilles",
+  "contexts": [
+    {
+      "context_id": "ctx:netherlands_antilles:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1715–1783",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' broader history and registry data. Sint Eustatius had been called \"the Golden Rock\" because of the number of wealthy merchants and volume of trade there; the British sacked its only town, Oranjestad, in 1781 [P1]. The various islands were later united as a single country — the Netherlands Antilles — in 1954 under the Dutch crown [P2]. The territory's recorded position lay at the coordinates given for the islands [S18], with Dutch recorded among its official languages [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (29 Netherlands Antilles:outOfScopeParagraphs, 2 Netherlands Antilles:inScopeParagraphs, 2 passages); WIKIDATA: USED (11 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1783–1800",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' broader history and registry data. Sint Eustatius had been called \"the Golden Rock\" because of the number of wealthy merchants and volume of trade there; the British sacked its only town, Oranjestad, in 1781 [P1]. The various islands were later united as a single country — the Netherlands Antilles — in 1954 under the Dutch crown [P2]. The territory's recorded position lay at the coordinates given for the islands [S18], with Dutch recorded among its official languages [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (29 Netherlands Antilles:outOfScopeParagraphs, 2 Netherlands Antilles:inScopeParagraphs, 2 passages); WIKIDATA: USED (11 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1800–1815",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' broader history and registry data. Sint Eustatius had been called \"the Golden Rock\" because of the number of wealthy merchants and volume of trade there; the British sacked its only town, Oranjestad, in 1781 [P1]. The various islands were later united as a single country — the Netherlands Antilles — in 1954 under the Dutch crown [P2]. The territory's recorded position lay at the coordinates given for the islands [S18], with Dutch recorded among its official languages [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (29 Netherlands Antilles:outOfScopeParagraphs, 2 Netherlands Antilles:inScopeParagraphs, 2 passages); WIKIDATA: USED (11 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1815–1880",
+      "narrative_text": "The documented record for this interval contains no events dated within it beyond the colonial reform's aftermath; the evidence describes the islands' broader history and registry data. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony [P3]. The islands' earlier history includes Sint Eustatius as \"the Golden Rock\", sacked by the British at Oranjestad in 1781 [P1]. The territory's recorded position lay at the coordinates given for the islands [S18], with Dutch recorded among its official languages [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (28 Netherlands Antilles:outOfScopeParagraphs, 3 Netherlands Antilles:inScopeParagraphs, 3 passages); WIKIDATA: USED (11 outOfScopeStatements, 67 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1880–1900",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' colonial structure around the turn of the century. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony; the Dutch abolition of slavery in 1863 would hit most of the economies of the Dutch Caribbean islands hard [P1]. The Dutch presence in the Caribbean and South America was minimal: the Netherlands West Indies included the possessions of Aruba, Bonaire, Curaçao, Saba, and Sint Eustatius and Sint Maarten [P2]. The only Dutch naval vessel stationed there was the sloop Van Kinsbergen; Surinam was protected by a single 200-strong company of Army infantry, supplemented by a militia rifle company and an old station ship [P3]. Volunteers joined the Civic Guard (Burgerwacht) in the West Indies and the City and Country Guard (Stad en Landwacht) in Surinam [P4]. The territory's recorded position lay at the coordinates given for the islands [S18], with Dutch recorded among its official languages [S14].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (25 Netherlands Antilles:outOfScopeParagraphs, 6 Netherlands Antilles:inScopeParagraphs, 6 passages); WIKIDATA: USED (10 outOfScopeStatements, 68 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1900–1914",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' colonial structure and registry data. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony; the Dutch abolition of slavery in 1863 had hit most of the economies of the Dutch Caribbean islands hard; economic prosperity on Curaçao and neighboring Aruba was restored in the early 20th century with the construction of oil refineries to service the newly discovered Venezuelan oil fields [P1]. The Dutch presence in the Caribbean and South America was minimal: the Netherlands West Indies included the possessions of Aruba, Bonaire, Curaçao, Saba, and Sint Eustatius and Sint Maarten [P2]. The territory's recorded position lay at the coordinates given for the islands [S19], with Dutch recorded among its official languages [S15].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1900–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (18 Netherlands Antilles:outOfScopeParagraphs, 13 Netherlands Antilles:inScopeParagraphs, 13 passages); WIKIDATA: USED (6 outOfScopeStatements, 72 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1914–1920",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' colonial structure and registry data. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony; the Dutch abolition of slavery in 1863 had hit most of the economies of the Dutch Caribbean islands hard; economic prosperity on Curaçao and neighboring Aruba was restored in the early 20th century with the construction of oil refineries to service the newly discovered Venezuelan oil fields [P1]. The Dutch presence in the Caribbean and South America was minimal: the Netherlands West Indies included the possessions of Aruba, Bonaire, Curaçao, Saba, and Sint Eustatius and Sint Maarten [P2]. The territory's recorded position lay at the coordinates given for the islands [S20], with Dutch recorded among its official languages [S16].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (18 Netherlands Antilles:outOfScopeParagraphs, 13 Netherlands Antilles:inScopeParagraphs, 13 passages); WIKIDATA: USED (5 outOfScopeStatements, 73 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1920–1930",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' colonial structure and registry data. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony; the Dutch abolition of slavery in 1863 had hit most of the economies of the Dutch Caribbean islands hard; economic prosperity on Curaçao and neighboring Aruba was restored in the early 20th century with the construction of oil refineries to service the newly discovered Venezuelan oil fields [P1]. The Dutch presence in the Caribbean and South America was minimal: the Netherlands West Indies included the possessions of Aruba, Bonaire, Curaçao, Saba, and Sint Eustatius and Sint Maarten [P2]. The territory's recorded position lay at the coordinates given for the islands [S21], with Dutch recorded among its official languages [S17].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (18 Netherlands Antilles:outOfScopeParagraphs, 13 Netherlands Antilles:inScopeParagraphs, 13 passages); WIKIDATA: USED (4 outOfScopeStatements, 74 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1930–1938",
+      "narrative_text": "The documented record for this interval contains no events dated within it; the evidence describes the islands' colonial structure and registry data. In 1865 a government regulation for Curaçao was enacted that allowed for some very limited autonomy for the colony; the Dutch abolition of slavery in 1863 had hit most of the economies of the Dutch Caribbean islands hard; economic prosperity on Curaçao and neighboring Aruba was restored in the early 20th century with the construction of oil refineries to service the newly discovered Venezuelan oil fields [P1]. The Dutch presence in the Caribbean and South America was minimal: the Netherlands West Indies included the possessions of Aruba, Bonaire, Curaçao, Saba, and Sint Eustatius and Sint Maarten [P2]. The territory's recorded position lay at the coordinates given for the islands [S21], with Dutch recorded among its official languages [S17].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (17 Netherlands Antilles:outOfScopeParagraphs, 14 Netherlands Antilles:inScopeParagraphs, 14 passages); WIKIDATA: USED (4 outOfScopeStatements, 74 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1938–1945",
+      "narrative_text": "The interval covers the Second World War years in the Antilles. Economic prosperity on Curaçao and neighboring Aruba had been restored in the early 20th century with the construction of oil refineries to service the newly discovered Venezuelan oil fields [P3]. During the war, the British and American occupation of the islands — with the consent of the Dutch government-in-exile — took place; Queen Wilhelmina had promised in a 1942 speech to offer autonomy to the overseas territories of the Netherlands [P3]. In 1942, protection of Aruba and Curaçao was transferred to the United States; in 1942 funding was made available in Surinam for coastal artillery and conscription; conscripted soldiers in Surinam and the West Indies formed national guard units, called Schutterij; hundreds of conscripts served as anti-aircraft gunners on merchant and navy vessels during the war, of whom dozens were killed [P7]. The territory's recorded position lay at the coordinates given for the islands [S21], with Dutch recorded among its official languages [S17].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (16 Netherlands Antilles:outOfScopeParagraphs, 15 Netherlands Antilles:inScopeParagraphs, 15 passages); WIKIDATA: USED (4 outOfScopeStatements, 74 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1945-1994",
+      "from": 1945,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1945–1994",
+      "narrative_text": "The interval covers autonomy and restructuring. The island subregion was located in the southern Caribbean Sea off the north coast of Venezuela; three islands were collectively known as the \"ABC islands\": Aruba (until 1 January 1986), Bonaire including Klein Bonaire, and Curaçao including Klein Curaçao [P1]. The various islands were united as a single country — the Netherlands Antilles — in 1954, under the Dutch crown [P2]. Volunteers had joined the Civic Guard (Burgerwacht) in the West Indies and the City and Country Guard (Stad en Landwacht) in Surinam; in May 1948 a new constitution for the territory entered into force, allowing the largest amount of autonomy possible under the Dutch constitution of 1922 [P9]. A consolidated version of this regulation remained in force until the dissolution of the Netherlands Antilles in 2010; the new constitution was only deemed an interim arrangement, as negotiations for a Charter for the Kingdom were already under way; on 15 December 1954 the Netherlands Antilles, Suriname, and the Netherlands acceded as equal partners to an overarching Kingdom of the Netherlands, established by the Charter for the Kingdom of the Netherlands [P11]. Aruba seceded from the Netherlands Antilles on 1 January 1986 after a 30-year-long political battle for separation, paving the way for a series of referendums among the remaining islands on the future of the Netherlands Antilles; whereas the ruling parties campaigned for dissolution, the people voted for a restructuring [P12]. Even though the referendums held in the early 1990s resulted in a vote in favour of retaining the Netherlands Antilles, the arrangement continued to be an unhappy one [P27]. The territory's recorded position lay at the coordinates given for the islands [S23], with Dutch recorded among its official languages [S19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 2 events, 2 relationships, 2 patterns); WIKIPEDIA: USED (3 Netherlands Antilles:outOfScopeParagraphs, 35 Netherlands Antilles:inScopeParagraphs, 30 passages); WIKIDATA: USED (0 outOfScopeStatements, 78 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 1994–2000",
+      "narrative_text": "The interval covers the referendum era. Even though the referendums held in the early 1990s resulted in a vote in favour of retaining the Netherlands Antilles, the arrangement continued to be an unhappy one [P20]. Between June 2000 and April 2005, each island of the Netherlands Antilles had a new referendum on its future status; the four options that could be voted on were: closer ties with the Netherlands, remaining within the Netherlands Antilles, autonomy as a country within the Kingdom of the Netherlands (status aparte), and independence; of the five islands, Sint Maarten and Curaçao voted for status aparte, Saba and Bonaire voted for closer ties with the Netherlands [P6][P20]. The territory's recorded position lay at the coordinates given for the islands [S23], with Dutch recorded among its official languages [S19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (10 Netherlands Antilles:outOfScopeParagraphs, 28 Netherlands Antilles:inScopeParagraphs, 23 passages); WIKIDATA: USED (2 outOfScopeStatements, 76 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:netherlands_antilles:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Netherlands Antilles, 2000–2010",
+      "narrative_text": "The interval covers the dissolution of the Netherlands Antilles. Between June 2000 and April 2005, each island had a new referendum on its future status; of the five islands, Sint Maarten and Curaçao voted for status aparte, and Saba and Bonaire voted for closer ties with the Netherlands [P6][P20]. On 12 October 2006, the Netherlands reached an agreement with Bonaire, Sint Eustatius, and Saba that would make these islands special municipalities; on 3 November 2006, Curaçao and Sint Maarten were granted autonomy in an agreement, but it was rejected by the then island council of Curaçao on 28 November, the Curaçao government not being sufficiently convinced that the agreement would provide enough autonomy; on 9 July 2007 the new island council of Curaçao approved the agreement previously rejected in November 2006, and a subsequent referendum approved the agreement as well [P7][P22]. The acts of parliament integrating the \"BES\" islands (Bonaire, Sint Eustatius and Saba) into the Netherlands were given royal assent on 17 May 2010; after ratification by the Netherlands (6 July), the Netherlands Antilles (20 August), and Aruba (4 September), the Kingdom act amending the Charter for the Kingdom of the Netherlands with regard to the dissolution of the Netherlands Antilles was signed by the three countries [P8][P22]. The territory's recorded position lay at the coordinates given for the islands [S23], with Dutch recorded among its official languages [S19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 5 events, 5 relationships, 2 patterns); WIKIPEDIA: USED (10 Netherlands Antilles:outOfScopeParagraphs, 28 Netherlands Antilles:inScopeParagraphs, 23 passages); WIKIDATA: USED (3 outOfScopeStatements, 75 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

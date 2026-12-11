@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:lagos",
+  "entity_name": "Lagos",
+  "contexts": [
+    {
+      "context_id": "ctx:lagos:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Lagos, 1880–1900",
+      "narrative_text": "The interval covers late colonial-era Lagos under British rule. Lagos was declared a colony on 5 March 1862 but governed by the Gold Coast; in 1886, Lagos became a separate colony from the Gold Coast under Governor Cornelius Alfred Moloney [P23][P8]. Lagos quickly became a destination for immigration, with returnee ex-slaves (Saro) from Freetown and Aguda/Amaro from Brazil [P8]. Telegraph cables connecting Lagos to London had been established by 1886; electrification was implemented on 19 September 1898, 17 years after its introduction in England, generating 60 kW and supplying the Lagos marina [P13][P29]. In 1895 Lagos saw protest regarding house and land tax [P7]. The third pandemic of bubonic plague was a future threat; in 1901 the first Carter Bridge was built between Lagos Island and the mainland, named after the governor from 1891 to 1898 [P14][P29]. Lagos saw the arrival of migrants from all over Nigeria and other West African nations [P8][P24].\r\n\r\nThe country's recorded position lay at the coordinates given for the territory [S28], with English recorded as its official language [S64]. Three recorded changes left the measured extent of 6,670 km² unchanged, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (7 Lagos:outOfScopeParagraphs, 2 Lagos:inScopeParagraphs, 84 History of Lagos:outOfScopeParagraphs, 36 History of Lagos:inScopeParagraphs, 34 passages); WIKIDATA: USED (16 outOfScopeStatements, 80 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

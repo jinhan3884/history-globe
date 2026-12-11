@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:pima",
+  "entity_name": "Pima",
+  "contexts": [
+    {
+      "context_id": "ctx:pima:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Pima: historical territory and polity, 1530–1600",
+      "narrative_text": "The territory associated with the Pima between 1530 and 1600 underwent a recorded historical transition, yet the spatial measurements indicate complete continuity: the area remained 47638 square kilometers at both the beginning and end of the interval, with 0 square kilometers added, 0 square kilometers lost, and a net change of 0 square kilometers across three recorded changes of type 3 [K2]. On the basis of these measurements, the territory's extent was stable throughout the period even as its classification was marked as a transition [K2].\n\nThe documentary record available for this interval is otherwise empty: no passage or statement evidence has been preserved for the Pima during 1530 to 1600. As a result, the historical processes, actors, and events that may have accompanied the transition cannot be described from the surviving evidence, and the direct cause of the recorded transition remains unresolved after research. No claims about political organization, population, conflict, or governance within the territory can be made, since every such claim would lack supporting testimony. What can be stated with confidence is limited to the spatial continuity just described: a territory of 47638 square kilometers, unchanged in extent, that nonetheless registers a classified historical transition during the seventieth-year span from 1530 to 1600 [K2]. Further research would be required to explain what changed if not the land's extent.",
+      "data_note": "Data basis for 1530–1600: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:viceroyalty_of_the_rio_de_la_plata",
+  "entity_name": "Viceroyalty of the Río de la Plata",
+  "contexts": [
+    {
+      "context_id": "ctx:viceroyalty_of_the_rio_de_la_plata:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Viceroyalty of the Río de la Plata, 1783–1800",
+      "narrative_text": "The Viceroyalty of the Río de la Plata, formally created by King Charles III on 27 October 1777 as the last Spanish viceroyalty in the Americas, had entered a period of administrative consolidation by 1783 [P8][K2]. The territory of the viceroyalty, having been established through the military campaign of Pedro de Cevallos against Portugal (1776–1777) and formalized by the Treaty of San Ildefonso, remained stable during this interval with no net spatial change [K2].\n\nIn 1782, King Charles III signed the Real Ordenanza de Intendentes de Ejército y Provincia (Royal Ordinance of Army and Provincial Intendants), reorganizing the administrative divisions of the viceroyalty [P74]. The unpopular corregidores system was suppressed, and the former governorates were replaced by eight intendancies, which also received the name of provinces [P75]. The political-military governments of Montevideo and the Misiones Guaraníes were preserved [P75]. Before the ordinance fully took effect, the king made further modifications in 1783: he ordered the creation of the Intendancies of Salta del Tucumán and Córdoba del Tucumán instead of the Intendancy of San Miguel de Tucumán, and the Intendancy of Cochabamba instead of the Intendancy of Cuyo [P75]. The political-military governments of Moxos and Chiquitos were also retained [P75].\n\nThe administrative reorganization of the Viceroyalty of the Río de la Plata was completed around 1784 [P76]. The resulting structure comprised the Royal Audiencia of Charcas, with the Intendancies of Chuquisaca, La Paz, Potosí, Cochabamba, and Puno, along with the Political and Military Governments of Moxos and Chiquitos; and the Royal Audiencia of Buenos Aires, with the Intendancies of Buenos Aires, Salta del Tucumán, Córdoba del Tucumán, and Paraguay, along with the Political and Military Government of Montevideo and the Misiones Guaraníes [P76]. The Intendancy of Puno was transferred from the Viceroyalty of the Río de la Plata to the Viceroyalty of Peru in 1796, marking the only territorial adjustment within this period [P76].",
+      "data_note": "Data basis for 1783–1800: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (18 Viceroyalty of the Río de la Plata:outOfScopeParagraphs, 100 Viceroyalty of the Río de la Plata:inScopeParagraphs, 77 passages); WIKIDATA: USED (0 outOfScopeStatements, 22 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

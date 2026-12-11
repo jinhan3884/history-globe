@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:principality_of_polotsk",
+  "entity_name": "Principality of Polotsk",
+  "contexts": [
+    {
+      "context_id": "ctx:principality_of_polotsk:1100-1100",
+      "from": 1100,
+      "to": 1100,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Principality of Polotsk, 1100–1100",
+      "narrative_text": "At the recorded boundary date of 1100, the documented record describes the principality's golden age. Vladimir proposed to Rogneda, Rogvolod's daughter; she declined, thus making Polotsk an ally of Yaropolk [P1]. All other lands of Kievan Rus' were under the control of princes who were descendants of Yaroslav the Wise; the golden age of medieval Polotsk is associated with the rule of Bryachislav's son, Vseslav [P2]. It also asserted its independent status balancing between Kiev, Novgorod, and the Varangians; contemporary Norse sagas described the town as the most heavily fortified in all of Kievan Rus' [P3]. During this time Polotsk became a centre of trade serving as a transit location between other lands of Kievan Rus' and Scandinavia [P7]. The principality's recorded position lay at the coordinates given for the territory [S10].\r\n\r\nNo founding or dissolution event is established at this date, and the direct causes of change remain unresolved after research. Two recorded changes left the measured extent recorded as 0 km², with no area added, no area lost, and a net change of 0 km²; the direct mechanism behind this discrepancy remains unresolved after research [K2].",
+      "data_note": "Data basis for 1100–1100: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (14 Principality of Polotsk:outOfScopeParagraphs, 10 Principality of Polotsk:inScopeParagraphs, 10 passages); WIKIDATA: USED (6 outOfScopeStatements, 16 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

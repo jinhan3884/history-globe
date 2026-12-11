@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ovimbundu",
+  "entity_name": "Ovimbundu",
+  "contexts": [
+    {
+      "context_id": "ctx:ovimbundu:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ovimbundu: historical territory and polity, 1880–1900",
+      "narrative_text": "Between 1880 and 1900, the territory associated with the Ovimbundu underwent a historical transition, yet the spatial record shows remarkable stability. Three changes were recorded for this interval, but the overall extent remained unchanged, with the territory holding at 62388 square kilometres at both the beginning and the end of the period. No area was added and none was lost, yielding a net change of zero square kilometres [K2].\n\nThe classification of this interval as a historical transition suggests that significant developments affected the Ovimbundu polity during these decades, even though the boundaries of its territory were preserved intact [K2]. The recorded changes, despite producing no net alteration in area, indicate that the spatial definition of the territory was subject to revision or re-examination at some point within the interval [K2].\n\nBecause no passage or statement evidence is available for this entity and period, the specific events, actors, and processes that constituted the transition cannot be identified from the surviving record. The nature of the three recorded spatial changes, the reasons they produced no net territorial shift, and the internal or external dynamics of the Ovimbundu polity during 1880 to 1900 all remain unresolved after research [K2]. Future documentary evidence may clarify what occurred within this stable territorial framework [K2].",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

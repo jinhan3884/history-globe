@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:sultanate_of_damagaram",
+  "entity_name": "Sultanate of Damagaram",
+  "contexts": [
+    {
+      "context_id": "ctx:sultanate_of_damagaram:1880-1880",
+      "from": 1880,
+      "to": 1880,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Sultanate of Damagaram, 1880–1880",
+      "narrative_text": "The Sultanate of Damagaram was a Muslim pre-colonial historical country and sultanate in what is now southeastern Niger, centered on the city of Zinder, which served as its capital [S1][S2][S3][S5][K2]. By 1880, during the reign of Sultan Tanimoune (1854–84), the state was at a mature stage of development [P8][P18]. European travelers in the mid-19th century estimated Damagaram covered some 70,000 square kilometers with a population of over 400,000, comprising mostly Hausa but also Tuareg, Fula, Kanuri, Arab, and Toubou peoples [P2][P12]. The state sat astride the major trans-Saharan trade route linking Tripoli to Kano, one of the powerful Sokoto sultanates, while an east–west trade from the Niger River to Bornu also passed through Zinder, making Damagaram a crucial economic hub [P1][P11]. Damagaram also controlled some of Bornu's most productive western salt-evaporation mines and farms producing ostrich feathers highly valued in Europe [P1][P12]. The wealth of the state depended on taxes and income from the caravan trade, the capture and exchange of slaves, and internal taxes [P7]. The sultan ruled through two primary officers: the Ciroma, who served as military commander and prime minister, and the Yakudima, the heir apparent [P2][P12]. By the end of the 19th century, Damagaram could field an army of 5,000 cavalry and 30,000 foot soldiers, and could also call upon allied Kel Gres Tuareg forces [P2][P3][P12]. Gun carriages and cannons were produced in the state by the second half of the 19th century [P3]. Sultan Tanimoune enforced notable environmental laws to limit degradation from agricultural expansion, forbidding the cutting of certain trees—especially the gawo tree (Faidherbia albida)—under penalty of death or mutilation, and his successors continued planting and protecting trees throughout the empire, establishing a new perception of them as the \"trees of the sultan\" [P8][P9][P18][P19]. Most land, especially surrounding the capital Zinder, belonged to the sultan and a few notables, with those holding land obliged to pay annual tribute [P7][P17]. Damagaram maintained a mixed relationship with the Sokoto Caliphate, aiding animist Hausa-led refugee states to its west while preserving good relations with southern neighbors [P1][P11]. Zinder, the capital since 1736, had grown from a small Hausa village into an important trans-Saharan trade center, with its large fortress Birini serving as a major hub for trade south through Kano and east to Bornu, while Zengou, its Tuareg suburb, also expanded [P10].",
+      "data_note": "Data basis for 1880–1880: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (12 Sultanate of Damagaram:outOfScopeParagraphs, 20 Sultanate of Damagaram:inScopeParagraphs, 19 passages); WIKIDATA: USED (1 outOfScopeStatements, 9 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:saint_lucia",
+  "entity_name": "Saint Lucia",
+  "contexts": [
+    {
+      "context_id": "ctx:saint_lucia:1715-1815",
+      "from": 1715,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1715–1815",
+      "narrative_text": "After the slave-based sugar industry developed, both the British and the French found Saint Lucia attractive, and during the 18th century the island changed ownership or was declared neutral territory a dozen times, although French settlements remained and the island was a de facto French colony well into the eighteenth century [P1][P13]. In 1722, George I of Great Britain granted both Saint Lucia and Saint Vincent to the 2nd Duke of Montagu; Montagu appointed Nathaniel Uring, a merchant sea captain and adventurer, as deputy-governor, and Uring went to the islands with a group of seven ships, establishing a settlement at Petit Carenage, but unable to get enough support from British warships, he and the new colonists were quickly driven off by the French [P2][P13][P14]. During the Seven Years' War, Britain occupied Saint Lucia for a year, but handed the island back to the French in 1763 under the Treaty of Paris [P2][P14]. In 1765, the French began to develop the land for the cultivation of sugar cane as a commodity crop on large plantations [P3][P14]. During the American Revolutionary War, the British captured the island in 1778, but returned it to France in 1783 under the terms of the Treaty of Paris [P3][P15].\n\nIn January 1791, during the French Revolution, the National Assembly sent four commissioners to Saint Lucia to counter Royalist sentiments there [P3][P15]. By August 1791, slaves began to abandon their estates and Governor Jean-Joseph Sourbader de Gimat fled [P3][P15]. Following the outbreak of the French Revolutionary Wars and the proclamation of the French First Republic, in December 1792 Lieutenant Jean-Baptiste Raymond de Lacrosse arrived in Saint Lucia with revolutionary pamphlets and the colony's poor whites and free people of colour began to arm themselves [P4][P15]. On 1 February 1793, France declared war on Britain and General Nicolas Xavier de Ricard became governor [P4][P16]. The National Convention abolished slavery on 4 February 1794, and on 1 April Saint Lucia was captured by British forces under Vice-admiral John Jervis [P4][P16]. However, a combined force of maroons and fugitive white French regulars who called themselves the Armée Française dans les Bois (French Army in the Woods) began to fight back, starting the First Brigand War [P4][P16]. In June 1795, French forces under the nominal control of Victor Hugues recaptured the island from the British [P5][P16]. In 1796, a British expeditionary force landed on Saint Lucia and recaptured it from the French, during which Castries was burned; the recapture became known as the Second Brigand War [P5][P17]. The British returned Saint Lucia to France in 1802 under the Treaty of Amiens, which ended the French Revolutionary Wars [P5][P17]. However, following the outbreak of the Napoleonic Wars in May 1803, the British once again recaptured the colony [P5][P17]. Much of the Armée Française dans les Bois escaped into the island's interior where they evaded capture and established maroon communities [P6][P17]. Slavery on the island continued for a short time, but the British stopped the import of slaves by anyone, of whatever ethnicity, when they abolished the slave trade in 1807 [P6][P18]. France and Great Britain continued to contest Saint Lucia until the British secured it in 1814, as part of the Treaty of Paris ending the Napoleonic Wars [P6][P18]. No territorial change was indexed for this interval [K2].",
+      "data_note": "Data basis for 1715–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (35 Saint Lucia:outOfScopeParagraphs, 23 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 24 passages); WIKIDATA: USED (202 outOfScopeStatements, 137 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1815-1914",
+      "from": 1815,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1815–1914",
+      "narrative_text": "Following the end of the Napoleonic Wars, the British secured Saint Lucia in 1814 as part of the Treaty of Paris, and thereafter the island was considered one of the British Windward Islands colonies [P5][P14]. The institution of slavery was abolished on the island in 1834, as it was throughout the British Empire; after abolition, all former slaves had to serve a four-year apprenticeship to accustom them to the idea of freedom, during which they worked for their former masters for at least three-quarters of the work week [P5][P15]. Full freedom was duly granted by the British in 1838 [P6][P15]. By that time, people of African ethnicity greatly outnumbered those of ethnic European background, while people of Carib descent also comprised a minority on the island [P6][P16]. No territorial change was indexed for this interval [K2].",
+      "data_note": "Data basis for 1815–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (44 Saint Lucia:outOfScopeParagraphs, 20 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 21 passages); WIKIDATA: USED (200 outOfScopeStatements, 139 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1914–1920",
+      "narrative_text": "During the First World War, Saint Lucia remained a British crown colony and many of its inhabitants served in the British armed forces [P1][P10]. After the war, the island's constitutional development began moving toward representative government, though the first such institutions would not be established until after this period. Saint Lucia's status as a British Windward Islands colony continued unchanged throughout the war years and their immediate aftermath [K2].\n\nEvidence for the direct impact of the First World War on Saint Lucia during this interval is limited; the island's wartime history, including the extent of Saint Lucian participation in the conflict, remains incompletely documented in the available sources.",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (53 Saint Lucia:outOfScopeParagraphs, 11 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 12 passages); WIKIDATA: USED (199 outOfScopeStatements, 140 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1920–1930",
+      "narrative_text": "In 1924, Saint Lucia's first representative government was introduced, marking a significant step in the island's constitutional development [P1][P9][P10]. The first election took place in 1925 [P1][P9]. These reforms granted the island's population a measure of elected representation within the British colonial framework, though the Crown retained ultimate authority. The WL vehicle registration code was introduced in 1932, reflecting the island's administrative identity [S114]. No territorial change occurred during this interval [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (54 Saint Lucia:outOfScopeParagraphs, 10 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 11 passages); WIKIDATA: USED (187 outOfScopeStatements, 152 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1930–1938",
+      "narrative_text": "Saint Lucia's first representative government had been introduced in 1924 and the first election held in 1925 [P1][P9][P10]. The island remained a British crown colony in the Windward Islands group throughout the 1930s, with no major constitutional changes during this interval [K2]. In 1939, a new colonial flag for Saint Lucia was adopted, which remained in use until 1967 [S13][P1]. Evidence for Saint Lucian domestic and economic conditions between 1930 and 1938 is limited in the available sources, and the details of daily life and governance during these years remain incompletely documented.",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (54 Saint Lucia:outOfScopeParagraphs, 10 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 11 passages); WIKIDATA: USED (178 outOfScopeStatements, 161 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1938–1945",
+      "narrative_text": "Many Saint Lucians served during the Second World War [P2][P11]. The conflict visited the island directly during the Battle of the Caribbean when, on 9 March 1942, a German U-boat attacked and sank two British ships in Castries harbour [P2][P11]. The United States used Saint Lucia as a military hub during the war, establishing a secondary naval base in Gros Islet and converting what is now the island's international airport into an air force base [P2][P11]. Flag of Saint Lucia 1939–1967 In 1939 a new colonial flag had been adopted for the island, which remained in use through the war years and beyond [S14][P1]. No territorial change occurred during this interval [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (55 Saint Lucia:outOfScopeParagraphs, 15 Saint Lucia:inScopeParagraphs, 3 History of Saint Lucia:outOfScopeParagraphs, 1 History of Saint Lucia:inScopeParagraphs, 16 passages); WIKIDATA: USED (155 outOfScopeStatements, 184 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1945-1994",
+      "from": 1945,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1945–1994",
+      "narrative_text": "Universal suffrage was introduced in 1951 and elections were held the same year [P2][P11][P35]. In 1958, Saint Lucia joined the West Indies Federation, although the federation was dissolved just a few years later in 1962 [P2][P3][P10][P12][P36]. In 1965 the Eastern Caribbean dollar was adopted as the island's currency [S12]. In 1967, Saint Lucia became one of the six members of the West Indies Associated States, gaining internal self-government while Britain retained responsibility for defence and external affairs [P3][P10][P12][P36][S125][S163]. The flag was updated the same year, with a new design used until 1979 [S14][S17].\n\nIndependence was peacefully gained in 1979 under Sir John Compton of the United Workers Party, with the island remaining within the British Commonwealth, keeping Queen Elizabeth II as Monarch, represented locally by a Governor-General [P3][P10][P12][P36][S38][S39][S124][S162]. Saint Lucia joined the United Nations, the Commonwealth of Nations, and the Organisation of American States that same year [S34][S35][S38][S49]. Despite leading the country to independence, Compton's initial term as prime minister lasted only a few months, and he was defeated by the Saint Lucia Labour Party under Allan Louisy in the 1979 Saint Lucian general election [P3][P13][P42]. In 1980, Hurricane Allen struck the island, destroying much of its infrastructure and reducing economic growth [P3][P13][P42]. Saint Lucia joined UNESCO, the Universal Postal Union, the International Bank for Reconstruction and Development, the World Meteorological Organization, and the Organisation internationale de la Francophonie during the early 1980s [S42][S47][S48][S50][S51]. The island also established diplomatic relations with North Korea in 1979 and joined Interpol in 1983 [S51][S142].\n\nCompton returned to power after the 1982 Saint Lucian general election following a period of instability during the labour government's term [P4][P13][P42]. During Compton's second term as prime minister, banana exports significantly increased and became the nation's main source of revenue [P4][P13][P42]. There were improvements to infrastructure, and education was expanded to rural areas [P4][P43]. Saint Lucia was key to the US invasion of Grenada [P4][P43]. During the 1990s, the nation's economy began shifting from agriculture to tourism under the leadership of Kenny Anthony [P5][P43]. The population grew steadily from 89,901 in 1960 to 145,262 in 1994 [P2][P3][P4][P5]. No territorial change occurred during this interval [K2].",
+      "data_note": "Data basis for 1945–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (22 Saint Lucia:outOfScopeParagraphs, 48 Saint Lucia:inScopeParagraphs, 2 History of Saint Lucia:outOfScopeParagraphs, 2 History of Saint Lucia:inScopeParagraphs, 50 passages); WIKIDATA: USED (0 outOfScopeStatements, 324 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 1994–2000",
+      "narrative_text": "During the 1990s and 2000s, Saint Lucia's economy began shifting from agriculture to tourism under the leadership of Kenny Anthony [P5][P42][P43]. Banana exports, which had become the nation's main source of revenue under Compton's second term, gradually gave way to tourism as the primary economic sector [P4][P43]. The population grew from 145,262 in 1994 to 156,949 in 2000 [P5][P42]. In 1997, Saint Lucia joined the Organisation for the Prohibition of Chemical Weapons and the International Telecommunication Union [S52][S55]. No territorial change occurred during this interval [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Saint Lucia:outOfScopeParagraphs, 47 Saint Lucia:inScopeParagraphs, 2 History of Saint Lucia:outOfScopeParagraphs, 2 History of Saint Lucia:inScopeParagraphs, 49 passages); WIKIDATA: USED (1 outOfScopeStatements, 323 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:saint_lucia:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saint Lucia, 2000–2010",
+      "narrative_text": "During the 2000s, Saint Lucia's economy continued its shift from agriculture toward tourism under the leadership of Prime Minister Kenny Anthony [P5][P42]. The 11 September 2001 attacks in the United States killed two Saint Lucians and caused an economic slowdown, although moderate growth resumed thereafter [P5][P42]. The population rose from an estimated 156,949 in 2000 to 177,397 in 2010 [S140][S141][S142][S143][S144][S145][S146][S147][S148][S149][S150]. Life expectancy at birth increased from 71.5 years in 2000 to 74.5 years in 2010 [S221][S222][S223][S224][S225][S226][S227][S228][S229][S230][S231]. The fertility rate declined from 2.31 children per woman in 2000 to 1.98 in 2010 [S199][S200][S201][S202][S203][S204][S205][S206][S207][S208][S209]. Higher-education enrolment varied over the decade, with estimated totals of 6,301 in 2000, 6,744 in 2001, 6,124 in 2002, 5,974 in 2003, 6,692 in 2004, 6,098 in 2005, 4,228 in 2006, and 4,240 in 2007 [S187][S188][S189][S190][S191][S192][S193][S194][S195]. In 2010, Hurricane Tomas made landfall on the island, causing damage and contributing to a period of slow economic growth that continued into the early 2010s [P5][P43].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (23 Saint Lucia:outOfScopeParagraphs, 47 Saint Lucia:inScopeParagraphs, 2 History of Saint Lucia:outOfScopeParagraphs, 2 History of Saint Lucia:inScopeParagraphs, 49 passages); WIKIDATA: USED (1 outOfScopeStatements, 323 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

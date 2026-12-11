@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:saylan",
+  "entity_name": "Saylan",
+  "contexts": [
+    {
+      "context_id": "ctx:saylan:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Saylan: historical territory and polity, 1530–1600",
+      "narrative_text": "Between 1530 and 1600, the territory of Saylan underwent a historical transition that occurred without any recorded alteration to its spatial extent. Measurements for this period record 62650 km² at the outset and 62650 km² at the close, with nothing added, nothing lost, and a net change of zero square kilometres [K2]. Three changes are nonetheless recorded for the interval [K2], indicating that some form of transformation marked this span, yet the measurements show that whatever changed did not affect the overall area held by the polity [K2]. What the nature of these changes was, and who the actors involved were, cannot be established from the available evidence. The direct cause of the transition therefore remains unresolved after research, as does the reason the territory maintained a constant extent of 62650 km² throughout [K2]. Saylan's continuity of size across the seventy-year interval is thus the only securely established fact, with the character of the transition itself remaining open to further investigation.",
+      "data_note": "Data basis for 1530–1600: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

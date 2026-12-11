@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:suriname",
+  "entity_name": "Suriname",
+  "contexts": [
+    {
+      "context_id": "ctx:suriname:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1914–1920",
+      "narrative_text": "Suriname, located in South America, was a Dutch colony during the 1914–1920 period, with Dutch as its official language and Paramaribo as its capital [S7][S8][S11][K2]. As a plantation colony, Suriname's economy was dependent on labour-intensive commodity crops, and to make up for a shortage of labour after the abolition of slavery in 1863, the Dutch recruited contract labourers from the Dutch East Indies and India, as well as smaller numbers from China and the Middle East [P5][P10]. By the early 20th century, Suriname had become one of the most ethnically and culturally diverse territories in the world due to this complex history of colonisation and labour exploitation [P5]. During the First World War, the government of the Netherlands intended to stay neutral, as it would again in the Second World War [P4]. No territorial changes were recorded for this interval, and the direct causes of the colony's stable administrative status remain unresolved from the available evidence [K2].",
+      "data_note": "Data basis for 1914–1920: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (76 Suriname:outOfScopeParagraphs, 12 Suriname:inScopeParagraphs, 28 History of Suriname:outOfScopeParagraphs, 1 History of Suriname:inScopeParagraphs, 12 passages); WIKIDATA: USED (180 outOfScopeStatements, 174 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1920–1930",
+      "narrative_text": "Suriname, located in South America with Paramaribo as its capital, remained a Dutch colony during the 1920–1930 period, with Dutch as the official language [S7][S8][S11][K2]. The colony's economy continued to depend on labour-intensive plantation agriculture [P4][P12]. Following the abolition of slavery in 1863, the Dutch had recruited contract labourers from the Dutch East Indies and India to address labour shortages, and this indentured labour system remained a feature of the colony's economy during the 1920s, with Javanese workers labouring on plantations such as Marienbourg [P4][P12]. Smaller numbers of labourers from China and the Middle East had also been recruited during the late 19th and early 20th centuries [P5][P12]. Because of this complex history of colonisation and labour exploitation, Suriname had become one of the most ethnically and culturally diverse territories in the world [P5]. No territorial changes were recorded for this interval, with the colony's area remaining stable at approximately 150,246 km² [K2].",
+      "data_note": "Data basis for 1920–1930: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (74 Suriname:outOfScopeParagraphs, 14 Suriname:inScopeParagraphs, 28 History of Suriname:outOfScopeParagraphs, 1 History of Suriname:inScopeParagraphs, 14 passages); WIKIDATA: USED (170 outOfScopeStatements, 184 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1930–1938",
+      "narrative_text": "Suriname, located in South America with Paramaribo as its capital, remained a Dutch colony during the 1930–1938 period, with Dutch as the official language [S7][S8][S12][K2]. The colony's economy continued to depend on labour-intensive plantation agriculture, and around 1930 Javanese indentured servants were still working on plantations such as Marienbourg [P4][P16]. The Dutch had recruited contract labourers from the Dutch East Indies and India, and in smaller numbers from China and the Middle East, to address labour shortages following the abolition of slavery, making Suriname one of the most ethnically and culturally diverse territories in the world [P5][P16]. No territorial changes were recorded for this interval, with the colony's area remaining stable [K2].",
+      "data_note": "Data basis for 1930–1938: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (66 Suriname:outOfScopeParagraphs, 23 Suriname:inScopeParagraphs, 28 History of Suriname:outOfScopeParagraphs, 1 History of Suriname:inScopeParagraphs, 22 passages); WIKIDATA: USED (153 outOfScopeStatements, 201 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1938–1945",
+      "narrative_text": "Suriname remained a Dutch colony in South America with Paramaribo as its capital and Dutch as the official language throughout the 1938–1945 period [S7][S8][S12][K2]. The colony's area was stable at 150,246 km² [K2].\n\nDuring World War II, on 23 November 1941, under an agreement with the Netherlands government-in-exile, the United States sent 2,000 soldiers to Suriname to protect the bauxite mines to support the Allies' war effort [P5]. In 1942, the Dutch government-in-exile began to review the relations between the Netherlands and its colonies in terms of the post-war period [P20]. The direct cause of the US troop deployment was the agreement between the United States and the Dutch government-in-exile to safeguard the strategic bauxite supply, while the review of colonial relations reflected the broader wartime reassessment of imperial structures, the deeper causes of which remain unresolved after research.",
+      "data_note": "Data basis for 1938–1945: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (59 Suriname:outOfScopeParagraphs, 30 Suriname:inScopeParagraphs, 23 History of Suriname:outOfScopeParagraphs, 6 History of Suriname:inScopeParagraphs, 34 passages); WIKIDATA: USED (145 outOfScopeStatements, 209 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1945–1960",
+      "narrative_text": "Suriname remained a Dutch colony in South America with Paramaribo as its capital and Dutch as the official language throughout the 1945–1960 period [S7][S8][S12][K2]. The colony's area was stable at 150,246 km² [K2].\n\nIn 1954, Suriname became one of the constituent countries of the Kingdom of the Netherlands, along with the Netherlands Antilles and the Netherlands. In this construction, the Netherlands retained control of its defence and foreign affairs while Suriname gained internal autonomy [P26]. The direct cause of this constitutional reform was the post-war review of colonial relations begun by the Dutch government-in-exile in 1942, though the deeper drivers remain unresolved after research.",
+      "data_note": "Data basis for 1945–1960: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (49 Suriname:outOfScopeParagraphs, 40 Suriname:inScopeParagraphs, 19 History of Suriname:outOfScopeParagraphs, 12 History of Suriname:inScopeParagraphs, 47 passages); WIKIDATA: USED (119 outOfScopeStatements, 235 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1960–1994",
+      "narrative_text": "Suriname, located in northern South America with Paramaribo as its capital and Dutch as its official language, underwent profound political transformation between 1960 and 1994 [S7][S8][S12][K2]. Its territory remained stable at 150,246 km² throughout this period [K2]. The population grew from 290,137 in 1960 to 429,968 in 1994 [S97][S98][S99][S100][S101][S102][S103][S104][S105][S106][S107][S108][S109][S110][S111][S112][S113][S114][S115][S116][S117][S118][S119][S120][S121][S122][S123][S124][S125][S126][S127][S128][S129][S130][S131][S132][S133][S134][S135][S136].\n\nIn 1973 the Dutch government started independence negotiations with the local government, led by the National Party of Suriname (NPS, a largely Creole party), at the request of members of the NPS [P39]. Independence was granted on 25 November 1975, and the Dutch instituted an aid programme worth US$1.5 billion to last until 1985 [P39][P27]. The first president of the country was Johan Ferrier, the former governor, with Henck Arron as prime minister [P28]. In the years leading up to independence, nearly one-third of the population emigrated to the Netherlands, amid concern that the new country would not be viable independently [P28][P39].\n\nSurinamese politics degenerated into ethnic polarisation and corruption soon after independence, with the NPS using Dutch aid money for partisan purposes. Its leaders were accused of fraud in the 1977 elections, in which Arron won a further term [P28].\n\nOn 25 February 1980, a military coup overthrew Arron's government, initiated by a group of 16 sergeants led by Dési Bouterse [P30][P40]. Opponents of the military regime attempted counter-coups in April 1980, August 1980, 15 March 1981, and again on 12 March 1982 [P30]. The first counter attempt was led by Fred Ormskerk, the second by Marxist-Leninists, the third by Wilfred Hawker, and the fourth by Surendre Rambocus [P31]. These developments were largely welcomed by a population that expected the new army-installed government to end corruption and improve living standards, despite the banning of opposition parties [P41]. In 1980, President Ferrier refused to recognise the new government, appointing Henk Chin A Sen; another coup five months later replaced Ferrier with Chin A Sen [P40].\n\nBetween 2 am and 5 am on 7 December 1982, the military, under Bouterse's leadership, rounded up 13 prominent citizens who had criticised the military dictatorship and held them at Fort Zeelandia in Paramaribo. The dictatorship had all these men executed over the next three days, along with Rambocus and Jiwansingh Sheombar [P31]. This event became known as the Decembermoorden ('December murders'), in which 15 members of the political opposition were killed [P41]. The Netherlands and the United States cut off their aid in protest [P42].\n\nIn 1985, the ban on opposition parties was lifted and work began on devising a new constitution. The following year saw the start of an anti-government rebellion of the Maroons in the interior, calling themselves the Jungle Commando and led by Ronnie Brunswijk. The Bouterse government violently tried to suppress the insurgency by burning villages [P42]. More than 10,000 Maroons fled to French Guiana and were recognised as refugees [P43]. In 1987, Suriname adopted a new civilian constitution that allowed Bouterse to remain in charge of the army [P11][P43]. At the 1988 Summer Olympics in Seoul, Suriname became the smallest independent South American state to win its first Olympic medal as Anthony Nesty won gold in the 100-metre butterfly [P11]. Ramsewak Shankar was elected president in 1988 but was ousted in a military coup organised by Bouterse in 1990, an event popularly known as the \"Telephone Coup\" because Bouterse dismissed ministers by telephone [P11][P43]. In 1991, the opposition New Front for Democracy and Development won a majority in parliamentary elections, and Ronald Venetiaan was elected as the new president [P44]. The civil war ended after a peace agreement between the government and the Jungle Commando was reached in August 1992 [P44].",
+      "data_note": "Data basis for 1960–1994: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 1 events, 1 relationships, 3 patterns); WIKIPEDIA: USED (16 Suriname:outOfScopeParagraphs, 73 Suriname:inScopeParagraphs, 31 History of Suriname:inScopeParagraphs, 90 passages); WIKIDATA: USED (0 outOfScopeStatements, 350 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 1994–2000",
+      "narrative_text": "Suriname, located in South America with Paramaribo as its capital and Dutch as its official language, experienced political transition between 1994 and 2000 [S7][S8][S12][K2]. The country's area remained stable at 150,246 km² [K2]. The population grew from 429,968 in 1994 to 460,215 in 1999 [S135][S136][S137][S138][S139][S140].\n\nThe first half of 1999 was marked by non-violent national protests against poor general economic and social conditions [P12]. By mid-year, the Netherlands tried former military leader Dési Bouterse in absentia on drug-smuggling charges; he was convicted and sentenced to prison but remained in Suriname [P12][P46]. Bouterse had previously been convicted in absentia of drug trafficking by a court in the Netherlands in 1999 [P46]. The direct cause of the protests was dissatisfaction with economic and social conditions, while the exact deeper drivers of the economic decline remain unresolved after research. The civil war effects from the 1980s continued to weaken Bouterse's political position during this period [P11]. His power had begun to wane after the 1991 elections [P11]. In 1996, an ally of Bouterse, Jules Wijdenbosch, was elected as president [P44].",
+      "data_note": "Data basis for 1994–2000: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (19 Suriname:outOfScopeParagraphs, 70 Suriname:inScopeParagraphs, 31 History of Suriname:inScopeParagraphs, 87 passages); WIKIDATA: USED (2 outOfScopeStatements, 348 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:suriname:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Suriname, 2000–2010",
+      "narrative_text": "Suriname, located in South America with Paramaribo as its capital and Dutch as its official language, experienced political and cultural developments between 2000 and 2010 [S7][S8][S12][K2]. The country's area remained stable at 150,246 km² [K2]. The population grew from 466,668 in 2000 to 524,960 in 2010 [S141][S142][S143][S144][S145][S146][S147][S148][S149][S150][S151].\n\nIn 2000, Ronald Venetiaan won early elections and became president again [P45][P45]. In 2002, the inner historic city of Paramaribo was inscribed as a UNESCO World Heritage Site for its outstanding collection of Dutch colonial architecture [P12]. In 2005, Venetiaan was re-elected and his New Front coalition narrowly won the parliamentary election [P45]. On 19 July 2010, Dési Bouterse returned to power when he was elected as president of Suriname [P12]. Before his election, he, along with 24 others, had been charged with the murders of 15 prominent dissidents in the December murders [P13]. The direct cause of Bouterse's return to power remains unresolved after research, as does the direct cause of Venetiaan's earlier electoral wins.",
+      "data_note": "Data basis for 2000–2010: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 3 patterns); WIKIPEDIA: USED (20 Suriname:outOfScopeParagraphs, 69 Suriname:inScopeParagraphs, 31 History of Suriname:inScopeParagraphs, 86 passages); WIKIDATA: USED (2 outOfScopeStatements, 348 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

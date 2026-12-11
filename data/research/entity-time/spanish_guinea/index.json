@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:spanish_guinea",
+  "entity_name": "Spanish Guinea",
+  "contexts": [
+    {
+      "context_id": "ctx:spanish_guinea:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Spanish Guinea, 1880–1900",
+      "narrative_text": "During the late 19th century, Spanish Guinea comprised a set of insular and continental territories controlled by Spain in the Gulf of Guinea and on the Bight of Bonny in Central Africa [K2]. The Spanish colony in the Guinea region had been established in 1778 by the Treaty of El Pardo between the Spanish Empire and the Portuguese Empire, and between 1778 and 1810 Spain administered the territory via its Viceroyalty of the Río de la Plata based in Buenos Aires [P1][P14]. From 1827 to 1843, the United Kingdom maintained a base on Bioko to combat the continuing Atlantic slave trade conducted by Spain and illegal traders [P1][P14]. Based on an agreement with Spain in 1843, Britain moved its base to Sierra Leone, and in 1844, on restoration of Spanish rule, the territory became known as the Territorios Españoles del Golfo de Guinea [P2]. In 1858, Captain Carlos Chacón arrived [P2]. Toward the end of the 19th century, Spanish, Portuguese, German and Fernandino planters started developing large cacao plantations on the island of Fernando Po [P20]. With the indigenous Bubi population decimated by disease and forced labour, the island's economy came to depend on imported agricultural contract workers [P20]. On the mainland, Spain had never undertaken colonial settlement of the large area in the Bight of Biafra to which it had treaty rights, and the French expanded their occupation at the expense of the area claimed by Spain [P3][P17]. By the Treaty of Paris in 1900, Spain was left with the continental enclave of Río Muni, 26,000 km² of the 300,000 km² stretching east to the Ubangi river that the Spaniards had previously claimed [P3][P17]. The territories remained stable at approximately 13,683 km² throughout this period [K2].",
+      "data_note": "Data basis for 1880–1900: 3 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 3 changes, 0 events, 0 relationships, 2 patterns); WIKIPEDIA: USED (19 Spanish Guinea:outOfScopeParagraphs, 36 Spanish Guinea:inScopeParagraphs, 35 passages); WIKIDATA: USED (2 outOfScopeStatements, 18 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

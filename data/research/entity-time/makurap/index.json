@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:makurap",
+  "entity_name": "Makurap",
+  "contexts": [
+    {
+      "context_id": "ctx:makurap:1492-1492",
+      "from": 1492,
+      "to": 1492,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Makurap: historical territory and polity, 1492–1492",
+      "narrative_text": "At the recorded observation of 1492, the Makurap appear in the historical record as a group whose measured territorial extent registered no change, with an area of 0 km² and no land added, lost, or altered in net terms [K2]. Two recorded changes of a spatial type are noted for this interval, yet both yield identical figures of zero across all measured categories, indicating that no territorial transformation was detected at that date [K2]. No passages or statements describing political events, leaders, wars, migrations, or settlements for the Makurap in 1492 are available from the consulted evidence. Consequently, any direct cause for the absence of measurable territorial change remains unresolved after research. The evidence identifies Makurap (Macurapi) as a Tupian language of Brazil, spoken by the Makurap people of Rondônia, and this linguistic and ethnic identification stands as the substantive characterization attached to the polity at the date in question. Beyond this identification and the spatial measurements, the historical state of the Makurap in 1492 cannot be further described without exceeding the available evidence, and no founding, consolidation, or dissolution event may be inferred for that year.",
+      "data_note": "Data basis for 1492–1492: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

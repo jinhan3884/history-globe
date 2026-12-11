@@ -1,0 +1,870 @@
+{
+  "results": [
+    {
+      "haEntityId": "ha:polity:akwe",
+      "registryName": "Akwê",
+      "qid": "Q978982",
+      "resolvedTitle": "Xavante",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:amorua",
+      "registryName": "Amorúa",
+      "qid": "Q3613688",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:anuu",
+      "registryName": "Añuu",
+      "qid": "Q773919",
+      "resolvedTitle": "Aunuʻu, American Samoa",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:ayahuacas",
+      "registryName": "Ayahuacas",
+      "qid": "Q136126372",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:bantou",
+      "registryName": "Bantou",
+      "qid": "Q11578792",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:beaver_lake_cree",
+      "registryName": "Beaver Lake Cree",
+      "qid": "Q4878117",
+      "resolvedTitle": "Beaver Lake Cree Nation",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:berber_tribes",
+      "registryName": "Berber Tribes",
+      "qid": "Q131626094",
+      "resolvedTitle": "Berber tribes",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:betoy",
+      "registryName": "Betoy",
+      "qid": "Q926551",
+      "resolvedTitle": "Betoi–Jirara language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:bokhara_khanate",
+      "registryName": "Bokhara Khanate",
+      "qid": "Q746558",
+      "resolvedTitle": "Emirate of Bukhara",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:burmese_kingdoms",
+      "registryName": "Burmese kingdoms",
+      "qid": "Q106881694",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:chaparra",
+      "registryName": "Chaparra",
+      "qid": "Q20584954",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:chelamela",
+      "registryName": "Chelamela",
+      "qid": "Q11048362",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:cherokee_oklahoma",
+      "registryName": "Cherokee (Oklahoma)",
+      "qid": "Q2019238",
+      "resolvedTitle": "Cherokee, Oklahoma",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:chibuleo",
+      "registryName": "Chibuleo",
+      "qid": "Q4742467",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:chichas",
+      "registryName": "Chichas",
+      "qid": "Q130599010",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:chinese_warlords",
+      "registryName": "Chinese Warlords",
+      "qid": "Q58441322",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:choctaw_oklahoma",
+      "registryName": "Choctaw (Oklahoma)",
+      "qid": "Q3098721",
+      "resolvedTitle": "Choctaw, Oklahoma",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:coast_yuki",
+      "registryName": "Coast Yuki",
+      "qid": "Q12629116",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:cochima",
+      "registryName": "Cochimà",
+      "qid": "Q3915551",
+      "resolvedTitle": "Cochimí language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:copena",
+      "registryName": "Copena",
+      "qid": "Q138712248",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:denendeh",
+      "registryName": "Dënéndeh",
+      "qid": "Q2007",
+      "resolvedTitle": "Northwest Territories",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:e_nepa",
+      "registryName": "E'ñepá",
+      "qid": "Q5850108",
+      "resolvedTitle": "Panare people",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:england_and_ireland",
+      "registryName": "England and Ireland",
+      "qid": "Q27514509",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:fourche_maline_culture",
+      "registryName": "Fourche Maline Culture",
+      "qid": "Q5475773",
+      "resolvedTitle": "Fourche Maline culture",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:gamberre",
+      "registryName": "Gamberre",
+      "qid": "Q10502327",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:ghaznavid_emirate",
+      "registryName": "Ghaznavid Emirate",
+      "qid": "Q12844800",
+      "resolvedTitle": "Ghaznavids",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:gitga_at",
+      "registryName": "Gitga’at",
+      "qid": "Q5565079",
+      "resolvedTitle": "Gitgaʼat people",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:glades_culture",
+      "registryName": "Glades Culture",
+      "qid": "Q5566240",
+      "resolvedTitle": "Glades culture",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:guamares",
+      "registryName": "Guamares",
+      "qid": "Q1258619",
+      "resolvedTitle": "Guamare",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:hunters_gatherers",
+      "registryName": "Hunters-gatherers",
+      "qid": "Q27443",
+      "resolvedTitle": "Hunter-gatherer",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:jiwere",
+      "registryName": "Jiwere",
+      "qid": "Q1790907",
+      "resolvedTitle": "Otoe",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:k_asho_got_ine",
+      "registryName": "K’asho Got’ine",
+      "qid": "Q1092352",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:k_omoks",
+      "registryName": "K’ómoks",
+      "qid": "Q1406599",
+      "resolvedTitle": "Kʼómoks",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:kantarure",
+      "registryName": "Kantaruré",
+      "qid": "Q3812866",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:kayambi",
+      "registryName": "Kayambi",
+      "qid": "Q35367234",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:koko_bera",
+      "registryName": "Koko-bera",
+      "qid": "Q6426699",
+      "resolvedTitle": "Koko-Bera language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:kura",
+      "registryName": "Kurâ",
+      "qid": "Q15117826",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:kuuku_ya_u",
+      "registryName": "Kuuku-ya’u",
+      "qid": "Q10550697",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:lagunero",
+      "registryName": "Lagunero",
+      "qid": "Q104098828",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:laklano",
+      "registryName": "Laklanõ",
+      "qid": "Q3027930",
+      "resolvedTitle": "Xokleng language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:lemhi_shoshone",
+      "registryName": "Lemhi-Shoshone",
+      "qid": "Q6521141",
+      "resolvedTitle": "Lemhi Shoshone",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:maitraka_kingdom",
+      "registryName": "Maitraka Kingdom",
+      "qid": "Q129254753",
+      "resolvedTitle": "Kingdom of Valabhi",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:malacatos",
+      "registryName": "Malacatos",
+      "qid": "Q13190007",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:malak_malak",
+      "registryName": "Malak malak",
+      "qid": "Q6741120",
+      "resolvedTitle": "Malak-Malak language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:manoki",
+      "registryName": "Manoki",
+      "qid": "Q3409301",
+      "resolvedTitle": "Irantxe language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:marksville_culture",
+      "registryName": "Marksville Culture",
+      "qid": "Q6375529",
+      "resolvedTitle": "Marksville culture",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:miami_oklahoma",
+      "registryName": "Miami (Oklahoma)",
+      "qid": "Q2350102",
+      "resolvedTitle": "Miami, Oklahoma",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:mocho",
+      "registryName": "Mochó",
+      "qid": "Q1941682",
+      "resolvedTitle": "Mochoʼ language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:moqoit",
+      "registryName": "Moqoit",
+      "qid": "Q3099764",
+      "resolvedTitle": "Mocoví",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:murrinh_patha",
+      "registryName": "Murrinh-patha",
+      "qid": "Q2980398",
+      "resolvedTitle": "Murrinh-patha language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:ngan_gikurunggurr",
+      "registryName": "Ngan’gikurunggurr",
+      "qid": "Q23928173",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:ngan_giwumirri",
+      "registryName": "Ngan’giwumirri",
+      "qid": "Q28224574",
+      "resolvedTitle": "Ngan'gimerri",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:nukini",
+      "registryName": "Nukini",
+      "qid": "Q3879306",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:nyaki_nyaki",
+      "registryName": "Nyaki-nyaki",
+      "qid": "Q17315090",
+      "resolvedTitle": "Njakinjaki",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:nyanganyatjara",
+      "registryName": "Nyanganyatjara",
+      "qid": "Q17323964",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:onawmanient",
+      "registryName": "Onawmanient",
+      "qid": "Q7091733",
+      "resolvedTitle": "Onawmanient, Virginia",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:oohenumpa",
+      "registryName": "Oohenumpa",
+      "qid": "Q1588618",
+      "resolvedTitle": "Two Kettles",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:pankara",
+      "registryName": "Pankará",
+      "qid": "Q117072467",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:parikwene",
+      "registryName": "Parikwene",
+      "qid": "Q2712146",
+      "resolvedTitle": "Palikur",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:parkateje",
+      "registryName": "Parkatejê",
+      "qid": "Q98078568",
+      "resolvedTitle": "Parkatêjê dialect",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:pawnee_oklahoma",
+      "registryName": "Pawnee (Oklahoma)",
+      "qid": "Q3240408",
+      "resolvedTitle": "Pawnee, Oklahoma",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:pisones",
+      "registryName": "Pisones",
+      "qid": "Q135267593",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:puruwa",
+      "registryName": "Puruwá",
+      "qid": "Q25906833",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:rio_de_oro",
+      "registryName": "Rio De Oro",
+      "qid": "Q1526621",
+      "resolvedTitle": "Río de Oro, Cesar",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:riro",
+      "registryName": "Riro",
+      "qid": "Q1569381",
+      "resolvedTitle": "Garbage in, garbage out",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:sahtu_got_ine",
+      "registryName": "Sahtú Got’ine",
+      "qid": "Q130247306",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:salasaka",
+      "registryName": "Salasaka",
+      "qid": "Q13190615",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:samoyedes",
+      "registryName": "Samoyèdes",
+      "qid": "Q941253",
+      "resolvedTitle": "Samoyedic peoples",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:saunan",
+      "registryName": "Saunan",
+      "qid": "Q135402829",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:silia",
+      "registryName": "Silia",
+      "qid": "Q20001291",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:ta_an_kwach_an",
+      "registryName": "Ta'an Kwäch'än",
+      "qid": "Q2386166",
+      "resolvedTitle": "Ta'an Kwach'an Council",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:tawahka",
+      "registryName": "Tawahka",
+      "qid": "Q57396040",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:te_mexw_treaty_association",
+      "registryName": "Te’mexw Treaty Association",
+      "qid": "Q7690708",
+      "resolvedTitle": "Te'mexw Treaty Association",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:tse_khene",
+      "registryName": "Tse’khene",
+      "qid": "Q1186518",
+      "resolvedTitle": "Sekani",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:ulwas",
+      "registryName": "Ulwas",
+      "qid": "Q137424539",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:uwottuja",
+      "registryName": "Uwottüja",
+      "qid": "Q1179410",
+      "resolvedTitle": "Piaroa people",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:vacacocha",
+      "registryName": "Vacacocha",
+      "qid": "Q31204109",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:wauja",
+      "registryName": "Waujá",
+      "qid": "Q3450522",
+      "resolvedTitle": "Waurá language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:wawula",
+      "registryName": "Wawula",
+      "qid": "Q124391460",
+      "resolvedTitle": "Wawula dialect",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:yankuntjatjara",
+      "registryName": "Yankuntjatjara",
+      "qid": "Q48805138",
+      "resolvedTitle": "Yankunytjatjara",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:yaros",
+      "registryName": "Yaros",
+      "qid": "Q2423",
+      "resolvedTitle": "Yaroslavl",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": false,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:yeopim",
+      "registryName": "Yeopim",
+      "qid": "Q111462730",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:yupangathi",
+      "registryName": "Yupangathi",
+      "qid": "Q67781584",
+      "resolvedTitle": null,
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "NO_ENWIKI_SITELINK",
+      "acceptancePassed": null,
+      "error": "No English Wikipedia sitelink found in Wikidata"
+    },
+    {
+      "haEntityId": "ha:polity:yuri",
+      "registryName": "Yurí",
+      "qid": "Q16282815",
+      "resolvedTitle": "Yuri (Japanese name)",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:yuwi",
+      "registryName": "Yuwi",
+      "qid": "Q29325988",
+      "resolvedTitle": "Juipera",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_SECTION_BODY",
+      "acceptancePassed": true,
+      "error": null
+    },
+    {
+      "haEntityId": "ha:polity:zo_e",
+      "registryName": "Zo’é",
+      "qid": "Q8073148",
+      "resolvedTitle": "Zoʼé language",
+      "beforeStatus": "NOT_FOUND",
+      "afterStatus": "ARTICLE_WITH_LEAD_TEXT",
+      "acceptancePassed": true,
+      "error": null
+    }
+  ],
+  "stats": {
+    "total": 86,
+    "resolved": 51,
+    "fetched": 42,
+    "failed": 35
+  }
+}

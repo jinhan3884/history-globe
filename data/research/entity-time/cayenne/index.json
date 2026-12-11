@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:cayenne",
+  "entity_name": "Cayenne",
+  "contexts": [
+    {
+      "context_id": "ctx:cayenne:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cayenne, 1650–1700",
+      "narrative_text": "At the opening of the interval in 1650, the site of Cayenne had already weathered several failed attempts at colonization. The Spanish explorers who first visited the area found the region too hot and chose not to settle it, and the region was not colonized until 1604, when the French founded their first settlement, which was soon destroyed by the Portuguese, determined to enforce the Treaty of Tordesillas [P1][P7]. French colonists returned in 1643 and founded Cayenne, but were forced to leave once more following the attacks by the local Indigenous Amerindian population [P1][P7].\n\nThe interval itself opened with the town under the Dutch Empire, which is recorded as holding it from 1658 to 1664 [P1][P7]. In 1664, France finally established a permanent settlement at Cayenne [P2][P8], and the founding of the town is dated to the same year [S54].\n\nThe permanent settlement did not end the contest for the colony. Over the next decade it changed hands between the French, Dutch, and English, before being restored to France [P2][P8]: Cayenne was held by the English Empire in 1667 and by the Dutch Empire again in 1676 [P1][P7]. From 1676 the French colonial empire held Cayenne, an affiliation the evidence records as running from 1676 to 1809 [P1][P7]. The direct causes of the Dutch assumption of control in 1658, the English interlude of 1667, and the Dutch return in 1676 are not documented in the available evidence and remain unresolved after research.\n\nTwo changes are recorded for the interval, and across them the area associated with Cayenne remained 6665 km², with nothing added, nothing lost, and no net change [K2]. What the two recorded changes consisted of, beyond the political realignments described above, is not explained by the evidence and remains unresolved.",
+      "data_note": "Data basis for 1650–1700: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 1 events, 1 relationships, 1 patterns); WIKIPEDIA: USED (2 Cayenne:outOfScopeParagraphs, 6 Cayenne:inScopeParagraphs, 2 History of Cayenne:outOfScopeParagraphs, 6 History of Cayenne:inScopeParagraphs, 12 passages); WIKIDATA: USED (18 outOfScopeStatements, 72 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:cayenne:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Cayenne, 1700–1715",
+      "narrative_text": "Between 1700 and 1715, Cayenne remained under the French colonial empire, which the evidence records as holding the town continuously from 1676 to 1809 [P1][P7]. This continuity followed a turbulent half-century: French colonists had founded Cayenne in 1643 only to be driven out by attacks from the local Indigenous Amerindian population [P1][P7], France had established a permanent settlement at Cayenne in 1664 [P2][P8][S54], and over the following decade the colony had changed hands between the French, Dutch, and English before being restored to France [P2][P8].\n\nNo event specific to the years 1700 to 1715 is documented in the available evidence. The uninterrupted French affiliation is the only condition the evidence records for the interval itself, and the reasons for that continuity are not independently documented, so the deeper drivers of the period remain unresolved after research [P1][P7].\n\nTwo changes are recorded for the interval, and across them the area associated with Cayenne moved from 6665 km² to 52359 km², even though the same measurements show nothing added, nothing lost, and no net change [K2]. How the recorded area grew while the measurements add and lose nothing is not explained by the evidence and remains unresolved after research [K2].",
+      "data_note": "Data basis for 1700–1715: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (2 Cayenne:outOfScopeParagraphs, 6 Cayenne:inScopeParagraphs, 2 History of Cayenne:outOfScopeParagraphs, 6 History of Cayenne:inScopeParagraphs, 12 passages); WIKIDATA: USED (18 outOfScopeStatements, 72 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

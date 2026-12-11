@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:viceroyalty_of_brazil",
+  "entity_name": "Viceroyalty of Brazil",
+  "contexts": [
+    {
+      "context_id": "ctx:viceroyalty_of_brazil:1815-1815",
+      "from": 1815,
+      "to": 1815,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Viceroyalty of Brazil, 1815–1815",
+      "narrative_text": "The Viceroyalty of Brazil refers, in narrow scope, to the office of viceroy of the Portuguese colonial State of Brazil and, in broad scope, to the whole State of Brazil during the historic period when its governors held the title of viceroy [K2]. The driving force for moving the capital was the then tiny village of São Paulo dos Campos de Piratininga and its capital was made São Sebastião do Rio de Janeiro as a result of the Emboabas' War against Portuguese recent arrivals and colonizers from Bahia, and the consequent shift of economic power to the gold-producing Minas dos Matos Gerais: Rio de Janeiro was the port through which gold was sent to Portugal, and consequently the point of contact between metropolis and colony [P1]. In 1775, the remaining states of Portuguese America (Maranhão and Grão-Pará) were integrated into the State of Brazil, becoming subject to the authority of its viceroy, with the capital maintained in Rio de Janeiro [S8][P1]. In 1808, with the Transfer of the Portuguese Court to Brazil, the institution of the viceroyalty came to an end [S2][P1]. The viceroyalty was an instance of a historical country (Q12356456) [S1]. In relation to the title, the preceding entity was the State of Brazil (Q11876909), and it was also said to be the same as (Q11876909) [S3][S7]. The direct cause of the end of the viceroyalty remains unresolved after research: this record marks the first or last available dated observation of the institution.",
+      "data_note": "Data basis for 1815–1815: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (1 spatialStates, 2 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (2 Viceroyalty of Brazil:outOfScopeParagraphs, 1 Viceroyalty of Brazil:inScopeParagraphs, 1 passages); WIKIDATA: USED (1 outOfScopeStatements, 8 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    }
+  ]
+}

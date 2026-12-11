@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-09-11",
+  "source": [
+    "~/.omp/logs/omp.2026-09-07.18912.log",
+    "~/.omp/logs/omp.2026-09-07.2008.log",
+    "~/.omp/logs/omp.2026-09-08.18912.log",
+    "~/.omp/logs/omp.2026-09-08.16316.log",
+    "session transcripts: ~/.omp/agent/sessions/--D--Qnap-Project Alexandria--/2026-09-07T13-18-16-017Z_01a07c04-f9d1-7040-8ed5-490dc1abf7f4/"
+  ],
+  "ompVersion": "18.1.17",
+  "model": "openrouter/z-ai/glm-5.3-flash",
+  "waves": [
+    {"wave": "audit", "pid": 18912, "date": "2026-09-07", "window": "22:23-22:34", "count": 4, "agentType": "scout", "ids": ["ReportAudit", "CodeAudit", "KGAudit", "DataAudit"]},
+    {"wave": "authoring-1", "pid": 18912, "date": "2026-09-07", "window": "23:14-23:18", "count": 36, "agentType": "task", "ids": ["FR1-FR8", "SP1-SP6", "HU1-HU11", "OT1-OT8", "NA12"]},
+    {"wave": "authoring-2", "pid": 18912, "date": "2026-09-07", "window": "23:23-23:51", "count": 7, "agentType": "task", "ids": ["FRa-FRc", "HUa-HUc", "OTa", "NAa", "NAr"]},
+    {"wave": "night", "pid": 18912, "date": "2026-09-08", "window": "00:04-01:40", "count": 22, "agentType": "task", "ids": ["HUb", "CXH3", "CO2", "CXH4", "CG4", "CH5", "CXH3r", "CO1", "CH1", "CH2", "CG2", "CN1", "CG1", "CS1", "CG3", "CF3", "CS2", "CF1", "CN2", "CF2", "CS2r", "ACH1"]},
+    {"wave": "A", "pid": 16316, "date": "2026-09-08", "window": "11:00-12:44", "count": 32, "agentType": "task", "ids": "A01-A32"},
+    {"wave": "B", "pid": 16316, "date": "2026-09-08", "window": "12:55-14:18", "count": 30, "agentType": "task", "ids": "B01-B30"},
+    {"wave": "RA/C", "pid": 16316, "date": "2026-09-08", "window": "14:33-16:35", "count": 8, "agentType": "task", "ids": ["RA30", "RA21", "RA27", "C02", "C01", "R02", "R15"]},
+    {"wave": "W1", "pid": 16316, "date": "2026-09-08", "window": "18:48-19:42", "count": 32, "agentType": "task", "ids": "W1a-W1af"},
+    {"wave": "V", "pid": 16316, "date": "2026-09-08", "window": "20:06-20:15", "count": 12, "agentType": "task", "ids": ["V18.AZ12", "V18.AZ22", "V18.AZ31", "V29", "V18.AZ33", "V18.AH1", "V18.AZ34", "V18.AH2", "V02.Afghan3845", "V03.Alb1930", "V11", "V18.AZ11", "V24"], "note": "launched during active 402 storm"}
+  ],
+  "totalLaunchLogEntries": 190,
+  "topLevelSubagentTranscripts": 200,
+  "recursiveSpawns": [
+    {"parent": "RA30", "children": ["RA30.Chunk3", "RA30.Chunk4", "RA30.Chunk5", "RA30.Chunk6"], "depth": 2},
+    {"parent": "V02", "children": ["V02.Afghan3845", "V02.Afghan4560", "V02.Afghan6094", "V02.Afghan9400"], "depth": 2},
+    {"parent": "V03", "children": ["V03.Afk2000", "V03.Alb1914", "V03.Alb1920", "V03.Alb1930"], "depth": 2},
+    {"parent": "V18", "children": ["V18.AH1", "V18.AH2", "V18.AZ11", "V18.AZ12", "V18.AZ21", "V18.AZ22", "V18.AZ31", "V18.AZ32", "V18.AZ33", "V18.AZ34"], "depth": 2},
+    {"parent": "V21", "children": ["V21.Bd1945", "V21.Bd1994", "V21.Bd2000"], "depth": 2}
+  ],
+  "recursiveSpawnCount": 25,
+  "maxRecursionDepthObserved": 2,
+  "creatorOfAllWaves": "Main",
+  "childCreatedBySiblingOrChild": "no evidence beyond depth-2 listed above"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:ryazan",
+  "entity_name": "Ryazan",
+  "contexts": [
+    {
+      "context_id": "ctx:ryazan:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ryazan, 1279–1300",
+      "narrative_text": "Ryazan is a city in Europe [S34], located at coordinates 54.63° N, 39.7425° E [S13], at an elevation of approximately 130 metres above sea level [S28]. It covers an area of roughly 224 square kilometres [S30]. During the interval from 1279 to 1300, the area associated with Ryazan recorded two spatial changes, shifting from approximately 2,247,913 to 2,238,300 square kilometres [K2].\n\nLate in the 13th century, within this interval, the Princes of Ryazan moved their capital to Pereyaslavl' (Переяславль), the settlement that would later become known as Ryazan from the 16th century onward and was officially renamed in 1778 [P2]. The city was known historically as Переяславль-Рязанский until that renaming [S27]. The date of foundation associated with the city is 1301 [S31].",
+      "data_note": "Data basis for 1279–1300: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (41 Ryazan:outOfScopeParagraphs, 3 Ryazan:inScopeParagraphs, 2 passages); WIKIDATA: USED (29 outOfScopeStatements, 39 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ryazan:1300-1492",
+      "from": 1300,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ryazan, 1300–1492",
+      "narrative_text": "Ryazan is a city in Europe [S34], located at coordinates 54.63° N, 39.7425° E [S13]. During the interval from 1300 to 1492, the area associated with Ryazan recorded a mixed change, shifting from approximately 2,238,300 to 253,889 square kilometres [K2].\n\nIn 1380, during the Battle of Kulikovo, the Grand Prince of Ryazan Oleg and his men fought as part of a coalition that included Mamai, a strongman of the Tatar Golden Horde, and the Grand Duke of Lithuania, against the armies under the command of the Grand Prince of Vladimir, Dmitry Donskoy [P1][P5]. The principality of Ryazan was eventually dissolved and incorporated into the Grand Duchy of Moscow in 1521, beyond the period of this interval [P2].",
+      "data_note": "Data basis for 1300–1492: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (38 Ryazan:outOfScopeParagraphs, 8 Ryazan:inScopeParagraphs, 5 passages); WIKIDATA: USED (29 outOfScopeStatements, 39 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:ryazan:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Ryazan, 1492–1500",
+      "narrative_text": "Ryazan is a city in Europe [S34], located at coordinates 54.63° N, 39.7425° E [S13]. During the interval from 1492 to 1500, the area associated with Ryazan recorded two spatial changes, shifting from approximately 253,889 to 33,915 square kilometres [K2].\n\nDuring this period, the Principality of Ryazan was facing increasing pressure from the expanding Grand Duchy of Moscow. The principality's last duke, Ivan V of Ryazan, was imprisoned for a short time on suspicion of a treasonous attempt to seal a treaty with the Crimean Khanate in order to outweigh Moscow's influence [P1][P5]. Ryazan, being the southernmost border of Rus' lands at the time, continued to suffer from invasions of the Crimean Tatars and their allies [P5]. The principality was finally dissolved and incorporated into the Grand Duchy of Moscow in 1521, shortly after the close of this interval [P1].",
+      "data_note": "Data basis for 1492–1500: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: USED (39 Ryazan:outOfScopeParagraphs, 7 Ryazan:inScopeParagraphs, 5 passages); WIKIDATA: USED (30 outOfScopeStatements, 38 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

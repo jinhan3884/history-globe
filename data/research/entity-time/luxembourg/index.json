@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:luxembourg",
+  "entity_name": "Luxembourg",
+  "contexts": [
+    {
+      "context_id": "ctx:luxembourg:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1650–1700",
+      "narrative_text": "The interval covers the Duchy of Luxembourg under Spanish rule and French occupation. Luxembourg had become part of the Spanish Netherlands in 1556; when France and Spain went to war in 1635 it resulted in the Treaty of the Pyrenees, in which the first partition of Luxembourg was decided: Spain ceded the Luxembourgish fortresses of Stenay, Thionville, and Montmédy, and the surrounding territory to France, effectively reducing the size of Luxembourg for the first time in centuries [P5][P2]. In the context of the Nine Years' War, France invaded Luxembourg in 1684, conquering and occupying the Duchy until 1697, when it was returned to the Spanish to garner support for the Bourbon cause during the prelude to the War of the Spanish Succession [P2][P5]. When the war broke out in 1701, Luxembourg and the Spanish Netherlands were administered by the pro-French faction [P2].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (100 Luxembourg:outOfScopeParagraphs, 6 Luxembourg:inScopeParagraphs, 55 History of Luxembourg:outOfScopeParagraphs, 18 History of Luxembourg:inScopeParagraphs, 24 passages); WIKIDATA: USED (291 outOfScopeStatements, 237 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1700-1715",
+      "from": 1700,
+      "to": 1715,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1700–1715",
+      "narrative_text": "The interval opens with the War of the Spanish Succession, which broke out in 1701, when Luxembourg and the Spanish Netherlands were administered by the pro-French faction [P2][P5]. The preceding background is documented: Spain had ceded the Luxembourgish fortresses of Stenay, Thionville, and Montmédy to France under the Treaty of the Pyrenees, and France had invaded and occupied the Duchy from 1684 until its 1697 return to Spain [P2][P5]. The question of succession to the Luxembourg claim ran through the dynastic record: Louis was the first real claimant of Luxembourg to descend from both sisters, the daughters of Elizabeth of Luxembourg, the last Luxembourg empress; Albert VII was a descendant of Anna of Bohemia and William of Thuringia through his mother's Danish great-great-grandmother, but was not the heir-general of that line [P14][P19]. Habsburg rule was confirmed in 1715 by the Treaty of Utrecht, and Luxembourg was integrated into the Southern Netherlands; Emperor Joseph and his successor Emperor Charles VI were descendants of Spanish kings who were heirs of Albert VII [P14][P19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1700–1715: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (100 Luxembourg:outOfScopeParagraphs, 6 Luxembourg:inScopeParagraphs, 56 History of Luxembourg:outOfScopeParagraphs, 17 History of Luxembourg:inScopeParagraphs, 23 passages); WIKIDATA: USED (291 outOfScopeStatements, 237 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1715-1783",
+      "from": 1715,
+      "to": 1783,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1715–1783",
+      "narrative_text": "The interval opens with the confirmation of Habsburg rule. Habsburg rule was confirmed in 1715 by the Treaty of Utrecht, and Luxembourg was integrated into the Southern Netherlands; Louis had been the first real claimant of Luxembourg to descend from both sisters, the daughters of Elizabeth of Luxembourg, the last Luxembourg empress; Emperor Joseph and his successor Emperor Charles VI were descendants of Spanish kings who were heirs of Albert VII, and were also descendants of Anna of Bohemia [P28][P35]. The later record notes that under the 1783 Nassau Family Pact, those territories of the Nassau family in the Holy Roman Empire at the time of the pact — including Luxembourg — remained a possession of the kings of the Netherlands until the death of William III in 1890, when the grand duchy passed to the House of Nassau-Weilburg [P44].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1715–1783: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (88 Luxembourg:outOfScopeParagraphs, 21 Luxembourg:inScopeParagraphs, 46 History of Luxembourg:outOfScopeParagraphs, 27 History of Luxembourg:inScopeParagraphs, 46 passages); WIKIDATA: USED (288 outOfScopeStatements, 240 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1783-1800",
+      "from": 1783,
+      "to": 1800,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1783–1800",
+      "narrative_text": "The interval closes the eighteenth century under Austrian and then French rule. As the Duchy of Luxembourg repeatedly passed back and forth from Spanish and Austrian to French rule, each of the conquering nations contributed to strengthening and expanding the fortress; among them the French military engineer Marquis de Vauban advanced the fortifications around and on the heights of the city [P3]. During the War of the First Coalition, Revolutionary France invaded the Austrian Netherlands and with it Luxembourg; in 1793 and 1794 most of the Duchy was conquered relatively quickly, and the French Revolutionary Army committed atrocities and pillages against the Luxembourgish civilian population and abbeys, the most infamous being the massacres of Differdange and Dudelange [P14]. Luxembourg was annexed by France, becoming the département des forêts, formalized at the Treaty of Campo Formio in 1797 [P15]. The new French officials implemented many republican reforms, among them laicism, which led to an outcry in strongly Catholic Luxembourg; French was implemented as the only official language and Luxembourgish people were barred access to all civil services [P15][P5]. When the French Army introduced military duty for the local population, riots broke out which culminated in 1798 when Luxembourgish peasants started the rebellion called Klëppelkrich; the French rapidly suppressed it, but it had a profound effect on the historical memory of the country [P5][P16].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1783–1800: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (87 Luxembourg:outOfScopeParagraphs, 22 Luxembourg:inScopeParagraphs, 47 History of Luxembourg:outOfScopeParagraphs, 26 History of Luxembourg:inScopeParagraphs, 44 passages); WIKIDATA: USED (287 outOfScopeStatements, 241 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1800-1815",
+      "from": 1800,
+      "to": 1815,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1800–1815",
+      "narrative_text": "The interval covers the Napoleonic era and the road to 1815. Many republican ideas of the French era continued to have a lasting effect; one example is the implementation of the Napoleonic Code Civil, introduced in 1804 and still valid today [P5][P18]. Luxembourg remained more or less under French rule until the defeat of Napoleon in 1815; when the French departed, the Allies installed a provisional administration, and Luxembourg initially came under the Generalgouvernement Mittelrhein in mid-1814, then from June 1814 under the Generalgouvernement Nieder- und Mittelrhein [P38]. In 1815 Luxembourg joined the German Confederation; somewhat diminished in size, it was elevated to the status of grand duchy and placed under the rule of William I of the Netherlands — the first time the duchy had a monarch with no claim to the inheritance of the medieval patrimony [P40]. In these years the people of Luxembourg began referring to themselves as Luxembourgers, rather than being part of one of the larger surrounding nations, a consciousness captured by Mir wëlle bleiwe wat mir sinn (\"We want to remain what we are\") [P19].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1800–1815: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (83 Luxembourg:outOfScopeParagraphs, 26 Luxembourg:inScopeParagraphs, 46 History of Luxembourg:outOfScopeParagraphs, 27 History of Luxembourg:inScopeParagraphs, 48 passages); WIKIDATA: USED (283 outOfScopeStatements, 245 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1815-1880",
+      "from": 1815,
+      "to": 1880,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1815–1880",
+      "narrative_text": "The interval covers the Grand Duchy's consolidation. In 1815 Luxembourg joined the German Confederation and in 1842 the German Customs Union; somewhat diminished in size, it was elevated to a grand duchy under William I of the Netherlands, who from 1816 to 1830 ignored the Duchy's sovereignty [P48][P7]. A Second Partition marked the second reduction of the Duchy, with Biessen and Vith among the territories that would become Prussian possessions; to compensate, the Duchy was elevated to a Grand Duchy, giving the Dutch monarchs the additional title of Grand Duke of Luxembourg [P7]. Much of the Luxembourgish population joined the Belgian revolution against Dutch rule; except for the fortress and its immediate vicinity, Luxembourg was considered a province of the new Belgian state from 1830 to 1839 [P51][P8]. After Belgium became independent following the Belgian Revolution of 1830-1831, it claimed the entire Grand-Duchy, but neither the Dutch King nor Prussia agreed [P8]. By the Treaty of London in 1839, the status of the grand duchy became fully sovereign and in personal union to the king of the Netherlands; the territory was reduced by more than half, the predominantly francophone western part (and the Luxembourgish-speaking Arelerland) transferring to Belgium under Leopold I, giving Luxembourg its modern-day borders, and the treaty established full independence of the remaining Grand-Duchy [P51][P9]. Beginning in the 1830s Luxembourg developed its own national identity; about one in five inhabitants emigrated to the United States between 1841 and 1891; the Catholic Church helped provide a unique cultural identity, with a diocese granted as early as 1840 and a separate bishopric in 1870 [P53]. After the Luxembourg Crisis of 1866 nearly led to war between Prussia and France, a London conference from March to May 1867 followed, in which the British served as mediators; Bismarck manipulated public opinion, resulting in the denial of sale to France; the second Treaty of London guaranteed the perpetual independence and neutrality of the state, the fortress walls were pulled down, and the Prussian garrison withdrew [P10][P55][P57]. In 1867 Luxembourg's independence was confirmed after a turbulent period that even included brief civil unrest against plans to annex Luxembourg to Belgium, Germany, or France [P57]. The people of Luxembourg began referring to themselves as Luxembourgers, a consciousness of Mir wëlle bleiwe wat mir sinn (\"We want to remain what we are\") [P11].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1815–1880: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 1 events, 1 relationships, 0 patterns); WIKIPEDIA: USED (73 Luxembourg:outOfScopeParagraphs, 36 Luxembourg:inScopeParagraphs, 35 History of Luxembourg:outOfScopeParagraphs, 43 History of Luxembourg:inScopeParagraphs, 68 passages); WIKIDATA: USED (278 outOfScopeStatements, 250 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1880-1900",
+      "from": 1880,
+      "to": 1900,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1880–1900",
+      "narrative_text": "The documented record for this interval contains no dated narrative events of the period itself; the evidence consists of the surrounding narrative arcs and registry data. The dynastic context relevant to the interval's end is documented: Luxembourg remained a possession of the kings of the Netherlands until the death of William III in 1890, when the grand duchy passed to the House of Nassau-Weilburg due to the 1783 Nassau Family Pact [P40][P4]. The national consciousness of Mir wëlle bleiwe wat mir sinn (\"We want to remain what we are\") culminated in 1890, when the last step towards full independence was taken: due to a succession crisis the Dutch monarchy ceased to hold the title Grand-Duke of Luxembourg, and beginning with Adolph of Nassau-Weilburg the Grand-Duchy had its own monarchy [P4]. The country's recorded position lay at the coordinates given for the state [S177], with Luxembourgish recorded among its official languages [S168].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1880–1900: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (82 Luxembourg:outOfScopeParagraphs, 27 Luxembourg:inScopeParagraphs, 33 History of Luxembourg:outOfScopeParagraphs, 41 History of Luxembourg:inScopeParagraphs, 57 passages); WIKIDATA: USED (281 outOfScopeStatements, 247 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1900-1914",
+      "from": 1900,
+      "to": 1914,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1900–1914",
+      "narrative_text": "The interval covers pre-war Luxembourg. The proportion of the active population in the service sector rose from 18 percent in 1907 toward 31 percent in 1935, marking a longer structural shift [P46]. Luxembourgish was confirmed as an official and separate language by the Education Law of 1912, which established it as a mandatory school subject; demographic patterns had reversed, with more people immigrating to Luxembourg than emigrating; and politics had consolidated into three major parties — the socialists of the Luxembourg Socialist Workers' Party, the liberals of the Liberal League, and the conservatives of the Rietspartei [P41]. The country's recorded position lay at the coordinates given for the state [S177], with Luxembourgish recorded among its official languages [S168].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1900–1914: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (88 Luxembourg:outOfScopeParagraphs, 29 Luxembourg:inScopeParagraphs, 32 History of Luxembourg:outOfScopeParagraphs, 54 History of Luxembourg:inScopeParagraphs, 72 passages); WIKIDATA: USED (273 outOfScopeStatements, 255 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1914-1920",
+      "from": 1914,
+      "to": 1920,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1914–1920",
+      "narrative_text": "The interval covers the First World War occupation and its aftermath. In August 1914, during World War I, Imperial Germany violated Luxembourg's neutrality by invading it to defeat France; despite the German occupation, Luxembourg was allowed to maintain much of its independence and political mechanisms [P18]. The internationally recognised neutrality from the 1867 revised Treaty of London was violated in 1914 when Luxembourg was occupied by German troops, although the government was left intact and Luxembourg was not incorporated into the German state; the government officially maintained its neutrality in spite of the occupation, but the population sympathised with the Entente forces, and numbers of Luxembourgers joined the French army [P53]. The pre-war institutional context carried into the period: the Education Law of 1912 had confirmed Luxembourgish as an official and separate language and a mandatory school subject, and politics had consolidated into three major parties [P37]. On the international level, the interwar period was characterised by an attempt to put Luxembourg on the map; under Joseph Bech, head of the Department of Foreign Affairs, the country participated more actively in several international organisations, and on 16 December 1920 Luxembourg became a member of the League of Nations [P41]. The national consciousness of Mir wëlle bleiwe wat mir sinn (\"We want to remain what we are\") and the 1890 accession of Adolph of Nassau-Weilburg framed the period's background [P3].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1914–1920: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (88 Luxembourg:outOfScopeParagraphs, 29 Luxembourg:inScopeParagraphs, 37 History of Luxembourg:outOfScopeParagraphs, 49 History of Luxembourg:inScopeParagraphs, 68 passages); WIKIDATA: USED (270 outOfScopeStatements, 258 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1920-1930",
+      "from": 1920,
+      "to": 1930,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1920–1930",
+      "narrative_text": "The interval covers interwar Luxembourg. On 16 December 1920 Luxembourg became a member of the League of Nations; the interwar period was characterised by an attempt to put Luxembourg on the map, especially under Joseph Bech, head of the Department of Foreign Affairs, with the country participating more actively in several international organisations to ensure its autonomy [P42]. In 1921, Luxembourg entered into an economic and monetary union with Belgium, though Germany remained its most important economic partner during most of the 20th century; the introduction of universal suffrage for men and women favored the Rechtspartei (Party of the Right), which played the dominant role in government throughout the 20th century except 1925-26, when the Liberal and Socialist parties governed [P41]. On the economic level, the agricultural sector declined in favour of industry and, more so, the service sector, whose share of the active population rose from 18 percent in 1907 toward 31 percent in 1935 [P43].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1920–1930: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (88 Luxembourg:outOfScopeParagraphs, 29 Luxembourg:inScopeParagraphs, 37 History of Luxembourg:outOfScopeParagraphs, 49 History of Luxembourg:inScopeParagraphs, 69 passages); WIKIDATA: USED (258 outOfScopeStatements, 270 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1930-1938",
+      "from": 1930,
+      "to": 1938,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1930–1938",
+      "narrative_text": "The interval covers the Depression-era Grand Duchy. In the 1930s, the internal situation deteriorated as Luxembourgish politics were influenced by European left- and right-wing politics; the government tried to counter communist-led unrest in the industrial areas and continued friendly policies towards Nazi Germany, which led to much criticism [P45][P44]. The service sector's share of the active population rose from 18 percent in 1907 toward 31 percent in 1935 [P45]. A government law was turned down in a 1937 referendum [P46][P58].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1930–1938: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (86 Luxembourg:outOfScopeParagraphs, 31 Luxembourg:inScopeParagraphs, 37 History of Luxembourg:outOfScopeParagraphs, 49 History of Luxembourg:inScopeParagraphs, 71 passages); WIKIDATA: USED (247 outOfScopeStatements, 280 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1938-1945",
+      "from": 1938,
+      "to": 1945,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1938–1945",
+      "narrative_text": "The interval covers the Second World War and liberation. In 1939, the Luxembourg army increased to 425 due to the Nazi Germany presence; on 9 May 1940 Luxembourg closed the defensive Schuster Line with Germany, and one day later Luxembourg's neutrality was violated again when Nazi Germany's Wehrmacht entered the country \"entirely without justification\" [P5][P24]. Upon the outbreak of the Second World War in September 1939, the government observed its neutrality and issued an official proclamation to that effect on 6 September 1939; on 10 May 1940 an invasion by German armed forces swept away the Luxembourgish state [P45][P58]. Forced draft of the local population into the German army starting in 1942 resulted in the outbreak of numerous strikes, referred to today in collective terms as the Generalstreik; executions took place after the general strike from 1 to 3 September 1942, which paralysed administration, agriculture, industry, and education in response to the declaration of forced conscription [P62][P50]. This rebellion against Nazi authority is referred to today as dräimol Lëtzebuergesch (\"three times Luxembourgish\") [P50]. Allied forces entered the capital city on 10 September 1944; during the Ardennes Offensive (Battle of the Bulge) German troops took back most of northern Luxembourg for a few weeks; Allied forces finally expelled the Germans in January 1945 [P52][P64]. Between December 1944 and February 1945, the recently liberated city of Luxembourg was designated by the OB West as the target for V-3 siege guns originally intended to bombard London; two V-3 guns based at Lampaden fired a total of 183 rounds, 142 landing in Luxembourg with 44 confirmed hits in the urban area, and total casualties of 10 dead and 35 wounded; the bombardments ended with the American Army nearing Lampaden on 22 February 1945 [P52][P64][P53][P65]. Altogether, of a pre-war population of 293,000, 5,259 Luxembourgers lost their lives during the hostilities [P53][P65].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1938–1945: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (87 Luxembourg:outOfScopeParagraphs, 30 Luxembourg:inScopeParagraphs, 37 History of Luxembourg:outOfScopeParagraphs, 49 History of Luxembourg:inScopeParagraphs, 72 passages); WIKIDATA: USED (235 outOfScopeStatements, 289 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1945-1960",
+      "from": 1945,
+      "to": 1960,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1945–1960",
+      "narrative_text": "The interval covers post-war reorientation. After World War II, Luxembourg abandoned its politics of neutrality, becoming a founding member of the United Nations in 1945 and of the North Atlantic Treaty Organization (NATO) in April 1949; Luxembourg's neutral status under the constitution formally ended in 1948 [P71][P26][P7]. It constituted a monetary union with Belgium (the Benelux Customs Union in 1948) and an economic union with Belgium and the Netherlands, the so-called BeNeLux [P71]. During the Cold War, Luxembourg continued its involvements on the side of the Western Bloc; in the early fifties a small contingent of troops fought in the Korean War [P7][P26]. In the 1950s, Luxembourg became one of the six founding countries of the European Communities, following the 1952 establishment of the European Coal and Steel Community and the subsequent 1958 creations of the European Economic Community and European Atomic Energy Community [P8][P27]. Luxembourg pursued a policy of presence among its larger neighbours, encouraged by contacts established with the Dutch and Belgian governments in exile, in the tradition of Robert Schuman [P73]. A Tripartite Coordination Committee consisting of members of the government, management representatives, and trade union leaders succeeded in preventing major social unrest, creating the myth of a \"Luxembourg model\" characterised by social peace [P72].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1945–1960: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (84 Luxembourg:outOfScopeParagraphs, 33 Luxembourg:inScopeParagraphs, 33 History of Luxembourg:outOfScopeParagraphs, 53 History of Luxembourg:inScopeParagraphs, 78 passages); WIKIDATA: USED (189 outOfScopeStatements, 332 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1960-1994",
+      "from": 1960,
+      "to": 1994,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1960–1994",
+      "narrative_text": "The interval covers the postwar boom and the \"Luxembourg model\". Thereafter, the country was elected non-permanent member of the United Nations Security Council (2013-14); the steel industry exploiting the Red Lands' rich iron-ore grounds in the beginning of the 20th century drove Luxembourg's [P7]. In 1999, Luxembourg joined the eurozone; thereafter, the country was elected non-permanent member of the United Nations Security Council (2013-14); the steel industry exploiting the Red Lands' rich iron-ore grounds in the beginnin [P52]. In 1921, it entered into an economic and monetary union with Belgium; during most of the 20th century, however, Germany remained its most important economic partner; the introduction of universal suffrage for men and women favored [P76]. Modern history (since 1945): after World War II, Luxembourg abandoned its politics of neutrality, when it became a founding member of the North Atlantic Treaty Organization (NATO) and [P101]. The Tripartite Coordination Committee, consisting of members of the government, management representatives, and trade union leaders, succeeded in preventing major social unrest during those years, thus creating the myth of a \"Luxe [P102]. Luxembourgish is recorded in registry form [S319].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.\n\nThe record closes with the state institutions: Luxembourg's small size no longer seemed to be a challenge to the existence of the country, and the creation of the Central Bank of Luxembourg (1998) and of the University of Luxembourg (2003) was evidence of the continuing desire [P105]. Luxembourgish is recorded in registry form [S320]; the state's recorded position lay at the coordinates given for the grand duchy [S328].\r\n\r\nThe measured extent is recorded as stable for this interval, with no area added, no area lost, and a net change of 0 km² [K2]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research.",
+      "data_note": "Data basis for 1960–1994: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (43 Luxembourg:outOfScopeParagraphs, 74 Luxembourg:inScopeParagraphs, 27 History of Luxembourg:outOfScopeParagraphs, 58 History of Luxembourg:inScopeParagraphs, 113 passages); WIKIDATA: USED (9 outOfScopeStatements, 477 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:1994-2000",
+      "from": 1994,
+      "to": 2000,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 1994–2000",
+      "narrative_text": "The interval covers late-1990s Luxembourg. The perpetrators of what would become known as the \"Bommelëer Affair\" were never identified [P80]. In 1995, Luxembourgish Prime Minister Jacques Santer was appointed president of the European Commission as a compromise candidate after the nomination of Belgian Prime Minister Jean-Luc Dehaene was vetoed by John Major; Santer and his commission later had to resign in March 1999 over corruption accusations against some commission members [P80]. In 1999 Luxembourg joined the euro currency area, continuing its strong advocacy of the European Union in the tradition of Robert Schuman — it had been one of the six founding members of the European Coal and Steel Community in 1952 and of the European Economic Community in 1957 [P77]. The country's recorded position lay at the coordinates given for the state [S321], with Luxembourgish recorded among its official languages [S312].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1994–2000: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (50 Luxembourg:outOfScopeParagraphs, 67 Luxembourg:inScopeParagraphs, 48 History of Luxembourg:outOfScopeParagraphs, 37 History of Luxembourg:inScopeParagraphs, 87 passages); WIKIDATA: USED (16 outOfScopeStatements, 470 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:luxembourg:2000-2010",
+      "from": 2000,
+      "to": 2010,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Luxembourg, 2000–2010",
+      "narrative_text": "The interval covers the first decade of 2000s Luxembourg. The record for the interval is thin in dated narrative: the 2003-language-plan bibliographic reference and the 2007 Trausch historical study frame the period [P65][P66][P14]. Grand Duke Henri's accession is recalled in a 2005-dated retrospective of twenty years of rule recorded in the evidence [P86]. The CSV formed a coalition with the DP, with Frieden being sworn in as Prime Minister on 17 November, in a 2004-dated reference [P85].\r\n\r\nThe country's recorded position lay at the coordinates given for the state [S319], with Luxembourgish recorded among its official languages [S310]. No founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 2000–2010: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (50 Luxembourg:outOfScopeParagraphs, 67 Luxembourg:inScopeParagraphs, 48 History of Luxembourg:outOfScopeParagraphs, 37 History of Luxembourg:inScopeParagraphs, 87 passages); WIKIDATA: USED (19 outOfScopeStatements, 467 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

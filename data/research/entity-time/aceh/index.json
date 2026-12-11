@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:aceh",
+  "entity_name": "Aceh",
+  "contexts": [
+    {
+      "context_id": "ctx:aceh:1279-1300",
+      "from": 1279,
+      "to": 1300,
+      "classification": "DATASET_BOUNDARY",
+      "headline": "Aceh: historical territory and polity, 1279–1300",
+      "narrative_text": "In the interval from 1279 to 1300, Aceh is first recorded as an attested polity within the available dated observations. At the earlier limit of this range, no spatial extent is recorded for the entity; its measured area at that point was zero, with no territory added or lost, yielding a net change of zero across the observation [K2]. This appearance in the record marks the first dated observation of Aceh rather than an event of founding, and the historical state of the polity at that date cannot be described beyond its attestation [K2]. By 1300, the entity remains within the interval of observation, though the evidence provides no further detail about its territory, governance, or activities during these years [K2]. No passage or statement evidence is available to illuminate the political, social, or economic circumstances of Aceh in this period, and the direct cause of its appearance in the record remains unresolved after research. The only firmly established facts are the temporal placement of the observation between 1279 and 1300 and the spatial measurement showing an initial extent of zero with no recorded change [K2]. Any fuller account of Aceh's condition or development during this interval would require evidence not presently available, and no such events can be asserted here [K2].",
+      "data_note": "Data basis for 1279–1300: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_SOURCE_GROUNDED"
+    },
+    {
+      "context_id": "ctx:aceh:1300-1400",
+      "from": 1300,
+      "to": 1400,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aceh: historical territory and polity, 1300–1400",
+      "narrative_text": "Aceh between 1300 and 1400 is classified as a historical transition, yet the available evidence is minimal. The spatial measurements indicate no indexed change across this interval: no territory was added, none was lost, and the net change was zero square kilometres, with the area before and after the period recorded as unknown [K2]. This indicates that, within the available evidence, Aceh's territorial extent as measured shows continuity rather than measurable expansion or contraction during the fourteenth century.\n\nBeyond this finding, the evidence does not document any political, military, dynastic, or economic developments that would explain how or why the polity's situation changed or remained stable during this interval. No statements or passages are available to identify rulers, events, or causal factors, and the exact area of the territory cannot be stated because the measurements are recorded as unknown for both endpoints [K2].\n\nBecause no explanatory evidence is available, the direct cause of the transition classification for Aceh in the interval 1300 to 1400 remains unresolved after research. What can be affirmed is only that the measured spatial extent registered no gains or losses over the period [K2]. Any further account of Aceh's political history, territorial dynamics, or the reasons behind its transition designation in this century would require additional evidence not presently available.",
+      "data_note": "Data basis for 1300–1400: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:aceh:1400-1492",
+      "from": 1400,
+      "to": 1492,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aceh: historical territory and polity, 1400–1492",
+      "narrative_text": "Aceh is recorded here for the interval 1400 to 1492 as a classified historical transition. The only available measurement for this period indicates that no indexed change occurred in its spatial extent: the area is recorded as unknown both before and after, with no territory added or lost, yielding a net change of zero square kilometres [K2].\n\nBeyond this spatial measurement, no passage or statement evidence is available for Aceh during this interval. Consequently, the historical actors, political developments, events, and causal processes that shaped the polity between 1400 and 1492 cannot be described, and no direct cause for the recorded condition can be established; the direct cause remains unresolved after research [K2]. The chronological bounds of the interval themselves stand without supporting narrative evidence, and any account of Aceh's internal history or external relations during the fifteenth century must await additional evidence before it can be written [K2].",
+      "data_note": "Data basis for 1400–1492: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:aceh:1492-1500",
+      "from": 1492,
+      "to": 1500,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aceh: historical territory and polity, 1492–1500",
+      "narrative_text": "Between 1492 and 1500, the territory of Aceh was measured at 16047 km². Across this interval no land was added to the polity and none was lost, leaving a net change of 0 km², and no change is recorded in the extent of its bounds [K2]. The measurement is silent on the starting point, however: the area at the opening of the period is not stated, so it cannot be determined whether the 16047 km² figure continued an earlier extent or was first measured at that size [K2].\n\nThe interval is marked as one of historical transition. Yet the measured extent shows no movement across these years, with nothing added, nothing lost, and no recorded alteration of bounds, and the direct cause of the transition therefore remains unresolved after research. What can be stated with confidence is territorial and negative in character only: within 1492 to 1500, Aceh's extent stood at 16047 km², with 0 km² added, 0 km² lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1492–1500: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:aceh:1500-1530",
+      "from": 1500,
+      "to": 1530,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aceh: historical territory and polity, 1500–1530",
+      "narrative_text": "Between 1500 and 1530, the territory associated with Aceh underwent no measurable change in spatial extent. The recorded measurements show an area of 16047 km² at the beginning of the interval and the same 16047 km² at its end, with no territory added and none lost, yielding a net change of 0 km² [K2]. The transition is classified as stable in spatial type, indicating that the boundaries of the polity, as measured, remained unchanged across this thirty-year span [K2].\n\nThis stability means that, in purely territorial terms, the period 1500 to 1530 presents a picture of continuity rather than expansion or contraction. No gains of land and no losses of land are registered for Aceh during this interval [K2], and the classification of the interval as a historical transition rests on factors other than any alteration in measured area [K2].\n\nWhat the spatial record does not establish is the political, military, or diplomatic context that may have accompanied this continuity. No passage or statement evidence is available for this interval, so the direct causes of the polity's stability, and any events affecting Aceh between 1500 and 1530, remain unresolved after research. It cannot be determined from the available evidence whether the unchanged area reflects consolidation, inactivity, or simply the limits of measurement. Only the constancy of 16047 km² across the interval can be stated with confidence [K2].",
+      "data_note": "Data basis for 1500–1530: 1 indexed territorial change (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 1 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    },
+    {
+      "context_id": "ctx:aceh:1530-1600",
+      "from": 1530,
+      "to": 1600,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Aceh: historical territory and polity, 1530–1600",
+      "narrative_text": "Aceh, as a territory and polity during the interval from 1530 to 1600, presents a case of spatial continuity. Across this seventy-year period, the territory recorded two changes of type 2, yet the measured area remained constant, holding at 16047 square kilometers at both the start and the end of the interval, with no land added, none lost, and a net change of zero square kilometers [K2].\n\nThe historical actors associated with Aceh therefore maintained territorial extents of identical size across the interval, even as the two recorded changes indicate that something in the territory's recorded state did shift within these decades [K2]. What those changes consisted of, in political, dynastic, or administrative terms, cannot be determined from the available measurements, since the evidence records only their type and count and not their content or motivation [K2].\n\nThe direct causes of the two recorded changes remain unresolved after research. Likewise, the reasons why the territory's area nevertheless stayed exactly at 16047 square kilometers, with no net gain or loss between 1530 and 1600, cannot be explained from the present evidence; the coincidence of recorded change and unchanged extent is documented but not accounted for [K2]. Any account of who governed Aceh in these years, or of why its boundaries were redrawn and yet produced no net territorial difference, would go beyond what can currently be substantiated.",
+      "data_note": "Data basis for 1530–1600: 2 indexed territorial changes (net 0 km²) from comparisons of dated spatial observations; KG: USED (2 spatialStates, 2 changes, 0 events, 0 relationships, 1 patterns); WIKIPEDIA: INSPECTED_NO_RELEVANT_FACTS (0 n3Passages, 0 passages); WIKIDATA: INSPECTED_NO_RELEVANT_FACTS (0 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}

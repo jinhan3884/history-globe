@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "entity_id": "ha:polity:florida",
+  "entity_name": "Florida",
+  "contexts": [
+    {
+      "context_id": "ctx:florida:1650-1700",
+      "from": 1650,
+      "to": 1700,
+      "classification": "HISTORICAL_TRANSITION",
+      "headline": "Florida, 1650–1700",
+      "narrative_text": "The interval covers Spanish Florida as a colonial battleground. Europeans had introduced Christianity, cattle, horses, sheep, and the Spanish language to Florida; during the 1520s an estimated 700,000 Native Americans lived in Florida, but by 1700 the number had decreased to only around 2,000 people [P1][P8]. In the 1500s Spain established several settlements, like the 1559 settlement at present-day Pensacola by Don Tristán de Luna y Arellano, mostly abandoned by 1561 [P1]. The Spanish encouraged slaves from the Thirteen Colonies to come to Florida as a refuge, promising freedom in exchange for conversion to Catholicism; King Charles II of Spain issued a royal proclamation freeing all slaves who fled to Florida and accepted conversion and baptism; most went to the area around St. Augustine, but escaped slaves also reached Pensacola [P2][P9]. St. Augustine had mustered an all-black militia unit defending Florida as early as 1683; the region was frequently coveted and attacked, with English colonists and buccaneers launching several attacks on St. Augustine in the 17th and 18th centuries [P3][P10]. Spain built the Castillo de San Marcos in 1672 to defend Florida's capital city and maintain its strategic position in the defense of the Captaincy General of Cuba and the Spanish West Indies [P4][P11]. They converted 26,000 natives by 1655, but a revolt in 1656 and an epidemic in 1659 proved devastating; construction on the Castillo de San Marcos began in 1672 and finished in 1695 [P32]. A 1675 census found St. Augustine with a population of 300, while a 1689 census found 1,444 people living there [P33]. Throughout the 17th century, English settlers in Virginia and Carolina gradually pushed the boundaries of Spanish territory south, while French settlements along the Mississippi River encroached on the western borders of the Spanish claim [P35]. By the late 17th century, ranches were established along the St. Johns River and in the Apalachee Province, despite conflicts with Native peoples and raids from English colonists [P99]. The Spanish Crown, beginning with King Charles II in 1693, encouraged fugitive slaves from the British North American colonies to escape and offered them freedom and refuge if they converted to Catholicism; hundreds of enslaved Africans escaped to their freedom, infuriating colonists in the British North American colonies [P37][P55]. The state's recorded position lay at the coordinates given for Florida [S80], with English recorded among its languages in registry form [S6].\r\n\r\nNo founding or dissolution event is established for the interval, and the direct causes of change remain unresolved after research. No territorial change is recorded for this interval, with no area added, no area lost, and a net change of 0 km² [K2].",
+      "data_note": "Data basis for 1650–1700: no indexed territorial change in this interval; KG: USED (2 spatialStates, 0 changes, 0 events, 0 relationships, 0 patterns); WIKIPEDIA: USED (181 Florida:outOfScopeParagraphs, 17 Florida:inScopeParagraphs, 443 History of Florida:outOfScopeParagraphs, 102 History of Florida:inScopeParagraphs, 99 passages); WIKIDATA: USED (30 outOfScopeStatements, 187 statements).",
+      "verification_passed": true,
+      "completion_status": "COMPLETE_WITH_RESEARCHED_UNCERTAINTY"
+    }
+  ]
+}
