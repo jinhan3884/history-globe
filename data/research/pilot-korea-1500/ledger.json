@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T04:46:17.076Z",
+  "generatedAt": "2026-12-11T08:46:23.461Z",
   "region": {
     "pilot": "korea-1500",
     "entityId": "ha:polity:korea",
@@ -8,11 +8,11 @@
     "polityLabel": "Joseon",
     "wikidataId": "Q28179",
     "sourceBoundaryYear": 1500,
-    "geometrySha256": "bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50",
+    "geometrySha256": "8cebfd1c7eea036ae499d7cd0b510813b5ebbd0a7025222a130906e17fb27abb",
     "bounds": {
-      "minLon": 124.69365981539843,
-      "minLat": 34.26900442691211,
-      "maxLon": 129.6412611337578,
+      "minLon": 124.609711,
+      "minLat": 33.190269,
+      "maxLon": 130.924133,
       "maxLat": 41.65584906192188
     },
     "windows": [
@@ -316,17 +316,19 @@
       "sourcePeriodText": "연산군일기 37권, 연산 6년 3월 14일",
       "placeName": "조선 → 명(북경)",
       "spatialRelation": "EXTERNAL_IMPACT",
-      "evidenceIds": [],
+      "evidenceIds": [
+        "src:sillok-kja-1500-03-14"
+      ],
       "discovery": "INDEPENDENT_SEARCH",
       "discoveryAll": [
         "INDEPENDENT_SEARCH"
       ],
       "producer": "RSearch1500",
       "reviewStatus": "ADOPTED",
-      "published": false,
+      "published": true,
       "mergedFrom": [],
       "clusterKey": "OCCURRENCE|1500|null|김영정이정조사로명에다녀오다",
-      "notes": "백과 항목이 인용한 실록 기사 \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\"(1500-03-14)."
+      "notes": "백과 항목이 인용한 실록 기사 \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\"(1500-03-14). 실록 기사 자체를 2026-12-11에 직접 받아 핀했다(국역 본문 인용)."
     },
     {
       "recordId": "kv:evt:gwon-geon-yeokdae-myeonggam",
@@ -3206,6 +3208,17 @@
       "notes": "cited by RWikiBaseline"
     },
     {
+      "sourceId": "src:sillok-kja-1500-03-14",
+      "url": "https://sillok.history.go.kr/id/kja_10603014_002",
+      "docTitle": "조선왕조실록 연산군일기 37권, 연산 6년 3월 14일 무진 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록 (국역: 한국고전번역원)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T06:55:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-03-14.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 12852 chars"
+    },
+    {
       "sourceId": "src:sillok-kja-1500-10-22",
       "url": "https://sillok.history.go.kr/id/kja_10610022_002",
       "docTitle": "조선왕조실록 연산군일기 39권, 연산 6년 10월 22일 계묘 2/2 기사",
@@ -4536,10 +4549,9 @@
     "merged 2 rows into kv:evt:jeongyu-jeran-1597 (key OCCURRENCE|1597|null|정유재란): kv:evt:jeongyu-war-1597, kv:evt:jeongyu-jeran-1597",
     "merged 2 rows into kv:evt:noryang-1598 (key merge:noryang): kv:evt:noryang-1598, kv:evt:noryang-1598",
     "interval disagreement on kv:evt:noryang-1598: sources give 1598 (YEAR); 1598 (DAY); canonical interval kept, wording preserved in sourcePeriodText",
-    "evidence dropped from kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot).",
+    "evidence dropped from kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot); the row is now cited from the pinned 실록 entry kja_10603014_002 (2026-12-11).",
     "evidence dropped from kv:evt:hong-gildong-captured: src:kowiki-1500 — ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence.",
     "held off the panel: kv:evt:haeinsa-tripitaka-printed — Only evidence (E0078046) documents the 봉서사 imprint, not a Haeinsa printing; kept off the panel until a Haeinsa-specific source is pinned.",
-    "held off the panel: kv:evt:gim-yeongjeong-ming-envoy — Evidence dropped: the cited article does not contain the quoted sentence; the 실록 entry for the embassy still needs pinning.",
     "held off the panel: kv:evt:donguibogam-1597 — Wikipedia dates a first printing to 1597 (reprint 1608); standard scholarship places the first printed edition in 1613, so the row stays off the panel until a reference work is pinned."
   ]
 }

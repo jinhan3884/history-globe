@@ -1,8 +1,8 @@
 # Korea 1500 CE — ledger audit (WO §3F / §6)
 
-Generated 2026-12-11T04:50:17.290Z by `npx tsx scripts/pilot-korea-1500/audit-ledger.ts`.
+Generated 2026-12-11T08:46:24.263Z by `npx tsx scripts/pilot-korea-1500/audit-ledger.ts`.
 
-Region: **Joseon** (`ha:polity:korea`, Q28179) — polygon `Korea`, boundary year 1500, geometry `bb9a0c86b9d3076c…`.
+Region: **Joseon** (`ha:polity:korea`, Q28179) — polygon `Korea`, boundary year 1500, geometry `8cebfd1c7eea036a…`.
 
 **0 FAIL / 1 WARN** out of 17 findings.
 
@@ -10,23 +10,23 @@ Region: **Joseon** (`ha:polity:korea`, Q28179) — polygon `Korea`, boundary yea
 
 | metric | 1500 | 1500–1599 |
 |---|---:|---:|
-| published records matched | 21 | 78 |
-| display rows (occurrence + ongoing state) | 17 + 4 = 21 | 69 + 9 = 78 |
+| published records matched | 22 | 79 |
+| display rows (occurrence + ongoing state) | 18 + 4 = 22 | 70 + 9 = 79 |
 | Wikipedia-only records | 2 | 11 |
-| adopted from independent search (new) | 16 | 49 |
+| adopted from independent search (new) | 17 | 50 |
 | evidence enriched by independent search | 1 | 14 |
 | fixed comparison samples (regression only) | 3 | 7 |
 | place-located records (point name) | 8 | 18 |
 | polity-level records (no point) | 12 | 39 |
-| multi-site / external-impact records | 1 | 21 |
+| multi-site / external-impact records | 2 | 22 |
 
-Ledger totals: 85 records, 78 published, 31 raw rows folded into 14 merged clusters, 18 held candidates.
+Ledger totals: 85 records, 79 published, 31 raw rows folded into 14 merged clusters, 18 held candidates.
 
 Narratives: 2 documents, 16/16 sentences with at least one resolvable evidence link.
 
-Payload served to the panel: 78 records, 57 sources.
+Payload served to the panel: 79 records, 58 sources.
 
-Excerpt pinning: 57 excerpts checked against pinned snapshots — 0 unverified quote(s) on panel-facing rows/sentences, 1 on unpublished rows, 4 source(s) with no local snapshot (URL + excerpt only), 5 pinned artifact(s) without extractable text (PDF).
+Excerpt pinning: 58 excerpts checked against pinned snapshots — 0 unverified quote(s) on panel-facing rows/sentences, 1 on unpublished rows, 4 source(s) with no local snapshot (URL + excerpt only), 5 pinned artifact(s) without extractable text (PDF).
 
 ## Empty years in the published record
 
@@ -51,10 +51,10 @@ Cases selected: **2** for 1500 (expected 2), **5** for 1500–1599 (expected 5) 
 ## Findings
 
 - **INFO** `record identity` — 85 records, 85 distinct ids
-- **INFO** `evidence resolves` — every evidence id resolves (66 sources in the ledger)
-- **INFO** `publish rule` — 78 published rows, 0 violations
+- **INFO** `evidence resolves` — every evidence id resolves (67 sources in the ledger)
+- **INFO** `publish rule` — 79 published rows, 0 violations
 - **INFO** `fixed comparison table counts` — 1500 window selects 2 of 6 cases (expected 2); 1500–1599 selects 5 (expected 5)
-- **INFO** `curated evidence drop` — kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong removed — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot).
+- **INFO** `curated evidence drop` — kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong removed — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot); the row is now cited from the pinned 실록 entry kja_10603014_002 (2026-12-11).
 - **INFO** `curated evidence drop` — kv:evt:hong-gildong-captured: src:kowiki-1500 removed — ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence.
 - **INFO** `curated excerpt fix` — src:encykorea-hyeonsu-jeseung-beopsu: research snippet replaced for checking — Research snippet reworded the imprint date; replaced with the article's own sentence (verified verbatim in the pinned snapshot).
 - **INFO** `curated excerpt fix` — src:enwiki-yeonsangun-reign: research snippet replaced for checking — Research quote compressed two infobox fields; replaced with the verbatim reign field from the pinned wikitext.
@@ -65,7 +65,7 @@ Cases selected: **2** for 1500 (expected 2), **5** for 1500–1599 (expected 5) 
 - **INFO** `curated excerpt fix` — src:yeongju-sosu: research snippet replaced for checking — Research snippet carried a list bullet marker; replaced with the page line verbatim.
 - **INFO** `curated excerpt fix` — src:enwiki-seonjo: research snippet replaced for checking — Research snippet reworded the accession sentence; replaced with the article sentence verbatim (plaintext snapshot).
 - **WARN** `excerpt in pinned snapshot (row not published)` — src:cache-wikidata-q28179 (RWikiBaseline): 1/1 quoted segment(s) not found; first missing "P571inception=+1392-08-05T00:00:00Z(calendarmodelQ1985786);P576dissolved=+1897-10-12T00:00"
-- **INFO** `excerpt pinning` — 57 excerpts checked against pinned snapshots: 0 unverified on shown rows/wording, 1 on unpublished rows, 4 source(s) unpinned
+- **INFO** `excerpt pinning` — 58 excerpts checked against pinned snapshots: 0 unverified on shown rows/wording, 1 on unpublished rows, 4 source(s) unpinned
 - **INFO** `binary snapshots` — 5 pinned artifact(s) hold no extractable text (src:khs-1575, src:khs-1583, src:khs-seonjo, src:kj-hyujeong, src:kj-munjeong); their excerpts are counted as not text-verifiable
 
 ## Merge log
@@ -90,8 +90,7 @@ Cases selected: **2** for 1500 (expected 2), **5** for 1500–1599 (expected 5) 
 - merged 2 rows into kv:evt:jeongyu-jeran-1597 (key OCCURRENCE|1597|null|정유재란): kv:evt:jeongyu-war-1597, kv:evt:jeongyu-jeran-1597
 - merged 2 rows into kv:evt:noryang-1598 (key merge:noryang): kv:evt:noryang-1598, kv:evt:noryang-1598
 - interval disagreement on kv:evt:noryang-1598: sources give 1598 (YEAR); 1598 (DAY); canonical interval kept, wording preserved in sourcePeriodText
-- evidence dropped from kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot).
+- evidence dropped from kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot); the row is now cited from the pinned 실록 entry kja_10603014_002 (2026-12-11).
 - evidence dropped from kv:evt:hong-gildong-captured: src:kowiki-1500 — ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence.
 - held off the panel: kv:evt:haeinsa-tripitaka-printed — Only evidence (E0078046) documents the 봉서사 imprint, not a Haeinsa printing; kept off the panel until a Haeinsa-specific source is pinned.
-- held off the panel: kv:evt:gim-yeongjeong-ming-envoy — Evidence dropped: the cited article does not contain the quoted sentence; the 실록 entry for the embassy still needs pinning.
 - held off the panel: kv:evt:donguibogam-1597 — Wikipedia dates a first printing to 1597 (reprint 1608); standard scholarship places the first printed edition in 1613, so the row stays off the panel until a reference work is pinned.

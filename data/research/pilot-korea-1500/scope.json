@@ -1,6 +1,6 @@
 {
   "pilot": "korea-1500",
-  "generatedAt": "2026-12-11T03:36:11.559Z",
+  "generatedAt": "2026-12-11T08:46:22.698Z",
   "queryWindows": {
     "year": {
       "label": "1500",
@@ -25,8 +25,8 @@
     "year": 1500,
     "file": "data/world_1500.geojson",
     "boundsSourceYear": 1500,
-    "featureCount": 227,
-    "sliceSha256": "b14b8c12c24abd4ba1f00bd620260bae7d9c96e4c3ca708ad1a706e9f7d16fe3",
+    "featureCount": 225,
+    "sliceSha256": "0e873773a04e0a77bf5c462b0fae92af24922396361abeeff243cef8263b61f0",
     "label": "1,500 CE"
   },
   "clickPath": [
@@ -46,98 +46,57 @@
       "borderPrecision": 1,
       "partOf": "Korea",
       "bounds": {
-        "minLon": 124.69365981539843,
-        "minLat": 34.26900442691211,
-        "maxLon": 129.6412611337578,
+        "minLon": 124.609711,
+        "minLat": 33.190269,
+        "maxLon": 130.924133,
         "maxLat": 41.65584906192188
       },
-      "ringCount": 1,
-      "vertexCount": 85,
-      "geometrySha256": "bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50"
-    },
-    {
-      "featureIndex": 190,
-      "name": null,
-      "abbreviation": null,
-      "subjecto": null,
-      "plainName": null,
-      "borderPrecision": 1,
-      "partOf": null,
-      "bounds": {
-        "minLon": 124.609711,
-        "minLat": 33.190269,
-        "maxLon": 130.924133,
-        "maxLat": 38.625244
-      },
-      "ringCount": 19,
-      "vertexCount": 1178,
-      "geometrySha256": "30d4381f9b0f3866efac8db02fce04468b7736851c39ee25db2143701cfa0931"
+      "ringCount": 14,
+      "vertexCount": 802,
+      "geometrySha256": "8cebfd1c7eea036ae499d7cd0b510813b5ebbd0a7025222a130906e17fb27abb"
     }
   ],
-  "clickHazard": {
-    "topmostFeatureIndex": 190,
-    "topmostName": null,
-    "pickedLabel": "Unknown / Unrecorded territory (UNNAMED_LABEL)",
-    "consequence": "A click exactly at this coordinate resolves to the unnamed feature and the panel shows its neutral unmatched state.",
-    "unnamedOverlay": {
-      "featureIndex": 190,
-      "name": null,
-      "abbreviation": null,
-      "subjecto": null,
-      "plainName": null,
-      "borderPrecision": 1,
-      "partOf": null,
-      "bounds": {
-        "minLon": 124.609711,
-        "minLat": 33.190269,
-        "maxLon": 130.924133,
-        "maxLat": 38.625244
-      },
-      "ringCount": 19,
-      "vertexCount": 1178,
-      "geometrySha256": "30d4381f9b0f3866efac8db02fce04468b7736851c39ee25db2143701cfa0931"
-    }
-  },
+  "clickHazard": null,
   "demoClickPoints": [
     {
-      "lon": 126.6937,
-      "lat": 37.269,
-      "distanceDeg": 0.4112869193154568
+      "lon": 126.8597,
+      "lat": 37.6903,
+      "distanceDeg": 0.17131036162474517
     },
     {
-      "lon": 126.6937,
-      "lat": 38.019,
-      "distanceDeg": 0.5345156031398889
+      "lon": 126.8597,
+      "lat": 37.4403,
+      "distanceDeg": 0.17276353781976045
     },
     {
-      "lon": 126.4437,
-      "lat": 37.519,
-      "distanceDeg": 0.5362899682074972
+      "lon": 127.1097,
+      "lat": 37.6903,
+      "distanceDeg": 0.1809619849581678
     },
     {
-      "lon": 126.4437,
-      "lat": 38.019,
-      "distanceDeg": 0.7002192013933911
+      "lon": 127.1097,
+      "lat": 37.4403,
+      "distanceDeg": 0.1823382570937843
     },
     {
-      "lon": 126.9437,
-      "lat": 38.269,
-      "distanceDeg": 0.7035317547914949
+      "lon": 126.6097,
+      "lat": 37.6903,
+      "distanceDeg": 0.38851929167031307
     },
     {
-      "lon": 126.6937,
-      "lat": 38.269,
-      "distanceDeg": 0.7579953363972626
+      "lon": 126.6097,
+      "lat": 37.4403,
+      "distanceDeg": 0.38916222838297226
     },
     {
-      "lon": 126.1937,
-      "lat": 37.769,
-      "distanceDeg": 0.8099734131439115
+      "lon": 126.8597,
+      "lat": 37.9403,
+      "distanceDeg": 0.39223365485384104
     },
     {
-      "lon": 126.4437,
-      "lat": 38.269,
-      "distanceDeg": 0.8826986631914645
+      "lon": 126.8597,
+      "lat": 37.1903,
+      "distanceDeg": 0.3941411422320672
     }
   ],
   "resolution": {
@@ -357,7 +316,7 @@
         35.1796
       ],
       "hitNames": [
-        null
+        "Korea"
       ]
     },
     {

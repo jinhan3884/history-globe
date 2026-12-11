@@ -7,11 +7,11 @@
     "polityLabel": "Joseon",
     "wikidataId": "Q28179",
     "sourceBoundaryYear": 1500,
-    "geometrySha256": "bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50",
+    "geometrySha256": "8cebfd1c7eea036ae499d7cd0b510813b5ebbd0a7025222a130906e17fb27abb",
     "bounds": {
-      "minLon": 124.69365981539843,
-      "minLat": 34.26900442691211,
-      "maxLon": 129.6412611337578,
+      "minLon": 124.609711,
+      "minLat": 33.190269,
+      "maxLon": 130.924133,
       "maxLat": 41.65584906192188
     },
     "windows": [
@@ -210,6 +210,35 @@
       "mergedFrom": [],
       "clusterKey": "OCCURRENCE|1500|null|김극성이서장관으로명에다녀오다",
       "notes": "명에 다녀온 뒤 북평사가 되었다고만 기록, 출발·귀환 월일은 미상."
+    },
+    {
+      "recordId": "kv:evt:gim-yeongjeong-ming-envoy",
+      "caseId": "kv:evt:gim-yeongjeong-ming-envoy",
+      "label": "김영정이 정조사로 명에 다녀오다",
+      "labelEn": "Kim Yeongjeong returns from a mission to Ming",
+      "type": "외교",
+      "agent": "정조사 김영정(金永貞)",
+      "kind": "OCCURRENCE",
+      "startYear": 1500,
+      "endYear": null,
+      "precision": "DAY",
+      "endPrecision": null,
+      "sourcePeriodText": "연산군일기 37권, 연산 6년 3월 14일",
+      "placeName": "조선 → 명(북경)",
+      "spatialRelation": "EXTERNAL_IMPACT",
+      "evidenceIds": [
+        "src:sillok-kja-1500-03-14"
+      ],
+      "discovery": "INDEPENDENT_SEARCH",
+      "discoveryAll": [
+        "INDEPENDENT_SEARCH"
+      ],
+      "producer": "RSearch1500",
+      "reviewStatus": "ADOPTED",
+      "published": true,
+      "mergedFrom": [],
+      "clusterKey": "OCCURRENCE|1500|null|김영정이정조사로명에다녀오다",
+      "notes": "백과 항목이 인용한 실록 기사 \"정조사 김영정이 칙서를 가지고 명나라에서 돌아오다\"(1500-03-14). 실록 기사 자체를 2026-12-11에 직접 받아 핀했다(국역 본문 인용)."
     },
     {
       "recordId": "kv:evt:gwon-geon-yeokdae-myeonggam",
@@ -2921,6 +2950,17 @@
       "retrievedAt": "2026-12-11T03:19:40Z",
       "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\wikipedia\\src%3Awiki%3Ako%3A%EC%A4%91%EC%A2%85%EB%B0%98%EC%A0%95.txt",
       "notes": "cited by RWikiBaseline"
+    },
+    {
+      "sourceId": "src:sillok-kja-1500-03-14",
+      "url": "https://sillok.history.go.kr/id/kja_10603014_002",
+      "docTitle": "조선왕조실록 연산군일기 37권, 연산 6년 3월 14일 무진 2/2 기사",
+      "publisher": "국사편찬위원회 조선왕조실록 (국역: 한국고전번역원)",
+      "lang": null,
+      "revisionId": null,
+      "retrievedAt": "2026-12-11T06:55:00Z",
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-03-14.txt",
+      "notes": "cited by RSearch1500; pinned snapshot 12852 chars"
     },
     {
       "sourceId": "src:sillok-kja-1500-10-22",

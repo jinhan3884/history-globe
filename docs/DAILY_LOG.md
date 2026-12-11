@@ -1236,3 +1236,20 @@ clean. `historyatlas.net` serves the same verified bundle from deployment `65ebe
 clean `bbe3cf6`; because this Pages project has no Git source, deployment stays a manual
 `wrangler pages deploy` step (D-075).
 
+## Korea-1500 R3 — dataset repair and the annals citation (2026-12-11)
+
+- **실록 인용 핀 (D-077):** the encyclopedia footnote pointed at 『연산군일기』 37권 연산 6년 3월 14일;
+  that entry (`kja_10603014_002`) is now pinned (72nd artifact, 12,852 chars) and carries the row's
+  citation verbatim. `kv:evt:gim-yeongjeong-ming-envoy` is published again → 1500 window **22 rows**,
+  79 published overall, audit still **0 FAIL**.
+- **익명 조선 폴리곤 병합 (D-076):** new rule + CLI (`src/geojson/unnamedFragments.ts`,
+  `scripts/repair-unnamed-fragments.ts`), applied to `data/world_1500.geojson`: 227 → 225 features,
+  2 merges (#190 → Korea 88.4 %, #188 → Taiwan 81.4 %), 84 skips, idempotent, provenance kept in
+  `MERGED_FRAGMENT_*`. Dataset-wide dry run: 28 candidates in 21 slices (26 left for review).
+  `scope.json` no longer records a click hazard; Busan/Pyongyang/Seoul all resolve to `Korea`.
+- **Verified:** `resolve-scope` → `merge-ledger` → `audit-ledger` re-run (0 FAIL), full suite
+  **544/544**, `npm run typecheck` 0 errors, `npm run build` OK, and the panel re-checked against the
+  built site: the served slice has 225 features with Seoul inside a single `Korea` feature carrying
+  `MERGED_FRAGMENT_INDICES: [190]`; the panel shows the merged scope line (bbox 124.61,33.19–130.92,41.66)
+  and 22 rows including the 김영정 embassy row with its 조선왕조실록 citation.
+

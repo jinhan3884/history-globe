@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:50:17.290Z",
+  "generatedAt": "2026-12-11T08:46:24.263Z",
   "failures": 0,
   "warnings": 1,
   "findings": [
@@ -11,12 +11,12 @@
     {
       "level": "INFO",
       "check": "evidence resolves",
-      "detail": "every evidence id resolves (66 sources in the ledger)"
+      "detail": "every evidence id resolves (67 sources in the ledger)"
     },
     {
       "level": "INFO",
       "check": "publish rule",
-      "detail": "78 published rows, 0 violations"
+      "detail": "79 published rows, 0 violations"
     },
     {
       "level": "INFO",
@@ -26,7 +26,7 @@
     {
       "level": "INFO",
       "check": "curated evidence drop",
-      "detail": "kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong removed — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot)."
+      "detail": "kv:evt:gim-yeongjeong-ming-envoy: src:encykorea-gim-yeongjeong removed — The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot); the row is now cited from the pinned 실록 entry kja_10603014_002 (2026-12-11)."
     },
     {
       "level": "INFO",
@@ -81,7 +81,7 @@
     {
       "level": "INFO",
       "check": "excerpt pinning",
-      "detail": "57 excerpts checked against pinned snapshots: 0 unverified on shown rows/wording, 1 on unpublished rows, 4 source(s) unpinned"
+      "detail": "58 excerpts checked against pinned snapshots: 0 unverified on shown rows/wording, 1 on unpublished rows, 4 source(s) unpinned"
     },
     {
       "level": "INFO",
@@ -143,33 +143,33 @@
       "label": "1500",
       "from": 1500,
       "toExclusive": 1501,
-      "rows": 21,
-      "occurrences": 17,
+      "rows": 22,
+      "occurrences": 18,
       "ongoing": 4,
-      "uniqueRecords": 21,
+      "uniqueRecords": 22,
       "wikiOnly": 2,
-      "independentNew": 16,
+      "independentNew": 17,
       "evidenceEnriched": 1,
       "fixedSample": 3,
       "located": 8,
       "polityLevel": 12,
-      "otherSpatial": 1
+      "otherSpatial": 2
     },
     "century": {
       "label": "1500–1599",
       "from": 1500,
       "toExclusive": 1600,
-      "rows": 78,
-      "occurrences": 69,
+      "rows": 79,
+      "occurrences": 70,
       "ongoing": 9,
-      "uniqueRecords": 78,
+      "uniqueRecords": 79,
       "wikiOnly": 11,
-      "independentNew": 49,
+      "independentNew": 50,
       "evidenceEnriched": 14,
       "fixedSample": 7,
       "located": 18,
       "polityLevel": 39,
-      "otherSpatial": 21
+      "otherSpatial": 22
     },
     "emptyYears": {
       "year": [],
@@ -243,7 +243,7 @@
     },
     "records": {
       "total": 85,
-      "published": 78,
+      "published": 79,
       "held": 18,
       "mergedClusters": 14,
       "mergedRows": 31
@@ -254,11 +254,11 @@
       "traceableSentences": 16
     },
     "payload": {
-      "records": 78,
-      "sources": 57
+      "records": 79,
+      "sources": 58
     },
     "excerpts": {
-      "pinnedChecked": 57,
+      "pinnedChecked": 58,
       "unverifiedSegments": 1,
       "publishedMismatches": 0,
       "unpublishedMismatches": 1,

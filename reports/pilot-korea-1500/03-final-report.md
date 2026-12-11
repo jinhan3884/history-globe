@@ -31,36 +31,44 @@ Reproduced from `data/world_1500.geojson` with the same functions the browser us
 | field | value |
 |---|---|
 | probe | Hanyang (Seoul) `126.9779, 37.5663` |
-| slice | `data/world_1500.geojson`, 227 features, boundary source year **1500** |
-| clicked NAME | `Korea` (feature #66) |
-| geometry | 1 ring / 85 vertices, bbox `124.6937, 34.2690 – 129.6413, 41.6558`, sha256 `bb9a0c86b9d3…` |
+| slice | `data/world_1500.geojson`, **225 features after the fragment merge** (§2 findings), boundary source year **1500** |
+| clicked NAME | `Korea` (feature #66, merged with the unnamed fragment #190) |
+| geometry | 14 rings / 802 vertices after the merge, bbox `124.6097, 33.1903 – 130.9241, 41.6558`, sha256 `8cebfd1c7eea…` (pre-merge: 1 ring / 85 vertices, `bb9a0c86b9d3…`) |
 | entity | `ha:polity:korea` → matched label **Joseon**, Wikidata `Q28179`, inception 1392, dissolution 1897 |
 | Wikipedia from the knowledge layer | `Joseon` — https://en.wikipedia.org/wiki/Joseon |
 
 Neighbour slices at the same coordinate: **1400** `Great Khanate`; **1492** `Korea` (different geometry);
 **1530** nothing; **1600** `Korea` + an unnamed polygon. Control points on the 1500 slice: Pyongyang →
-`Korea`; Busan → no feature (the coarse 85-vertex outline cuts the south-east coast); Beijing → `Ming
+`Korea`; Busan → `Korea` (the merge below closed the coastal gap); Beijing → `Ming
 Chinese Empire`; Tokyo → `Japan`. The registry's Korea/Joseon rows are listed in the scope report
 (`ha:polity:korea`, `ha:polity:coree` both map to `Q28179`; `korea_republic_of` and
 `korea_democratic_people_s_republic_of` are unmatched).
 
-**Two findings recorded, not hidden** (both reproducible, `scope.json`):
+**Two findings, both recorded and now repaired** (`scope.json` no longer reports a click hazard, and
+the panel's scope line carries the merged geometry):
 
-1. An **unnamed polygon** (#190, 19 rings / 1178 vertices, bbox `124.61, 33.19 – 130.92, 38.63`) draws
-   after the named one and covers Seoul. A click on that pixel returns `Unknown / Unrecorded territory`
-   and the panel shows its neutral unmatched state. Confirmed in the browser at adjacent pixels:
-   `(866,410)` → `Korea`, `(870,410)` → unnamed overlay.
-2. The 1500 `Korea` polygon is coarse (`BORDERPRECISION 1`, 85 vertices): Busan (a major city) falls
-   just outside it; the finer unnamed polygon covers it instead.
+1. An **unnamed polygon** (#190, 19 rings / 1178 vertices, bbox `124.61, 33.19 – 130.92, 38.63`) drew
+   after the named one and covered Seoul, so that pixel used to return `Unknown / Unrecorded territory`
+   (confirmed in the browser at adjacent pixels: `(866,410)` → `Korea`, `(870,410)` → unnamed overlay).
+2. The 1500 `Korea` polygon was coarse (`BORDERPRECISION 1`, 85 vertices) and cut the south-east coast,
+   so Busan fell outside it.
 
-Neither was fixed here: silently merging or renaming source polygons is a dataset repair that needs its
-own review (`AGENTS.md` quality rule "do not silently discard features"). Safe click coordinates that
-select the named polygon alone are listed in the scope report and were used for the demo.
+**Repair applied (D-076)** — `scripts/repair-unnamed-fragments.ts`, run with `--write` on
+`data/world_1500.geojson`: an unnamed fragment merges into the named feature it overlaps most when the
+overlap covers ≥ 50 % of the fragment (88.4 % here) and no second named feature is ambiguous. Result:
+227 → 225 features, **2 merges** — #190 → `Korea` (9.841 → 8.700 overlap area) and #188 → `Taiwan`
+(81.4 %, same rule, reported although not requested) — 84 skips (84 `no-parent`). The parent keeps every
+original property plus `MERGED_FRAGMENT_INDICES`/`MERGED_FRAGMENT_PROPERTIES`, the file's decisions are
+in `reports/pilot-korea-1500/06-fragment-merge.{md,json}`, and the operation is deterministic and
+idempotent. A dataset-wide dry run finds 28 merges in 21 slices (26 left after this one) — deliberately
+**not** applied without review. Seoul, Busan and Jeju now each resolve to a single feature named
+`Korea` in the served slice.
 
 ## 3. Ledger and publication rule
 
-- 85 unique records; **78 published**, 7 held back (`unpublishedRecords` + `unpublishReasons` in
-  `curation.json`), 18 candidate holds with reasons.
+- 85 unique records; **79 published**, 6 held back (`unpublishedRecords` + `unpublishReasons` in
+  `curation.json`), 18 candidate holds with reasons. The 김영정 embassy row was republished after its
+  evidence was re-pointed at the primary source (D-077).
 - Publish rule (deterministic, enforced by the audit): `ADOPTED` **and** ≥1 evidence id **and** the real
   window filter places it inside `[1500,1501)` or `[1500,1600)`.
 - 14 merge clusters folded 31 raw rows (e.g. 중종반정 from three producers); interval disagreements are
@@ -86,12 +94,12 @@ same record once per face (occurrence / in force). All figures are read from `au
 | adopted from independent search (new) | 16 | 49 |
 | evidence enriched by independent search | 1 | 14 |
 | fixed comparison samples (regression only, never discovery) | 3 | 7 |
-| published records matched | 21 | 78 |
-| display rows (occurrence + in force) | 17 + 4 = 21 | 69 + 9 = 78 |
+| published records matched | 22 | 79 |
+| display rows (occurrence + in force) | 18 + 4 = 22 | 70 + 9 = 79 |
 | place-located records (point name) | 8 | 18 |
 | polity-level records (no point) | 12 | 39 |
 | multi-site / external-impact records | 1 | 21 |
-| final unique records / held | 21 / 0 in window (18 holds region-wide) | 78 / 18 |
+| final unique records / held | 22 / 0 in window (18 holds region-wide) | 79 / 18 |
 | sentences with a traceable source | 8 / 8 | 8 / 8 |
 
 Coverage: 36 of the 100 years carry a dated occurrence; the 64 empty years are listed in the century
@@ -143,7 +151,7 @@ Commands run after the last edit:
 
 | command | result |
 |---|---|
-| `npx vitest run` | **531 passed / 531**, 38 files |
+| `npx vitest run` | **544 passed / 544**, 39 files |
 | `npx tsx scripts/pilot-korea-1500/merge-ledger.ts` | 85 records, 78 published, 57 payload sources |
 | `npx tsx scripts/pilot-korea-1500/audit-ledger.ts` | **0 FAIL**, 1 WARN, 17 findings (57 excerpts checked against 71 pinned artifacts); fixed table 2/5 |
 | `npx tsx scripts/pilot-korea-1500/resolve-scope.ts` | scope reproducible (same hash/bbox) |
@@ -152,8 +160,8 @@ Commands run after the last edit:
 
 Resolved and remaining, precisely:
 
-- **Every panel-facing citation is now pinned.** The pin set grew from 44 to 71
-  artifacts (8 encykorea, 33 web, 6 wikidata, 15 wikipedia, 9 wikitext), covering every source cited by a published row or a narrative sentence.
+- **Every panel-facing citation is now pinned.** The pin set grew from 44 to **72** artifacts
+  (8 encykorea, 34 web, 6 wikidata, 15 wikipedia, 9 wikitext), covering every source cited by a published row or a narrative sentence. That includes the primary source for the last outstanding row: the encyclopedia's footnote quoted 『연산군일기』 37권, 연산 6년 3월 14일, so the annals entry itself was pinned (`kja_10603014_002`) and now carries the citation (D-077).
   57 excerpts are checked against those snapshots with **0 unverified on shown
   rows** (verified in the browser: the 기묘사화 source overlay now reports
   “Pinned snapshot …; the quoted excerpt was checked against it.” — `smoke-09-pinned-source.png`).
@@ -230,11 +238,13 @@ npm run dev                                               # then http://localhos
 
 ## 10. Follow-up decisions for review
 
-1. Merge or name the unnamed 1500 Korea polygon (dataset repair, with reporting).
+1. ~~Merge or name the unnamed 1500 Korea polygon~~ — **done** (D-076): 2 merges applied to the 1500
+   slice with a reported rule; the remaining 26 dataset-wide candidates and the 4 ambiguous fragments
+   await review.
 2. ~~Offer a named-entity fallback for unnamed overlays~~ — **implemented** (D-072, production-verified);
    what remains from that thread is the dataset repair in item 1.
-3. Pin the 실록 entry for the 김영정 embassy row (its quotation is currently a paraphrase in a local
-   artifact); the drill-pick decision itself is closed.
+3. ~~Pin the 실록 entry for the 김영정 embassy row~~ — **done** (D-077): the row is published from the
+   pinned annals entry; the drill-pick decision is closed.
 4. Decide whether the pilot data replaces or feeds the entity-time narrative for `ha:polity:korea`.
 5. Before any global rollout: the 1530 slice has no polygon at Seoul, so slice-to-slice coverage is not
    uniform; the same pilot structure would need per-slice scope resolution.

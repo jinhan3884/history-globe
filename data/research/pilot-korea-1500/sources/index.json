@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T04:46:16.431Z",
+  "generatedAt": "2026-12-11T08:41:09.001Z",
   "sources": [
     {
       "source_id": "src:cache-wiki-korea",
@@ -715,6 +715,20 @@
       "textSha256": "224b44b3dec0a3e72a181764cac68394c2b7955c6033d3f2568a883204f0524a",
       "quoteVerifiable": true,
       "notes": "wikitext reused from disk"
+    },
+    {
+      "source_id": "src:sillok-kja-1500-03-14",
+      "kind": "web",
+      "url": "https://sillok.history.go.kr/id/kja_10603014_002",
+      "docTitle": "조선왕조실록 연산군일기 37권, 연산 6년 3월 14일 무진 2/2 기사 - 정조사 김영정이 칙서를 가지고 명나라에서 돌아오다",
+      "lang": null,
+      "pinnedPath": "data\\research\\pilot-korea-1500\\sources\\web\\src%3Asillok-kja-1500-03-14.txt",
+      "revisionId": null,
+      "fetchedAt": "2026-12-11T08:41:08.977Z",
+      "textChars": 12852,
+      "textSha256": "29d2d8b82bb596cd4322cb11a3a4e7b9b452a069a91d1ab596cc5fa5479258ce",
+      "quoteVerifiable": true,
+      "notes": "fetched page (raw 185634 bytes, sha256 d2b79949d2bd57af…)"
     },
     {
       "source_id": "src:sillok-kja-1500-10-22",

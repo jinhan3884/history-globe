@@ -1,11 +1,11 @@
 # Korea 1500 CE — spatial scope resolution (WO §2)
 
-Generated 2026-12-11T03:36:11.706Z by `npx tsx scripts/pilot-korea-1500/resolve-scope.ts`.
+Generated 2026-12-11T08:46:22.886Z by `npx tsx scripts/pilot-korea-1500/resolve-scope.ts`.
 
 ## Probe
 
 - Point: `126.9779, 37.5663` — Hanyang (Seoul). Modern Seoul city centre, used as the click coordinate proxy.
-- Slice file: `data/world_1500.geojson` (227 features, sha256 `b14b8c12c24abd4b…`)
+- Slice file: `data/world_1500.geojson` (225 features, sha256 `0e873773a04e0a77…`)
 - Boundary source year: **1500** (the slice carries its own date; no interpolation from a neighbour slice is used).
 
 ## Click path reproduced
@@ -19,32 +19,12 @@ Generated 2026-12-11T03:36:11.706Z by `npx tsx scripts/pilot-korea-1500/resolve-
 
 | feature # | NAME | ABBREVN | SUBJECTO | BORDERPRECISION | bbox (minLon, minLat, maxLon, maxLat) | rings | vertices | geometry sha256 (first 16) |
 |---:|---|---|---|---|---|---:|---:|---|
-| 66 | Korea | Korea | Korea | 1 | 124.6937, 34.2690, 129.6413, 41.6558 | 1 | 85 | bb9a0c86b9d3076c |
-| 190 | — | — | — | 1 | 124.6097, 33.1903, 130.9241, 38.6252 | 19 | 1178 | 30d4381f9b0f3866 |
+| 66 | Korea | Korea | Korea | 1 | 124.6097, 33.1903, 130.9241, 41.6558 | 14 | 802 | 8cebfd1c7eea036a |
 
 A pick returns the LAST containing feature (later features draw on top):
 **research polygon NAME = `Korea`** (feature #66).
 
-### Click hazard at the probe point
-
-The topmost containing feature is **unnamed** (feature #190, drawn after the named polygon, geometry `30d4381f9b0f3866…`, 19 rings, 1178 vertices, bbox 124.610…130.924 / 33.190…38.625).
-Because it draws after the named polygon, a Cesium pick there returns `Unknown / Unrecorded territory (UNNAMED_LABEL)`.
-A click exactly at this coordinate resolves to the unnamed feature and the panel shows its neutral unmatched state.
-
-Recorded, not hidden: the 1500 slice carries both a named `Korea` polygon and this unnamed polygon over the same ground (source file `data/raw/world_1500.geojson` already has features with `NAME: null`), so the dataset is untouched here. A dataset-level merge is a separate, reportable repair.
-
-### Coordinates that select the research polygon alone
-
-Grid-scan (0.25°) of the research polygon, keeping coordinates where the named polygon is the only containing feature — these are safe demo click targets (nearest to the probe first):
-
-- `126.6937, 37.269` (0.41° from the probe)
-- `126.6937, 38.019` (0.53° from the probe)
-- `126.4437, 37.519` (0.54° from the probe)
-- `126.4437, 38.019` (0.70° from the probe)
-- `126.9437, 38.269` (0.70° from the probe)
-- `126.6937, 38.269` (0.76° from the probe)
-- `126.1937, 37.769` (0.81° from the probe)
-- `126.4437, 38.269` (0.88° from the probe)
+The topmost containing feature is the named research polygon: a click at the probe point resolves to it directly.
 
 ## Resolved identity
 
@@ -57,9 +37,9 @@ Grid-scan (0.25°) of the research polygon, keeping coordinates where the named 
 | match status | probable (0.95) |
 | inception / dissolution | 1392 CE / 1897 CE |
 | Wikipedia article | Joseon — https://en.wikipedia.org/wiki/Joseon |
-| geometry bbox | 124.6937, 34.2690, 129.6413, 41.6558 |
-| geometry sha256 | `bb9a0c86b9d3076cc98e212ab51c918b33d6d67030a16888824384271769fa50` |
-| vertices | 85 in 1 ring(s) |
+| geometry bbox | 124.6097, 33.1903, 130.9241, 41.6558 |
+| geometry sha256 | `8cebfd1c7eea036ae499d7cd0b510813b5ebbd0a7025222a130906e17fb27abb` |
+| vertices | 802 in 14 ring(s) |
 
 ## Neighbour slices at the same probe point
 
@@ -70,7 +50,7 @@ Grid-scan (0.25°) of the research polygon, keeping coordinates where the named 
 
 ## Control points on the 1500 slice
 
-- Busan [expect inside] → `(unnamed)`
+- Busan [expect inside] → `Korea`
 - Pyongyang [expect inside] → `Korea`
 - Yellow Sea (west of Korea) [expect outside] → (no feature)
 - Beijing [expect outside] → `Ming Chinese Empire`

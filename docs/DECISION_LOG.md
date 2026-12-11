@@ -844,3 +844,35 @@ Two facts settled while pushing the backlog (commit `bbe3cf6`) to `origin/main`:
    was amended (`beb20c2` → `bbe3cf6`) so no pushed commit ever contained the key. A scan of the
    committed tree for `sk-or-v1-…`, `AIza…`, `ghp_…` and JWT headers found no other secret.
 
+## D-076 — Unnamed-overlay fragments merge into the named feature they overlap (2026-12-11)
+
+The 1500 slice drew an unnamed 19-ring fragment (#190) on top of the named `Korea` polygon, so Seoul,
+Busan and the south coast resolved to the neutral "details unavailable" state; the same defect exists
+across the dataset (75 shadowed sample points, `04-drillpick-review.md`).
+
+Rule now implemented in `src/geojson/unnamedFragments.ts` and exposed as
+`scripts/repair-unnamed-fragments.ts` (dry run by default, `--write`, `--min-overlap`): a *fragment*
+(feature with no usable `NAME`) merges into the named feature with the largest polygon overlap when that
+overlap covers at least `min-overlap` (default 0.5) of the fragment's area, unless a second named feature
+overlaps it by more than half the best (→ `ambiguous`). The parent keeps **all** its properties and gains
+`MERGED_FRAGMENT_INDICES` + `MERGED_FRAGMENT_PROPERTIES` (the fragments' original property objects), the
+merge is a `polygon-clipping` union, and the operation is pure, deterministic and idempotent.
+
+Applied to `data/world_1500.geojson` only: 227 → 225 features, 2 merges (#190 → `Korea` at 88.4 %;
+#188 → `Taiwan` at 81.4 %, the same rule on the same slice, reported although not requested), 84 skips
+(`no-parent`), file sha256 `b14b8c12…` → `0e873773…`. The dataset-wide dry run finds 28 merges in 21
+slices; the remaining 26 and the 4 ambiguous fragments are deliberately left for review, and the
+`drillPick` fallback (D-072) stays as defence in depth. Evidence: `reports/pilot-korea-1500/06-fragment-merge.md`,
+`tests/unnamedFragments.test.ts` (13 tests), and the served-slice check in `smoke-14-served-slice.png`.
+
+## D-077 — Cite the primary source an encyclopedia quotes, not the encyclopedia (2026-12-11)
+
+`kv:evt:gim-yeongjeong-ming-envoy` was unpublished because its only citation (한국민족문화대백과사전,
+김영정) does not contain the embassy sentence — the sentence lives in that article's *footnote reference*
+to 『연산군일기』 37권, 연산 6년 3월 14일. Rather than accept a paraphrase, the annals entry itself
+(`https://sillok.history.go.kr/id/kja_10603014_002`) was fetched, pinned (72nd artifact) and made the
+citation, with the 국역 sentence `정조사(正朝使) 김영정(金永貞) 등이 칙서(勅書)를 가지고 명나라에서
+돌아왔다.` as the excerpt. The row is published again (79 published, 1500 window 22 rows) and the
+original drop is annotated with the resolution instead of being deleted. Rule for future rows: when a
+secondary source points at a primary one, pin and cite the primary one.
+

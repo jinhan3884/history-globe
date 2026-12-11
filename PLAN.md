@@ -327,7 +327,13 @@ windows: the year 1500 and the century 1500–1599).
 - [x] Fixed comparison table regression: 1500 → 2 cases, 1500–1599 → 5 cases, 1636–1637 excluded (audit + vitest).
 - [x] Panel section with the 1500 / 1500–1599 toggle, evidence-linked narrative sentences, and per-row source buttons.
 - [x] Tests, typecheck of touched files, `vite build`, browser smoke of the panel and window switch.
-- [x] Click path caveat resolved by the unnamed-overlay fallback (D-072): when the topmost picked object cannot be named, the highest named object under the pointer wins (measured: 75 of 30,023 interior samples across 53 slices; verified in the browser at the Seoul pixels — 143 fallback resolutions in one sweep). Pixels covered only by nameless polygons keep the neutral unmatched state; a dataset merge is still a separate, reviewable repair.
+- [x] Click path caveat resolved twice over: the unnamed-overlay fallback (D-072) and, for the pilot
+  slice, the dataset repair itself (D-076) - 1500 loses its unnamed Korea fragment (227 -> 225 features,
+  Seoul/Busan/Jeju each resolve to a single named feature), with the merge rule, thresholds, provenance
+  and a dataset-wide dry run (28 candidates in 21 slices) reported in
+  `reports/pilot-korea-1500/06-fragment-merge.md`. The remaining 26 candidates await review.
+- [x] The last unpublished-with-a-reason row (`kv:evt:gim-yeongjeong-ming-envoy`) is published from the
+  pinned primary source (실록 kja_10603014_002) instead of the encyclopedia's paraphrase (D-077).
 
 Exit criteria:
 

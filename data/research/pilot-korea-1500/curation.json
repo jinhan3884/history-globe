@@ -1,113 +1,111 @@
 {
-  "note": "Curation for the Korea-1500 pilot ledger. dedupeKeys fold cross-language duplicates the deterministic cluster key cannot see; canonicalRecords names the authority row when sources disagree on an interval; excerptFixes replace a research snippet with the source's own verbatim sentence; evidenceDrops remove a citation whose quoted text is not in the cited document; publishedRecords/unpublishedRecords decide panel visibility; unpublishReasons record why.",
-  "dedupeKeys": {
-    "kv:evt:yeonsangun-reign-1500": "merge:yeonsangun-reign",
-    "kv:evt:yeonsangun-reign": "merge:yeonsangun-reign",
-    "kv:fix:yeonsangun-reign-1494-1506": "merge:yeonsangun-reign",
-    "kv:evt:imjin-war-1592": "merge:imjin-war",
-    "kv:evt:imjin-war-1592-1598": "merge:imjin-war",
-    "kv:fix:imjin-war-1592-1598": "merge:imjin-war",
-    "kv:evt:munjeong-death-1565": "merge:munjeong-death",
-    "kv:evt:noryang-1598": "merge:noryang",
-    "kv:evt:dongseo-bundang-1575": "merge:east-west-split",
-    "kv:evt:east-west-split-1575": "merge:east-west-split",
-    "kv:evt:hunryeondogam-1593": "merge:hunryeondogam",
-    "kv:evt:hunyyeondogam-1594": "merge:hunryeondogam",
-    "kv:evt:jungjong-banjeong-1506": "merge:jungjong-coup",
-    "kv:evt:jungjong-coup-1506": "merge:jungjong-coup",
-    "kv:fix:jungjong-coup-1506": "merge:jungjong-coup",
-    "kv:evt:sinjeung-donggukyeojiseungnam-1530": "merge:sinjeung",
-    "kv:fix:sinjeung-donggukyeojiseungnam-1530": "merge:sinjeung",
-    "kv:evt:manchu-invasion-1636-1637": "merge:manchu-invasion",
-    "kv:fix:manchu-invasion-1636-1637": "merge:manchu-invasion"
+ "note": "Curation for the Korea-1500 pilot ledger. dedupeKeys fold cross-language duplicates the deterministic cluster key cannot see; canonicalRecords names the authority row when sources disagree on an interval; excerptFixes replace a research snippet with the source's own verbatim sentence; evidenceDrops remove a citation whose quoted text is not in the cited document; publishedRecords/unpublishedRecords decide panel visibility; unpublishReasons record why.",
+ "dedupeKeys": {
+  "kv:evt:yeonsangun-reign-1500": "merge:yeonsangun-reign",
+  "kv:evt:yeonsangun-reign": "merge:yeonsangun-reign",
+  "kv:fix:yeonsangun-reign-1494-1506": "merge:yeonsangun-reign",
+  "kv:evt:imjin-war-1592": "merge:imjin-war",
+  "kv:evt:imjin-war-1592-1598": "merge:imjin-war",
+  "kv:fix:imjin-war-1592-1598": "merge:imjin-war",
+  "kv:evt:munjeong-death-1565": "merge:munjeong-death",
+  "kv:evt:noryang-1598": "merge:noryang",
+  "kv:evt:dongseo-bundang-1575": "merge:east-west-split",
+  "kv:evt:east-west-split-1575": "merge:east-west-split",
+  "kv:evt:hunryeondogam-1593": "merge:hunryeondogam",
+  "kv:evt:hunyyeondogam-1594": "merge:hunryeondogam",
+  "kv:evt:jungjong-banjeong-1506": "merge:jungjong-coup",
+  "kv:evt:jungjong-coup-1506": "merge:jungjong-coup",
+  "kv:fix:jungjong-coup-1506": "merge:jungjong-coup",
+  "kv:evt:sinjeung-donggukyeojiseungnam-1530": "merge:sinjeung",
+  "kv:fix:sinjeung-donggukyeojiseungnam-1530": "merge:sinjeung",
+  "kv:evt:manchu-invasion-1636-1637": "merge:manchu-invasion",
+  "kv:fix:manchu-invasion-1636-1637": "merge:manchu-invasion"
+ },
+ "canonicalRecords": {
+  "merge:yeonsangun-reign": "kv:fix:yeonsangun-reign-1494-1506",
+  "merge:jungjong-coup": "kv:fix:jungjong-coup-1506",
+  "merge:sinjeung": "kv:fix:sinjeung-donggukyeojiseungnam-1530",
+  "merge:manchu-invasion": "kv:fix:manchu-invasion-1636-1637"
+ },
+ "publishedRecords": [],
+ "unpublishedRecords": [
+  "kv:evt:joseon-in-force-1500",
+  "kv:evt:hongzhi-eraname-1500",
+  "kv:evt:literati-purges-ongoing-1500",
+  "kv:evt:haeinsa-tripitaka-printed",
+  "kv:evt:donguibogam-1597"
+ ],
+ "extraSources": [],
+ "labelOverrides": {
+  "kv:evt:jungjong-coup-1506": {
+   "label": "중종반정",
+   "labelEn": "Jungjong coup (중종반정)"
   },
-  "canonicalRecords": {
-    "merge:yeonsangun-reign": "kv:fix:yeonsangun-reign-1494-1506",
-    "merge:jungjong-coup": "kv:fix:jungjong-coup-1506",
-    "merge:sinjeung": "kv:fix:sinjeung-donggukyeojiseungnam-1530",
-    "merge:manchu-invasion": "kv:fix:manchu-invasion-1636-1637"
+  "kv:fix:jungjong-coup-1506": {
+   "label": "중종반정",
+   "labelEn": "Jungjong coup (중종반정)"
   },
-  "publishedRecords": [],
-  "unpublishedRecords": [
-    "kv:evt:joseon-in-force-1500",
-    "kv:evt:hongzhi-eraname-1500",
-    "kv:evt:literati-purges-ongoing-1500",
-    "kv:evt:haeinsa-tripitaka-printed",
-    "kv:evt:gim-yeongjeong-ming-envoy",
-    "kv:evt:donguibogam-1597"
-  ],
-  "extraSources": [],
-  "labelOverrides": {
-    "kv:evt:jungjong-coup-1506": {
-      "label": "중종반정",
-      "labelEn": "Jungjong coup (중종반정)"
-    },
-    "kv:fix:jungjong-coup-1506": {
-      "label": "중종반정",
-      "labelEn": "Jungjong coup (중종반정)"
-    },
-    "kv:evt:imjin-war-1592": {
-      "label": "임진왜란",
-      "labelEn": "Imjin War (Japanese invasions of Korea, 1592–1598)"
-    }
-  },
-  "excerptFixes": [
-    {
-      "sourceId": "src:encykorea-hyeonsu-jeseung-beopsu",
-      "excerpt": "이 불서는 합천의 봉서사(鳳栖寺)에서 경신년(庚申年)인 1500년(연산군 6)에 간행된 판본이다.",
-      "reason": "Research snippet reworded the imprint date; replaced with the article's own sentence (verified verbatim in the pinned snapshot)."
-    },
-    {
-      "sourceId": "src:enwiki-yeonsangun-reign",
-      "excerpt": "| reign             = 29 January 1495 – 28 September 1506",
-      "reason": "Research quote compressed two infobox fields; replaced with the verbatim reign field from the pinned wikitext."
-    },
-    {
-      "sourceId": "src:enwiki-three-ports",
-      "excerpt": "The Disturbance of the Three Ports, also known as Sampo Waeran (Korean: 삼포왜란) or Sanpo no Ran (Japanese: 三浦の乱), refers to riots in 1510 by Japanese citizens residing in the Korean port cities Dongnae, Changwon and Ulsan.",
-      "reason": "Research snippet dropped the Korean/Japanese parentheticals; replaced with the article sentence verbatim."
-    },
-    {
-      "sourceId": "src:enwiki-literati-purges",
-      "excerpt": "Fourth Literati Purge of 1545 (Eulsa Sahwa, 을사사화, 乙巳士禍), in which Yun Im, the prince, and nine supporters—including several Sarim scholars—were executed.",
-      "reason": "Research snippet paraphrased the purge summary; replaced with the article sentence verbatim."
-    },
-    {
-      "sourceId": "src:enwiki-imjin-war",
-      "excerpt": "The Imjin War (Korean: 임진왜란; Hanja: 壬辰倭亂) was a series of two Japanese invasions of Korea: an initial invasion in 1592 also individually called the \"Imjin War\", a brief truce in 1596 between the conflicts, followed by a second invasion in 1597 called the Chŏngyu War (정유재란; 丁酉再亂).",
-      "reason": "Research snippet abridged the lead sentence; replaced with the article sentence verbatim."
-    },
-    {
-      "sourceId": "src:encykorea-hyangnyeonggwa",
-      "excerpt": "현량과(賢良科)는 1519년(중종14)에 천거와 시험을 접목하여 시행한 특별 과거다. 문과는 서울과 지방에서 추천받은 이들을 대책으로 시험하여 28명을 선발하였고, 무과는 46명을 선발하였다. 현량과는 조광조를 위시",
-      "reason": "The quoted 제정/시행/폐지 metadata fields are rendered client-side and absent from the article HTML; replaced with the article body sentence that states the same facts."
-    },
-    {
-      "sourceId": "src:yeongju-sosu",
-      "excerpt": "1543 (중종38년) 백운동(白雲洞)서원을 창건하고, 첫 입원유생을 3명 받음",
-      "reason": "Research snippet carried a list bullet marker; replaced with the page line verbatim."
-    },
-    {
-      "sourceId": "src:enwiki-seonjo",
-      "excerpt": "When King Myeongjong died young without an heir, Prince Haseong was the next in the line of succession.",
-      "reason": "Research snippet reworded the accession sentence; replaced with the article sentence verbatim (plaintext snapshot)."
-    }
-  ],
-  "evidenceDrops": [
-    {
-      "recordId": "kv:evt:gim-yeongjeong-ming-envoy",
-      "sourceId": "src:encykorea-gim-yeongjeong",
-      "reason": "The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot)."
-    },
-    {
-      "recordId": "kv:evt:hong-gildong-captured",
-      "sourceId": "src:kowiki-1500",
-      "reason": "ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence."
-    }
-  ],
-  "unpublishReasons": {
-    "kv:evt:haeinsa-tripitaka-printed": "Only evidence (E0078046) documents the 봉서사 imprint, not a Haeinsa printing; kept off the panel until a Haeinsa-specific source is pinned.",
-    "kv:evt:gim-yeongjeong-ming-envoy": "Evidence dropped: the cited article does not contain the quoted sentence; the 실록 entry for the embassy still needs pinning.",
-    "kv:evt:donguibogam-1597": "Wikipedia dates a first printing to 1597 (reprint 1608); standard scholarship places the first printed edition in 1613, so the row stays off the panel until a reference work is pinned."
+  "kv:evt:imjin-war-1592": {
+   "label": "임진왜란",
+   "labelEn": "Imjin War (Japanese invasions of Korea, 1592–1598)"
   }
+ },
+ "excerptFixes": [
+  {
+   "sourceId": "src:encykorea-hyeonsu-jeseung-beopsu",
+   "excerpt": "이 불서는 합천의 봉서사(鳳栖寺)에서 경신년(庚申年)인 1500년(연산군 6)에 간행된 판본이다.",
+   "reason": "Research snippet reworded the imprint date; replaced with the article's own sentence (verified verbatim in the pinned snapshot)."
+  },
+  {
+   "sourceId": "src:enwiki-yeonsangun-reign",
+   "excerpt": "| reign             = 29 January 1495 – 28 September 1506",
+   "reason": "Research quote compressed two infobox fields; replaced with the verbatim reign field from the pinned wikitext."
+  },
+  {
+   "sourceId": "src:enwiki-three-ports",
+   "excerpt": "The Disturbance of the Three Ports, also known as Sampo Waeran (Korean: 삼포왜란) or Sanpo no Ran (Japanese: 三浦の乱), refers to riots in 1510 by Japanese citizens residing in the Korean port cities Dongnae, Changwon and Ulsan.",
+   "reason": "Research snippet dropped the Korean/Japanese parentheticals; replaced with the article sentence verbatim."
+  },
+  {
+   "sourceId": "src:enwiki-literati-purges",
+   "excerpt": "Fourth Literati Purge of 1545 (Eulsa Sahwa, 을사사화, 乙巳士禍), in which Yun Im, the prince, and nine supporters—including several Sarim scholars—were executed.",
+   "reason": "Research snippet paraphrased the purge summary; replaced with the article sentence verbatim."
+  },
+  {
+   "sourceId": "src:enwiki-imjin-war",
+   "excerpt": "The Imjin War (Korean: 임진왜란; Hanja: 壬辰倭亂) was a series of two Japanese invasions of Korea: an initial invasion in 1592 also individually called the \"Imjin War\", a brief truce in 1596 between the conflicts, followed by a second invasion in 1597 called the Chŏngyu War (정유재란; 丁酉再亂).",
+   "reason": "Research snippet abridged the lead sentence; replaced with the article sentence verbatim."
+  },
+  {
+   "sourceId": "src:encykorea-hyangnyeonggwa",
+   "excerpt": "현량과(賢良科)는 1519년(중종14)에 천거와 시험을 접목하여 시행한 특별 과거다. 문과는 서울과 지방에서 추천받은 이들을 대책으로 시험하여 28명을 선발하였고, 무과는 46명을 선발하였다. 현량과는 조광조를 위시",
+   "reason": "The quoted 제정/시행/폐지 metadata fields are rendered client-side and absent from the article HTML; replaced with the article body sentence that states the same facts."
+  },
+  {
+   "sourceId": "src:yeongju-sosu",
+   "excerpt": "1543 (중종38년) 백운동(白雲洞)서원을 창건하고, 첫 입원유생을 3명 받음",
+   "reason": "Research snippet carried a list bullet marker; replaced with the page line verbatim."
+  },
+  {
+   "sourceId": "src:enwiki-seonjo",
+   "excerpt": "When King Myeongjong died young without an heir, Prince Haseong was the next in the line of succession.",
+   "reason": "Research snippet reworded the accession sentence; replaced with the article sentence verbatim (plaintext snapshot)."
+  }
+ ],
+ "evidenceDrops": [
+  {
+   "recordId": "kv:evt:gim-yeongjeong-ming-envoy",
+   "sourceId": "src:encykorea-gim-yeongjeong",
+   "reason": "The cited encyclopedia article does not contain the quoted embassy sentence (no 정조사 string in the pinned snapshot); the row is now cited from the pinned 실록 entry kja_10603014_002 (2026-12-11)."
+  },
+  {
+   "recordId": "kv:evt:hong-gildong-captured",
+   "sourceId": "src:kowiki-1500",
+   "reason": "ko:1500년 article text (plaintext and wikitext) contains no 홍길동 sentence; the 실록 entry stays as evidence."
+  }
+ ],
+ "unpublishReasons": {
+  "kv:evt:haeinsa-tripitaka-printed": "Only evidence (E0078046) documents the 봉서사 imprint, not a Haeinsa printing; kept off the panel until a Haeinsa-specific source is pinned.",
+  "kv:evt:donguibogam-1597": "Wikipedia dates a first printing to 1597 (reprint 1608); standard scholarship places the first printed edition in 1613, so the row stays off the panel until a reference work is pinned."
+ }
 }
